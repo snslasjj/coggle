@@ -31,17 +31,13 @@
 
   /* ---------- home ---------- */
   let picked = null;
-  function renderBests(){ const parts=[]; for(const s in SUBJ) for(const l in LEN){ const b=store.get('best_'+s+'_'+l,null); if(b!=null) parts.push(SUBJ[s].name+' '+LEN[l].label+' '+fmt(b)); }
-    $('#bests').textContent = parts.length ? '🏆 ' + parts.join(' · ') : ''; }
   function renderPBs(){ $$('.pb').forEach(p => { const b = picked ? store.get('best_'+picked+'_'+p.dataset.pb, null) : null; p.textContent = b!=null ? 'Best: '+fmt(b) : ''; }); }
-  function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; picked=null; $('#stepSubject').classList.remove('hidden'); $('#stepLength').classList.add('hidden'); renderBests(); show('home'); }
+  function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; picked=null; $('#stepSubject').classList.remove('hidden'); $('#stepLength').classList.add('hidden'); show('home'); }
   $$('.subj').forEach(b => b.addEventListener('click', () => { SFX.click(); picked=b.dataset.subject; document.body.dataset.subject=picked; renderPBs();
     $('#stepSubject').classList.add('hidden'); $('#stepLength').classList.remove('hidden'); restartAnim($('#stepLength')); }));
   $$('.len').forEach(b => b.addEventListener('click', () => { SFX.click(); startGame(picked, b.dataset.len); }));
   $('#backSubj').addEventListener('click', () => { document.body.dataset.subject=''; $('#stepLength').classList.add('hidden'); $('#stepSubject').classList.remove('hidden'); });
   $$('.time').forEach(p => p.textContent = '⏱ ' + RANGE[p.dataset.t] + ' per question');
-  $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions?')) return;
-    Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted').forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
 
   /* ---------- question selection: no repeats until the pool is used up ---------- */
   function pickQuestions(subj, len){
@@ -184,6 +180,6 @@
   $('#mute').addEventListener('click', toggleMute); $('#mute').textContent = SFX.muted ? '🔇' : '🔊';
 
   HomeBG($('#homeBg')); GearTitle($('#gearTitle'));
-  renderBests();
+ 
   window.__coggle = { get state(){ return S; }, startGame, submit, nextQ }; // test hook
 })();

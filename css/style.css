@@ -255,3 +255,6 @@ body:not(.playing){background:#e7dcf9}
 #home .howto{color:#5b3d8f;text-shadow:none}
 #home .howto kbd{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.3)}
 #homeBg{opacity:1}
+
+/* clean homescreen: only title + subjects */
+#home{justify-content:center}#home .cogrow{margin-top:3vh}
