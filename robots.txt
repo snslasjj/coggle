@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coggleio.netlify.app/sitemap.xml
