@@ -337,7 +337,11 @@
 
   /* Homepage: light lavender ombre, soft clouds, subtle purple cogs */
   window.HomeBG = function(cv){ const g=cv.getContext('2d'); let gears=[], lw=0, lh=0; const R0=seeded(9);
-    const clouds=Array.from({length:8},()=>({x:R0(),y:0.1+R0()*0.75,s:0.7+R0()*0.8,v:0.003+R0()*0.006}));
+    // depth layers: far clouds (small, faint, slow) -> gears -> near clouds; all parallax with the pointer
+    const far=Array.from({length:7},()=>({x:R0(),y:0.08+R0()*0.5,s:0.45+R0()*0.4,v:0.002+R0()*0.003}));
+    const near=Array.from({length:4},()=>({x:R0(),y:0.15+R0()*0.55,s:0.9+R0()*0.6,v:0.006+R0()*0.006}));
+    const sparks=Array.from({length:40},()=>({x:R0(),y:R0(),p:R0()*TAU,r:0.6+R0()*1.2}));
+    let mx=0,my=0,px=0,py=0; addEventListener('pointermove',e=>{ mx=e.clientX/innerWidth-0.5; my=e.clientY/innerHeight-0.5; });
     const SH=['#8a6acb','#a184d8','#7a5cc0','#b9a0e4','#9576d1'];
     function gearPath(r,n,depth){ g.beginPath(); const N=n*4; for(let i=0;i<=N;i++){ const a=i/N*TAU, k=i%4, rr=(k===1||k===2)?r+depth:r-depth*0.1; i?g.lineTo(Math.cos(a)*rr,Math.sin(a)*rr):g.moveTo(Math.cos(a)*rr,Math.sin(a)*rr); } g.closePath(); }
     function build(w,h){ const S=Math.min(w,h); gears=[];
@@ -346,18 +350,30 @@
         const r2=rr*0.45, n2=Math.max(8,Math.round(n*0.45)); const a=Math.atan2(h/2-y,w/2-x)+(dir>0?0.55:-0.55), d=rr+r2+S*0.004;
         gears.push({x:x+Math.cos(a)*d,y:y+Math.sin(a)*d,r:r2,n:n2,w:-0.05*dir*n/n2,ph:Math.PI/n2+a*(1+n/n2),c:SH[(i+2)%5]}); }); }
     const PUFFS=[[-1.25,0.2,0.42],[-0.85,-0.05,0.58],[-0.35,-0.38,0.72],[0.2,-0.5,0.8],[0.7,-0.28,0.66],[1.15,0.05,0.5],[1.45,0.25,0.36],[-0.5,0.22,0.6],[0.3,0.2,0.68],[0.95,0.25,0.55]];
-    function cloud(x,y,s){ g.save(); g.globalAlpha=0.92;
+    function cloud(x,y,s,al=0.92){ g.save(); g.globalAlpha=al;
       g.fillStyle='rgba(120,90,180,0.10)'; g.beginPath(); g.ellipse(x+0.1*s,y+0.62*s,1.6*s,0.16*s,0,0,TAU); g.fill();
       for(const [dx,dy,r] of PUFFS){ const px=x+dx*s, py=y+dy*s, rr=r*s; const gr=g.createRadialGradient(px-rr*0.3,py-rr*0.45,rr*0.1,px,py,rr); gr.addColorStop(0,'#ffffff'); gr.addColorStop(0.65,'#fbf8ff'); gr.addColorStop(1,'#e6dcf6'); g.fillStyle=gr; g.beginPath(); g.arc(px,py,rr,0,TAU); g.fill(); }
       g.fillStyle='#ffffff'; g.beginPath(); g.ellipse(x+0.1*s,y+0.3*s,1.45*s,0.3*s,0,0,TAU); g.fill();
       g.globalAlpha=0.7; for(const [dx,dy,r] of PUFFS.slice(1,6)){ circle(g,x+(dx-0.15*r)*s,y+(dy-0.35*r)*s,r*s*0.35,'#ffffff'); }
       g.restore(); }
     return loop((dt,t)=>{ const {w,h}=fit(cv); if(w!==lw||h!==lh){ lw=w; lh=h; build(w,h); }
+      px+=(mx-px)*Math.min(1,dt*3); py+=(my-py)*Math.min(1,dt*3); const S=Math.min(w,h), P=(k)=>[-px*k*40,-py*k*28];
       g.fillStyle=vgrad(g,0,h,['#9d7fd8','#b298e2','#c6b1ec','#d9c9f4','#ebe1fa']); g.fillRect(0,0,w,h);
+      // soft light behind the title: the focal point
+      glow(g,w*0.5,h*0.2,Math.max(w,h)*0.45,'rgba(255,248,255,0.55)');
+      g.save(); g.translate(w*0.5,h*0.2); g.rotate(t*0.02); g.globalAlpha=0.07; g.fillStyle='#fff';
+      for(let i=0;i<12;i++){ g.rotate(TAU/12); g.beginPath(); g.moveTo(0,0); g.lineTo(Math.max(w,h),-S*0.06); g.lineTo(Math.max(w,h),S*0.06); g.closePath(); g.fill(); } g.restore();
+      let [ox,oy]=P(0.25); for(const c of far){ c.x=(c.x+c.v*dt)%1.3; cloud(c.x*w*1.3-w*0.2+ox,c.y*h+oy,c.s*S*0.06,0.55); }
+      [ox,oy]=P(0.5); g.save(); g.translate(ox,oy);
       for(const gr of gears){ g.save(); g.translate(gr.x,gr.y); g.rotate(gr.ph+gr.w*t); g.globalAlpha=0.45; gearPath(gr.r,gr.n,gr.r*0.1); g.fillStyle=gr.c; g.fill();
         g.fillStyle='rgba(255,255,255,0.35)'; for(let s=0;s<6;s++){ const sa=s/6*TAU; g.beginPath(); g.arc(0,0,gr.r*0.68,sa+0.2,sa+TAU/6-0.2); g.arc(0,0,gr.r*0.32,sa+TAU/6-0.2,sa+0.2,true); g.closePath(); g.fill(); }
-        circle(g,0,0,gr.r*0.12,'rgba(255,255,255,0.6)'); g.restore(); } g.globalAlpha=1;
-      for(const c of clouds){ c.x=(c.x+c.v*dt)%1.3; cloud(c.x*w*1.3-w*0.2,c.y*h,c.s*Math.min(w,h)*0.06); } }); };
+        circle(g,0,0,gr.r*0.12,'rgba(255,255,255,0.6)'); g.restore(); } g.restore(); g.globalAlpha=1;
+      for(const s of sparks){ const a=Math.max(0,Math.sin(t*1.3+s.p)); if(a<0.05) continue; g.globalAlpha=a*0.8; circle(g,s.x*w,s.y*h*0.7,s.r*(0.6+a*0.6),'#ffffff'); } g.globalAlpha=1;
+      [ox,oy]=P(1); for(const c of near){ c.x=(c.x+c.v*dt)%1.4; cloud(c.x*w*1.4-w*0.25+ox,c.y*h+oy,c.s*S*0.07,0.85); }
+      // cloud bank along the bottom so the subject cogs float above a soft floor
+      [ox,oy]=P(1.4); for(let i=-1;i<=8;i++){ const cx=(i/7)*w+((t*6)%(w/7))+ox, cy=h*0.97+Math.sin(i*1.7)*S*0.025+oy; cloud(cx,cy,S*(0.09+0.02*Math.sin(i*2.3)),1); }
+      // gentle vignette
+      const vg=g.createRadialGradient(w/2,h*0.45,S*0.35,w/2,h*0.5,Math.max(w,h)*0.8); vg.addColorStop(0,'rgba(60,30,110,0)'); vg.addColorStop(1,'rgba(60,30,110,0.22)'); g.fillStyle=vg; g.fillRect(0,0,w,h); }); };
 
   /* "coggle" written in small white gears */
   window.GearTitle = function(cv){ const g=cv.getContext('2d'); let pts=[], lw=0, sprite=null, step=10;

@@ -258,3 +258,19 @@ body:not(.playing){background:#e7dcf9}
 
 /* clean homescreen: only title + subjects */
 #home{justify-content:center}#home .cogrow{margin-top:3vh}
+/* game-menu polish: entrance, idle float, hover lift + glow, press */
+#home.active .brand{animation:titleIn 1s cubic-bezier(.2,1.2,.3,1) both}
+@keyframes titleIn{from{opacity:0;transform:translateY(-40px) scale(.92)}}
+#home.active #stepSubject .bigcog{animation:cogIn .8s cubic-bezier(.2,1.5,.4,1) both}
+#home.active #stepSubject .bigcog:nth-child(1){animation-delay:.35s}#home.active #stepSubject .bigcog:nth-child(2){animation-delay:.5s}#home.active #stepSubject .bigcog:nth-child(3){animation-delay:.65s}
+@keyframes cogIn{from{opacity:0;translate:0 60px;scale:.6}}
+.bigcog svg{animation:float 4s ease-in-out infinite alternate}
+.bigcog:nth-child(2) svg{animation-delay:-1.3s}.bigcog:nth-child(3) svg{animation-delay:-2.6s}
+@keyframes float{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
+.bigcog::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,var(--cg) 0%,transparent 70%);opacity:0;transform:scale(.8);transition:opacity .3s,transform .3s;z-index:-1;filter:blur(18px)}
+.bigcog:hover::before,.bigcog:focus-visible::before{opacity:.9;transform:scale(1.25)}
+.bigcog:hover{transform:translateY(-10px) scale(1.08)}.bigcog:nth-child(2):hover{transform:translateY(-24px) scale(1.08)}
+.bigcog:active{transform:scale(.95)!important;transition-duration:.08s}
+.cog-label b{color:#4a2f5e;text-shadow:0 2px 0 rgba(255,255,255,.55)}
+.bigcog{filter:drop-shadow(0 18px 18px rgba(90,50,150,.28))}
+#home{justify-content:center;padding-bottom:10vh}
