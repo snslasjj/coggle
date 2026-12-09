@@ -14,7 +14,8 @@ No dependencies, no build step.
 - Question and feedback sit on an in-scene prop: a hologram beamed from the rocket, a tablet that changes material each era, a wooden board hung in the dig
 - Each answer pops up its tier title, points and any milestone ("Reached Mars!", "New era: Renaissance!", "Found: Gold bars!")
 - Grading: keyword/mark-point matching → 5/10/20/50/100, ×10 → max 10,000
-- Extras: 3-2-1 intro, streaks, personal bests, session history chart, answer review, copy-result button
+- Daily streak: answer at least one question each day to grow your 🔥 streak; the home screen shows the current streak, best streak and the last 7 days, and warns when today's go is still needed (kept when you "Reset progress")
+- Extras: 3-2-1 intro, answer streaks, personal bests, session history chart, answer review, copy-result button
 - Keys: Enter submit/next · Shift+Enter new line · M mute · Esc quit
 - No repeats: never-asked questions always come first; only after the whole bank is used do the longest-ago ones return ("Reset progress" clears history)
 
