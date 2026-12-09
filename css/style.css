@@ -247,7 +247,7 @@ body:not(.playing){background:#e7dcf9}
 .cog-label small{font-size:clamp(.6rem,.9vw,.78rem);font-weight:700;opacity:.95;max-width:70%;text-align:center;line-height:1.2;margin-top:2px}
 .bigcog:hover{transform:scale(1.08) rotate(-4deg)}.bigcog:nth-child(2):hover{transform:translateY(-14px) scale(1.08) rotate(4deg)}
 .bigcog:hover .spin{animation-duration:3s}
-.bigcog:focus-visible{outline:none}.bigcog:focus-visible .teeth{stroke:#fff;stroke-width:6}
+.bigcog:focus-visible{outline:none}.bigcog:focus-visible .teeth{stroke:#7c5cc4;stroke-width:6}
 .pick{text-align:center;color:#5b3d8f;opacity:.85;font-weight:600;margin-top:1.5vh;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
 #home .step h2{color:#4b2f7a;text-shadow:0 1px 0 rgba(255,255,255,.6)}
 #home .link{color:#5b3d8f}
