@@ -34,7 +34,9 @@
                   set(k,v){ try{ localStorage.setItem(KEY+k,JSON.stringify(v)); }catch(e){} } };
 
   const PASS = 20; // a "wrong" answer = under half the mark points (score 5 or 10)
-  const today = () => { const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
+  const dayKey = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  const today = () => dayKey(new Date());
+  const daysAgo = n => { const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-n); return d; };
   const playedToday = c => store.get('played_'+courseKey(c), '') === today();
   const untilMidnight = () => { const d=new Date(), m=new Date(d); m.setHours(24,0,0,0); const mins=Math.ceil((m-d)/60000); return mins>=60 ? Math.floor(mins/60)+'h '+(mins%60)+'m' : mins+'m'; };
   const visTotal = t => 10000*(1-Math.exp(-t/6000)); // unlimited score -> 0..10000 progress for the scene
@@ -67,6 +69,26 @@
   $('#plansClose').onclick = () => $('#plans').classList.remove('show');
   $('#plans').addEventListener('click', e => { if(e.target.id==='plans') $('#plans').classList.remove('show'); });
 
+  /* ---------- daily streak: consecutive days with at least one answered question ---------- */
+  const daily = () => { const d=store.get('daily', {last:'', count:0, best:0, days:[]}); d.days=d.days||[];
+    // a streak is still alive if the last play was today or yesterday
+    d.alive = d.last===today() || d.last===dayKey(daysAgo(1)); d.current = d.alive ? d.count : 0; return d; };
+  function recordDay(){ const d=daily(), t=today(); if(d.last===t) return null;
+    const count = d.last===dayKey(daysAgo(1)) ? d.count+1 : 1, best=Math.max(d.best||0, count);
+    store.set('daily', {last:t, count, best, days:d.days.filter(x=>x!==t).concat([t]).slice(-60)});
+    return {count, best, isBest: count>(d.best||0) && count>1}; }
+  const DOW = ['S','M','T','W','T','F','S'];
+  function renderDaily(){ const d=daily(), t=today(), playedT=d.last===t, n=d.current;
+    const week = [6,5,4,3,2,1,0].map(i => { const day=daysAgo(i), k=dayKey(day), on=d.days.includes(k);
+      return '<span class="ds-day'+(on?' on':'')+(i===0?' today':'')+'" title="'+k+(on?' · played':'')+'"><i>'+(on?'🔥':'')+'</i><small>'+DOW[day.getDay()]+'</small></span>'; }).join('');
+    const msg = playedT ? 'Done for today ✓ — come back tomorrow to make it '+(n+1)+'.'
+      : n ? 'Answer a question today to keep your '+n+'-day streak · '+untilMidnight()+' left'
+      : (d.best ? 'Your streak ended — start a new one today!' : 'Answer a question today to start a streak.');
+    const el=$('#dailyStreak'); el.classList.toggle('at-risk', !playedT && n>0); el.classList.toggle('done', playedT);
+    el.innerHTML = '<div class="ds-count"><span class="ds-flame">🔥</span><b>'+n+'</b><small>day'+(n===1?'':'s')+'<br>streak</small></div>'
+      + '<div class="ds-mid"><div class="ds-week">'+week+'</div><p class="ds-msg">'+esc(msg)+'</p></div>'
+      + '<div class="ds-best"><small>Best</small><b>'+(d.best||0)+'</b></div>'; }
+
   /* ---------- home: subject -> level -> board -> length ---------- */
   let pick = {};
   const STEPS = ['stepSubject','stepLevel','stepBoard','stepLength'];
@@ -98,12 +120,12 @@
       return '<div class="hs-sub" data-s="'+s+'"><small>'+esc(SUBJ[s].name)+' · '+LEVELS[l]+' · '+BOARDS[bd]+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('') : '';
     $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" data-s="'+r.subj+'">'+esc(courseName(r))+' · '+LEN[r.len].label+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
   function renderPBs(){ const all=store.get('scores',[]); $$('.pb').forEach(p => { const m=all.filter(r=>r.subj===pick.subj&&r.level===pick.level&&r.board===pick.board&&r.len===p.dataset.pb); p.textContent = m.length ? 'Best: '+fmt(m[0].total) : ''; }); }
-  function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); show('home'); }
+  function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); renderDaily(); show('home'); }
   $$('.len').forEach(b => b.addEventListener('click', () => { const c={subj:pick.subj, level:pick.level, board:pick.board}; if(playedToday(c)||!canPlay(c)){ goHome(); return; } SFX.click(); startGame(c, b.dataset.len); }));
   $$('.time').forEach(p => p.textContent = '⏱ ' + RANGE[p.dataset.t] + ' per question');
-  setInterval(() => { if($('#home').classList.contains('active')){ renderBests(); if(pick.level) renderBoards(); } }, 30000);
-  $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your plan and subjects are kept.)')) return;
-    Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted' && k !== KEY+'account' && !k.startsWith(KEY+'played_')).forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
+  setInterval(() => { if($('#home').classList.contains('active')){ renderBests(); renderDaily(); if(pick.level) renderBoards(); } }, 30000);
+  $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your plan, subjects and daily streak are kept.)')) return;
+    Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted' && k !== KEY+'account' && k !== KEY+'daily' && !k.startsWith(KEY+'played_')).forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
 
   /* ---------- question selection: no repeats until the pool is used up ---------- */
   function pickQuestions(c, len){
@@ -175,6 +197,7 @@
     S.total+=pts; S.streak = r.score>=50 ? S.streak+1 : 0; S.bestStreak=Math.max(S.bestStreak,S.streak); setStreak();
     if(S.streak===3||S.streak===5||S.streak===8) toast('🔥 '+S.streak+' in a row!');
     S.res.push({q, ans, score:r.score, tier, hits:r.hits, missed:r.missed});
+    const dayUp = recordDay(); if(dayUp){ S.dayUp = dayUp; setTimeout(() => toast(dayUp.count>1 ? '🔥 '+dayUp.count+'-day streak!' : '🔥 Daily streak started!'), 2400); }
     if(!timedOut) SFX.submit(); setTimeout(()=>SFX.award(r.score),150);
     S.over = r.score < PASS;
     const mile = vis ? vis.award(r.score, visTotal(S.total)) : null;
@@ -210,6 +233,8 @@
     const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
     $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+' · next run in '+untilMidnight();
+    const dd=daily(), du=S.dayUp; $('#rDaily').innerHTML = dd.current ? '🔥 <b>'+dd.current+'-day streak</b>'+(du ? (du.isBest?' · new best!':du.count>1?' · +1 today':' · started today') : ' · already counted today')+(dd.best>dd.current?' · best '+dd.best:'') : '';
+    $('#rDaily').classList.toggle('hidden', !dd.current);
     $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=n; $('#kPB').textContent=fmt(Math.max(best,tot));
     // history sparkline
     const W=300,H=70, hn=hist.length; let svg='<line x1="0" y1="'+(H-1)+'" x2="'+W+'" y2="'+(H-1)+'" stroke="rgba(255,255,255,.15)"/>';
@@ -228,7 +253,7 @@
   }
   async function share(){
     if(!S) return; const blocks={5:'⬜',10:'🟩',20:'🟧',50:'🟪',100:'🟨'};
-    const txt='COGGLE · '+courseName(S)+' ('+LEN[S.len].label+') — '+fmt(S.total)+' pts in '+S.res.length+' Qs\n'+S.res.map(r=>blocks[r.score]).join('');
+    const txt='COGGLE · '+courseName(S)+' ('+LEN[S.len].label+') — '+fmt(S.total)+' pts in '+S.res.length+' Qs'+(daily().current>1?' · 🔥 '+daily().current+'-day streak':'')+'\n'+S.res.map(r=>blocks[r.score]).join('');
     try{ await navigator.clipboard.writeText(txt); toast('Result copied 📋'); }catch(e){ prompt('Copy your result:', txt); }
   }
 
