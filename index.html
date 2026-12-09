@@ -45,15 +45,6 @@
     </div>
   </div>
 
-  <div id="stepLength" class="step hidden">
-    <h2><span class="num">4</span> Choose question length <button class="link back">← back</button></h2>
-    <div class="cards">
-      <button class="card len" data-len="short"><div class="big">⚡</div><h3>Short</h3><p class="desc">One word or a short answer</p><p class="time" data-t="short"></p><p class="pb" data-pb="short"></p></button>
-      <button class="card len" data-len="medium"><div class="big">✍️</div><h3>Medium</h3><p class="desc">A sentence or two</p><p class="time" data-t="medium"></p><p class="pb" data-pb="medium"></p></button>
-      <button class="card len" data-len="long"><div class="big">📜</div><h3>Long</h3><p class="desc">About 3 sentences or a worked method</p><p class="time" data-t="long"></p><p class="pb" data-pb="long"></p></button>
-    </div>
-  </div>
-
   <section class="hiscores" aria-label="High scores">
     <h2>🏆 High scores</h2>
     <div class="hs-subs" id="hsSubjects"></div>
@@ -61,6 +52,7 @@
   </section>
 
   <footer class="howto">
+    <div class="rules lenrules">Questions get longer as you score: <b>⚡ Short</b> (20–35 s) → <b>✍️ Medium</b> from 1,500 pts (45–65 s) → <b>📜 Long</b> from 4,000 pts (90–120 s) · harder questions get extra time</div>
     <div class="rules"><span class="pill s5">5</span><span class="pill s10">10</span><span class="pill s20">20</span><span class="pill s50">50</span><span class="pill s100">100</span> per answer · ×10 points · score under 20 ends the run · difficulty rises</div>
     <div class="keys"><kbd>Enter</kbd> submit / next · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line · <kbd>M</kbd> mute · <kbd>Esc</kbd> quit</div>
     <div id="bests"></div>
@@ -152,6 +144,7 @@
     <button id="plansClose" class="icon-btn plans-x" aria-label="Close">✕</button>
     <h2>Choose your plan</h2><p id="planReason" class="hint"></p>
     <div id="planCards" class="plan-cards"></div>
+    <p id="planManage" class="hint plan-manage"></p>
   </div>
 </div>
 <div id="toast" class="toast" role="status"></div>

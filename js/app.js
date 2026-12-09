@@ -16,14 +16,18 @@
     history:   {name:'History',   icon:'🏛️', game:'Cog Tower', label:'THE ARCHIVE',   tiers:['Footnote','Chronicle','Era','Empire','Legend']}
   };
   const LEVELS = {gcse:'GCSE', alevel:'A-level'}, BOARDS = {aqa:'AQA', edexcel:'Edexcel'};
-  const PLANS = {free:{name:'Free',price:'£0',limit:1}, basic:{name:'Basic',price:'£1/month',limit:3}, pro:{name:'Pro',price:'£5/month',limit:Infinity}};
+  const PLANS = {free:{name:'Free',price:'£0',limit:1}, plus:{name:'Plus',price:'£1/month',limit:3}, pro:{name:'Pro',price:'£5/month',limit:Infinity}};
   const courseKey = c => c.subj+'|'+c.level+'|'+c.board;
   const courseName = c => SUBJ[c.subj].name+' · '+LEVELS[c.level]+' · '+BOARDS[c.board];
   const bankFor = c => (window.QUESTIONS||[]).filter(q => q.subject===c.subj && q.level===c.level && q.boards.includes(c.board));
   const hasBank = (subj, level) => (window.QUESTIONS||[]).some(q => q.subject===subj && (!level || q.level===level));
   // Per-question timers: base by length, more time for harder / numerical questions
-  const STEP = {short:5, medium:10, long:15}, RANGE = {short:'20–35 s', medium:'45–65 s', long:'90–120 s'};
+  const STEP = {short:5, medium:10, long:15};
   function timeFor(q){ let s = LEN[q.length].secs + (q.diff-1)*STEP[q.length]; if(q.length==='short' && /\d/.test(q.q)) s += 5; return s; }
+  // Question length grows with the run's score: short to start, medium from 1,500 pts, long from 4,000 pts
+  const LEN_AT = [['long',4000],['medium',1500],['short',0]];
+  const lenFor = total => LEN_AT.find(([,min]) => total >= min)[0];
+  const lenLabel = r => r && r.len && LEN[r.len] ? ' · '+LEN[r.len].label : '';
   const LEN = {short:{label:'Short',secs:20,rows:1,ph:'One word or a short answer…'}, medium:{label:'Medium',secs:45,rows:3,ph:'A sentence or two…'}, long:{label:'Long',secs:90,rows:6,ph:'About 3 sentences or a worked method…'}};
   const TC = {5:'#94a3b8',10:'#4ade80',20:'#fb923c',50:'#e879f9',100:'#fde047'};
   const KEY = 'coggle_';
@@ -49,25 +53,97 @@
   function countUp(el, from, to, ms){ const t0=performance.now(); const f=t=>{ const k=Math.min(1,(t-t0)/ms), e=1-Math.pow(1-k,3); el.textContent=fmt(from+(to-from)*e); if(k<1) requestAnimationFrame(f); }; requestAnimationFrame(f); }
   function confetti(n){ const cols=['#22d3ee','#ff4fa3','#facc15','#4ade80','#b15cff','#fff']; for(let i=0;i<n;i++){ const d=document.createElement('div'); d.className='confetti'; d.style.left=Math.random()*100+'vw'; d.style.background=cols[i%cols.length]; d.style.animationDuration=(1.8+Math.random()*2)+'s'; d.style.animationDelay=(Math.random()*0.6)+'s'; document.body.appendChild(d); setTimeout(()=>d.remove(),4800); } }
 
-  /* ---------- account / plan (stored in this browser; real billing needs a server — see js/config.js) ---------- */
-  const account = () => store.get('account', {plan:'free', courses:[]});
-  const saveAccount = ac => store.set('account', ac);
-  const canPlay = c => account().courses.includes(courseKey(c));
-  function renderPlan(){ const ac=account(), p=PLANS[ac.plan];
-    $('#planBar').innerHTML = '<span class="plan-badge plan-'+ac.plan+'">'+p.name+'</span><span class="plan-use">'+(p.limit===Infinity?'Unlimited subjects':ac.courses.length+' / '+p.limit+' subject'+(p.limit>1?'s':'')+' used')+'</span>'
-      + (ac.courses.length?'<span class="plan-courses">'+ac.courses.map(k=>{ const [s,l,b]=k.split('|'); return esc(courseName({subj:s,level:l,board:b})); }).join(' · ')+'</span>':'')
-      + (ac.plan!=='pro'?'<button class="btn small" id="upgradeBtn">Upgrade</button>':'<button class="link small" id="upgradeBtn">Manage plan</button>');
-    $('#upgradeBtn').onclick = () => openPlans(); }
-  function openPlans(reason){ const ac=account(); $('#planReason').textContent = reason || 'Play more subjects every day.';
-    $('#planCards').innerHTML = Object.entries(PLANS).map(([k,p])=>'<div class="plan-card'+(k===ac.plan?' current':'')+'"><h3>'+p.name+'</h3><div class="price">'+p.price+'</div><p>'+(p.limit===Infinity?'Unlimited subjects':p.limit+' subject'+(p.limit>1?'s':''))+'</p><p class="hint">One run per subject per day · all question lengths</p>'
-      +(k===ac.plan?'<button class="btn ghost" disabled>Current plan</button>':k==='free'?'':'<button class="btn" data-buy="'+k+'">Choose '+p.name+'</button>')+'</div>').join('');
-    $$('[data-buy]').forEach(b => b.onclick = () => buy(b.dataset.buy));
-    $('#plans').classList.add('show'); }
-  function buy(plan){ const link=(window.COGGLE_CONFIG||{}).paymentLinks?.[plan];
-    if(link){ window.open(link, '_blank', 'noopener'); toast('Complete payment in the new tab'); }
-    else toast('Payments are not switched on yet — coming soon!'); }
+  /* ---------- account / plan ----------
+     Subjects picked are stored in this browser. The paid plan is never trusted from the browser: after Stripe Checkout we
+     remember only the Stripe customer ID, and on every visit /api/subscription asks Stripe whether the subscription is
+     still active. Only a verified active subscription unlocks Plus or Pro (Unlimited). */
+  const BILLING_GRACE = 24*3600e3; // if Stripe can't be reached, keep the last verified plan for up to a day
+  const billing = () => store.get('billing', {customer:'', plan:'free', checked:0});
+  let verifiedPlan = null, billingCheck = null, billingError = false;
+  // developer mode: a secret ?dev= code unlocks Pro in this browser (only its SHA-256 is kept here); ?dev=off clears it
+  const DEV_HASH = 'ae80c184961f8640e6dec0fca5bdef0ddb038ad191ddb4c2e80ba8689c3a7e90';
+  const devMode = () => store.get('dev', false) === true;
+  async function checkDevParam(){ const q=new URLSearchParams(location.search); if(!q.has('dev')) return;
+    const code=(q.get('dev')||'').trim().replace(/^\[|\]$/g,'').toLowerCase(); q.delete('dev');
+    history.replaceState(null, '', location.pathname + (q.toString() ? '?'+q : '') + location.hash);
+    if(code==='off'){ try{ localStorage.removeItem(KEY+'dev'); }catch(e){} renderPlan(); renderBests(); return; }
+    try { const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(code));
+      if([...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('') === DEV_HASH){ store.set('dev', true); renderPlan(); renderBests(); }
+    } catch(e){} }
+  function currentPlan(){ if(devMode()) return 'pro'; if(verifiedPlan) return verifiedPlan;
+    const b=billing(); return billingError && b.customer && PLANS[b.plan] && Date.now()-b.checked < BILLING_GRACE ? b.plan : 'free'; }
+  const account = () => { const a=store.get('account', {courses:[]}); return {plan:currentPlan(), courses:a.courses||[]}; };
+  const saveAccount = ac => store.set('account', {courses:ac.courses});
+  // after a downgrade only the first `limit` subjects stay playable
+  const canPlay = c => { const ac=account(), i=ac.courses.indexOf(courseKey(c)); return i>=0 && i<PLANS[ac.plan].limit; };
+  const api = async (path, body) => { const r = await fetch('/api/'+path, body ? {method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify(body)} : {});
+    const d = await r.json().catch(()=>({})); if(!r.ok) throw new Error(d.error || 'Request failed ('+r.status+')'); return d; };
+  function applyBilling(d){ const plan = PLANS[d.plan] ? d.plan : 'free';
+    store.set('billing', {customer:d.customer||billing().customer, plan, checked:Date.now(), renews:d.renews||null, cancelAt:d.cancelAt||null});
+    verifiedPlan = plan; billingError = false; return plan; }
+  function checkSubscription(){ const b=billing();
+    if(!b.customer){ verifiedPlan='free'; return Promise.resolve('free'); }
+    billingCheck = api('subscription?customer='+encodeURIComponent(b.customer)).then(applyBilling)
+      .catch(e => { billingError = true; console.warn('Subscription check failed:', e.message); return currentPlan(); })
+      .finally(() => { billingCheck = null; renderPlan(); renderBests(); });
+    renderPlan(); return billingCheck; }
+  const whenVerified = () => billingCheck || Promise.resolve();
+  const dateStr = t => new Date(t*1000).toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'});
+  function renderPlan(){ const ac=account(), p=PLANS[ac.plan], b=billing(), playable=ac.courses.slice(0, p.limit);
+    const status = billingCheck ? '<span class="plan-use">Checking subscription…</span>'
+      : (b.cancelAt && ac.plan!=='free' ? '<span class="plan-use">Ends '+esc(dateStr(b.cancelAt))+'</span>' : '');
+    $('#planBar').innerHTML = '<span class="plan-badge plan-'+ac.plan+'">'+p.name+'</span><span class="plan-use">'+(p.limit===Infinity?'Unlimited subjects':playable.length+' / '+p.limit+' subject'+(p.limit>1?'s':'')+' used')+'</span>'
+      + status
+      + (playable.length?'<span class="plan-courses">'+playable.map(k=>{ const [s,l,bd]=k.split('|'); return esc(courseName({subj:s,level:l,board:bd})); }).join(' · ')+'</span>':'')
+      + '<span class="plan-actions">'
+      + (ac.plan!=='pro'?'<button class="btn small" id="upgradeBtn">Upgrade</button>':'')
+      + (b.customer?'<button class="link small" id="manageBtn">Manage subscription</button>':'')
+      + '</span>';
+    if($('#upgradeBtn')) $('#upgradeBtn').onclick = () => openPlans();
+    if($('#manageBtn')) $('#manageBtn').onclick = e => manage(null, e.currentTarget); }
+  let livePrices = null;
+  const loadPrices = () => livePrices || (livePrices = api('prices').then(d => { Object.keys(d).forEach(k => { if(d[k] && PLANS[k]) PLANS[k].price = d[k]; }); }).catch(()=>{}));
+  function openPlans(reason){ const ac=account(), b=billing(); $('#planReason').textContent = reason || 'Play more subjects every day.';
+    $('#planCards').innerHTML = Object.entries(PLANS).map(([k,p])=>'<div class="plan-card'+(k===ac.plan?' current':'')+'"><h3>'+p.name+'</h3><div class="price" data-price="'+k+'">'+esc(p.price)+'</div><p>'+(p.limit===Infinity?'Unlimited subjects':p.limit+' subject'+(p.limit>1?'s':''))+'</p><p class="hint">One run per subject per day · all question lengths</p>'
+      +(k===ac.plan?'<button class="btn ghost" disabled>Current plan</button>'
+        : k==='free'?(ac.plan!=='free'?'<button class="btn ghost" data-manage="1">Cancel in portal</button>':'')
+        : '<button class="btn" data-buy="'+k+'">'+(ac.plan!=='free'?'Switch to ':'Choose ')+p.name+'</button>')+'</div>').join('');
+    $('#planManage').innerHTML = b.customer ? 'Update your card, switch plan or cancel any time — <button class="link small" data-manage="1">Manage subscription</button>' : (portalLink() ? 'Already subscribed on another device? <button class="link small" data-manage="1">Manage billing</button>' : 'Secure payment by Stripe · cancel any time');
+    $$('[data-buy]').forEach(el => el.onclick = () => buy(el.dataset.buy, el));
+    $$('[data-manage]').forEach(el => el.onclick = () => manage(null, el));
+    $('#plans').classList.add('show');
+    loadPrices().then(() => $$('[data-price]').forEach(el => { el.textContent = PLANS[el.dataset.price].price; })); }
+  function busy(el, label){ if(!el) return () => {}; const t=el.textContent; el.disabled=true; el.textContent=label; return () => { el.disabled=false; el.textContent=t; }; }
+  async function buy(plan, el){ const done=busy(el, 'Opening checkout…');
+    try { const d = await api('checkout', {plan, customer:billing().customer||undefined});
+      if(d.manage){ done(); toast('You already subscribe — confirm the switch in the portal'); return manage(plan, el); }
+      location.href = d.url; }
+    catch(e){ done(); toast(e.message || 'Could not start checkout'); } }
+  // Manage subscription: with a remembered customer ID, open their Stripe portal directly (no login needed);
+  // otherwise, or if that fails, fall back to Stripe's billing login page where they sign in with their email.
+  const portalLink = () => (window.COGGLE_CONFIG||{}).billingPortalLink || '';
+  async function manage(plan, el){ const customer=billing().customer, link=portalLink();
+    if(!customer){ if(link) location.href = link; else toast('No subscription found in this browser'); return; }
+    const done=busy(el, 'Opening…');
+    try { const d = await api('portal', {customer, plan:plan||undefined}); location.href = d.url; }
+    catch(e){ if(link){ location.href = link; return; } done(); toast(e.message || 'Could not open the subscription portal'); } }
+  // on load: confirm a finished Checkout, or re-check the remembered customer's subscription with Stripe
+  async function initBilling(){ const q=new URLSearchParams(location.search), status=q.get('checkout'), sid=q.get('session_id'), fromPortal=q.has('portal');
+    if(status || fromPortal) history.replaceState(null, '', location.pathname + location.hash);
+    if(status==='success' && sid){
+      billingCheck = api('subscription?session_id='+encodeURIComponent(sid)).then(applyBilling).finally(() => { billingCheck=null; renderPlan(); renderBests(); });
+      renderPlan();
+      try { const plan = await billingCheck; if(plan!=='free'){ toast('Welcome to '+PLANS[plan].name+'! 🎉'); confetti(90); } else toast('Payment received — your plan will appear shortly'); }
+      catch(e){ toast('Could not confirm your payment yet — refresh in a moment'); checkSubscription(); }
+      return; }
+    if(status==='cancel') toast('Checkout cancelled — no payment taken');
+    const before=billing().plan, plan=await checkSubscription();
+    if(fromPortal && plan!==before) toast(plan==='free' ? 'Your subscription has ended' : 'You\'re now on '+PLANS[plan].name); }
   $('#plansClose').onclick = () => $('#plans').classList.remove('show');
   $('#plans').addEventListener('click', e => { if(e.target.id==='plans') $('#plans').classList.remove('show'); });
+  // re-check when the player returns to the tab after a while (e.g. they cancelled in another tab)
+  let lastCheck = Date.now();
+  document.addEventListener('visibilitychange', () => { if(document.visibilityState==='visible' && Date.now()-lastCheck > 10*60e3 && !billingCheck){ lastCheck=Date.now(); checkSubscription(); } });
 
   /* ---------- daily streak: consecutive days with at least one answered question ---------- */
   const daily = () => { const d=store.get('daily', {last:'', count:0, best:0, days:[]}); d.days=d.days||[];
@@ -89,9 +165,9 @@
       + '<div class="ds-mid"><div class="ds-week">'+week+'</div><p class="ds-msg">'+esc(msg)+'</p></div>'
       + '<div class="ds-best"><small>Best</small><b>'+(d.best||0)+'</b></div>'; }
 
-  /* ---------- home: subject -> level -> board -> length ---------- */
+  /* ---------- home: subject -> level -> board, then the run starts ---------- */
   let pick = {};
-  const STEPS = ['stepSubject','stepLevel','stepBoard','stepLength'];
+  const STEPS = ['stepSubject','stepLevel','stepBoard'];
   function goStep(id){ STEPS.forEach(s => $('#'+s).classList.toggle('hidden', s!==id)); restartAnim($('#'+id));
     $('#crumbs').innerHTML = [pick.subj&&SUBJ[pick.subj].name, pick.level&&LEVELS[pick.level], pick.board&&BOARDS[pick.board]].filter(Boolean).map(esc).join(' › '); }
   function renderSubjects(){
@@ -104,28 +180,25 @@
   $$('.lvl').forEach(b => b.onclick = () => { if(b.classList.contains('soon')){ toast(LEVELS[b.dataset.level]+' '+SUBJ[pick.subj].name+' is coming soon'); return; } SFX.click(); pick.level=b.dataset.level; delete pick.board; goStep('stepBoard'); renderBoards(); });
   function renderBoards(){ $$('.brd').forEach(b => { const c={...pick, board:b.dataset.board}, n=bankFor(c).length, locked=playedToday(c);
       b.classList.toggle('locked', locked); b.querySelector('.brd-info').textContent = locked ? '✓ Played today · back in '+untilMidnight() : n+' questions'; }); }
-  $$('.brd').forEach(b => b.onclick = () => { const c={...pick, board:b.dataset.board};
+  $$('.brd').forEach(b => b.onclick = async () => { const c={...pick, board:b.dataset.board}; await whenVerified();
     if(playedToday(c)){ toast('Already played today — back in '+untilMidnight()); return; }
     if(!canPlay(c)){ const ac=account(), lim=PLANS[ac.plan].limit;
       if(ac.courses.length >= lim){ openPlans('Your '+PLANS[ac.plan].name+' plan includes '+lim+' subject'+(lim>1?'s':'')+'. Upgrade to add '+courseName(c)+'.'); return; }
       if(!confirm('Add '+courseName(c)+' to your plan?'+(lim===1?' On the Free plan this will be your only subject.':' You\'ll have '+(lim-ac.courses.length-1)+' slot(s) left.'))) return;
       ac.courses.push(courseKey(c)); saveAccount(ac); renderPlan(); }
-    SFX.click(); pick.board=b.dataset.board; renderPBs(); goStep('stepLength'); });
+    SFX.click(); startGame(c); });
   $$('.back').forEach(b => b.onclick = () => { const i=STEPS.indexOf(STEPS.find(s=>!$('#'+s).classList.contains('hidden')));
-    if(i===1){ pick={}; document.body.dataset.subject=''; } if(i===2) delete pick.level; if(i===3) delete pick.board; goStep(STEPS[Math.max(0,i-1)]); if(i===3) renderBoards(); });
+    if(i===1){ pick={}; document.body.dataset.subject=''; } if(i===2) delete pick.level; goStep(STEPS[Math.max(0,i-1)]); });
   function renderBests(){
     const all=store.get('scores',[]).filter(r=>r.level), ac=account();
-    const keys=[...new Set(ac.courses.concat(all.map(r=>r.subj+'|'+r.level+'|'+r.board)))].slice(0,6);
+    const keys=[...new Set(ac.courses.slice(0,PLANS[ac.plan].limit).concat(all.map(r=>r.subj+'|'+r.level+'|'+r.board)))].slice(0,6);
     $('#hsSubjects').innerHTML = keys.length ? keys.map(k=>{ const [s,l,bd]=k.split('|'), mine=all.filter(r=>r.subj===s&&r.level===l&&r.board===bd), b=mine.length?Math.max(...mine.map(r=>r.total)):null, q=mine.length?Math.max(...mine.map(r=>r.n)):0;
       return '<div class="hs-sub" data-s="'+s+'"><small>'+esc(SUBJ[s].name)+' · '+LEVELS[l]+' · '+BOARDS[bd]+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('') : '';
-    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" data-s="'+r.subj+'">'+esc(courseName(r))+' · '+LEN[r.len].label+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
-  function renderPBs(){ const all=store.get('scores',[]); $$('.pb').forEach(p => { const m=all.filter(r=>r.subj===pick.subj&&r.level===pick.level&&r.board===pick.board&&r.len===p.dataset.pb); p.textContent = m.length ? 'Best: '+fmt(m[0].total) : ''; }); }
+    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" data-s="'+r.subj+'">'+esc(courseName(r)+lenLabel(r))+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
   function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); renderDaily(); show('home'); }
-  $$('.len').forEach(b => b.addEventListener('click', () => { const c={subj:pick.subj, level:pick.level, board:pick.board}; if(playedToday(c)||!canPlay(c)){ goHome(); return; } SFX.click(); startGame(c, b.dataset.len); }));
-  $$('.time').forEach(p => p.textContent = '⏱ ' + RANGE[p.dataset.t] + ' per question');
   setInterval(() => { if($('#home').classList.contains('active')){ renderBests(); renderDaily(); if(pick.level) renderBoards(); } }, 30000);
-  $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your plan, subjects and daily streak are kept.)')) return;
-    Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted' && k !== KEY+'account' && k !== KEY+'daily' && !k.startsWith(KEY+'played_')).forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
+  $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your subscription, subjects and daily streak are kept.)')) return;
+    Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted' && k !== KEY+'account' && k !== KEY+'billing' && k !== KEY+'dev' && k !== KEY+'daily' && !k.startsWith(KEY+'played_')).forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
 
   /* ---------- question selection: no repeats until the pool is used up ---------- */
   function pickQuestions(c, len){
@@ -141,9 +214,9 @@
   function markAsked(q){ const k='asked_'+q.subject+'_'+q.level+'_'+q.length, asked=store.get(k,{}), tick=store.get('tick',0)+1; store.set('tick',tick); asked[q.id]=tick; store.set(k,asked); }
 
   /* ---------- game ---------- */
-  function startGame(c, len){
+  function startGame(c){
     stopGame(); const subj=c.subj;
-    S = {subj, level:c.level, board:c.board, len, qs: pickQuestions(c, len), i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
+    S = {subj, level:c.level, board:c.board, len:'short', queues:{}, qs:[], i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
     store.set('played_'+courseKey(c), today()); // the day's attempt is used as soon as a run starts
     document.body.dataset.subject = subj;
     $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = LEVELS[c.level]+' · '+BOARDS[c.board]+' · '+SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
@@ -165,14 +238,17 @@
 
   function nextQ(){
     if(S.over) return finish();
-    S.i++; if(S.i >= S.qs.length){ S.qs = S.qs.concat(pickQuestions(S, S.len)); }
-    const q = S.qs[S.i]; S.phase = 'q'; markAsked(q);
+    S.i++;
+    const len = lenFor(S.total), stepUp = len !== S.len; S.len = len;
+    if(!(S.queues[len]||[]).length) S.queues[len] = pickQuestions(S, len);
+    const q = S.queues[len].shift(); S.qs[S.i] = q; S.phase = 'q'; markAsked(q);
+    if(stepUp) toast(len==='long' ? '📜 Long questions unlocked — more time to write!' : '✍️ Medium questions unlocked — more time per answer');
     $('#hudQ').textContent = S.i+1;
     $('#dots').insertAdjacentHTML('beforeend','<div class="dot cur"></div>'); const ds=$$('.dot'); if(ds.length>20) ds[0].remove();
-    $('#qNum').textContent = 'Question '+(S.i+1);
+    $('#qNum').textContent = 'Question '+(S.i+1)+' · '+LEN[q.length].label+' · ⏱ '+timeFor(q)+' s';
     $('#qTopic').textContent = q.topic; $('#qDiff').textContent = '★'.repeat(q.diff)+'☆'.repeat(3-q.diff);
     $('#qText').textContent = q.q;
-    const a = $('#answer'); a.value=''; a.rows = LEN[S.len].rows; a.placeholder = LEN[S.len].ph; updateWC();
+    const a = $('#answer'); a.value=''; a.rows = LEN[q.length].rows; a.placeholder = LEN[q.length].ph; updateWC();
     $('#fbView').classList.add('hidden'); const qv=$('#qView'); qv.classList.remove('hidden'); restartAnim(qv);
     $$('.rung').forEach(r => r.classList.remove('lit','top'));
     setTimeout(() => a.focus({preventScroll:true}), 40);
@@ -224,11 +300,11 @@
     S.phase='done'; cancelAnimationFrame(timerRAF);
     const headline = vis ? vis.headline() : ''; stopGame();
     const tot=S.total, n=S.res.length, all=store.get('scores',[]), best=all.filter(r=>r.subj===S.subj&&r.level===S.level&&r.board===S.board).reduce((m,r)=>Math.max(m,r.total),0), isPB = tot>best && n>0;
-    if(n){ all.push({subj:S.subj,level:S.level,board:S.board,len:S.len,total:tot,n,date:today()}); all.sort((x,y)=>y.total-x.total); store.set('scores',all.slice(0,50)); }
+    if(n){ all.push({subj:S.subj,level:S.level,board:S.board,total:tot,n,date:today()}); all.sort((x,y)=>y.total-x.total); store.set('scores',all.slice(0,50)); }
     const rank = n ? all.findIndex(r=>r.total===tot&&r.date===today()&&r.subj===S.subj)+1 : 0;
-    const hk='hist_'+S.subj+'_'+S.level+'_'+S.board+'_'+S.len, hist=store.get(hk,[]).concat([tot]).slice(-12); store.set(hk,hist);
+    const hk='hist_'+S.subj+'_'+S.level+'_'+S.board, hist=store.get(hk,[]).concat([tot]).slice(-12); store.set(hk,hist);
     show('results'); SFX.fanfare();
-    $('#rTitle').textContent = courseName(S)+' · '+LEN[S.len].label+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''));
+    $('#rTitle').textContent = courseName(S)+(S.len!=='short'?' · reached '+LEN[S.len].label+' questions':'')+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''));
     countUp($('#rTotal'),0,tot,1800);
     const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
@@ -253,7 +329,7 @@
   }
   async function share(){
     if(!S) return; const blocks={5:'⬜',10:'🟩',20:'🟧',50:'🟪',100:'🟨'};
-    const txt='COGGLE · '+courseName(S)+' ('+LEN[S.len].label+') — '+fmt(S.total)+' pts in '+S.res.length+' Qs'+(daily().current>1?' · 🔥 '+daily().current+'-day streak':'')+'\n'+S.res.map(r=>blocks[r.score]).join('');
+    const txt='COGGLE · '+courseName(S)+' — '+fmt(S.total)+' pts in '+S.res.length+' Qs'+(daily().current>1?' · 🔥 '+daily().current+'-day streak':'')+'\n'+S.res.map(r=>blocks[r.score]).join('');
     try{ await navigator.clipboard.writeText(txt); toast('Result copied 📋'); }catch(e){ prompt('Copy your result:', txt); }
   }
 
@@ -275,5 +351,7 @@
 
   HomeBG($('#homeBg'));
   goHome();
+  checkDevParam();
+  initBilling();
   window.__coggle = { get state(){ return S; }, startGame, submit, nextQ }; // test hook
 })();

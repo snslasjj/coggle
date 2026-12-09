@@ -1,7 +1,8 @@
 /* COGGLE settings.
-   Payments: create two monthly Stripe Payment Links (Basic £1, Pro £5) and paste their URLs below.
-   NOTE: plans are currently stored in the player's browser only. To stop people unlocking plans for free you
-   need accounts + a server that checks Stripe (e.g. Supabase/Firebase + a Stripe webhook). */
+   Payments run through Stripe via the Netlify Functions in netlify/functions (checkout, subscription, portal, prices).
+   Plan price IDs live in netlify/lib/stripe.mts; the Stripe secret key is the STRIPE_SECRET_KEY environment variable.
+   billingPortalLink: Stripe's Customer Portal login page — used by "Manage subscription" when this browser has no
+   remembered customer ID (e.g. a new device) or the direct portal session can't be opened. */
 window.COGGLE_CONFIG = {
-  paymentLinks: { basic: '', pro: '' }
+  billingPortalLink: 'https://billing.stripe.com/p/login/fZucN4blE39Eak0ahJafS00'
 };
