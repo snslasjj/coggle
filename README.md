@@ -1,13 +1,22 @@
-# TRILLION — A-level Revision Arena
+# COGGLE — A-level Revision Arena
 
-Run: open index.html in a browser, or
-  cd trillion && python3 -m http.server 8000  → http://localhost:8000
+Run: open index.html in a browser, or serve the folder:
+  python3 -m http.server 8000  → http://localhost:8000
+No dependencies, no build step.
 
-- Subjects: AQA Physics (Rocket to the Milky Way), AQA Maths (Through the Ages), Edexcel A Economics (Treasure Dig)
-- Scenes advance with your running total (0 → 10,000): launch pad → Milky Way; Iron Age → far future; plain dirt → hoard of gold & jewels
-- Lengths: Short 10s · Medium 30s · Long 60s · 10 questions per run, difficulty rising
+## Subjects & scenes (scene advances with your running total, 0 → 10,000)
+- AQA Physics — Rocket to the Milky Way: launch pad → Moon → Mars → Jupiter → Saturn → Milky Way
+- AQA Maths — Through the Ages: Iron Age → Classical → Medieval → Renaissance → Industrial → Modern → Far Future
+- Edexcel Economics A — Treasure Dig: plain dirt → coins, gems, gold bars, necklaces, crowns → overflowing chest
+
+## How it plays
+- Short (10 s) · Medium (30 s) · Long (60 s); 10 questions per run, difficulty rising
+- Question and feedback appear inside the scene (Mission Control / The Chronicle / Dig Log)
 - Grading: keyword/mark-point matching → 5/10/20/50/100, ×10 → max 10,000
-- Question bank (145 Qs): edit tools/build_questions.py, run it (writes data/questions.json + js/questions-data.js), then `node tools/selftest.js`
-- Sound: WebAudio-synthesised SFX (no files). Toggle with the 🔊 button or the M key.
-- No repeats: seen question IDs stored in localStorage per subject+length until the pool is exhausted.
-  Reset with localStorage.clear() in the browser console.
+- Extras: 3-2-1 intro, streaks, personal bests, session history chart, answer review, copy-result button
+- Keys: Enter submit/next · Shift+Enter new line · M mute · Esc quit
+- No repeats: seen question IDs stored in localStorage until the pool is used up ("Reset progress" on the home screen clears it)
+
+## Question bank (145 questions)
+Edit tools/build_questions.py, run it (writes data/questions.json + js/questions-data.js), then run
+`node tools/selftest.js` — every model answer must score 100.

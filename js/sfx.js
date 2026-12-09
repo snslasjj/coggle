@@ -1,6 +1,6 @@
 /* Tiny WebAudio synth – no audio files */
 (function(){
-  let ctx=null, muted = localStorage.getItem('trillion_muted')==='1';
+  let ctx=null, muted = localStorage.getItem('coggle_muted')==='1';
   function ac(){ if(!ctx){ try{ ctx = new (window.AudioContext||window.webkitAudioContext)(); }catch(e){ return null; } } if(ctx.state==='suspended') ctx.resume(); return ctx; }
   function tone(freq, dur=0.15, type='sine', vol=0.08, delay=0, slide=0){
     if(muted) return; const c=ac(); if(!c) return;
@@ -19,7 +19,7 @@
     timeout(){ tone(300,0.4,'sawtooth',0.05,0,0.4); },
     fanfare(){ [523,659,784,1047,784,1047].forEach((f,i)=>tone(f,0.3,'triangle',0.07,i*0.13)); },
     get muted(){ return muted; },
-    toggle(){ muted=!muted; localStorage.setItem('trillion_muted',muted?'1':'0'); return muted; }
+    toggle(){ muted=!muted; localStorage.setItem('coggle_muted',muted?'1':'0'); return muted; }
   };
   window.SFX = SFX;
 })();
