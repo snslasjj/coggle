@@ -183,7 +183,7 @@
   function toggleMute(){ const m=SFX.toggle(); $('#mute').textContent=m?'🔇':'🔊'; }
   $('#mute').addEventListener('click', toggleMute); $('#mute').textContent = SFX.muted ? '🔇' : '🔊';
 
-  HomeBG($('#homeBg'));
+  HomeBG($('#homeBg')); GearTitle($('#gearTitle'));
   renderBests();
   window.__coggle = { get state(){ return S; }, startGame, submit, nextQ }; // test hook
 })();
