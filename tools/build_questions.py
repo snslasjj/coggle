@@ -417,6 +417,9 @@ Q(E,L,3,'Fiscal policy','Evaluate running a budget deficit during a recession.',
 Q(E,L,3,'Business growth','Explain why some firms choose to stay small.','They may serve a niche market with limited demand. Owners may want to keep control and avoid risk. They avoid diseconomies of scale. Being small gives flexibility and a personal service. Access to finance may also be limited.',[('Niche / limited market',['niche','limited']),('Owner control / objectives',['control','owner']),('Avoid diseconomies',['diseconom']),('Flexibility / personal service',['flexib','personal']),('Limited finance',['financ'])])
 Q(E,L,3,'Macro','Analyse the economic effects of an ageing population in the UK.','An ageing population raises spending on pensions and healthcare. It increases the dependency ratio as the workforce shrinks relative to retirees, reducing tax revenue and causing labour shortages. Policies include raising the state pension age and encouraging immigration.',[('Higher pensions / healthcare spending',['pension','health']),('Dependency ratio rises',['dependency']),('Lower tax revenue / smaller workforce',['tax','workforce']),('Labour shortages',['shortage']),('Policies: retirement age / immigration',['retirement age','pension age','immigration','migration'])])
 
+for _f in ['extra_p.py','extra_pl.py','extra_m.py','extra_ml.py','extra_e.py','extra_el.py']:
+    exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),_f),encoding='utf-8').read())
+
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.makedirs(os.path.join(root,'data'),exist_ok=True)
 js = json.dumps(QS, ensure_ascii=False, indent=1)

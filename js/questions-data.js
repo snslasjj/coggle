@@ -11646,5 +11646,7713 @@ window.QUESTIONS = [
     ]
    }
   ]
+ },
+ {
+  "id": "ps47",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "What is the SI unit of force?",
+  "model": "Newton (N)",
+  "points": [
+   {
+    "label": "Newton",
+    "kw": [
+     "newton",
+     "=n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps48",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "What is the SI unit of energy?",
+  "model": "Joule (J)",
+  "points": [
+   {
+    "label": "Joule",
+    "kw": [
+     "joule",
+     "=j"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps49",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "Is momentum a scalar or a vector quantity?",
+  "model": "Vector",
+  "points": [
+   {
+    "label": "Vector",
+    "kw": [
+     "vector"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps50",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "Is speed a scalar or a vector quantity?",
+  "model": "Scalar",
+  "points": [
+   {
+    "label": "Scalar",
+    "kw": [
+     "scalar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps51",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "What does the area under a velocity–time graph represent?",
+  "model": "Displacement",
+  "points": [
+   {
+    "label": "Displacement",
+    "kw": [
+     "displacement",
+     "distance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps52",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What is the SI unit of potential difference?",
+  "model": "Volt (V)",
+  "points": [
+   {
+    "label": "Volt",
+    "kw": [
+     "volt",
+     "=v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps53",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "In a parallel circuit, which quantity is the same across each branch?",
+  "model": "Potential difference (voltage)",
+  "points": [
+   {
+    "label": "Potential difference",
+    "kw": [
+     "potential difference",
+     "pd",
+     "p.d",
+     "voltage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps54",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "What type of wave is sound in air: longitudinal or transverse?",
+  "model": "Longitudinal",
+  "points": [
+   {
+    "label": "Longitudinal",
+    "kw": [
+     "longitudinal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps55",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "What is the SI unit of frequency?",
+  "model": "Hertz (Hz)",
+  "points": [
+   {
+    "label": "Hertz",
+    "kw": [
+     "hertz",
+     "=hz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps56",
+  "subject": "physics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Particles",
+  "q": "What is the charge of a neutron?",
+  "model": "Zero (neutral)",
+  "points": [
+   {
+    "label": "Zero",
+    "kw": [
+     "zero",
+     "neutral",
+     "=0",
+     "no charge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps57",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Particles",
+  "q": "What is the quark composition of a neutron?",
+  "model": "udd (one up, two down)",
+  "points": [
+   {
+    "label": "udd",
+    "kw": [
+     "udd",
+     "up down down",
+     "1 up && 2 down",
+     "one up && two down"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps58",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Particles",
+  "q": "Which class of particle do electrons and neutrinos belong to?",
+  "model": "Leptons",
+  "points": [
+   {
+    "label": "Lepton",
+    "kw": [
+     "lepton"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps59",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Particles",
+  "q": "Which quantum number is conserved in the strong interaction but not always in the weak?",
+  "model": "Strangeness",
+  "points": [
+   {
+    "label": "Strangeness",
+    "kw": [
+     "strange"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps60",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "What is the path difference for constructive interference, in terms of wavelength λ?",
+  "model": "A whole number of wavelengths, nλ",
+  "points": [
+   {
+    "label": "nλ",
+    "kw": [
+     "nλ",
+     "n lambda",
+     "whole number",
+     "integer",
+     "nlambda"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps61",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "A wave has frequency 200 Hz and wavelength 1.5 m. What is its speed in m/s?",
+  "model": "300 m/s",
+  "points": [
+   {
+    "label": "300",
+    "kw": [
+     "#300"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps62",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "A 12 V supply drives 3 A through a resistor. What is its resistance in Ω?",
+  "model": "4 Ω",
+  "points": [
+   {
+    "label": "4",
+    "kw": [
+     "#4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps63",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "What is the power, in W, of a device with 230 V across it and 2 A through it?",
+  "model": "460 W",
+  "points": [
+   {
+    "label": "460",
+    "kw": [
+     "#460"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps64",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "A 2 kg mass is lifted 3 m. What is the gain in GPE in J (g = 9.81)?",
+  "model": "58.9 J",
+  "points": [
+   {
+    "label": "58.9",
+    "kw": [
+     "#58.86"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps65",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Materials",
+  "q": "What is the name of the point beyond which a material no longer returns to its original shape?",
+  "model": "The elastic limit",
+  "points": [
+   {
+    "label": "Elastic limit",
+    "kw": [
+     "elastic limit",
+     "yield"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps66",
+  "subject": "physics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "What is the name for the point where an object's weight appears to act?",
+  "model": "Centre of mass (centre of gravity)",
+  "points": [
+   {
+    "label": "Centre of mass",
+    "kw": [
+     "centre of mass",
+     "center of mass",
+     "centre of gravity",
+     "center of gravity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps67",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "What is the SI unit of gravitational field strength?",
+  "model": "N kg⁻¹ (equivalent to m s⁻²)",
+  "points": [
+   {
+    "label": "N/kg",
+    "kw": [
+     "n/kg",
+     "nkg",
+     "n kg",
+     "m/s^2",
+     "ms^-2",
+     "m s^-2",
+     "newtons per kilogram",
+     "newton per kilogram"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps68",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Circular motion",
+  "q": "What is the formula for centripetal acceleration in terms of v and r?",
+  "model": "a = v²/r",
+  "points": [
+   {
+    "label": "v²/r",
+    "kw": [
+     "v^2/r",
+     "v2/r",
+     "v squared over r",
+     "v squared divided by r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps69",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "SHM",
+  "q": "What is the formula for the period of a simple pendulum?",
+  "model": "T = 2π√(l/g)",
+  "points": [
+   {
+    "label": "2π√(l/g)",
+    "kw": [
+     "2pi",
+     "2 pi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps70",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Thermal",
+  "q": "What is the formula for the mean kinetic energy of a gas molecule in terms of T?",
+  "model": "(3/2)kT",
+  "points": [
+   {
+    "label": "3/2 kT",
+    "kw": [
+     "3/2kt",
+     "(3/2)kt",
+     "3kt/2",
+     "1.5kt",
+     "3/2 kt",
+     "1.5 kt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps71",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Nuclear",
+  "q": "What is the approximate radius constant r₀ in R = r₀A^(1/3), in fm?",
+  "model": "About 1.2 fm (1.2 × 10⁻¹⁵ m)",
+  "points": [
+   {
+    "label": "1.2",
+    "kw": [
+     "#1.2",
+     "#1.2e-15",
+     "#1.4",
+     "#1.4e-15"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps72",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "What is the SI unit of gravitational potential?",
+  "model": "J kg⁻¹",
+  "points": [
+   {
+    "label": "J/kg",
+    "kw": [
+     "j/kg",
+     "jkg",
+     "j kg",
+     "joules per kilogram",
+     "joule per kilogram"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps73",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "Which force law describes the force on a current-carrying wire in a magnetic field?",
+  "model": "F = BIl",
+  "points": [
+   {
+    "label": "F = BIl",
+    "kw": [
+     "bil",
+     "bil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps74",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Capacitors",
+  "q": "What percentage of the initial charge remains after one time constant of discharge?",
+  "model": "About 37%",
+  "points": [
+   {
+    "label": "37%",
+    "kw": [
+     "#37",
+     "#36.8",
+     "#0.37",
+     "1/e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps75",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Nuclear",
+  "q": "Which particle is emitted in β⁺ decay alongside an electron neutrino?",
+  "model": "A positron",
+  "points": [
+   {
+    "label": "Positron",
+    "kw": [
+     "positron",
+     "antielectron",
+     "anti-electron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps76",
+  "subject": "physics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Astro",
+  "q": "What name is given to the speed needed to escape a planet's gravitational field?",
+  "model": "Escape velocity",
+  "points": [
+   {
+    "label": "Escape velocity",
+    "kw": [
+     "escape"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm45",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "Define velocity.",
+  "model": "Velocity is the rate of change of displacement; it is a vector with magnitude and direction.",
+  "points": [
+   {
+    "label": "Rate of change",
+    "kw": [
+     "rate of change",
+     "per unit time",
+     "divided by time",
+     "over time"
+    ]
+   },
+   {
+    "label": "Displacement",
+    "kw": [
+     "displacement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm46",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "Define acceleration.",
+  "model": "Acceleration is the rate of change of velocity.",
+  "points": [
+   {
+    "label": "Rate of change",
+    "kw": [
+     "rate of change",
+     "per unit time",
+     "divided by time",
+     "over time"
+    ]
+   },
+   {
+    "label": "Velocity",
+    "kw": [
+     "velocity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm47",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "State Newton's third law of motion.",
+  "model": "If body A exerts a force on body B, then B exerts an equal and opposite force on A (of the same type).",
+  "points": [
+   {
+    "label": "Equal",
+    "kw": [
+     "equal"
+    ]
+   },
+   {
+    "label": "Opposite",
+    "kw": [
+     "opposite"
+    ]
+   },
+   {
+    "label": "Acts on different bodies",
+    "kw": [
+     "other",
+     "different",
+     "on a",
+     "on b",
+     "pair"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm48",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "State the principle of conservation of energy.",
+  "model": "Energy cannot be created or destroyed, only transferred from one form to another; the total energy of a closed system is constant.",
+  "points": [
+   {
+    "label": "Not created or destroyed",
+    "kw": [
+     "created",
+     "destroyed"
+    ]
+   },
+   {
+    "label": "Transferred / total constant",
+    "kw": [
+     "transfer",
+     "constant",
+     "convert",
+     "changed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm49",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "State Ohm's law.",
+  "model": "For a metallic conductor at constant temperature, the current is directly proportional to the potential difference across it.",
+  "points": [
+   {
+    "label": "Current proportional to pd",
+    "kw": [
+     "proportional"
+    ]
+   },
+   {
+    "label": "Constant temperature / physical conditions",
+    "kw": [
+     "constant temperature",
+     "temperature",
+     "physical conditions"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm50",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "What is meant by the amplitude of a wave?",
+  "model": "The maximum displacement of a point on the wave from its equilibrium position.",
+  "points": [
+   {
+    "label": "Maximum displacement",
+    "kw": [
+     "maximum displacement",
+     "max displacement",
+     "largest displacement",
+     "greatest displacement"
+    ]
+   },
+   {
+    "label": "From equilibrium",
+    "kw": [
+     "equilibrium",
+     "rest position",
+     "undisturbed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm51",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "What is meant by the wavelength of a wave?",
+  "model": "The distance between two adjacent points on a wave that are in phase, e.g. crest to crest.",
+  "points": [
+   {
+    "label": "Distance",
+    "kw": [
+     "distance",
+     "length"
+    ]
+   },
+   {
+    "label": "Adjacent points in phase / crest to crest",
+    "kw": [
+     "in phase",
+     "crest",
+     "peak",
+     "consecutive",
+     "adjacent",
+     "successive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm52",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Materials",
+  "q": "State Hooke's law.",
+  "model": "The extension of a spring is directly proportional to the force applied, provided the limit of proportionality is not exceeded (F = kΔL).",
+  "points": [
+   {
+    "label": "Extension proportional to force",
+    "kw": [
+     "proportional"
+    ]
+   },
+   {
+    "label": "Up to the limit of proportionality",
+    "kw": [
+     "limit",
+     "f = k",
+     "f=k",
+     "fkx"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm53",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Particles",
+  "q": "What is meant by an isotope?",
+  "model": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+  "points": [
+   {
+    "label": "Same proton number",
+    "kw": [
+     "same number of protons",
+     "same proton",
+     "same atomic number",
+     "same element"
+    ]
+   },
+   {
+    "label": "Different neutron number",
+    "kw": [
+     "neutrons",
+     "different number of neutrons",
+     "different neutron",
+     "different nucleon",
+     "different mass number"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm54",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "What is meant by polarisation of a wave?",
+  "model": "Restricting the oscillations of a transverse wave to a single plane (containing the direction of travel).",
+  "points": [
+   {
+    "label": "Oscillations in one plane",
+    "kw": [
+     "one plane",
+     "single plane",
+     "one direction",
+     "one direction only"
+    ]
+   },
+   {
+    "label": "Transverse waves only",
+    "kw": [
+     "transverse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm55",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "What is meant by diffraction?",
+  "model": "The spreading out of waves as they pass through a gap or around an obstacle; it is greatest when the gap is similar in size to the wavelength.",
+  "points": [
+   {
+    "label": "Spreading of waves",
+    "kw": [
+     "spread"
+    ]
+   },
+   {
+    "label": "Through gap / around obstacle",
+    "kw": [
+     "gap",
+     "slit",
+     "obstacle",
+     "aperture",
+     "edge"
+    ]
+   },
+   {
+    "label": "Most when gap ≈ wavelength",
+    "kw": [
+     "wavelength"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm56",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "State two conditions for observing a clear two-source interference pattern.",
+  "model": "The sources must be coherent (constant phase difference and same frequency), and the slit separation should be small with a monochromatic source.",
+  "points": [
+   {
+    "label": "Coherent / constant phase difference",
+    "kw": [
+     "coherent",
+     "constant phase"
+    ]
+   },
+   {
+    "label": "Same frequency / wavelength or monochromatic",
+    "kw": [
+     "same frequency",
+     "same wavelength",
+     "monochromatic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm57",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "State Kirchhoff's first law and what it conserves.",
+  "model": "The total current entering a junction equals the total current leaving it; this is conservation of charge.",
+  "points": [
+   {
+    "label": "Current in = current out at a junction",
+    "kw": [
+     "junction",
+     "entering",
+     "into"
+    ]
+   },
+   {
+    "label": "Conservation of charge",
+    "kw": [
+     "charge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm58",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "State Kirchhoff's second law and what it conserves.",
+  "model": "In any closed loop, the sum of the emfs equals the sum of the pds; this is conservation of energy.",
+  "points": [
+   {
+    "label": "Closed loop: sum emf = sum pd",
+    "kw": [
+     "loop",
+     "emf"
+    ]
+   },
+   {
+    "label": "Conservation of energy",
+    "kw": [
+     "energy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm59",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "How does the resistance of an NTC thermistor change with temperature, and why?",
+  "model": "Resistance decreases as temperature rises because more charge carriers (electrons) are released.",
+  "points": [
+   {
+    "label": "Resistance decreases",
+    "kw": [
+     "decrease",
+     "falls",
+     "lower",
+     "drops",
+     "goes down"
+    ]
+   },
+   {
+    "label": "More charge carriers released",
+    "kw": [
+     "charge carrier",
+     "electrons",
+     "carriers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm60",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "What is meant by terminal velocity?",
+  "model": "The constant maximum velocity reached when the drag (resistive) force equals the driving force/weight, so the resultant force and acceleration are zero.",
+  "points": [
+   {
+    "label": "Drag equals weight / driving force",
+    "kw": [
+     "equal",
+     "balance"
+    ]
+   },
+   {
+    "label": "Zero resultant force / acceleration",
+    "kw": [
+     "zero",
+     "no resultant",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm61",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "What is the difference between an elastic and an inelastic collision?",
+  "model": "In an elastic collision kinetic energy is conserved; in an inelastic collision some kinetic energy is transferred to other forms. Momentum is conserved in both.",
+  "points": [
+   {
+    "label": "Elastic: KE conserved",
+    "kw": [
+     "kinetic energy is conserved",
+     "ke conserved",
+     "ke is conserved",
+     "kinetic energy conserved"
+    ]
+   },
+   {
+    "label": "Inelastic: KE lost/transferred",
+    "kw": [
+     "lost",
+     "not conserved",
+     "transferred",
+     "decrease"
+    ]
+   },
+   {
+    "label": "Momentum conserved in both",
+    "kw": [
+     "momentum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm62",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Quantum",
+  "q": "What is the work function of a metal?",
+  "model": "The minimum energy needed to remove an electron from the surface of the metal.",
+  "points": [
+   {
+    "label": "Minimum energy",
+    "kw": [
+     "minimum energy",
+     "least energy",
+     "smallest energy"
+    ]
+   },
+   {
+    "label": "Remove electron from surface",
+    "kw": [
+     "remove",
+     "release",
+     "liberate",
+     "free",
+     "escape"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm63",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Quantum",
+  "q": "What is meant by ionisation energy of an atom?",
+  "model": "The minimum energy needed to remove an electron completely from an atom in its ground state.",
+  "points": [
+   {
+    "label": "Minimum energy",
+    "kw": [
+     "minimum energy",
+     "least energy",
+     "smallest energy"
+    ]
+   },
+   {
+    "label": "Remove electron completely / from ground state",
+    "kw": [
+     "remove",
+     "ground state",
+     "completely"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm64",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Quantum",
+  "q": "What is meant by the excitation of an atom?",
+  "model": "An electron absorbs exactly the right amount of energy (from a photon or collision) to move to a higher energy level.",
+  "points": [
+   {
+    "label": "Absorbs energy",
+    "kw": [
+     "absorb",
+     "gains energy",
+     "collision",
+     "photon"
+    ]
+   },
+   {
+    "label": "Moves to higher energy level",
+    "kw": [
+     "higher energy level",
+     "higher level",
+     "higher shell",
+     "higher orbit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm65",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "Define gravitational field strength.",
+  "model": "The force per unit mass acting on a small test mass placed at that point in the field.",
+  "points": [
+   {
+    "label": "Force per unit mass",
+    "kw": [
+     "force per unit mass",
+     "force per kg",
+     "force per kilogram",
+     "f/m"
+    ]
+   },
+   {
+    "label": "On a small/test mass",
+    "kw": [
+     "test mass",
+     "small mass",
+     "point mass",
+     "at that point",
+     "at a point"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm66",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "What is an equipotential surface?",
+  "model": "A surface on which the potential is the same everywhere, so no work is done moving along it; it is perpendicular to field lines.",
+  "points": [
+   {
+    "label": "Same potential everywhere",
+    "kw": [
+     "potential is the same",
+     "same potential",
+     "constant potential",
+     "equal potential"
+    ]
+   },
+   {
+    "label": "No work done moving along it",
+    "kw": [
+     "no work",
+     "zero work"
+    ]
+   },
+   {
+    "label": "Perpendicular to field lines",
+    "kw": [
+     "perpendicular",
+     "right angle",
+     "90"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm67",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "Define magnetic flux linkage.",
+  "model": "Flux linkage is the magnetic flux through the coil multiplied by the number of turns: NΦ = NBA cos θ.",
+  "points": [
+   {
+    "label": "Flux × number of turns",
+    "kw": [
+     "number of turns",
+     "nφ",
+     "nphi",
+     "n phi",
+     "n x flux",
+     "n × flux"
+    ]
+   },
+   {
+    "label": "Φ = BA",
+    "kw": [
+     "ba",
+     "flux density"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm68",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Capacitors",
+  "q": "What is meant by the time constant of a capacitor circuit?",
+  "model": "The time constant RC is the time for the charge (or pd) to fall to 1/e (about 37%) of its initial value during discharge.",
+  "points": [
+   {
+    "label": "RC",
+    "kw": [
+     "rc"
+    ]
+   },
+   {
+    "label": "Falls to 37% (1/e)",
+    "kw": [
+     "37",
+     "1/e",
+     "0.37"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm69",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Nuclear",
+  "q": "What is meant by the mass defect of a nucleus?",
+  "model": "The difference between the total mass of the separate nucleons and the mass of the nucleus; it is equivalent to the binding energy (E = mc²).",
+  "points": [
+   {
+    "label": "Difference in mass",
+    "kw": [
+     "difference"
+    ]
+   },
+   {
+    "label": "Separate nucleons vs nucleus",
+    "kw": [
+     "nucleon",
+     "protons and neutrons"
+    ]
+   },
+   {
+    "label": "Equivalent to binding energy via E = mc²",
+    "kw": [
+     "binding energy",
+     "mc^2",
+     "mc2",
+     "mc²"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm70",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "SHM",
+  "q": "Explain why the period of a mass–spring system does not depend on amplitude.",
+  "model": "For SHM the restoring force is proportional to displacement, so a larger amplitude gives a proportionally larger acceleration and speed; T = 2π√(m/k) has no amplitude term.",
+  "points": [
+   {
+    "label": "Acceleration proportional to displacement",
+    "kw": [
+     "proportional"
+    ]
+   },
+   {
+    "label": "Larger amplitude → faster",
+    "kw": [
+     "faster",
+     "larger acceleration",
+     "greater acceleration",
+     "greater speed",
+     "larger speed"
+    ]
+   },
+   {
+    "label": "T = 2π√(m/k)",
+    "kw": [
+     "m/k",
+     "2pi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm71",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Thermal",
+  "q": "State Charles's law.",
+  "model": "For a fixed mass of gas at constant pressure, the volume is directly proportional to the absolute temperature.",
+  "points": [
+   {
+    "label": "Volume proportional to temperature",
+    "kw": [
+     "proportional"
+    ]
+   },
+   {
+    "label": "Constant pressure, fixed mass",
+    "kw": [
+     "constant pressure",
+     "fixed mass"
+    ]
+   },
+   {
+    "label": "Absolute (kelvin) temperature",
+    "kw": [
+     "absolute",
+     "kelvin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm72",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Thermal",
+  "q": "What is internal energy?",
+  "model": "The sum of the randomly distributed kinetic and potential energies of all the particles in a body.",
+  "points": [
+   {
+    "label": "Sum of KE and PE",
+    "kw": [
+     "kinetic && potential"
+    ]
+   },
+   {
+    "label": "Of all particles / randomly distributed",
+    "kw": [
+     "particles",
+     "molecules",
+     "random"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm73",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Astro",
+  "q": "Why is a geostationary satellite useful for communications?",
+  "model": "It has a 24-hour period and stays above the same point on the equator, so ground dishes can stay fixed and never need to track it.",
+  "points": [
+   {
+    "label": "Stays above same point",
+    "kw": [
+     "same point",
+     "same position",
+     "fixed position",
+     "same place"
+    ]
+   },
+   {
+    "label": "24 h period / equatorial",
+    "kw": [
+     "24",
+     "equator"
+    ]
+   },
+   {
+    "label": "Fixed dishes / no tracking",
+    "kw": [
+     "fixed dish",
+     "no tracking",
+     "not need to move",
+     "dish",
+     "track"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pm74",
+  "subject": "physics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "Why do field lines from a point charge spread out, and what does this show?",
+  "model": "The field is radial; lines spread out because field strength falls with distance, obeying an inverse-square law (E ∝ 1/r²).",
+  "points": [
+   {
+    "label": "Radial field",
+    "kw": [
+     "radial"
+    ]
+   },
+   {
+    "label": "Weaker further away",
+    "kw": [
+     "weaker",
+     "decrease",
+     "falls"
+    ]
+   },
+   {
+    "label": "Inverse square",
+    "kw": [
+     "inverse square",
+     "1/r^2",
+     "1/r²",
+     "1/r2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl40",
+  "subject": "physics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "Explain why a passenger in a car lurches forward when the car brakes suddenly.",
+  "model": "The braking force acts on the car, not directly on the passenger. By Newton's first law the passenger's body continues moving forward at the original velocity because of its inertia. The seatbelt then provides a backward resultant force that decelerates the passenger, increasing the stopping time to reduce the force.",
+  "points": [
+   {
+    "label": "Force acts on the car, not passenger",
+    "kw": [
+     "car"
+    ]
+   },
+   {
+    "label": "Newton's first law",
+    "kw": [
+     "first law"
+    ]
+   },
+   {
+    "label": "Inertia: keeps moving at same velocity",
+    "kw": [
+     "inertia",
+     "continues",
+     "keeps moving"
+    ]
+   },
+   {
+    "label": "Seatbelt provides decelerating force",
+    "kw": [
+     "seatbelt",
+     "seat belt"
+    ]
+   },
+   {
+    "label": "Longer time → smaller force",
+    "kw": [
+     "time",
+     "force"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl41",
+  "subject": "physics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "Explain how efficiency is calculated and why no real machine is 100% efficient.",
+  "model": "Efficiency equals useful output energy (or power) divided by total input energy, times 100%. Real machines always waste some energy, mainly as heat due to friction and resistance, plus sound. This wasted energy is dissipated to the surroundings, so useful output is always less than input.",
+  "points": [
+   {
+    "label": "Useful output / total input",
+    "kw": [
+     "useful"
+    ]
+   },
+   {
+    "label": "× 100% or ratio",
+    "kw": [
+     "100",
+     "ratio",
+     "percentage",
+     "input"
+    ]
+   },
+   {
+    "label": "Friction / resistance",
+    "kw": [
+     "friction",
+     "resistance"
+    ]
+   },
+   {
+    "label": "Wasted as heat / sound",
+    "kw": [
+     "heat",
+     "thermal",
+     "sound"
+    ]
+   },
+   {
+    "label": "Dissipated to surroundings",
+    "kw": [
+     "dissipat",
+     "surroundings",
+     "wasted"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl42",
+  "subject": "physics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "Describe how to obtain the I–V characteristic of a filament lamp.",
+  "model": "Connect the lamp in series with an ammeter and a variable resistor (or use a potential divider), with a voltmeter in parallel across the lamp. Vary the pd and record pairs of current and voltage readings. Reverse the supply to get negative values. Plot I against V; the curve gets less steep as the filament heats, showing resistance increases.",
+  "points": [
+   {
+    "label": "Ammeter in series",
+    "kw": [
+     "ammeter"
+    ]
+   },
+   {
+    "label": "Voltmeter in parallel",
+    "kw": [
+     "voltmeter"
+    ]
+   },
+   {
+    "label": "Variable resistor / potential divider",
+    "kw": [
+     "variable resistor",
+     "potential divider",
+     "rheostat"
+    ]
+   },
+   {
+    "label": "Reverse the supply / negative values",
+    "kw": [
+     "reverse",
+     "negative"
+    ]
+   },
+   {
+    "label": "Curve: resistance increases as it heats",
+    "kw": [
+     "resistance increase",
+     "increasing resistance",
+     "less steep",
+     "heats",
+     "temperature"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl43",
+  "subject": "physics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "Describe how to measure the speed of sound in air using a resonance tube or two microphones.",
+  "model": "Place two microphones a measured distance apart in line with a speaker connected to an oscilloscope. Move one microphone until the two traces are in phase again, so the separation equals one wavelength. Read the frequency from the signal generator. Calculate speed using v = fλ, repeating and averaging to reduce random error.",
+  "points": [
+   {
+    "label": "Two microphones / oscilloscope",
+    "kw": [
+     "microphone",
+     "oscilloscope"
+    ]
+   },
+   {
+    "label": "In phase → one wavelength",
+    "kw": [
+     "in phase",
+     "wavelength"
+    ]
+   },
+   {
+    "label": "Frequency from signal generator",
+    "kw": [
+     "frequency",
+     "signal generator"
+    ]
+   },
+   {
+    "label": "v = fλ",
+    "kw": [
+     "v=fλ",
+     "v = fλ",
+     "v=f lambda",
+     "fλ",
+     "f lambda",
+     "f x λ"
+    ]
+   },
+   {
+    "label": "Repeat and average",
+    "kw": [
+     "repeat",
+     "average",
+     "mean"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl44",
+  "subject": "physics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Materials",
+  "q": "Describe the stress–strain behaviour of a ductile material like copper.",
+  "model": "Initially stress is proportional to strain up to the limit of proportionality, so the gradient gives the Young modulus. Beyond the elastic limit the wire deforms plastically and will not return to its original length. It then yields, with large extension for little extra stress, until it reaches the ultimate tensile stress, necks and breaks.",
+  "points": [
+   {
+    "label": "Proportional region / Young modulus",
+    "kw": [
+     "proportional",
+     "young"
+    ]
+   },
+   {
+    "label": "Elastic limit",
+    "kw": [
+     "elastic limit"
+    ]
+   },
+   {
+    "label": "Plastic deformation",
+    "kw": [
+     "plastic"
+    ]
+   },
+   {
+    "label": "Yield point",
+    "kw": [
+     "yield"
+    ]
+   },
+   {
+    "label": "Ultimate tensile stress / breaking",
+    "kw": [
+     "ultimate",
+     "uts",
+     "break",
+     "fracture",
+     "neck"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl45",
+  "subject": "physics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Particles",
+  "q": "Describe the structure of the atom and the relative charges and masses of its particles.",
+  "model": "An atom has a tiny, dense nucleus containing protons and neutrons, surrounded by orbiting electrons. Protons have charge +1 and relative mass 1. Neutrons have charge 0 and relative mass 1. Electrons have charge −1 and a relative mass of about 1/1836, so nearly all the mass is in the nucleus.",
+  "points": [
+   {
+    "label": "Nucleus of protons and neutrons",
+    "kw": [
+     "nucleus"
+    ]
+   },
+   {
+    "label": "Electrons orbit / shells",
+    "kw": [
+     "electron"
+    ]
+   },
+   {
+    "label": "Proton: +1, mass 1",
+    "kw": [
+     "proton"
+    ]
+   },
+   {
+    "label": "Neutron: 0, mass 1",
+    "kw": [
+     "neutron"
+    ]
+   },
+   {
+    "label": "Electron mass ~1/1836 / tiny",
+    "kw": [
+     "1836",
+     "1/2000",
+     "2000",
+     "negligible",
+     "tiny",
+     "very small"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl46",
+  "subject": "physics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "Explain how to find the resultant of two perpendicular forces.",
+  "model": "Draw the two forces tip to tail to form a right-angled triangle. The resultant is the hypotenuse, so its magnitude is found using Pythagoras: R = √(F₁² + F₂²). Its direction is found by trigonometry, e.g. θ = tan⁻¹(F₂/F₁), measured from one of the forces.",
+  "points": [
+   {
+    "label": "Tip to tail / triangle",
+    "kw": [
+     "tip to tail",
+     "triangle",
+     "head to tail"
+    ]
+   },
+   {
+    "label": "Pythagoras",
+    "kw": [
+     "pythag"
+    ]
+   },
+   {
+    "label": "√(F₁² + F₂²)",
+    "kw": [
+     "^2",
+     "squared",
+     "√",
+     "sqrt",
+     "root"
+    ]
+   },
+   {
+    "label": "Direction by trig (tan⁻¹)",
+    "kw": [
+     "tan",
+     "trig"
+    ]
+   },
+   {
+    "label": "Angle measured from a force",
+    "kw": [
+     "angle",
+     "direction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl47",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Quantum",
+  "q": "Explain what wave–particle duality means, with evidence for each behaviour.",
+  "model": "Wave–particle duality means light and matter show both wave and particle properties. The photoelectric effect shows light behaving as particles (photons), since emission depends on frequency not intensity. Electron diffraction shows electrons behaving as waves, with a de Broglie wavelength λ = h/p. Which behaviour appears depends on the experiment.",
+  "points": [
+   {
+    "label": "Both wave and particle properties",
+    "kw": [
+     "both"
+    ]
+   },
+   {
+    "label": "Photoelectric effect → light as particles",
+    "kw": [
+     "photoelectric"
+    ]
+   },
+   {
+    "label": "Photons",
+    "kw": [
+     "photon"
+    ]
+   },
+   {
+    "label": "Electron diffraction → matter as waves",
+    "kw": [
+     "diffraction"
+    ]
+   },
+   {
+    "label": "de Broglie λ = h/p",
+    "kw": [
+     "de broglie",
+     "h/p",
+     "h/mv"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl48",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "Explain how a potential divider can be used with an LDR to make a light-sensing circuit.",
+  "model": "An LDR and a fixed resistor are connected in series across a supply, so the supply pd is shared in proportion to their resistances. In the dark the LDR's resistance increases, so it takes a larger share of the pd. The output voltage across the LDR therefore rises in the dark, which can switch on a lamp. Swapping the components reverses the behaviour.",
+  "points": [
+   {
+    "label": "LDR in series with fixed resistor",
+    "kw": [
+     "series"
+    ]
+   },
+   {
+    "label": "pd shared in ratio of resistances",
+    "kw": [
+     "share",
+     "ratio",
+     "proportion"
+    ]
+   },
+   {
+    "label": "Dark → resistance increases",
+    "kw": [
+     "dark",
+     "light intensity",
+     "resistance increase"
+    ]
+   },
+   {
+    "label": "Output voltage across LDR rises",
+    "kw": [
+     "output",
+     "larger share",
+     "greater share",
+     "voltage across"
+    ]
+   },
+   {
+    "label": "Switch on lamp / swap components",
+    "kw": [
+     "lamp",
+     "switch",
+     "swap",
+     "reverse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl49",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "Explain how a car's stopping distance is made up and what affects each part.",
+  "model": "Stopping distance is thinking distance plus braking distance. Thinking distance depends on reaction time and speed, so tiredness, alcohol and distractions increase it. Braking distance depends on speed, mass, brake and tyre condition and road surface. Since kinetic energy is proportional to v², doubling speed quadruples the braking distance.",
+  "points": [
+   {
+    "label": "Thinking + braking distance",
+    "kw": [
+     "thinking && braking"
+    ]
+   },
+   {
+    "label": "Reaction time",
+    "kw": [
+     "reaction"
+    ]
+   },
+   {
+    "label": "Tiredness / alcohol / distraction",
+    "kw": [
+     "tired",
+     "alcohol",
+     "drug",
+     "distract"
+    ]
+   },
+   {
+    "label": "Road / tyre / brake condition",
+    "kw": [
+     "road",
+     "tyre",
+     "tire",
+     "brake",
+     "wet",
+     "icy"
+    ]
+   },
+   {
+    "label": "KE ∝ v² → braking distance ×4",
+    "kw": [
+     "v^2",
+     "v²",
+     "squared",
+     "quadruple",
+     "four times",
+     "4 times"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl50",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "Describe Young's double-slit experiment and how to find the wavelength of light.",
+  "model": "A coherent, monochromatic light source such as a laser shines through two narrow slits close together. The light diffracts and the two beams overlap and interfere, producing bright and dark fringes on a screen. Measure the fringe spacing w across several fringes, the slit separation s and the distance D to the screen. Then λ = ws/D.",
+  "points": [
+   {
+    "label": "Coherent monochromatic source / laser",
+    "kw": [
+     "laser",
+     "coherent",
+     "monochromatic"
+    ]
+   },
+   {
+    "label": "Two slits, diffraction",
+    "kw": [
+     "slit"
+    ]
+   },
+   {
+    "label": "Interference fringes",
+    "kw": [
+     "fringe",
+     "interfere"
+    ]
+   },
+   {
+    "label": "Measure w, s and D",
+    "kw": [
+     "spacing",
+     "separation",
+     "distance"
+    ]
+   },
+   {
+    "label": "λ = ws/D",
+    "kw": [
+     "ws/d",
+     "w s / d",
+     "λ = ws",
+     "sw/d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl51",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Materials",
+  "q": "Explain the difference between brittle, ductile and stiff materials, with examples.",
+  "model": "A brittle material, such as glass, breaks with little or no plastic deformation. A ductile material, such as copper, can be drawn into wires because it undergoes large plastic deformation before breaking. A stiff material, such as steel, has a high Young modulus so it needs a large stress for a small strain.",
+  "points": [
+   {
+    "label": "Brittle: breaks with little plastic deformation",
+    "kw": [
+     "brittle"
+    ]
+   },
+   {
+    "label": "Glass / ceramic example",
+    "kw": [
+     "glass",
+     "ceramic",
+     "cast iron"
+    ]
+   },
+   {
+    "label": "Ductile: drawn into wires / plastic",
+    "kw": [
+     "ductile",
+     "wire"
+    ]
+   },
+   {
+    "label": "Copper example",
+    "kw": [
+     "copper"
+    ]
+   },
+   {
+    "label": "Stiff: high Young modulus",
+    "kw": [
+     "stiff",
+     "young modulus",
+     "stiffness"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl52",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Particles",
+  "q": "Explain how conservation laws are used to decide whether a particle interaction is possible.",
+  "model": "In any interaction, charge, baryon number and lepton number (each lepton family separately) must be conserved. Energy and momentum are also always conserved. Strangeness is conserved in strong interactions but can change by ±1 in weak interactions. If any always-conserved quantity changes, the interaction cannot occur.",
+  "points": [
+   {
+    "label": "Charge conserved",
+    "kw": [
+     "charge"
+    ]
+   },
+   {
+    "label": "Baryon number conserved",
+    "kw": [
+     "baryon"
+    ]
+   },
+   {
+    "label": "Lepton number conserved",
+    "kw": [
+     "lepton"
+    ]
+   },
+   {
+    "label": "Strangeness: conserved in strong, ±1 in weak",
+    "kw": [
+     "strange"
+    ]
+   },
+   {
+    "label": "Otherwise impossible",
+    "kw": [
+     "cannot",
+     "not possible",
+     "impossible",
+     "not allowed",
+     "forbidden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl53",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "Explain how noise-cancelling headphones work.",
+  "model": "A microphone detects the incoming ambient sound. Electronics produce a sound wave with the same frequency and amplitude but in antiphase (180° out of phase). When the two waves superpose, destructive interference occurs. The resulting displacement is near zero, so the noise is cancelled.",
+  "points": [
+   {
+    "label": "Microphone detects noise",
+    "kw": [
+     "microphone"
+    ]
+   },
+   {
+    "label": "Same frequency and amplitude",
+    "kw": [
+     "same frequency",
+     "same amplitude"
+    ]
+   },
+   {
+    "label": "Antiphase / 180° out of phase",
+    "kw": [
+     "antiphase",
+     "out of phase",
+     "180"
+    ]
+   },
+   {
+    "label": "Superposition",
+    "kw": [
+     "superpos"
+    ]
+   },
+   {
+    "label": "Destructive interference / cancellation",
+    "kw": [
+     "destructive",
+     "cancel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl54",
+  "subject": "physics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "Explain how resistance in a metal arises and why it increases with temperature.",
+  "model": "Current is the flow of free electrons through a lattice of positive ions. Electrons collide with the vibrating ions, which opposes their flow and transfers energy, causing resistance. At higher temperatures the ions vibrate with larger amplitude, so collisions are more frequent. This reduces the drift speed, so resistance increases.",
+  "points": [
+   {
+    "label": "Free (delocalised) electrons",
+    "kw": [
+     "free electron",
+     "delocalised",
+     "delocalized",
+     "electrons"
+    ]
+   },
+   {
+    "label": "Lattice of positive ions",
+    "kw": [
+     "ion",
+     "lattice"
+    ]
+   },
+   {
+    "label": "Collisions oppose flow",
+    "kw": [
+     "collision",
+     "collide"
+    ]
+   },
+   {
+    "label": "Ions vibrate more when hotter",
+    "kw": [
+     "vibrat"
+    ]
+   },
+   {
+    "label": "Resistance increases / drift speed falls",
+    "kw": [
+     "resistance increase",
+     "drift",
+     "increase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl55",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "Compare gravitational and electric fields.",
+  "model": "Both are inverse-square fields: force follows F ∝ 1/r², and both have potentials that vary as 1/r. Gravitational fields act on mass and are always attractive. Electric fields act on charge and can be attractive or repulsive. Electric forces are far stronger than gravitational forces at the particle scale.",
+  "points": [
+   {
+    "label": "Both inverse-square",
+    "kw": [
+     "inverse square",
+     "1/r^2",
+     "1/r²",
+     "1/r2"
+    ]
+   },
+   {
+    "label": "Potential ∝ 1/r",
+    "kw": [
+     "potential"
+    ]
+   },
+   {
+    "label": "Gravity acts on mass, always attractive",
+    "kw": [
+     "attractive",
+     "attract"
+    ]
+   },
+   {
+    "label": "Electric acts on charge, can repel",
+    "kw": [
+     "repulsive",
+     "repel"
+    ]
+   },
+   {
+    "label": "Electric force much stronger",
+    "kw": [
+     "stronger",
+     "weaker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl56",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "Explain how a cyclotron or particle in a magnetic field moves in a circle and derive its radius.",
+  "model": "A magnetic force F = BQv acts perpendicular to the particle's velocity. Because the force is perpendicular, it does no work and the speed stays constant. The force provides the centripetal force, so BQv = mv²/r. Rearranging gives r = mv/(BQ), so faster or heavier particles move in larger circles.",
+  "points": [
+   {
+    "label": "F = BQv",
+    "kw": [
+     "bqv",
+     "bev"
+    ]
+   },
+   {
+    "label": "Perpendicular to velocity",
+    "kw": [
+     "perpendicular"
+    ]
+   },
+   {
+    "label": "No work / constant speed",
+    "kw": [
+     "no work",
+     "constant speed"
+    ]
+   },
+   {
+    "label": "Centripetal: BQv = mv²/r",
+    "kw": [
+     "centripetal",
+     "mv^2/r",
+     "mv²/r",
+     "mv2/r"
+    ]
+   },
+   {
+    "label": "r = mv/BQ",
+    "kw": [
+     "mv/bq",
+     "mv/(bq)",
+     "mv/be"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl57",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Thermal",
+  "q": "Explain the derivation idea behind pV = ⅓Nm(c_rms)² from kinetic theory.",
+  "model": "A molecule hitting a wall elastically changes momentum by 2mu. The time between collisions with the same wall is 2L/u, so the force is the rate of change of momentum, mu²/L. Summing over N molecules and dividing by area gives pressure. Since motion is random, the three directions are equally likely, introducing the factor of ⅓ and the mean square speed.",
+  "points": [
+   {
+    "label": "Change in momentum 2mu",
+    "kw": [
+     "2mu",
+     "2 mu",
+     "momentum"
+    ]
+   },
+   {
+    "label": "Time between collisions 2L/u",
+    "kw": [
+     "2l/u",
+     "time between"
+    ]
+   },
+   {
+    "label": "Force = rate of change of momentum",
+    "kw": [
+     "rate of change"
+    ]
+   },
+   {
+    "label": "Pressure = force / area, sum N molecules",
+    "kw": [
+     "area",
+     "n molecules",
+     "pressure"
+    ]
+   },
+   {
+    "label": "Random motion → ⅓ factor, mean square speed",
+    "kw": [
+     "1/3",
+     "third",
+     "mean square",
+     "rms"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl58",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Nuclear",
+  "q": "Explain how nuclear fusion releases energy and why it needs very high temperatures.",
+  "model": "In fusion, two light nuclei join to form a heavier nucleus with a higher binding energy per nucleon. The mass of the products is less than the reactants, and this mass defect is released as energy via E = mc². Nuclei are positively charged and repel electrostatically, so very high temperatures give them enough kinetic energy to overcome the Coulomb barrier and get close enough for the strong force to act.",
+  "points": [
+   {
+    "label": "Light nuclei join",
+    "kw": [
+     "light"
+    ]
+   },
+   {
+    "label": "Higher binding energy per nucleon",
+    "kw": [
+     "binding energy"
+    ]
+   },
+   {
+    "label": "Mass defect, E = mc²",
+    "kw": [
+     "mc^2",
+     "mc²",
+     "mc2",
+     "mass defect",
+     "mass is lost",
+     "less mass"
+    ]
+   },
+   {
+    "label": "Electrostatic repulsion",
+    "kw": [
+     "repel",
+     "repulsion",
+     "coulomb",
+     "electrostatic"
+    ]
+   },
+   {
+    "label": "High KE to get close for strong force",
+    "kw": [
+     "kinetic energy",
+     "strong"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl59",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "SHM",
+  "q": "Describe the energy changes and graphs for an oscillator in simple harmonic motion.",
+  "model": "In SHM, energy transfers continuously between kinetic and potential energy. At the equilibrium position kinetic energy is maximum and potential energy is zero. At maximum displacement (the amplitude) kinetic energy is zero and potential energy is maximum. The total energy stays constant if there is no damping. Plotted against displacement, the KE and PE graphs are parabolas.",
+  "points": [
+   {
+    "label": "Transfers between KE and PE",
+    "kw": [
+     "kinetic && potential"
+    ]
+   },
+   {
+    "label": "KE max at equilibrium",
+    "kw": [
+     "equilibrium"
+    ]
+   },
+   {
+    "label": "PE max at amplitude",
+    "kw": [
+     "amplitude",
+     "maximum displacement"
+    ]
+   },
+   {
+    "label": "Total constant (no damping)",
+    "kw": [
+     "constant",
+     "total"
+    ]
+   },
+   {
+    "label": "Parabolic graphs",
+    "kw": [
+     "parabol",
+     "x^2",
+     "x²",
+     "squared"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl60",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Fields",
+  "q": "Explain how a step-up transformer and the National Grid reduce energy losses.",
+  "model": "Power is transmitted at high voltage using step-up transformers. Since P = IV, a high voltage means a low current for the same power. Power lost in the cables is P = I²R, so a lower current greatly reduces heating losses. Step-down transformers then reduce the voltage for safe use in homes.",
+  "points": [
+   {
+    "label": "Step-up to high voltage",
+    "kw": [
+     "step-up",
+     "step up",
+     "high voltage"
+    ]
+   },
+   {
+    "label": "P = IV → lower current",
+    "kw": [
+     "low current",
+     "lower current",
+     "smaller current",
+     "reduce the current",
+     "reduces current"
+    ]
+   },
+   {
+    "label": "Losses = I²R",
+    "kw": [
+     "i^2r",
+     "i²r",
+     "i2r"
+    ]
+   },
+   {
+    "label": "Reduced heating losses",
+    "kw": [
+     "heat",
+     "loss"
+    ]
+   },
+   {
+    "label": "Step-down for homes",
+    "kw": [
+     "step-down",
+     "step down"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl61",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Capacitors",
+  "q": "Describe how to investigate the discharge of a capacitor through a resistor and find RC.",
+  "model": "Charge the capacitor using a dc supply, then switch it to discharge through a known resistor. Record the pd across the capacitor (or the current) at regular time intervals using a voltmeter, stopwatch or data logger. Plot ln V against t to get a straight line. The gradient equals −1/RC, so RC = −1/gradient. Alternatively RC is the time for V to fall to 37% of its initial value.",
+  "points": [
+   {
+    "label": "Charge then discharge through resistor",
+    "kw": [
+     "charge",
+     "discharge"
+    ]
+   },
+   {
+    "label": "Record V at time intervals / data logger",
+    "kw": [
+     "data logger",
+     "stopwatch",
+     "interval",
+     "time"
+    ]
+   },
+   {
+    "label": "Plot ln V against t",
+    "kw": [
+     "ln"
+    ]
+   },
+   {
+    "label": "Gradient = −1/RC",
+    "kw": [
+     "gradient",
+     "-1/rc",
+     "1/rc"
+    ]
+   },
+   {
+    "label": "Or 37% time",
+    "kw": [
+     "37",
+     "1/e",
+     "time constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl62",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Astro",
+  "q": "Explain how Kepler's third law follows from Newton's law of gravitation for circular orbits.",
+  "model": "For a circular orbit, gravitational attraction provides the centripetal force, so GMm/r² = mω²r. Since ω = 2π/T, this gives GM/r² = 4π²r/T². Rearranging gives T² = (4π²/GM) r³. So T² is proportional to r³, which is Kepler's third law; the satellite mass cancels.",
+  "points": [
+   {
+    "label": "Gravity provides centripetal force",
+    "kw": [
+     "centripetal"
+    ]
+   },
+   {
+    "label": "GMm/r² = mω²r (or mv²/r)",
+    "kw": [
+     "gmm/r",
+     "gm/r",
+     "mω²r",
+     "mv^2/r",
+     "mv²/r"
+    ]
+   },
+   {
+    "label": "ω = 2π/T",
+    "kw": [
+     "2π/t",
+     "2pi/t",
+     "ω=2π",
+     "omega"
+    ]
+   },
+   {
+    "label": "T² ∝ r³",
+    "kw": [
+     "r^3",
+     "r³",
+     "r3"
+    ]
+   },
+   {
+    "label": "Satellite mass cancels",
+    "kw": [
+     "cancel",
+     "independent of",
+     "mass of the satellite"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pl63",
+  "subject": "physics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Particles",
+  "q": "Explain why particle accelerators produce new particles and why high energies are needed.",
+  "model": "When particles collide at very high speeds, their kinetic energy can be converted into mass according to E = mc². New particle–antiparticle pairs or heavy particles can be created if the available energy exceeds their rest energy. Heavier particles need more energy to create. Momentum must also be conserved, so not all of the kinetic energy is available, which is why colliding beams are used.",
+  "points": [
+   {
+    "label": "Kinetic energy converts to mass",
+    "kw": [
+     "kinetic energy",
+     "converted"
+    ]
+   },
+   {
+    "label": "E = mc²",
+    "kw": [
+     "mc^2",
+     "mc²",
+     "mc2"
+    ]
+   },
+   {
+    "label": "Energy ≥ rest energy of new particles",
+    "kw": [
+     "rest energy",
+     "rest mass"
+    ]
+   },
+   {
+    "label": "Heavier particles need more energy",
+    "kw": [
+     "heavier",
+     "more energy"
+    ]
+   },
+   {
+    "label": "Momentum conservation / colliding beams",
+    "kw": [
+     "momentum",
+     "colliding beam",
+     "collider"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms49",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Expand (x + 3)(x − 2).",
+  "model": "x² + x − 6",
+  "points": [
+   {
+    "label": "x² + x − 6",
+    "kw": [
+     "x^2+x-6",
+     "x2+x-6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms50",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Factorise x² − 9.",
+  "model": "(x − 3)(x + 3)",
+  "points": [
+   {
+    "label": "(x − 3)(x + 3)",
+    "kw": [
+     "(x-3)(x+3)",
+     "(x+3)(x-3)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms51",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Simplify x⁵ × x³.",
+  "model": "x⁸",
+  "points": [
+   {
+    "label": "x⁸",
+    "kw": [
+     "x^8",
+     "x8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms52",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Evaluate 16^(1/2).",
+  "model": "4",
+  "points": [
+   {
+    "label": "4",
+    "kw": [
+     "=4",
+     "=+-4",
+     "=±4",
+     "=four"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms53",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Evaluate 2⁻³.",
+  "model": "1/8",
+  "points": [
+   {
+    "label": "1/8",
+    "kw": [
+     "#0.125"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms54",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Differentiation",
+  "q": "Differentiate 7 with respect to x.",
+  "model": "0",
+  "points": [
+   {
+    "label": "0",
+    "kw": [
+     "=0",
+     "=zero"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms55",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Integration",
+  "q": "Integrate 3x² with respect to x.",
+  "model": "x³ + c",
+  "points": [
+   {
+    "label": "x³",
+    "kw": [
+     "x^3",
+     "x3"
+    ]
+   },
+   {
+    "label": "+ c",
+    "kw": [
+     "+c",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms56",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Trigonometry",
+  "q": "What is the exact value of cos 0?",
+  "model": "1",
+  "points": [
+   {
+    "label": "1",
+    "kw": [
+     "=1",
+     "=one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms57",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Statistics",
+  "q": "What is the mode of 3, 5, 5, 7, 9?",
+  "model": "5",
+  "points": [
+   {
+    "label": "5",
+    "kw": [
+     "=5",
+     "=five"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms58",
+  "subject": "maths",
+  "length": "short",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "In suvat, which letter represents displacement?",
+  "model": "s",
+  "points": [
+   {
+    "label": "s",
+    "kw": [
+     "=s",
+     "displacement is s",
+     "s is displacement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms59",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "Solve x² − 5x + 6 = 0.",
+  "model": "x = 2 or x = 3",
+  "points": [
+   {
+    "label": "x = 2",
+    "kw": [
+     "#2"
+    ]
+   },
+   {
+    "label": "x = 3",
+    "kw": [
+     "#3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms60",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "What is the discriminant of x² + 3x − 4?",
+  "model": "25",
+  "points": [
+   {
+    "label": "25",
+    "kw": [
+     "#25"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms61",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Exponentials",
+  "q": "Solve eˣ = 1.",
+  "model": "x = 0",
+  "points": [
+   {
+    "label": "0",
+    "kw": [
+     "=0",
+     "=x=0",
+     "x = 0",
+     "x=0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms62",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Logs",
+  "q": "Write log₃ 81 as an integer.",
+  "model": "4",
+  "points": [
+   {
+    "label": "4",
+    "kw": [
+     "=4",
+     "=four"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms63",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Sequences",
+  "q": "Find the 10th term of the arithmetic sequence 3, 7, 11, …",
+  "model": "39",
+  "points": [
+   {
+    "label": "39",
+    "kw": [
+     "#39"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms64",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Trigonometry",
+  "q": "Convert π/3 radians to degrees.",
+  "model": "60°",
+  "points": [
+   {
+    "label": "60",
+    "kw": [
+     "#60"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms65",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Differentiation",
+  "q": "Differentiate √x.",
+  "model": "1/(2√x), i.e. ½x^(−1/2)",
+  "points": [
+   {
+    "label": "½x^(−½)",
+    "kw": [
+     "1/2x^-1/2",
+     "0.5x^-0.5",
+     "1/(2√x)",
+     "1/2√x",
+     "1/(2sqrt",
+     "x^(-1/2)/2",
+     "1/2x^(-1/2)",
+     "(1/2)x^(-1/2)",
+     "x^-1/2/2",
+     "1/(2x^1/2)",
+     "1/(2x^(1/2))"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms66",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Integration",
+  "q": "Integrate x⁻² with respect to x.",
+  "model": "−x⁻¹ + c",
+  "points": [
+   {
+    "label": "−1/x",
+    "kw": [
+     "-x^-1",
+     "-1/x",
+     "-x^(-1)"
+    ]
+   },
+   {
+    "label": "+ c",
+    "kw": [
+     "+c",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms67",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Statistics",
+  "q": "If P(A) = 0.3, what is P(not A)?",
+  "model": "0.7",
+  "points": [
+   {
+    "label": "0.7",
+    "kw": [
+     "#0.7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms68",
+  "subject": "maths",
+  "length": "short",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "A particle starts from rest with acceleration 2 m/s². What is its speed after 5 s, in m/s?",
+  "model": "10 m/s",
+  "points": [
+   {
+    "label": "10",
+    "kw": [
+     "#10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms69",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Differentiation",
+  "q": "Differentiate e^(x²).",
+  "model": "2x e^(x²)",
+  "points": [
+   {
+    "label": "2x e^(x²)",
+    "kw": [
+     "2xe^(x^2)",
+     "2xe^x^2",
+     "2x e^(x^2)",
+     "2xe^(x2)",
+     "2xe^x2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms70",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Integration",
+  "q": "Integrate 1/(2x + 1) with respect to x.",
+  "model": "½ ln|2x + 1| + c",
+  "points": [
+   {
+    "label": "½ ln(2x + 1)",
+    "kw": [
+     "1/2ln",
+     "0.5ln",
+     "ln|2x+1|/2",
+     "ln(2x+1)/2",
+     "1/2 ln",
+     "(1/2)ln"
+    ]
+   },
+   {
+    "label": "+ c",
+    "kw": [
+     "+c",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms71",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Trigonometry",
+  "q": "What is sec x in terms of cos x?",
+  "model": "1/cos x",
+  "points": [
+   {
+    "label": "1/cos x",
+    "kw": [
+     "1/cos"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms72",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Trigonometry",
+  "q": "Complete the identity: 1 + tan²x = ?",
+  "model": "sec²x",
+  "points": [
+   {
+    "label": "sec²x",
+    "kw": [
+     "sec^2",
+     "sec2",
+     "sec²"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms73",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Trigonometry",
+  "q": "Give the double-angle formula for sin 2A.",
+  "model": "2 sin A cos A",
+  "points": [
+   {
+    "label": "2 sin A cos A",
+    "kw": [
+     "2sinacosa",
+     "2sinacos a",
+     "2 sin a cos a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms74",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Sequences",
+  "q": "What is the sum of the integers 1 to 100?",
+  "model": "5050",
+  "points": [
+   {
+    "label": "5050",
+    "kw": [
+     "#5050"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms75",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Statistics",
+  "q": "X ~ N(μ, σ²). What is the name of the standardised variable Z?",
+  "model": "The standard normal variable, Z = (X − μ)/σ ~ N(0, 1)",
+  "points": [
+   {
+    "label": "Standard normal / (X − μ)/σ",
+    "kw": [
+     "standard normal",
+     "(x-μ)/σ",
+     "(x-mu)/sigma",
+     "n(0,1)",
+     "n(0, 1)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms76",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Mechanics",
+  "q": "What is the coefficient of friction formula for limiting friction?",
+  "model": "F = μR",
+  "points": [
+   {
+    "label": "F = μR",
+    "kw": [
+     "μr",
+     "mur",
+     "mu r",
+     "μ r",
+     "f=μ",
+     "μn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms77",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Vectors",
+  "q": "What is the magnitude of the vector 3i + 4j?",
+  "model": "5",
+  "points": [
+   {
+    "label": "5",
+    "kw": [
+     "#5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ms78",
+  "subject": "maths",
+  "length": "short",
+  "diff": 3,
+  "topic": "Numerical methods",
+  "q": "What method finds a root by repeatedly using xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)?",
+  "model": "Newton–Raphson",
+  "points": [
+   {
+    "label": "Newton–Raphson",
+    "kw": [
+     "newton",
+     "raphson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm42",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Explain how to complete the square for x² + 6x + 2.",
+  "model": "Halve the coefficient of x to get 3, write (x + 3)², then subtract 9: x² + 6x + 2 = (x + 3)² − 7.",
+  "points": [
+   {
+    "label": "Halve the x coefficient",
+    "kw": [
+     "halve",
+     "half",
+     "3"
+    ]
+   },
+   {
+    "label": "(x + 3)² − 7",
+    "kw": [
+     "(x+3)^2-7",
+     "(x+3)2-7",
+     "(x+3)²-7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm43",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "What does the vertex of y = (x − 2)² + 5 tell you?",
+  "model": "The turning point (minimum) is at (2, 5).",
+  "points": [
+   {
+    "label": "Minimum / turning point",
+    "kw": [
+     "minimum",
+     "turning point",
+     "vertex",
+     "min"
+    ]
+   },
+   {
+    "label": "At (2, 5)",
+    "kw": [
+     "(2,5)",
+     "(2, 5)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm44",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Coordinate geometry",
+  "q": "How do you find the midpoint of the line joining (x₁, y₁) and (x₂, y₂)?",
+  "model": "Average the coordinates: ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+  "points": [
+   {
+    "label": "Average the x-coordinates",
+    "kw": [
+     "average",
+     "mean",
+     "add && divide by 2",
+     "/2"
+    ]
+   },
+   {
+    "label": "Average the y-coordinates",
+    "kw": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm45",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Coordinate geometry",
+  "q": "When are two straight lines perpendicular?",
+  "model": "When the product of their gradients is −1, i.e. m₁ × m₂ = −1 (negative reciprocals).",
+  "points": [
+   {
+    "label": "Product of gradients = −1",
+    "kw": [
+     "-1",
+     "negative reciprocal",
+     "minus one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm46",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Differentiation",
+  "q": "What does dy/dx represent?",
+  "model": "The gradient of the curve (rate of change of y with respect to x) at a point.",
+  "points": [
+   {
+    "label": "Gradient",
+    "kw": [
+     "gradient",
+     "slope"
+    ]
+   },
+   {
+    "label": "Rate of change of y with x",
+    "kw": [
+     "rate of change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm47",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Integration",
+  "q": "Why do you add a constant c when integrating indefinitely?",
+  "model": "Because differentiating a constant gives zero, so the original function could have had any constant term.",
+  "points": [
+   {
+    "label": "Derivative of a constant is zero",
+    "kw": [
+     "zero",
+     "0"
+    ]
+   },
+   {
+    "label": "Any constant possible / family of curves",
+    "kw": [
+     "any",
+     "constant",
+     "family",
+     "unknown"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm48",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Statistics",
+  "q": "What is the difference between discrete and continuous data?",
+  "model": "Discrete data can only take specific (often whole-number) values, whereas continuous data can take any value within a range.",
+  "points": [
+   {
+    "label": "Discrete: specific values",
+    "kw": [
+     "specific",
+     "whole",
+     "certain",
+     "countable",
+     "distinct"
+    ]
+   },
+   {
+    "label": "Continuous: any value in range",
+    "kw": [
+     "any value"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm49",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "State the suvat equation that does not involve displacement s.",
+  "model": "v = u + at",
+  "points": [
+   {
+    "label": "v = u + at",
+    "kw": [
+     "v=u+at"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm50",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Logs",
+  "q": "State the laws of logs for log a − log b and log aⁿ.",
+  "model": "log a − log b = log(a/b) and log aⁿ = n log a.",
+  "points": [
+   {
+    "label": "log(a/b)",
+    "kw": [
+     "log(a/b)",
+     "loga/b",
+     "log a/b"
+    ]
+   },
+   {
+    "label": "n log a",
+    "kw": [
+     "nlog"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm51",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Proof",
+  "q": "What is a counter-example and why is one enough to disprove a statement?",
+  "model": "A counter-example is a single case where the statement is false; since the statement claims to be true for all cases, one failure disproves it.",
+  "points": [
+   {
+    "label": "Single case where false",
+    "kw": [
+     "false",
+     "fails",
+     "not true",
+     "does not hold",
+     "doesn't hold"
+    ]
+   },
+   {
+    "label": "Statement claims all cases",
+    "kw": [
+     "all",
+     "every"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm52",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Differentiation",
+  "q": "State the chain rule.",
+  "model": "If y is a function of u and u is a function of x, then dy/dx = dy/du × du/dx.",
+  "points": [
+   {
+    "label": "dy/dx = dy/du × du/dx",
+    "kw": [
+     "dy/du"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm53",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Differentiation",
+  "q": "State the quotient rule for y = u/v.",
+  "model": "dy/dx = (v du/dx − u dv/dx)/v²",
+  "points": [
+   {
+    "label": "(v u′ − u v′)",
+    "kw": [
+     "vdu/dx-udv/dx",
+     "vu'-uv'",
+     "v du/dx - u dv/dx",
+     "vdu-udv"
+    ]
+   },
+   {
+    "label": "over v²",
+    "kw": [
+     "v^2",
+     "v²",
+     "v2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm54",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Trigonometry",
+  "q": "State the cosine rule and when you would use it.",
+  "model": "a² = b² + c² − 2bc cos A; use it when you know two sides and the included angle, or all three sides.",
+  "points": [
+   {
+    "label": "a² = b² + c² − 2bc cos A",
+    "kw": [
+     "2bccos",
+     "2bc cos"
+    ]
+   },
+   {
+    "label": "Two sides + included angle, or three sides",
+    "kw": [
+     "included",
+     "three sides",
+     "3 sides",
+     "two sides"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm55",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Trigonometry",
+  "q": "State the formula for the area of a triangle using sine.",
+  "model": "Area = ½ab sin C, where C is the angle between sides a and b.",
+  "points": [
+   {
+    "label": "½ab sin C",
+    "kw": [
+     "1/2absinc",
+     "0.5absinc",
+     "1/2 ab sin",
+     "absinc/2",
+     "½absinc",
+     "½ab sin"
+    ]
+   },
+   {
+    "label": "C is the included angle",
+    "kw": [
+     "between",
+     "included"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm56",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Exponentials",
+  "q": "Why is e special when differentiating exponentials?",
+  "model": "Because d/dx(eˣ) = eˣ: the gradient of y = eˣ at any point equals its y-value.",
+  "points": [
+   {
+    "label": "Derivative of eˣ is eˣ",
+    "kw": [
+     "e^x"
+    ]
+   },
+   {
+    "label": "Gradient equals y-value / itself",
+    "kw": [
+     "gradient",
+     "itself",
+     "same",
+     "equal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm57",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Sequences",
+  "q": "What is the difference between a sequence and a series?",
+  "model": "A sequence is an ordered list of terms; a series is the sum of the terms of a sequence.",
+  "points": [
+   {
+    "label": "Sequence: ordered list",
+    "kw": [
+     "list",
+     "ordered"
+    ]
+   },
+   {
+    "label": "Series: sum of terms",
+    "kw": [
+     "sum",
+     "add"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm58",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Sequences",
+  "q": "What does it mean for a sequence to be convergent?",
+  "model": "Its terms get closer and closer to a finite limit as n increases.",
+  "points": [
+   {
+    "label": "Approaches a limit",
+    "kw": [
+     "limit",
+     "tends to",
+     "approaches",
+     "closer"
+    ]
+   },
+   {
+    "label": "Finite value / as n increases",
+    "kw": [
+     "finite",
+     "n increases",
+     "n gets",
+     "infinity",
+     "value"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm59",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Statistics",
+  "q": "State one advantage and one disadvantage of using a census.",
+  "model": "Advantage: it gives accurate, unbiased information about the whole population. Disadvantage: it is time-consuming and expensive (and destroys items if testing is destructive).",
+  "points": [
+   {
+    "label": "Advantage: accurate / whole population",
+    "kw": [
+     "accurate",
+     "whole population",
+     "every member",
+     "unbiased",
+     "all"
+    ]
+   },
+   {
+    "label": "Disadvantage: time / cost",
+    "kw": [
+     "time",
+     "expensive",
+     "cost",
+     "destr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm60",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Statistics",
+  "q": "What is the significance level of a hypothesis test?",
+  "model": "The probability of rejecting the null hypothesis when it is actually true (the probability of a Type I error).",
+  "points": [
+   {
+    "label": "Probability of rejecting H₀",
+    "kw": [
+     "reject"
+    ]
+   },
+   {
+    "label": "When H₀ is true / Type I error",
+    "kw": [
+     "true",
+     "type i",
+     "type 1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm61",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "What does the gradient of a displacement–time graph show, and what does a curve mean?",
+  "model": "The gradient shows the velocity; a curved line means the velocity is changing, so the particle is accelerating.",
+  "points": [
+   {
+    "label": "Gradient = velocity",
+    "kw": [
+     "velocity"
+    ]
+   },
+   {
+    "label": "Curve = changing velocity / acceleration",
+    "kw": [
+     "accelerat",
+     "changing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm62",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Integration",
+  "q": "State the method of integration by substitution.",
+  "model": "Choose u = g(x), find du/dx to replace dx, rewrite the integral entirely in terms of u, integrate, then substitute back (or change limits).",
+  "points": [
+   {
+    "label": "Let u = g(x)",
+    "kw": [
+     "let u",
+     "u =",
+     "u=",
+     "substitut"
+    ]
+   },
+   {
+    "label": "Replace dx using du/dx",
+    "kw": [
+     "du"
+    ]
+   },
+   {
+    "label": "Integrate in u, then substitute back / change limits",
+    "kw": [
+     "back",
+     "limits",
+     "in terms of u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm63",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Differentiation",
+  "q": "What is implicit differentiation used for?",
+  "model": "For equations where y is not given explicitly as a function of x; differentiate each term with respect to x, using dy/dx when differentiating terms in y (chain rule).",
+  "points": [
+   {
+    "label": "y not explicitly a function of x",
+    "kw": [
+     "explicit",
+     "not given",
+     "not in the form",
+     "can't rearrange",
+     "cannot rearrange",
+     "mixed"
+    ]
+   },
+   {
+    "label": "Differentiate y terms with dy/dx (chain rule)",
+    "kw": [
+     "dy/dx",
+     "chain"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm64",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Parametric",
+  "q": "How do you find dy/dx for a curve given parametrically by x(t), y(t)?",
+  "model": "dy/dx = (dy/dt) ÷ (dx/dt).",
+  "points": [
+   {
+    "label": "dy/dt ÷ dx/dt",
+    "kw": [
+     "dy/dt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm65",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Numerical methods",
+  "q": "Why might the Newton–Raphson method fail?",
+  "model": "If f′(xₙ) is zero or close to zero (near a stationary point), the tangent is nearly horizontal, so the next estimate is undefined or far away; the iteration may then diverge.",
+  "points": [
+   {
+    "label": "f′(x) = 0 / stationary point",
+    "kw": [
+     "stationary",
+     "f'(x)=0",
+     "f'(x) = 0",
+     "derivative is zero",
+     "gradient is zero",
+     "horizontal",
+     "turning point"
+    ]
+   },
+   {
+    "label": "Diverges / undefined",
+    "kw": [
+     "diverg",
+     "undefined",
+     "far",
+     "away",
+     "divide by zero",
+     "division by zero"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm66",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Numerical methods",
+  "q": "What is the change of sign method and when can it fail?",
+  "model": "If f is continuous and f(a), f(b) have opposite signs, a root lies between a and b. It fails if f is discontinuous (e.g. an asymptote) or if there are two roots in the interval.",
+  "points": [
+   {
+    "label": "Sign change → root in interval",
+    "kw": [
+     "sign",
+     "opposite"
+    ]
+   },
+   {
+    "label": "Requires continuity",
+    "kw": [
+     "continuous",
+     "asymptote",
+     "discontinu"
+    ]
+   },
+   {
+    "label": "Fails for repeated / multiple roots",
+    "kw": [
+     "two roots",
+     "repeated",
+     "even number",
+     "multiple roots",
+     "touch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm67",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Vectors",
+  "q": "How do you find the unit vector in the direction of a?",
+  "model": "Divide a by its magnitude: â = a/|a|.",
+  "points": [
+   {
+    "label": "Divide by magnitude",
+    "kw": [
+     "magnitude",
+     "|a|",
+     "modulus",
+     "length"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm68",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Mechanics",
+  "q": "What does the term \"smooth\" mean in mechanics modelling?",
+  "model": "The surface has no friction, so the only contact force is the normal reaction.",
+  "points": [
+   {
+    "label": "No friction",
+    "kw": [
+     "no friction",
+     "frictionless",
+     "without friction"
+    ]
+   },
+   {
+    "label": "Only normal reaction",
+    "kw": [
+     "normal",
+     "reaction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm69",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Mechanics",
+  "q": "State the condition for a rigid body to be in equilibrium.",
+  "model": "The resultant force is zero and the sum of the moments about any point is zero.",
+  "points": [
+   {
+    "label": "Resultant force zero",
+    "kw": [
+     "resultant force",
+     "forces balance",
+     "net force"
+    ]
+   },
+   {
+    "label": "Moments sum to zero",
+    "kw": [
+     "moment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm70",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Statistics",
+  "q": "What is the conditional probability P(A|B), and how is it calculated?",
+  "model": "The probability of A given that B has occurred: P(A|B) = P(A ∩ B)/P(B).",
+  "points": [
+   {
+    "label": "Given B has occurred",
+    "kw": [
+     "given"
+    ]
+   },
+   {
+    "label": "P(A ∩ B)/P(B)",
+    "kw": [
+     "/p(b)",
+     "÷p(b)",
+     "/ p(b)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mm71",
+  "subject": "maths",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Functions",
+  "q": "What is the domain and range of f(x) = eˣ?",
+  "model": "Domain: all real numbers; range: f(x) > 0.",
+  "points": [
+   {
+    "label": "Domain all reals",
+    "kw": [
+     "all real",
+     "x ∈ ℝ",
+     "x∈r",
+     "any real",
+     "all x"
+    ]
+   },
+   {
+    "label": "Range f(x) > 0",
+    "kw": [
+     ">0",
+     "> 0",
+     "positive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml40",
+  "subject": "maths",
+  "length": "long",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Solve the simultaneous equations 2x + y = 7 and x − y = 2.",
+  "model": "Add the two equations to eliminate y: 3x = 9, so x = 3. Substitute x = 3 into x − y = 2 to get y = 1. Check in the first equation: 2(3) + 1 = 7, which is correct. So the solution is x = 3 and y = 1.",
+  "points": [
+   {
+    "label": "Eliminate / substitute",
+    "kw": [
+     "eliminat",
+     "substitut",
+     "add"
+    ]
+   },
+   {
+    "label": "3x = 9",
+    "kw": [
+     "3x=9",
+     "3x = 9"
+    ]
+   },
+   {
+    "label": "x = 3",
+    "kw": [
+     "x=3",
+     "x = 3"
+    ]
+   },
+   {
+    "label": "y = 1",
+    "kw": [
+     "y=1",
+     "y = 1"
+    ]
+   },
+   {
+    "label": "Check",
+    "kw": [
+     "check",
+     "correct",
+     "verify"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml41",
+  "subject": "maths",
+  "length": "long",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Solve the inequality x² − x − 6 > 0.",
+  "model": "Factorise to get (x − 3)(x + 2) > 0, so the critical values are x = 3 and x = −2. The graph of y = x² − x − 6 is a positive (u-shaped) parabola, so it is above the x-axis outside the roots. Therefore x < −2 or x > 3.",
+  "points": [
+   {
+    "label": "Factorise (x − 3)(x + 2)",
+    "kw": [
+     "(x-3)(x+2)",
+     "(x+2)(x-3)"
+    ]
+   },
+   {
+    "label": "Critical values 3 and −2",
+    "kw": [
+     "critical",
+     "roots"
+    ]
+   },
+   {
+    "label": "Sketch / u-shaped parabola",
+    "kw": [
+     "graph",
+     "sketch",
+     "parabola",
+     "u-shape",
+     "u shape",
+     "positive"
+    ]
+   },
+   {
+    "label": "x < −2",
+    "kw": [
+     "x<-2",
+     "x < -2"
+    ]
+   },
+   {
+    "label": "x > 3",
+    "kw": [
+     "x>3",
+     "x > 3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml42",
+  "subject": "maths",
+  "length": "long",
+  "diff": 1,
+  "topic": "Coordinate geometry",
+  "q": "Find the equation of the line through (1, 2) and (3, 8) in the form y = mx + c.",
+  "model": "The gradient is m = (8 − 2)/(3 − 1) = 6/2 = 3. Using y − y₁ = m(x − x₁) with point (1, 2): y − 2 = 3(x − 1). Expanding gives y = 3x − 3 + 2, so the equation is y = 3x − 1.",
+  "points": [
+   {
+    "label": "Gradient formula",
+    "kw": [
+     "(8-2)/(3-1)",
+     "6/2",
+     "change in y"
+    ]
+   },
+   {
+    "label": "m = 3",
+    "kw": [
+     "6/2=3",
+     "m=3",
+     "m = 3",
+     "gradient is 3",
+     "gradient = 3"
+    ]
+   },
+   {
+    "label": "y − y₁ = m(x − x₁)",
+    "kw": [
+     "y-2=3(x-1)",
+     "y - 2 = 3(x - 1)",
+     "y-y1",
+     "y - y1"
+    ]
+   },
+   {
+    "label": "Expand",
+    "kw": [
+     "expand",
+     "3x-3+2",
+     "3x - 3 + 2"
+    ]
+   },
+   {
+    "label": "y = 3x − 1",
+    "kw": [
+     "y=3x-1",
+     "y = 3x - 1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml43",
+  "subject": "maths",
+  "length": "long",
+  "diff": 1,
+  "topic": "Differentiation",
+  "q": "A rectangle has perimeter 20 cm. Find the maximum possible area.",
+  "model": "Let the sides be x and 10 − x, so the area is A = x(10 − x) = 10x − x². Differentiate: dA/dx = 10 − 2x. Set dA/dx = 0 to get x = 5. The second derivative is −2 < 0, confirming a maximum. The maximum area is 5 × 5 = 25 cm².",
+  "points": [
+   {
+    "label": "A = x(10 − x)",
+    "kw": [
+     "10x-x^2",
+     "x(10-x)",
+     "10x - x^2",
+     "x(10 - x)"
+    ]
+   },
+   {
+    "label": "dA/dx = 10 − 2x",
+    "kw": [
+     "10-2x",
+     "10 - 2x"
+    ]
+   },
+   {
+    "label": "Set equal to 0 → x = 5",
+    "kw": [
+     "x=5",
+     "x = 5"
+    ]
+   },
+   {
+    "label": "Second derivative negative → max",
+    "kw": [
+     "-2",
+     "second derivative",
+     "negative"
+    ]
+   },
+   {
+    "label": "25 cm²",
+    "kw": [
+     "#25"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml44",
+  "subject": "maths",
+  "length": "long",
+  "diff": 1,
+  "topic": "Integration",
+  "q": "Find the area under y = 6x − x² between x = 0 and x = 6.",
+  "model": "Integrate: ∫(6x − x²) dx = 3x² − x³/3. Substitute the limits: at x = 6, 3(36) − 216/3 = 108 − 72 = 36; at x = 0 the value is 0. So the area is 36 − 0 = 36 square units, which is positive since the curve is above the axis.",
+  "points": [
+   {
+    "label": "Integrate to 3x² − x³/3",
+    "kw": [
+     "3x^2-x^3/3",
+     "3x^2 - x^3/3",
+     "3x2-x3/3"
+    ]
+   },
+   {
+    "label": "Substitute limits",
+    "kw": [
+     "limit",
+     "substitut"
+    ]
+   },
+   {
+    "label": "108 − 72",
+    "kw": [
+     "108",
+     "72"
+    ]
+   },
+   {
+    "label": "Area = 36",
+    "kw": [
+     "#36"
+    ]
+   },
+   {
+    "label": "Curve above axis / units",
+    "kw": [
+     "above",
+     "units",
+     "positive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml45",
+  "subject": "maths",
+  "length": "long",
+  "diff": 1,
+  "topic": "Statistics",
+  "q": "Explain how to use a box plot to compare two data sets.",
+  "model": "Compare the medians to judge which set has generally higher values (location). Compare the interquartile ranges, or the ranges, to judge spread or consistency. Mention outliers and skewness from the position of the median within the box. Always write comparisons in the context of the data.",
+  "points": [
+   {
+    "label": "Compare medians",
+    "kw": [
+     "median"
+    ]
+   },
+   {
+    "label": "Compare IQR / range for spread",
+    "kw": [
+     "interquartile",
+     "iqr",
+     "range",
+     "spread"
+    ]
+   },
+   {
+    "label": "Outliers",
+    "kw": [
+     "outlier"
+    ]
+   },
+   {
+    "label": "Skew",
+    "kw": [
+     "skew"
+    ]
+   },
+   {
+    "label": "In context",
+    "kw": [
+     "context"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml46",
+  "subject": "maths",
+  "length": "long",
+  "diff": 1,
+  "topic": "Mechanics",
+  "q": "A ball is dropped from rest from a height of 20 m. Find the time to hit the ground and its speed on impact (g = 9.8).",
+  "model": "Take down as positive with u = 0, a = 9.8 and s = 20. Use s = ut + ½at², so 20 = 4.9t², giving t² = 4.08 and t = 2.02 s. Use v = u + at to get v = 9.8 × 2.02 = 19.8 m/s on impact.",
+  "points": [
+   {
+    "label": "u = 0, a = 9.8, s = 20",
+    "kw": [
+     "u=0",
+     "u = 0",
+     "rest"
+    ]
+   },
+   {
+    "label": "s = ut + ½at²",
+    "kw": [
+     "ut+1/2at^2",
+     "1/2at^2",
+     "4.9t^2",
+     "4.9t2"
+    ]
+   },
+   {
+    "label": "t ≈ 2.02 s",
+    "kw": [
+     "#2.02"
+    ]
+   },
+   {
+    "label": "v = u + at or v² = u² + 2as",
+    "kw": [
+     "v=u+at",
+     "v^2=u^2+2as",
+     "v = u + at"
+    ]
+   },
+   {
+    "label": "v ≈ 19.8 m/s",
+    "kw": [
+     "#19.8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml47",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Trigonometry",
+  "q": "Solve sin x = 0.5 for 0 ≤ x ≤ 2π, giving exact answers.",
+  "model": "The principal value is x = sin⁻¹(0.5) = π/6. Since sine is positive in the first and second quadrants, the second solution is π − π/6 = 5π/6. No other solutions lie in the range, so x = π/6 or x = 5π/6.",
+  "points": [
+   {
+    "label": "Principal value π/6",
+    "kw": [
+     "π/6",
+     "pi/6"
+    ]
+   },
+   {
+    "label": "Sine positive in 1st and 2nd quadrants",
+    "kw": [
+     "quadrant",
+     "cast",
+     "symmetr",
+     "positive"
+    ]
+   },
+   {
+    "label": "π − π/6",
+    "kw": [
+     "π-π/6",
+     "pi-pi/6",
+     "π - π/6"
+    ]
+   },
+   {
+    "label": "5π/6",
+    "kw": [
+     "5π/6",
+     "5pi/6"
+    ]
+   },
+   {
+    "label": "Both in range",
+    "kw": [
+     "range",
+     "only",
+     "no other"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml48",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Trigonometry",
+  "q": "Write 3 sin x + 4 cos x in the form R sin(x + α).",
+  "model": "Expand: R sin(x + α) = R sin x cos α + R cos x sin α. Compare coefficients: R cos α = 3 and R sin α = 4. Then R = √(3² + 4²) = 5, and tan α = 4/3 so α = 53.1° (0.927 rad). So 3 sin x + 4 cos x = 5 sin(x + 53.1°).",
+  "points": [
+   {
+    "label": "Expand compound angle",
+    "kw": [
+     "sinxcosα",
+     "sin x cos α",
+     "expand",
+     "compound"
+    ]
+   },
+   {
+    "label": "R cos α = 3, R sin α = 4",
+    "kw": [
+     "rcosα=3",
+     "r cos α = 3",
+     "rcos",
+     "compare"
+    ]
+   },
+   {
+    "label": "R = 5",
+    "kw": [
+     "r=5",
+     "r = 5",
+     "4^2)=5"
+    ]
+   },
+   {
+    "label": "tan α = 4/3",
+    "kw": [
+     "4/3"
+    ]
+   },
+   {
+    "label": "α ≈ 53.1° (0.927)",
+    "kw": [
+     "#53.1",
+     "#0.927"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml49",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Logs",
+  "q": "Solve 5^(x+1) = 30, giving x to 3 s.f.",
+  "model": "Take logarithms of both sides: (x + 1) log 5 = log 30. So x + 1 = log 30 / log 5 = 2.113. Therefore x = 2.113 − 1 = 1.11 to 3 significant figures.",
+  "points": [
+   {
+    "label": "Take logs of both sides",
+    "kw": [
+     "log"
+    ]
+   },
+   {
+    "label": "(x + 1) log 5 = log 30",
+    "kw": [
+     "(x+1)log5",
+     "(x+1) log 5",
+     "(x + 1)log 5"
+    ]
+   },
+   {
+    "label": "log 30 / log 5",
+    "kw": [
+     "log30/log5",
+     "log 30/log 5",
+     "log30 / log5"
+    ]
+   },
+   {
+    "label": "2.113",
+    "kw": [
+     "#2.113"
+    ]
+   },
+   {
+    "label": "x ≈ 1.11",
+    "kw": [
+     "#1.11"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml50",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Differentiation",
+  "q": "Find the coordinates of the stationary point of y = xe^(−x) and its nature.",
+  "model": "Use the product rule: dy/dx = e^(−x) − xe^(−x) = e^(−x)(1 − x). Set it to zero; since e^(−x) is never zero, x = 1 and y = e^(−1) = 1/e. The second derivative is e^(−x)(x − 2), which equals −1/e < 0 at x = 1, so (1, 1/e) is a maximum.",
+  "points": [
+   {
+    "label": "Product rule",
+    "kw": [
+     "product rule"
+    ]
+   },
+   {
+    "label": "e^(−x)(1 − x)",
+    "kw": [
+     "e^(-x)(1-x)",
+     "(1-x)e^(-x)",
+     "e^-x(1-x)",
+     "(1-x)e^-x"
+    ]
+   },
+   {
+    "label": "x = 1",
+    "kw": [
+     "x=1",
+     "x = 1"
+    ]
+   },
+   {
+    "label": "y = 1/e",
+    "kw": [
+     "1/e",
+     "e^(-1)",
+     "e^-1"
+    ]
+   },
+   {
+    "label": "Second derivative negative → maximum",
+    "kw": [
+     "maximum",
+     "max"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml51",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Integration",
+  "q": "Find ∫ x(x² + 1)³ dx using substitution.",
+  "model": "Let u = x² + 1, so du/dx = 2x and x dx = ½ du. The integral becomes ∫ ½u³ du = u⁴/8 + c. Substituting back gives (x² + 1)⁴/8 + c.",
+  "points": [
+   {
+    "label": "u = x² + 1",
+    "kw": [
+     "u=x^2+1",
+     "u = x^2 + 1",
+     "u=x2+1"
+    ]
+   },
+   {
+    "label": "du = 2x dx",
+    "kw": [
+     "2x"
+    ]
+   },
+   {
+    "label": "½∫u³ du",
+    "kw": [
+     "1/2u^3",
+     "u^3/2",
+     "1/2 u^3",
+     "½u³",
+     "1/2∫u^3"
+    ]
+   },
+   {
+    "label": "u⁴/8",
+    "kw": [
+     "u^4/8"
+    ]
+   },
+   {
+    "label": "(x² + 1)⁴/8 + c",
+    "kw": [
+     "(x^2+1)^4/8",
+     "(x2+1)4/8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml52",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Sequences",
+  "q": "£1000 is invested at 4% compound interest per year. After how many whole years will it first exceed £1500?",
+  "model": "The amount after n years is 1000 × 1.04ⁿ. We need 1.04ⁿ > 1.5. Taking logs: n > log 1.5 / log 1.04 = 10.34. So it first exceeds £1500 after 11 whole years.",
+  "points": [
+   {
+    "label": "1000 × 1.04ⁿ",
+    "kw": [
+     "1.04^n",
+     "1.04n"
+    ]
+   },
+   {
+    "label": "1.04ⁿ > 1.5",
+    "kw": [
+     "1.5"
+    ]
+   },
+   {
+    "label": "Take logs",
+    "kw": [
+     "log"
+    ]
+   },
+   {
+    "label": "n > 10.34",
+    "kw": [
+     "#10.34",
+     "#10.3"
+    ]
+   },
+   {
+    "label": "11 years",
+    "kw": [
+     "=11",
+     "11 years",
+     "11 whole",
+     "after 11",
+     "n=11",
+     "n = 11"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml53",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Statistics",
+  "q": "X ~ B(12, 0.25). Find P(X = 3) and P(X ≤ 2).",
+  "model": "Using the binomial formula, P(X = 3) = ¹²C₃ (0.25)³(0.75)⁹ = 220 × 0.015625 × 0.0751 = 0.258. For P(X ≤ 2), add P(0) + P(1) + P(2) = 0.0317 + 0.1267 + 0.2323 = 0.391, or use the cumulative binomial tables/calculator.",
+  "points": [
+   {
+    "label": "¹²C₃ (0.25)³(0.75)⁹",
+    "kw": [
+     "12c3",
+     "220",
+     "0.75^9",
+     "(0.75)^9"
+    ]
+   },
+   {
+    "label": "P(X = 3) ≈ 0.258",
+    "kw": [
+     "#0.258"
+    ]
+   },
+   {
+    "label": "Sum P(0) + P(1) + P(2)",
+    "kw": [
+     "p(0)",
+     "cumulative",
+     "p(x=0)"
+    ]
+   },
+   {
+    "label": "P(X ≤ 2) ≈ 0.391",
+    "kw": [
+     "#0.391"
+    ]
+   },
+   {
+    "label": "Uses binomial formula / calculator",
+    "kw": [
+     "binomial",
+     "calculator",
+     "table"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml54",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Mechanics",
+  "q": "A 2 kg particle on a smooth slope at 30° to the horizontal is released from rest. Find its acceleration and speed after 3 s.",
+  "model": "Resolve weight parallel to the slope: the component is mg sin 30° = 2 × 9.8 × 0.5 = 9.8 N. The slope is smooth, so there is no friction. Using F = ma, 9.8 = 2a, so a = 4.9 m/s². Then v = u + at = 0 + 4.9 × 3 = 14.7 m/s.",
+  "points": [
+   {
+    "label": "Resolve: mg sin 30°",
+    "kw": [
+     "sin 30",
+     "sin30",
+     "mgsin"
+    ]
+   },
+   {
+    "label": "Smooth → no friction",
+    "kw": [
+     "no friction",
+     "smooth"
+    ]
+   },
+   {
+    "label": "F = ma",
+    "kw": [
+     "f=ma",
+     "f = ma",
+     "newton"
+    ]
+   },
+   {
+    "label": "a = 4.9 m/s²",
+    "kw": [
+     "#4.9"
+    ]
+   },
+   {
+    "label": "v = 14.7 m/s",
+    "kw": [
+     "#14.7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml55",
+  "subject": "maths",
+  "length": "long",
+  "diff": 2,
+  "topic": "Proof",
+  "q": "Prove that n² + n is always even for integer n.",
+  "model": "Factorise: n² + n = n(n + 1). This is the product of two consecutive integers. One of any two consecutive integers must be even, so the product has a factor of 2. Therefore n² + n is always even.",
+  "points": [
+   {
+    "label": "Factorise n(n + 1)",
+    "kw": [
+     "n(n+1)",
+     "n(n + 1)"
+    ]
+   },
+   {
+    "label": "Consecutive integers",
+    "kw": [
+     "consecutive"
+    ]
+   },
+   {
+    "label": "One must be even",
+    "kw": [
+     "one of",
+     "one is even",
+     "must be even"
+    ]
+   },
+   {
+    "label": "Factor of 2",
+    "kw": [
+     "factor of 2",
+     "multiple of 2",
+     "2k",
+     "divisible by 2"
+    ]
+   },
+   {
+    "label": "Conclusion",
+    "kw": [
+     "therefore",
+     "always even",
+     "hence",
+     "so"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml56",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Integration",
+  "q": "Find ∫ x² ln x dx.",
+  "model": "Use integration by parts with u = ln x and dv/dx = x², so du/dx = 1/x and v = x³/3. Then ∫ = (x³/3) ln x − ∫ (x³/3)(1/x) dx = (x³/3) ln x − ∫ x²/3 dx. This gives (x³/3) ln x − x³/9 + c.",
+  "points": [
+   {
+    "label": "By parts: u = ln x",
+    "kw": [
+     "by parts",
+     "u=lnx",
+     "u = ln x",
+     "u=ln x"
+    ]
+   },
+   {
+    "label": "v = x³/3",
+    "kw": [
+     "x^3/3",
+     "x3/3"
+    ]
+   },
+   {
+    "label": "du = 1/x",
+    "kw": [
+     "1/x"
+    ]
+   },
+   {
+    "label": "x³/9",
+    "kw": [
+     "x^3/9",
+     "x3/9"
+    ]
+   },
+   {
+    "label": "+ c",
+    "kw": [
+     "+c",
+     "+ c",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml57",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Partial fractions",
+  "q": "Find ∫ 1/(x(x + 1)) dx.",
+  "model": "Write 1/(x(x + 1)) = A/x + B/(x + 1), so 1 = A(x + 1) + Bx. Setting x = 0 gives A = 1, and setting x = −1 gives B = −1. Integrating 1/x − 1/(x + 1) gives ln|x| − ln|x + 1| + c = ln|x/(x + 1)| + c.",
+  "points": [
+   {
+    "label": "A/x + B/(x + 1)",
+    "kw": [
+     "a/x"
+    ]
+   },
+   {
+    "label": "A = 1",
+    "kw": [
+     "a=1",
+     "a = 1"
+    ]
+   },
+   {
+    "label": "B = −1",
+    "kw": [
+     "b=-1",
+     "b = -1"
+    ]
+   },
+   {
+    "label": "ln|x| − ln|x + 1|",
+    "kw": [
+     "ln|x|-ln|x+1|",
+     "lnx-ln(x+1)",
+     "ln x - ln(x+1)",
+     "ln|x| - ln|x + 1|",
+     "ln(x/(x+1))",
+     "ln|x/(x+1)|"
+    ]
+   },
+   {
+    "label": "+ c",
+    "kw": [
+     "+c",
+     "+ c",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml58",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Differential equations",
+  "q": "Solve dy/dx = y/x given y = 6 when x = 2.",
+  "model": "Separate the variables: ∫ (1/y) dy = ∫ (1/x) dx. Integrating gives ln|y| = ln|x| + c, so y = Ax. Using y = 6 when x = 2 gives A = 3. Therefore y = 3x.",
+  "points": [
+   {
+    "label": "Separate variables",
+    "kw": [
+     "separat"
+    ]
+   },
+   {
+    "label": "∫1/y dy = ∫1/x dx",
+    "kw": [
+     "1/y"
+    ]
+   },
+   {
+    "label": "ln y = ln x + c",
+    "kw": [
+     "lny=lnx",
+     "ln|y|",
+     "ln y = ln x",
+     "lny = lnx"
+    ]
+   },
+   {
+    "label": "y = Ax, A = 3",
+    "kw": [
+     "a=3",
+     "a = 3",
+     "y=ax",
+     "y = ax"
+    ]
+   },
+   {
+    "label": "y = 3x",
+    "kw": [
+     "y=3x",
+     "y = 3x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml59",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Parametric",
+  "q": "A curve has x = 2t + 1, y = t² − 3. Find its Cartesian equation.",
+  "model": "Rearrange the x equation: t = (x − 1)/2. Substitute into y: y = ((x − 1)/2)² − 3. Simplify: y = (x − 1)²/4 − 3, which expands to y = (x² − 2x − 11)/4.",
+  "points": [
+   {
+    "label": "t = (x − 1)/2",
+    "kw": [
+     "(x-1)/2",
+     "t=(x-1)"
+    ]
+   },
+   {
+    "label": "Substitute into y",
+    "kw": [
+     "substitut"
+    ]
+   },
+   {
+    "label": "y = ((x − 1)/2)² − 3",
+    "kw": [
+     "((x-1)/2)^2"
+    ]
+   },
+   {
+    "label": "(x − 1)²/4 − 3",
+    "kw": [
+     "(x-1)^2/4"
+    ]
+   },
+   {
+    "label": "Expanded form",
+    "kw": [
+     "x^2-2x-11",
+     "x2-2x-11"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml60",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Statistics",
+  "q": "The PMCC for 12 pairs is 0.65. Test at the 5% level whether there is positive correlation (critical value 0.4973).",
+  "model": "State the hypotheses H₀: ρ = 0 and H₁: ρ > 0, a one-tailed test. Compare the test statistic r = 0.65 with the critical value 0.4973. Since 0.65 > 0.4973, it lies in the critical region, so we reject H₀. There is sufficient evidence at the 5% level of positive correlation between the variables.",
+  "points": [
+   {
+    "label": "H₀: ρ = 0",
+    "kw": [
+     "ρ=0",
+     "ρ = 0",
+     "rho=0",
+     "rho = 0",
+     "p=0"
+    ]
+   },
+   {
+    "label": "H₁: ρ > 0",
+    "kw": [
+     "ρ>0",
+     "ρ > 0",
+     "rho>0",
+     "rho > 0"
+    ]
+   },
+   {
+    "label": "0.65 > 0.4973",
+    "kw": [
+     "0.65 > 0.4973",
+     "0.65>0.4973",
+     "greater than"
+    ]
+   },
+   {
+    "label": "Reject H₀",
+    "kw": [
+     "reject"
+    ]
+   },
+   {
+    "label": "Conclusion in context: evidence of positive correlation",
+    "kw": [
+     "evidence",
+     "positive correlation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml61",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Statistics",
+  "q": "Explain the conditions under which the normal distribution is a suitable model.",
+  "model": "The data should be continuous. The distribution should be symmetrical and bell-shaped about the mean. The mean, median and mode should be approximately equal. About 95% of values should lie within two standard deviations of the mean, and very few beyond three.",
+  "points": [
+   {
+    "label": "Continuous data",
+    "kw": [
+     "continuous"
+    ]
+   },
+   {
+    "label": "Symmetrical",
+    "kw": [
+     "symmetr"
+    ]
+   },
+   {
+    "label": "Bell-shaped",
+    "kw": [
+     "bell"
+    ]
+   },
+   {
+    "label": "Mean ≈ median ≈ mode",
+    "kw": [
+     "median",
+     "mode"
+    ]
+   },
+   {
+    "label": "95% within 2 s.d.",
+    "kw": [
+     "95",
+     "two standard",
+     "2 standard",
+     "2 s.d",
+     "2sd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml62",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Mechanics",
+  "q": "A projectile is launched at 25 m/s at 40° above the horizontal. Find the maximum height (g = 9.8).",
+  "model": "The vertical component of velocity is 25 sin 40° = 16.07 m/s. At the maximum height the vertical velocity is zero. Use v² = u² + 2as: 0 = 16.07² − 2(9.8)s. So s = 258.2/19.6 = 13.2 m.",
+  "points": [
+   {
+    "label": "Vertical component 25 sin 40°",
+    "kw": [
+     "25sin40",
+     "25 sin 40",
+     "sin 40",
+     "sin40"
+    ]
+   },
+   {
+    "label": "16.07 m/s",
+    "kw": [
+     "#16.07",
+     "#16.1"
+    ]
+   },
+   {
+    "label": "Vertical velocity zero at top",
+    "kw": [
+     "zero",
+     "=0",
+     "= 0"
+    ]
+   },
+   {
+    "label": "v² = u² + 2as",
+    "kw": [
+     "v^2=u^2+2as",
+     "v^2 = u^2 + 2as",
+     "u^2+2as"
+    ]
+   },
+   {
+    "label": "Height ≈ 13.2 m",
+    "kw": [
+     "#13.2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml63",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Mechanics",
+  "q": "A particle moves with a = 6t − 4 m/s². At t = 0 it is at rest at the origin. Find v and s as functions of t.",
+  "model": "Integrate acceleration to get v = 3t² − 4t + c. Since v = 0 at t = 0, c = 0, so v = 3t² − 4t. Integrate again: s = t³ − 2t² + k. Since s = 0 at t = 0, k = 0, so s = t³ − 2t².",
+  "points": [
+   {
+    "label": "Integrate a to get v",
+    "kw": [
+     "integrat"
+    ]
+   },
+   {
+    "label": "v = 3t² − 4t",
+    "kw": [
+     "3t^2-4t",
+     "3t2-4t"
+    ]
+   },
+   {
+    "label": "Use initial condition, c = 0",
+    "kw": [
+     "c=0",
+     "c = 0",
+     "constant is 0",
+     "constant is zero"
+    ]
+   },
+   {
+    "label": "s = t³ − 2t²",
+    "kw": [
+     "t^3-2t^2",
+     "t3-2t2"
+    ]
+   },
+   {
+    "label": "k = 0",
+    "kw": [
+     "k=0",
+     "k = 0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ml64",
+  "subject": "maths",
+  "length": "long",
+  "diff": 3,
+  "topic": "Vectors",
+  "q": "Points A(1, 2, 3) and B(4, 6, 3). Find vector AB, its magnitude and the unit vector in its direction.",
+  "model": "Vector AB = OB − OA = (4 − 1, 6 − 2, 3 − 3) = (3, 4, 0). Its magnitude is √(3² + 4² + 0²) = √25 = 5. The unit vector is AB/|AB| = (3/5, 4/5, 0) = (0.6, 0.8, 0).",
+  "points": [
+   {
+    "label": "AB = OB − OA",
+    "kw": [
+     "ob-oa",
+     "ob - oa",
+     "b - a",
+     "b-a"
+    ]
+   },
+   {
+    "label": "(3, 4, 0)",
+    "kw": [
+     "(3,4,0)",
+     "3i+4j",
+     "(3, 4, 0)"
+    ]
+   },
+   {
+    "label": "Magnitude √25",
+    "kw": [
+     "√25",
+     "sqrt25",
+     "sqrt(25)",
+     "√(3"
+    ]
+   },
+   {
+    "label": "|AB| = 5",
+    "kw": [
+     "|ab|=5",
+     "√25=5",
+     "sqrt25=5",
+     "sqrt(25)=5",
+     "is 5",
+     "magnitude 5"
+    ]
+   },
+   {
+    "label": "Unit vector (0.6, 0.8, 0)",
+    "kw": [
+     "0.6",
+     "3/5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es47",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the basic economic problem caused by unlimited wants and finite resources?",
+  "model": "Scarcity",
+  "points": [
+   {
+    "label": "Scarcity",
+    "kw": [
+     "scarc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es48",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Name the four factors of production.",
+  "model": "Land, labour, capital and enterprise",
+  "points": [
+   {
+    "label": "Land",
+    "kw": [
+     "land"
+    ]
+   },
+   {
+    "label": "Labour",
+    "kw": [
+     "labour",
+     "labor"
+    ]
+   },
+   {
+    "label": "Capital",
+    "kw": [
+     "capital"
+    ]
+   },
+   {
+    "label": "Enterprise",
+    "kw": [
+     "enterprise",
+     "entrepreneur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es49",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the reward to the factor of production enterprise?",
+  "model": "Profit",
+  "points": [
+   {
+    "label": "Profit",
+    "kw": [
+     "profit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es50",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What type of economy allocates resources mainly through the price mechanism?",
+  "model": "A free market economy",
+  "points": [
+   {
+    "label": "Free market",
+    "kw": [
+     "free market",
+     "market economy",
+     "capitalis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es51",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Demand",
+  "q": "What is the name for the quantity demanded at each price, shown as a downward-sloping line?",
+  "model": "The demand curve",
+  "points": [
+   {
+    "label": "Demand curve",
+    "kw": [
+     "demand curve",
+     "demand"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es52",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Supply",
+  "q": "What happens to supply when costs of production rise: shift left or right?",
+  "model": "Shifts left (decreases)",
+  "points": [
+   {
+    "label": "Left",
+    "kw": [
+     "left",
+     "decrease",
+     "inward",
+     "contract"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es53",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Market failure",
+  "q": "What type of good is underconsumed in a free market and has external benefits, such as education?",
+  "model": "A merit good",
+  "points": [
+   {
+    "label": "Merit good",
+    "kw": [
+     "merit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es54",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Market failure",
+  "q": "What type of good is overconsumed and harmful, such as cigarettes?",
+  "model": "A demerit good",
+  "points": [
+   {
+    "label": "Demerit good",
+    "kw": [
+     "demerit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es55",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "What does the abbreviation GDP stand for?",
+  "model": "Gross Domestic Product",
+  "points": [
+   {
+    "label": "Gross Domestic Product",
+    "kw": [
+     "gross domestic product"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es56",
+  "subject": "economics",
+  "length": "short",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "Which policy uses interest rates to influence the economy?",
+  "model": "Monetary policy",
+  "points": [
+   {
+    "label": "Monetary policy",
+    "kw": [
+     "monetary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es57",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "If PED is −0.4, is demand elastic or inelastic?",
+  "model": "Inelastic",
+  "points": [
+   {
+    "label": "Inelastic",
+    "kw": [
+     "inelastic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es58",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "If a 10% price rise causes a 20% fall in quantity demanded, what is PED?",
+  "model": "−2",
+  "points": [
+   {
+    "label": "−2",
+    "kw": [
+     "#-2",
+     "#2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es59",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "What is the sign of cross elasticity of demand for complements?",
+  "model": "Negative",
+  "points": [
+   {
+    "label": "Negative",
+    "kw": [
+     "negative",
+     "minus",
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es60",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Costs",
+  "q": "Total revenue minus total cost equals what?",
+  "model": "Profit",
+  "points": [
+   {
+    "label": "Profit",
+    "kw": [
+     "profit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es61",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Costs",
+  "q": "Average revenue is the same as which other term in most markets?",
+  "model": "Price",
+  "points": [
+   {
+    "label": "Price",
+    "kw": [
+     "price"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es62",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the name of the rate at which the Bank of England lends to commercial banks?",
+  "model": "Bank Rate (base rate)",
+  "points": [
+   {
+    "label": "Bank Rate",
+    "kw": [
+     "bank rate",
+     "base rate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es63",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Which macro objective is measured by the claimant count and the Labour Force Survey?",
+  "model": "Unemployment (employment)",
+  "points": [
+   {
+    "label": "Unemployment",
+    "kw": [
+     "employment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es64",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Which measure of unemployment uses the ILO definition?",
+  "model": "The Labour Force Survey (LFS)",
+  "points": [
+   {
+    "label": "Labour Force Survey",
+    "kw": [
+     "labour force survey",
+     "lfs",
+     "labor force survey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es65",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Trade",
+  "q": "Which international body promotes free trade and settles trade disputes?",
+  "model": "The World Trade Organization (WTO)",
+  "points": [
+   {
+    "label": "WTO",
+    "kw": [
+     "wto",
+     "world trade organi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es66",
+  "subject": "economics",
+  "length": "short",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the name for spending on capital goods by firms?",
+  "model": "Investment",
+  "points": [
+   {
+    "label": "Investment",
+    "kw": [
+     "investment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es67",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "Which barrier to entry arises when one firm can supply the whole market at lowest cost?",
+  "model": "Natural monopoly",
+  "points": [
+   {
+    "label": "Natural monopoly",
+    "kw": [
+     "natural monopoly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es68",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "What is the market share threshold for a legal monopoly in the UK (%)?",
+  "model": "25%",
+  "points": [
+   {
+    "label": "25",
+    "kw": [
+     "#25"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es69",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "Which efficiency is achieved when a firm uses the latest technology over time due to reinvested profits?",
+  "model": "Dynamic efficiency",
+  "points": [
+   {
+    "label": "Dynamic",
+    "kw": [
+     "dynamic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es70",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "What name is given to inefficiency from lack of competitive pressure, so costs exceed the minimum?",
+  "model": "X-inefficiency",
+  "points": [
+   {
+    "label": "X-inefficiency",
+    "kw": [
+     "x-inefficien",
+     "x inefficien",
+     "xinefficien"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es71",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Labour",
+  "q": "What is the wage rate set above equilibrium by law called?",
+  "model": "A (national) minimum wage",
+  "points": [
+   {
+    "label": "Minimum wage",
+    "kw": [
+     "minimum wage",
+     "living wage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es72",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What curve shows the relationship between tax rates and tax revenue?",
+  "model": "The Laffer curve",
+  "points": [
+   {
+    "label": "Laffer",
+    "kw": [
+     "laffer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es73",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the name for the effect where government borrowing reduces private investment?",
+  "model": "Crowding out",
+  "points": [
+   {
+    "label": "Crowding out",
+    "kw": [
+     "crowding out",
+     "crowd out",
+     "crowding-out"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es74",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Development",
+  "q": "Which index combines life expectancy, education and GNI per capita?",
+  "model": "The Human Development Index (HDI)",
+  "points": [
+   {
+    "label": "HDI",
+    "kw": [
+     "hdi",
+     "human development"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es75",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "What is the ratio of export prices to import prices called?",
+  "model": "The terms of trade",
+  "points": [
+   {
+    "label": "Terms of trade",
+    "kw": [
+     "terms of trade"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "es76",
+  "subject": "economics",
+  "length": "short",
+  "diff": 3,
+  "topic": "Financial",
+  "q": "Which bank acts as lender of last resort in the UK?",
+  "model": "The Bank of England",
+  "points": [
+   {
+    "label": "Bank of England",
+    "kw": [
+     "bank of england",
+     "boe",
+     "central bank"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em43",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the difference between positive and normative statements?",
+  "model": "Positive statements are objective and can be tested with evidence; normative statements are subjective value judgements about what ought to be.",
+  "points": [
+   {
+    "label": "Positive: objective / testable",
+    "kw": [
+     "objective",
+     "test",
+     "fact",
+     "evidence"
+    ]
+   },
+   {
+    "label": "Normative: value judgement / opinion",
+    "kw": [
+     "value judgement",
+     "value judgment",
+     "opinion",
+     "subjective",
+     "ought",
+     "should"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em44",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is a production possibility frontier (PPF)?",
+  "model": "A curve showing the maximum combinations of two goods that can be produced with all resources fully and efficiently used; points on it show opportunity cost.",
+  "points": [
+   {
+    "label": "Maximum combinations of two goods",
+    "kw": [
+     "maximum",
+     "combination"
+    ]
+   },
+   {
+    "label": "Resources fully/efficiently used",
+    "kw": [
+     "fully",
+     "efficient"
+    ]
+   },
+   {
+    "label": "Shows opportunity cost",
+    "kw": [
+     "opportunity cost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em45",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is specialisation and the division of labour?",
+  "model": "Specialisation is when workers, firms or countries concentrate on producing a narrow range of goods or tasks; division of labour splits production into separate tasks, raising productivity.",
+  "points": [
+   {
+    "label": "Concentrate on particular tasks/goods",
+    "kw": [
+     "concentrat",
+     "focus",
+     "particular",
+     "narrow",
+     "specific"
+    ]
+   },
+   {
+    "label": "Split into separate tasks",
+    "kw": [
+     "task"
+    ]
+   },
+   {
+    "label": "Raises productivity / output",
+    "kw": [
+     "productiv",
+     "output",
+     "efficien"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em46",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Demand",
+  "q": "Explain the difference between a movement along and a shift of the demand curve.",
+  "model": "A change in the good's own price causes a movement along the curve (extension or contraction), whereas a change in any other factor, such as income or tastes, shifts the whole curve.",
+  "points": [
+   {
+    "label": "Own price → movement along",
+    "kw": [
+     "price",
+     "extension",
+     "contraction"
+    ]
+   },
+   {
+    "label": "Other factors → shift",
+    "kw": [
+     "income",
+     "tastes",
+     "other factor",
+     "shift"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em47",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Supply",
+  "q": "State three factors that shift the supply curve.",
+  "model": "Costs of production, technology, indirect taxes and subsidies, the number of firms and the weather can all shift supply.",
+  "points": [
+   {
+    "label": "Costs of production",
+    "kw": [
+     "cost"
+    ]
+   },
+   {
+    "label": "Technology",
+    "kw": [
+     "technolog",
+     "productiv"
+    ]
+   },
+   {
+    "label": "Taxes / subsidies / weather / number of firms",
+    "kw": [
+     "tax",
+     "subsid",
+     "weather",
+     "number of firms"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em48",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Market failure",
+  "q": "Define market failure.",
+  "model": "Market failure is when the free market misallocates resources, leading to a loss of economic welfare (an inefficient allocation).",
+  "points": [
+   {
+    "label": "Misallocation of resources",
+    "kw": [
+     "misallocat",
+     "inefficien",
+     "allocation"
+    ]
+   },
+   {
+    "label": "Loss of welfare",
+    "kw": [
+     "welfare",
+     "free market"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em49",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Market failure",
+  "q": "What is a public good and why is it not provided by the market?",
+  "model": "A good that is non-rival and non-excludable; because of the free-rider problem, firms cannot charge for it, so it is under-provided or not provided at all.",
+  "points": [
+   {
+    "label": "Non-rival and non-excludable",
+    "kw": [
+     "non-rival",
+     "non-excludable",
+     "non rival",
+     "non excludable"
+    ]
+   },
+   {
+    "label": "Free-rider problem",
+    "kw": [
+     "free rider",
+     "free-rider"
+    ]
+   },
+   {
+    "label": "Cannot charge / no profit",
+    "kw": [
+     "charge",
+     "profit",
+     "not provided",
+     "missing market"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em50",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "Name the four main macroeconomic objectives of the UK government.",
+  "model": "Economic growth, low unemployment, low and stable inflation, and a balance of payments equilibrium on the current account.",
+  "points": [
+   {
+    "label": "Economic growth",
+    "kw": [
+     "growth"
+    ]
+   },
+   {
+    "label": "Low unemployment",
+    "kw": [
+     "unemployment",
+     "employment"
+    ]
+   },
+   {
+    "label": "Low and stable inflation",
+    "kw": [
+     "inflation"
+    ]
+   },
+   {
+    "label": "Balance of payments",
+    "kw": [
+     "balance of payments",
+     "current account"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em51",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "What is the difference between nominal and real values?",
+  "model": "Nominal values are measured at current prices; real values are adjusted for inflation so they show changes in volume or purchasing power.",
+  "points": [
+   {
+    "label": "Nominal: current prices",
+    "kw": [
+     "current price",
+     "money terms",
+     "not adjusted"
+    ]
+   },
+   {
+    "label": "Real: adjusted for inflation",
+    "kw": [
+     "adjusted for inflation",
+     "inflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em52",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 1,
+  "topic": "Business",
+  "q": "State two reasons why firms grow.",
+  "model": "To gain economies of scale, increase market share and market power, increase profits, and diversify to reduce risk.",
+  "points": [
+   {
+    "label": "Economies of scale",
+    "kw": [
+     "economies of scale"
+    ]
+   },
+   {
+    "label": "Market share / profit / diversification",
+    "kw": [
+     "market share",
+     "profit",
+     "diversif",
+     "market power",
+     "risk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em53",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "How does price elasticity of demand affect the incidence of an indirect tax?",
+  "model": "The more price inelastic demand is, the larger the share of the tax that falls on consumers; if demand is elastic, producers bear more of the tax.",
+  "points": [
+   {
+    "label": "Inelastic → consumers pay more",
+    "kw": [
+     "inelastic && consumer"
+    ]
+   },
+   {
+    "label": "Elastic → producers pay more",
+    "kw": [
+     "elastic && producer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em54",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "Explain the relationship between PED and total revenue.",
+  "model": "If demand is price elastic, cutting price raises total revenue; if demand is inelastic, raising price raises total revenue. Revenue is maximised where PED = −1 (unitary).",
+  "points": [
+   {
+    "label": "Elastic: cut price → TR up",
+    "kw": [
+     "elastic"
+    ]
+   },
+   {
+    "label": "Inelastic: raise price → TR up",
+    "kw": [
+     "inelastic"
+    ]
+   },
+   {
+    "label": "Unitary → TR maximised",
+    "kw": [
+     "unitary",
+     "-1",
+     "unit elastic",
+     "= 1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em55",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "What is price elasticity of supply and what affects it?",
+  "model": "PES measures the responsiveness of quantity supplied to a change in price; it depends on spare capacity, stocks, time period and how easily factors of production can be switched.",
+  "points": [
+   {
+    "label": "Responsiveness of quantity supplied to price",
+    "kw": [
+     "responsive",
+     "quantity supplied"
+    ]
+   },
+   {
+    "label": "Spare capacity / stocks",
+    "kw": [
+     "spare capacity",
+     "stock",
+     "inventor"
+    ]
+   },
+   {
+    "label": "Time period / factor mobility",
+    "kw": [
+     "time",
+     "mobility",
+     "switch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em56",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Market failure",
+  "q": "What is a positive consumption externality? Give an example.",
+  "model": "When consumption creates benefits for third parties, so marginal social benefit exceeds marginal private benefit, e.g. vaccinations or education.",
+  "points": [
+   {
+    "label": "Benefit to third parties",
+    "kw": [
+     "third part",
+     "external benefit"
+    ]
+   },
+   {
+    "label": "MSB > MPB",
+    "kw": [
+     "msb",
+     "social benefit"
+    ]
+   },
+   {
+    "label": "Example: vaccination / education",
+    "kw": [
+     "vaccin",
+     "education",
+     "healthcare",
+     "training"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em57",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Market failure",
+  "q": "What is information failure? Give an example.",
+  "model": "When economic agents lack full or accurate information to make rational decisions, e.g. consumers underestimating the harm of smoking.",
+  "points": [
+   {
+    "label": "Lack of full/accurate information",
+    "kw": [
+     "information"
+    ]
+   },
+   {
+    "label": "Irrational / poor decisions",
+    "kw": [
+     "decision",
+     "rational",
+     "choice"
+    ]
+   },
+   {
+    "label": "Example",
+    "kw": [
+     "smok",
+     "pension",
+     "second-hand",
+     "used car",
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em58",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the difference between the current account and the financial account?",
+  "model": "The current account records trade in goods and services, primary income and secondary income; the financial account records flows of investment such as FDI, portfolio investment and reserves.",
+  "points": [
+   {
+    "label": "Current: trade in goods and services / income",
+    "kw": [
+     "goods",
+     "services",
+     "income",
+     "trade"
+    ]
+   },
+   {
+    "label": "Financial: investment flows (FDI, portfolio)",
+    "kw": [
+     "investment",
+     "fdi",
+     "portfolio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em59",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the difference between the budget deficit and the national debt?",
+  "model": "The budget deficit is the annual shortfall when government spending exceeds tax revenue in a year; the national debt is the accumulated total of past borrowing.",
+  "points": [
+   {
+    "label": "Deficit: annual shortfall",
+    "kw": [
+     "year",
+     "annual"
+    ]
+   },
+   {
+    "label": "Spending exceeds revenue",
+    "kw": [
+     "exceed",
+     "more than",
+     "greater than"
+    ]
+   },
+   {
+    "label": "Debt: accumulated total",
+    "kw": [
+     "accumulat",
+     "total",
+     "stock",
+     "sum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em60",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the output gap?",
+  "model": "The difference between actual and potential output; a negative gap means spare capacity, a positive gap means the economy is overheating.",
+  "points": [
+   {
+    "label": "Actual vs potential output",
+    "kw": [
+     "actual && potential"
+    ]
+   },
+   {
+    "label": "Negative = spare capacity",
+    "kw": [
+     "negative",
+     "spare capacity"
+    ]
+   },
+   {
+    "label": "Positive = overheating / above trend",
+    "kw": [
+     "positive",
+     "overheat",
+     "above"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em61",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Business",
+  "q": "Distinguish between organic and external growth.",
+  "model": "Organic (internal) growth is when a firm expands by increasing its own output, e.g. opening new stores; external growth is via mergers or takeovers with other firms.",
+  "points": [
+   {
+    "label": "Organic: expand own output",
+    "kw": [
+     "organic",
+     "internal",
+     "own"
+    ]
+   },
+   {
+    "label": "External: mergers / takeovers",
+    "kw": [
+     "merger",
+     "takeover",
+     "acquisition",
+     "integration"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em62",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 2,
+  "topic": "Costs",
+  "q": "Distinguish between the short run and the long run.",
+  "model": "In the short run at least one factor of production is fixed; in the long run all factors of production are variable.",
+  "points": [
+   {
+    "label": "Short run: one factor fixed",
+    "kw": [
+     "fixed"
+    ]
+   },
+   {
+    "label": "Long run: all factors variable",
+    "kw": [
+     "variable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em63",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "State the assumptions of perfect competition.",
+  "model": "Many buyers and sellers, identical (homogeneous) products, perfect information, no barriers to entry or exit, and firms are price takers.",
+  "points": [
+   {
+    "label": "Many buyers and sellers",
+    "kw": [
+     "many"
+    ]
+   },
+   {
+    "label": "Homogeneous products",
+    "kw": [
+     "homogeneous",
+     "identical"
+    ]
+   },
+   {
+    "label": "Perfect information",
+    "kw": [
+     "perfect information",
+     "perfect knowledge"
+    ]
+   },
+   {
+    "label": "No barriers / price takers",
+    "kw": [
+     "barrier",
+     "price taker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em64",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "What is productive efficiency and when is it achieved?",
+  "model": "Productive efficiency is producing at the lowest point on the average cost curve, where MC = AC, so output is made at minimum cost.",
+  "points": [
+   {
+    "label": "Lowest average cost",
+    "kw": [
+     "lowest",
+     "minimum"
+    ]
+   },
+   {
+    "label": "MC = AC",
+    "kw": [
+     "mc=ac",
+     "mc = ac",
+     "marginal cost equals average cost",
+     "mc cuts ac"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em65",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "What is a natural monopoly?",
+  "model": "An industry where economies of scale are so large that one firm can supply the whole market at a lower average cost than two or more firms could, e.g. water supply.",
+  "points": [
+   {
+    "label": "Huge economies of scale",
+    "kw": [
+     "economies of scale"
+    ]
+   },
+   {
+    "label": "One firm supplies at lowest cost",
+    "kw": [
+     "one firm",
+     "single firm",
+     "lower average cost",
+     "lowest cost",
+     "lower cost"
+    ]
+   },
+   {
+    "label": "Example: water / rail network",
+    "kw": [
+     "water",
+     "rail",
+     "national grid",
+     "electricity",
+     "gas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em66",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Labour",
+  "q": "What is the marginal revenue product of labour?",
+  "model": "The extra revenue a firm gains from employing one more worker: marginal physical product × marginal revenue.",
+  "points": [
+   {
+    "label": "Extra revenue from one more worker",
+    "kw": [
+     "one more worker",
+     "additional worker",
+     "extra worker",
+     "one more unit of labour",
+     "additional unit of labour"
+    ]
+   },
+   {
+    "label": "MPP × MR",
+    "kw": [
+     "mpp",
+     "marginal product",
+     "marginal physical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em67",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Labour",
+  "q": "What is the difference between occupational and geographical immobility of labour?",
+  "model": "Occupational immobility is when workers lack the skills to move between jobs; geographical immobility is when workers cannot easily move location, e.g. due to housing costs or family ties.",
+  "points": [
+   {
+    "label": "Occupational: skills barrier",
+    "kw": [
+     "skill"
+    ]
+   },
+   {
+    "label": "Geographical: can't move location",
+    "kw": [
+     "location",
+     "area",
+     "region",
+     "move"
+    ]
+   },
+   {
+    "label": "Example cause: housing / family ties",
+    "kw": [
+     "housing",
+     "house",
+     "family"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em68",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the accelerator effect?",
+  "model": "The idea that the level of investment depends on the rate of change of national income (GDP), so small changes in growth cause larger changes in investment.",
+  "points": [
+   {
+    "label": "Investment depends on change in income",
+    "kw": [
+     "investment"
+    ]
+   },
+   {
+    "label": "Rate of change of GDP / income",
+    "kw": [
+     "rate of change",
+     "change in"
+    ]
+   },
+   {
+    "label": "Magnified effect",
+    "kw": [
+     "larger",
+     "magnif",
+     "bigger"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em69",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What are automatic stabilisers?",
+  "model": "Government spending and taxes that change automatically with the economic cycle, e.g. benefits rise and tax receipts fall in a recession, which dampens fluctuations.",
+  "points": [
+   {
+    "label": "Change automatically with the cycle",
+    "kw": [
+     "automatic",
+     "cycle"
+    ]
+   },
+   {
+    "label": "Benefits rise, tax falls in a recession",
+    "kw": [
+     "benefit",
+     "tax"
+    ]
+   },
+   {
+    "label": "Dampen fluctuations",
+    "kw": [
+     "dampen",
+     "stabilis",
+     "smooth",
+     "reduce"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em70",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "What is a free trade area and how does it differ from a customs union?",
+  "model": "A free trade area removes tariffs between members; a customs union also has a common external tariff on non-members.",
+  "points": [
+   {
+    "label": "FTA removes internal tariffs",
+    "kw": [
+     "remove",
+     "no tariff",
+     "free trade"
+    ]
+   },
+   {
+    "label": "Customs union adds common external tariff",
+    "kw": [
+     "common external tariff",
+     "external tariff"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em71",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Financial",
+  "q": "What is the difference between a commercial bank and an investment bank?",
+  "model": "Commercial banks take deposits and lend to households and firms; investment banks help firms raise capital (e.g. share issues), advise on mergers and trade securities.",
+  "points": [
+   {
+    "label": "Commercial: deposits and loans",
+    "kw": [
+     "deposit"
+    ]
+   },
+   {
+    "label": "Investment bank: raise capital / share issues",
+    "kw": [
+     "capital",
+     "share",
+     "securit",
+     "merger",
+     "underwrit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em72",
+  "subject": "economics",
+  "length": "medium",
+  "diff": 3,
+  "topic": "Development",
+  "q": "State two barriers to economic development.",
+  "model": "Examples include corruption, poor infrastructure, low human capital, dependence on primary products, debt and conflict.",
+  "points": [
+   {
+    "label": "Corruption / poor institutions",
+    "kw": [
+     "corrupt",
+     "institution",
+     "governance",
+     "conflict",
+     "war"
+    ]
+   },
+   {
+    "label": "Infrastructure / human capital / primary product dependency / debt",
+    "kw": [
+     "infrastructure",
+     "human capital",
+     "education",
+     "primary",
+     "debt",
+     "commodit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el40",
+  "subject": "economics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Markets",
+  "q": "Explain the effect on the market for coffee of a fall in the price of tea.",
+  "model": "Tea and coffee are substitutes, so cross elasticity of demand is positive. When tea becomes cheaper, consumers switch from coffee to tea. The demand curve for coffee shifts to the left. This causes the equilibrium price of coffee to fall and the equilibrium quantity to fall, through a contraction in supply.",
+  "points": [
+   {
+    "label": "Substitutes",
+    "kw": [
+     "substitute"
+    ]
+   },
+   {
+    "label": "Consumers switch to tea",
+    "kw": [
+     "switch",
+     "buy more tea",
+     "buy tea"
+    ]
+   },
+   {
+    "label": "Demand for coffee shifts left",
+    "kw": [
+     "left",
+     "decrease in demand",
+     "fall in demand",
+     "demand falls"
+    ]
+   },
+   {
+    "label": "Equilibrium price falls",
+    "kw": [
+     "price fall",
+     "price falls",
+     "lower price",
+     "price decrease",
+     "to fall"
+    ]
+   },
+   {
+    "label": "Quantity falls / contraction of supply",
+    "kw": [
+     "quantity",
+     "contraction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el41",
+  "subject": "economics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Markets",
+  "q": "Explain how a minimum price on alcohol could reduce consumption.",
+  "model": "A minimum price is set above the free-market equilibrium price, so the cheapest alcohol becomes more expensive. Quantity demanded contracts, especially among heavy drinkers who buy cheap alcohol. This reduces the negative externalities of over-consumption, such as NHS costs and crime. However, demand is price inelastic, so the fall in consumption may be small.",
+  "points": [
+   {
+    "label": "Set above equilibrium",
+    "kw": [
+     "above equilibrium",
+     "above the equilibrium",
+     "above the market",
+     "above the free"
+    ]
+   },
+   {
+    "label": "Price rises / cheap alcohol more expensive",
+    "kw": [
+     "expensive",
+     "price rise",
+     "higher price",
+     "raises the price"
+    ]
+   },
+   {
+    "label": "Quantity demanded contracts",
+    "kw": [
+     "contract",
+     "fall",
+     "reduce"
+    ]
+   },
+   {
+    "label": "Reduces negative externalities",
+    "kw": [
+     "externalit",
+     "nhs",
+     "crime"
+    ]
+   },
+   {
+    "label": "Evaluation: inelastic demand",
+    "kw": [
+     "inelastic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el42",
+  "subject": "economics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Market failure",
+  "q": "Explain why public goods are under-provided by the free market.",
+  "model": "Public goods are non-excludable, so people cannot be stopped from using them once provided. They are also non-rival, so one person's use does not reduce availability for others. This creates the free-rider problem: people consume without paying. Firms cannot make a profit, so there is a missing market, and the government provides them through taxation, e.g. street lighting.",
+  "points": [
+   {
+    "label": "Non-excludable",
+    "kw": [
+     "non-excludable",
+     "non excludable"
+    ]
+   },
+   {
+    "label": "Non-rival",
+    "kw": [
+     "non-rival",
+     "non rival"
+    ]
+   },
+   {
+    "label": "Free-rider problem",
+    "kw": [
+     "free rider",
+     "free-rider"
+    ]
+   },
+   {
+    "label": "Missing market / no profit",
+    "kw": [
+     "missing market",
+     "profit"
+    ]
+   },
+   {
+    "label": "Government provides via taxation",
+    "kw": [
+     "government",
+     "tax"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el43",
+  "subject": "economics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "Explain the main components of aggregate demand.",
+  "model": "Aggregate demand is AD = C + I + G + (X − M). Consumption is household spending and is the largest component. Investment is spending by firms on capital goods. Government spending covers public services like the NHS. Net exports are exports minus imports.",
+  "points": [
+   {
+    "label": "AD = C + I + G + (X − M)",
+    "kw": [
+     "c+i+g",
+     "c + i + g"
+    ]
+   },
+   {
+    "label": "Consumption: household spending",
+    "kw": [
+     "consumption",
+     "household"
+    ]
+   },
+   {
+    "label": "Investment: capital goods",
+    "kw": [
+     "investment",
+     "capital"
+    ]
+   },
+   {
+    "label": "Government spending",
+    "kw": [
+     "government"
+    ]
+   },
+   {
+    "label": "Net exports: X − M",
+    "kw": [
+     "net export",
+     "exports minus imports",
+     "x-m",
+     "x - m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el44",
+  "subject": "economics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "Explain three causes of economic growth.",
+  "model": "An increase in aggregate demand, such as higher consumption or exports, causes short-run actual growth. Improvements in the quantity or quality of factors of production shift LRAS right. Investment in capital and new technology raises productivity. Better education and training improve human capital, raising potential growth.",
+  "points": [
+   {
+    "label": "Rise in AD → actual growth",
+    "kw": [
+     "aggregate demand",
+     "ad "
+    ]
+   },
+   {
+    "label": "More / better factors of production",
+    "kw": [
+     "factors of production",
+     "labour",
+     "population",
+     "migration"
+    ]
+   },
+   {
+    "label": "Investment / technology",
+    "kw": [
+     "investment",
+     "technolog"
+    ]
+   },
+   {
+    "label": "Productivity",
+    "kw": [
+     "productiv"
+    ]
+   },
+   {
+    "label": "Education / human capital, LRAS",
+    "kw": [
+     "education",
+     "training",
+     "human capital",
+     "lras"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el45",
+  "subject": "economics",
+  "length": "long",
+  "diff": 1,
+  "topic": "Market failure",
+  "q": "Explain why the free market over-produces goods with negative production externalities.",
+  "model": "Firms only consider their private costs when deciding output. With a negative production externality such as pollution, there are external costs to third parties. So marginal social cost exceeds marginal private cost. The market produces where MPC = MSB, which is above the social optimum where MSC = MSB. This creates a deadweight welfare loss.",
+  "points": [
+   {
+    "label": "Firms ignore external costs",
+    "kw": [
+     "private cost"
+    ]
+   },
+   {
+    "label": "External costs to third parties",
+    "kw": [
+     "third part",
+     "external cost"
+    ]
+   },
+   {
+    "label": "MSC > MPC",
+    "kw": [
+     "msc",
+     "social cost"
+    ]
+   },
+   {
+    "label": "Output above social optimum",
+    "kw": [
+     "social optimum",
+     "socially optimal",
+     "over"
+    ]
+   },
+   {
+    "label": "Welfare loss",
+    "kw": [
+     "welfare loss",
+     "deadweight"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el46",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Market structures",
+  "q": "Explain why a monopolist can make supernormal profit in the long run.",
+  "model": "A monopolist is the sole supplier and is a price maker. It maximises profit where MR = MC, setting a price above average cost. High barriers to entry, such as economies of scale, patents or control of resources, stop new firms entering. Because supernormal profit cannot be competed away, it persists in the long run.",
+  "points": [
+   {
+    "label": "Price maker / single seller",
+    "kw": [
+     "price maker",
+     "sole",
+     "single"
+    ]
+   },
+   {
+    "label": "MR = MC",
+    "kw": [
+     "mr=mc",
+     "mr = mc"
+    ]
+   },
+   {
+    "label": "Price above average cost",
+    "kw": [
+     "above average cost",
+     "ar > ac",
+     "ar>ac",
+     "above ac"
+    ]
+   },
+   {
+    "label": "High barriers to entry",
+    "kw": [
+     "barrier"
+    ]
+   },
+   {
+    "label": "Not competed away / persists",
+    "kw": [
+     "long run",
+     "persist",
+     "competed away",
+     "cannot enter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el47",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Explain how the Bank of England uses interest rates to influence aggregate demand.",
+  "model": "The MPC changes Bank Rate, which feeds through to commercial banks' lending and saving rates. A rise makes borrowing more expensive and saving more attractive, so consumption falls. Investment falls as the cost of borrowing rises. Mortgage payments rise, reducing disposable income. Higher rates also attract hot money, appreciating the pound and lowering net exports.",
+  "points": [
+   {
+    "label": "MPC sets Bank Rate",
+    "kw": [
+     "mpc",
+     "bank rate"
+    ]
+   },
+   {
+    "label": "Borrowing dearer / saving more attractive",
+    "kw": [
+     "borrow",
+     "saving",
+     "save"
+    ]
+   },
+   {
+    "label": "Consumption and investment fall",
+    "kw": [
+     "consumption",
+     "investment"
+    ]
+   },
+   {
+    "label": "Mortgages / disposable income",
+    "kw": [
+     "mortgage",
+     "disposable"
+    ]
+   },
+   {
+    "label": "Exchange rate appreciation → net exports fall",
+    "kw": [
+     "exchange rate",
+     "apprecia",
+     "hot money",
+     "export"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el48",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Explain the causes of a current account deficit.",
+  "model": "A deficit occurs when imports of goods and services exceed exports. A strong exchange rate makes exports dearer and imports cheaper. Low productivity and high costs reduce international competitiveness. Rapid growth in consumer incomes increases spending on imports. Deindustrialisation leaves less manufacturing to export.",
+  "points": [
+   {
+    "label": "Imports exceed exports",
+    "kw": [
+     "imports exceed",
+     "more imports",
+     "import"
+    ]
+   },
+   {
+    "label": "Strong exchange rate",
+    "kw": [
+     "exchange rate",
+     "strong pound",
+     "apprecia"
+    ]
+   },
+   {
+    "label": "Low productivity / competitiveness",
+    "kw": [
+     "productiv",
+     "competitive"
+    ]
+   },
+   {
+    "label": "Rising incomes → more imports",
+    "kw": [
+     "income",
+     "consumer spending",
+     "consumption"
+    ]
+   },
+   {
+    "label": "Deindustrialisation",
+    "kw": [
+     "deindustrial",
+     "manufactur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el49",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Labour",
+  "q": "Explain how a monopsony employer affects wages and employment.",
+  "model": "A monopsony is a single dominant buyer of labour. To hire more workers it must raise the wage for all, so the marginal cost of labour is above the average cost (supply). It employs where MCL = MRP, which is fewer workers than in a competitive market. It then pays the wage on the supply curve, below MRP. So both wages and employment are lower than in a competitive labour market.",
+  "points": [
+   {
+    "label": "Single dominant buyer of labour",
+    "kw": [
+     "single buyer",
+     "dominant buyer",
+     "sole buyer",
+     "one buyer",
+     "only buyer",
+     "single employer",
+     "dominant employer"
+    ]
+   },
+   {
+    "label": "MC of labour above supply/AC",
+    "kw": [
+     "marginal cost of labour",
+     "mcl",
+     "mc of labour"
+    ]
+   },
+   {
+    "label": "Employs where MCL = MRP",
+    "kw": [
+     "mrp"
+    ]
+   },
+   {
+    "label": "Wage below MRP / on supply curve",
+    "kw": [
+     "below",
+     "supply curve"
+    ]
+   },
+   {
+    "label": "Lower wages and employment",
+    "kw": [
+     "lower",
+     "fewer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el50",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Market failure",
+  "q": "Explain the causes of government failure.",
+  "model": "Government failure occurs when intervention leads to a net welfare loss. Causes include information gaps, so policy is set at the wrong level. Unintended consequences, such as black markets after a tax, can arise. Administrative costs may exceed the benefits. Political self-interest and short-termism can distort decisions.",
+  "points": [
+   {
+    "label": "Intervention causes net welfare loss",
+    "kw": [
+     "welfare loss",
+     "net welfare",
+     "misallocat",
+     "worse"
+    ]
+   },
+   {
+    "label": "Information gaps",
+    "kw": [
+     "information"
+    ]
+   },
+   {
+    "label": "Unintended consequences / black markets",
+    "kw": [
+     "unintended",
+     "black market"
+    ]
+   },
+   {
+    "label": "Administrative costs",
+    "kw": [
+     "administrat",
+     "cost"
+    ]
+   },
+   {
+    "label": "Political self-interest / short-termism",
+    "kw": [
+     "politic",
+     "short-term",
+     "short term",
+     "vote"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el51",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Explain the possible effects of an increase in government spending on the economy.",
+  "model": "Higher government spending is an injection that increases aggregate demand, shifting AD right. Through the multiplier, real GDP rises by more than the initial spending. This reduces cyclical unemployment. However, it may cause demand-pull inflation if the economy is near full capacity. It may also widen the budget deficit and worsen the current account.",
+  "points": [
+   {
+    "label": "AD shifts right",
+    "kw": [
+     "aggregate demand",
+     "ad "
+    ]
+   },
+   {
+    "label": "Multiplier",
+    "kw": [
+     "multiplier"
+    ]
+   },
+   {
+    "label": "Higher GDP / lower unemployment",
+    "kw": [
+     "gdp",
+     "growth",
+     "unemployment"
+    ]
+   },
+   {
+    "label": "Inflation risk near full capacity",
+    "kw": [
+     "inflation"
+    ]
+   },
+   {
+    "label": "Budget deficit / current account",
+    "kw": [
+     "deficit",
+     "current account",
+     "debt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el52",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Business",
+  "q": "Explain why firms might not aim to maximise profit.",
+  "model": "Due to the divorce of ownership and control, managers may pursue their own objectives, such as revenue or sales maximisation for bonuses and status. Firms may satisfice, making just enough profit to keep shareholders happy. Some pursue growth to gain market share. Others have social or environmental objectives, such as corporate social responsibility.",
+  "points": [
+   {
+    "label": "Divorce of ownership and control",
+    "kw": [
+     "divorce",
+     "ownership",
+     "principal",
+     "agent"
+    ]
+   },
+   {
+    "label": "Revenue / sales maximisation",
+    "kw": [
+     "revenue",
+     "sales"
+    ]
+   },
+   {
+    "label": "Satisficing",
+    "kw": [
+     "satisfic"
+    ]
+   },
+   {
+    "label": "Growth / market share",
+    "kw": [
+     "growth",
+     "market share"
+    ]
+   },
+   {
+    "label": "CSR / social objectives",
+    "kw": [
+     "social",
+     "csr",
+     "environment",
+     "ethical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el53",
+  "subject": "economics",
+  "length": "long",
+  "diff": 2,
+  "topic": "Trade",
+  "q": "Explain the arguments for protectionism.",
+  "model": "Protectionism can protect infant industries until they gain economies of scale. It can save domestic jobs in declining sectors. It can stop dumping of goods sold below cost. It can improve the current account by reducing imports. Some industries may need protection for strategic or national security reasons.",
+  "points": [
+   {
+    "label": "Infant industries",
+    "kw": [
+     "infant"
+    ]
+   },
+   {
+    "label": "Protect jobs",
+    "kw": [
+     "job",
+     "employment"
+    ]
+   },
+   {
+    "label": "Anti-dumping",
+    "kw": [
+     "dumping"
+    ]
+   },
+   {
+    "label": "Improve current account",
+    "kw": [
+     "current account",
+     "balance of payments",
+     "imports"
+    ]
+   },
+   {
+    "label": "Strategic / national security",
+    "kw": [
+     "strategic",
+     "security",
+     "defence"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el54",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Evaluate the use of quantitative easing in a recession.",
+  "model": "The central bank creates money electronically and buys government bonds from financial institutions. This raises bond prices and lowers long-term interest rates, encouraging borrowing, investment and consumption. Asset prices rise, creating a wealth effect. However, banks may hoard the extra liquidity, it can increase wealth inequality, and it risks future inflation.",
+  "points": [
+   {
+    "label": "Create money to buy bonds/assets",
+    "kw": [
+     "bond",
+     "asset",
+     "create money",
+     "electronic"
+    ]
+   },
+   {
+    "label": "Lower long-term interest rates",
+    "kw": [
+     "interest rate",
+     "yield"
+    ]
+   },
+   {
+    "label": "Raises investment and consumption",
+    "kw": [
+     "investment",
+     "consumption",
+     "borrowing"
+    ]
+   },
+   {
+    "label": "Wealth effect / asset prices rise",
+    "kw": [
+     "wealth effect",
+     "asset price"
+    ]
+   },
+   {
+    "label": "Evaluation: hoarding / inequality / inflation",
+    "kw": [
+     "hoard",
+     "inequality",
+     "inflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el55",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Market structures",
+  "q": "Explain how contestable market theory affects the behaviour of incumbent firms.",
+  "model": "In a contestable market there are low barriers to entry and exit and low sunk costs. The threat of hit-and-run entry means incumbents cannot safely earn supernormal profit. So incumbent firms keep prices close to average cost, making only normal profit. They are pushed towards productive and allocative efficiency, even if there are few firms.",
+  "points": [
+   {
+    "label": "Low barriers to entry and exit",
+    "kw": [
+     "barrier"
+    ]
+   },
+   {
+    "label": "Low sunk costs",
+    "kw": [
+     "sunk"
+    ]
+   },
+   {
+    "label": "Threat of hit-and-run entry",
+    "kw": [
+     "hit and run",
+     "hit-and-run",
+     "threat",
+     "potential entr"
+    ]
+   },
+   {
+    "label": "Normal profit / limit pricing",
+    "kw": [
+     "normal profit",
+     "limit pric"
+    ]
+   },
+   {
+    "label": "Efficiency even with few firms",
+    "kw": [
+     "efficien"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el56",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Explain the trade-off shown by the short-run Phillips curve and the long-run view.",
+  "model": "The short-run Phillips curve shows an inverse relationship between unemployment and inflation, so lowering unemployment raises inflation. Monetarists argue workers adjust their inflation expectations over time. In the long run the Phillips curve is vertical at the natural rate of unemployment (NAIRU). So demand management cannot permanently lower unemployment without accelerating inflation.",
+  "points": [
+   {
+    "label": "Inverse relationship in short run",
+    "kw": [
+     "inverse",
+     "trade-off",
+     "trade off"
+    ]
+   },
+   {
+    "label": "Inflation expectations adjust",
+    "kw": [
+     "expectation"
+    ]
+   },
+   {
+    "label": "Long run vertical",
+    "kw": [
+     "vertical"
+    ]
+   },
+   {
+    "label": "Natural rate / NAIRU",
+    "kw": [
+     "natural rate",
+     "nairu"
+    ]
+   },
+   {
+    "label": "Only supply-side can lower it permanently / accelerating inflation",
+    "kw": [
+     "supply-side",
+     "supply side",
+     "accelerat",
+     "permanent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el57",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Development",
+  "q": "Evaluate the role of foreign direct investment (FDI) in economic development.",
+  "model": "FDI brings capital and new technology to developing countries. It creates jobs and raises wages, and it can increase tax revenue and exports. However, profits may be repatriated to the multinational's home country. Multinationals may exploit workers or the environment, and may use transfer pricing to avoid tax.",
+  "points": [
+   {
+    "label": "Brings capital / technology",
+    "kw": [
+     "capital",
+     "technolog"
+    ]
+   },
+   {
+    "label": "Jobs and incomes",
+    "kw": [
+     "job",
+     "employment",
+     "wage"
+    ]
+   },
+   {
+    "label": "Tax revenue / exports",
+    "kw": [
+     "tax",
+     "export"
+    ]
+   },
+   {
+    "label": "Profits repatriated",
+    "kw": [
+     "repatriat"
+    ]
+   },
+   {
+    "label": "Exploitation / environment / transfer pricing",
+    "kw": [
+     "exploit",
+     "environment",
+     "transfer pricing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el58",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Explain the possible effects of a large rise in oil prices on the UK economy.",
+  "model": "Higher oil prices raise firms' costs of production, shifting SRAS to the left. This causes cost-push inflation. Real GDP falls and unemployment may rise, creating stagflation. Consumers' real incomes fall, reducing consumption. The current account may worsen since the UK is a net importer of oil.",
+  "points": [
+   {
+    "label": "Higher costs of production",
+    "kw": [
+     "cost"
+    ]
+   },
+   {
+    "label": "SRAS shifts left",
+    "kw": [
+     "sras",
+     "short-run aggregate supply",
+     "short run aggregate supply"
+    ]
+   },
+   {
+    "label": "Cost-push inflation",
+    "kw": [
+     "cost-push",
+     "cost push",
+     "inflation"
+    ]
+   },
+   {
+    "label": "Lower output / stagflation / unemployment",
+    "kw": [
+     "stagflation",
+     "unemployment",
+     "gdp"
+    ]
+   },
+   {
+    "label": "Lower real incomes / current account",
+    "kw": [
+     "real income",
+     "current account"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el59",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Financial",
+  "q": "Explain why banks are regulated and how.",
+  "model": "Banks are regulated because bank failure causes systemic risk and contagion across the economy. Moral hazard arises because banks may expect bailouts and take excessive risks. Regulators such as the PRA and FCA oversee them. Capital requirements and liquidity ratios ensure banks hold enough reserves, and ring-fencing separates retail from investment banking.",
+  "points": [
+   {
+    "label": "Systemic risk / contagion",
+    "kw": [
+     "systemic",
+     "contagion"
+    ]
+   },
+   {
+    "label": "Moral hazard",
+    "kw": [
+     "moral hazard"
+    ]
+   },
+   {
+    "label": "PRA / FCA / Bank of England",
+    "kw": [
+     "pra",
+     "fca",
+     "bank of england"
+    ]
+   },
+   {
+    "label": "Capital and liquidity requirements",
+    "kw": [
+     "capital requirement",
+     "capital ratio",
+     "liquidity",
+     "reserve"
+    ]
+   },
+   {
+    "label": "Ring-fencing",
+    "kw": [
+     "ring-fenc",
+     "ring fenc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el60",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Labour",
+  "q": "Evaluate a large increase in the National Minimum Wage.",
+  "model": "A higher minimum wage raises the incomes of the lowest paid, reducing poverty and inequality. It may increase productivity and motivation. However, if set above the equilibrium wage, labour supply exceeds demand, which may cause unemployment, especially among young and low-skilled workers. The impact depends on the elasticity of demand for labour and whether firms have monopsony power.",
+  "points": [
+   {
+    "label": "Raises low incomes / reduces poverty",
+    "kw": [
+     "poverty",
+     "inequality",
+     "income"
+    ]
+   },
+   {
+    "label": "Productivity / motivation",
+    "kw": [
+     "productiv",
+     "motivat"
+    ]
+   },
+   {
+    "label": "Above equilibrium → unemployment",
+    "kw": [
+     "unemployment",
+     "above equilibrium"
+    ]
+   },
+   {
+    "label": "Young / low-skilled hit",
+    "kw": [
+     "young",
+     "low-skilled",
+     "low skilled",
+     "unskilled"
+    ]
+   },
+   {
+    "label": "Depends on elasticity / monopsony",
+    "kw": [
+     "elastic",
+     "monopsony",
+     "depend"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "el61",
+  "subject": "economics",
+  "length": "long",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Explain the possible conflict between low inflation and low unemployment.",
+  "model": "Lowering unemployment requires higher aggregate demand. As the economy approaches full capacity, labour shortages push up wages. Firms pass on higher costs as higher prices, so demand-pull and wage-push inflation rise. This is the short-run Phillips curve trade-off. Supply-side policies can reduce the conflict by shifting LRAS right.",
+  "points": [
+   {
+    "label": "Higher AD to cut unemployment",
+    "kw": [
+     "aggregate demand",
+     "ad "
+    ]
+   },
+   {
+    "label": "Full capacity / labour shortage",
+    "kw": [
+     "capacity",
+     "shortage"
+    ]
+   },
+   {
+    "label": "Wages and prices rise / inflation",
+    "kw": [
+     "wage",
+     "inflation"
+    ]
+   },
+   {
+    "label": "Phillips curve",
+    "kw": [
+     "phillips"
+    ]
+   },
+   {
+    "label": "Supply-side policies reduce conflict",
+    "kw": [
+     "supply-side",
+     "supply side",
+     "lras"
+    ]
+   }
+  ]
  }
 ];
