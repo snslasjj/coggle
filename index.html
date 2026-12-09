@@ -16,27 +16,33 @@
 <!-- ============ HOME ============ -->
 <section id="home" class="screen active" aria-label="Home">
   <header class="brand">
-    <h1 class="sr-only">COGGLE</h1>
-    <canvas id="gearTitle" aria-hidden="true"></canvas>
+    <h1 class="logo" aria-label="COGGLE">C<svg class="cog-o" viewBox="0 0 100 100" aria-hidden="true"><g><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(0 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(45 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(90 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(135 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(180 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(225 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(270 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(315 50 50)"/><circle cx="50" cy="50" r="36"/></g><circle cx="50" cy="50" r="15" class="hole"/></svg>GGLE</h1>
     <p class="tag">Ten questions. Five scores. One shot at <b>10,000</b>.</p>
+    <p class="sub">AQA Physics · AQA Maths · Edexcel Economics A</p>
   </header>
 
   <div id="stepSubject" class="step">
-    <div class="cogrow">
-      <button class="bigcog subj" data-subject="maths" style="--cg:#facc15;--cgd:#b38600" aria-label="Maths: Through the Ages">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><g class="spin"><path d="M100.0 23.6L112.3 6.8L124.3 9.2L129.2 29.4L138.2 33.8L157.2 25.4L166.5 33.5L160.6 53.5L166.2 61.8L186.8 64.0L190.8 75.7L175.7 90.0L176.4 100.0L193.2 112.3L190.8 124.3L170.6 129.2L166.2 138.2L174.6 157.2L166.5 166.5L146.5 160.6L138.2 166.2L136.0 186.8L124.3 190.8L110.0 175.7L100.0 176.4L87.7 193.2L75.7 190.8L70.8 170.6L61.8 166.2L42.8 174.6L33.5 166.5L39.4 146.5L33.8 138.2L13.2 136.0L9.2 124.3L24.3 110.0L23.6 100.0L6.8 87.7L9.2 75.7L29.4 70.8L33.8 61.8L25.4 42.8L33.5 33.5L53.5 39.4L61.8 33.8L64.0 13.2L75.7 9.2L90.0 24.3Z" class="teeth"/><circle cx="100" cy="100" r="62" class="rim"/><circle cx="100" cy="100" r="54" class="face"/><circle cx="170.0" cy="100.0" r="4" class="bolt"/><circle cx="135.0" cy="160.6" r="4" class="bolt"/><circle cx="65.0" cy="160.6" r="4" class="bolt"/><circle cx="30.0" cy="100.0" r="4" class="bolt"/><circle cx="65.0" cy="39.4" r="4" class="bolt"/><circle cx="135.0" cy="39.4" r="4" class="bolt"/></g></svg>
-        <span class="cog-label"><b>Maths</b><small>Through the Ages</small></span>
+    <h2><span class="num">1</span> Choose your subject</h2>
+    <div class="cards">
+      <button class="card subj" data-subject="physics">
+        <svg viewBox="0 0 100 100" class="icon rocket" aria-hidden="true"><path d="M50 8 C66 22 66 52 62 70 L38 70 C34 52 34 22 50 8Z"/><circle cx="50" cy="38" r="7"/><path d="M38 58 L26 76 L38 72 M62 58 L74 76 L62 72"/><path class="flame" d="M42 74 Q50 98 58 74"/></svg>
+        <h3>Physics</h3><p class="game">Rocket to the Milky Way</p>
+        <p class="desc">Blast off from the launch pad and climb past the Moon, Mars and Saturn to the galaxy.</p>
+        <p class="tiers">Nebula · Main Sequence · Red Giant · Supernova · Black Hole</p>
       </button>
-      <button class="bigcog subj" data-subject="physics" style="--cg:#ff4fa3;--cgd:#b0175f" aria-label="Physics: Rocket to the Milky Way">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><g class="spin"><path d="M100.0 23.6L112.3 6.8L124.3 9.2L129.2 29.4L138.2 33.8L157.2 25.4L166.5 33.5L160.6 53.5L166.2 61.8L186.8 64.0L190.8 75.7L175.7 90.0L176.4 100.0L193.2 112.3L190.8 124.3L170.6 129.2L166.2 138.2L174.6 157.2L166.5 166.5L146.5 160.6L138.2 166.2L136.0 186.8L124.3 190.8L110.0 175.7L100.0 176.4L87.7 193.2L75.7 190.8L70.8 170.6L61.8 166.2L42.8 174.6L33.5 166.5L39.4 146.5L33.8 138.2L13.2 136.0L9.2 124.3L24.3 110.0L23.6 100.0L6.8 87.7L9.2 75.7L29.4 70.8L33.8 61.8L25.4 42.8L33.5 33.5L53.5 39.4L61.8 33.8L64.0 13.2L75.7 9.2L90.0 24.3Z" class="teeth"/><circle cx="100" cy="100" r="62" class="rim"/><circle cx="100" cy="100" r="54" class="face"/><circle cx="170.0" cy="100.0" r="4" class="bolt"/><circle cx="135.0" cy="160.6" r="4" class="bolt"/><circle cx="65.0" cy="160.6" r="4" class="bolt"/><circle cx="30.0" cy="100.0" r="4" class="bolt"/><circle cx="65.0" cy="39.4" r="4" class="bolt"/><circle cx="135.0" cy="39.4" r="4" class="bolt"/></g></svg>
-        <span class="cog-label"><b>Physics</b><small>Rocket to the Milky Way</small></span>
+      <button class="card subj" data-subject="maths">
+        <svg viewBox="0 0 100 100" class="icon ages" aria-hidden="true"><path d="M30 10 H70 M30 90 H70 M34 10 C34 40 66 40 66 50 C66 60 34 60 34 90 M66 10 C66 40 34 40 34 50 C34 60 66 60 66 90"/><path class="sand" d="M42 84 Q50 70 58 84Z"/></svg>
+        <h3>Maths</h3><p class="game">Through the Ages</p>
+        <p class="desc">Drive civilisation from Iron Age roundhouses to a neon far future.</p>
+        <p class="tiers">Integer · Rational · Irrational · Transcendental · Imaginary</p>
       </button>
-      <button class="bigcog subj" data-subject="economics" style="--cg:#fb923c;--cgd:#b4520f" aria-label="Economics: Treasure Dig">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><g class="spin"><path d="M100.0 23.6L112.3 6.8L124.3 9.2L129.2 29.4L138.2 33.8L157.2 25.4L166.5 33.5L160.6 53.5L166.2 61.8L186.8 64.0L190.8 75.7L175.7 90.0L176.4 100.0L193.2 112.3L190.8 124.3L170.6 129.2L166.2 138.2L174.6 157.2L166.5 166.5L146.5 160.6L138.2 166.2L136.0 186.8L124.3 190.8L110.0 175.7L100.0 176.4L87.7 193.2L75.7 190.8L70.8 170.6L61.8 166.2L42.8 174.6L33.5 166.5L39.4 146.5L33.8 138.2L13.2 136.0L9.2 124.3L24.3 110.0L23.6 100.0L6.8 87.7L9.2 75.7L29.4 70.8L33.8 61.8L25.4 42.8L33.5 33.5L53.5 39.4L61.8 33.8L64.0 13.2L75.7 9.2L90.0 24.3Z" class="teeth"/><circle cx="100" cy="100" r="62" class="rim"/><circle cx="100" cy="100" r="54" class="face"/><circle cx="170.0" cy="100.0" r="4" class="bolt"/><circle cx="135.0" cy="160.6" r="4" class="bolt"/><circle cx="65.0" cy="160.6" r="4" class="bolt"/><circle cx="30.0" cy="100.0" r="4" class="bolt"/><circle cx="65.0" cy="39.4" r="4" class="bolt"/><circle cx="135.0" cy="39.4" r="4" class="bolt"/></g></svg>
-        <span class="cog-label"><b>Economics</b><small>Treasure Dig</small></span>
+      <button class="card subj" data-subject="economics">
+        <svg viewBox="0 0 100 100" class="icon chest" aria-hidden="true"><path d="M14 46 H86 V84 H14Z"/><path d="M14 46 Q14 22 50 22 Q86 22 86 46"/><path d="M14 58 H86 M46 52 H54 V64 H46Z"/><circle class="gold" cx="30" cy="40" r="4"/><circle class="gold" cx="70" cy="38" r="4"/></svg>
+        <h3>Economics</h3><p class="game">Treasure Dig</p>
+        <p class="desc">Start in plain dirt and dig down to a mountain of gold and jewels.</p>
+        <p class="tiers">Price Taker · Market Maker · Oligopolist · Monopolist · Black Swan</p>
       </button>
     </div>
-    <p class="pick">Click a cog to start</p>
   </div>
 
   <div id="stepLength" class="step hidden">
