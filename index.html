@@ -3,123 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TRILLION · A-level Revision Arena</title>
+<title>TRILLION — A-level Revision Arena</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
-<link rel="icon" href="assets/logo.svg">
 </head>
-<body data-theme="home">
-<canvas id="bg"></canvas>
-<div id="flash"></div>
-<button id="muteBtn" class="mute" title="Toggle sound (M)" aria-label="Toggle sound">🔊</button>
+<body data-subject="">
+<canvas id="homeBg" aria-hidden="true"></canvas>
+<button id="mute" class="mute" title="Mute (M)" aria-label="Toggle sound">🔊</button>
 
-<main id="app">
-  <!-- HOME -->
-  <section id="home" class="screen active">
-    <header class="hero">
-      <img src="assets/logo.svg" class="logo" alt="">
-      <h1 class="title">TRILLION</h1>
-      <p class="tag">10 questions · 10,000 points · one shot at glory</p>
-    </header>
-    <h2 class="step"><span>1</span> Pick your arena</h2>
-    <div class="cards subjects">
+<!-- HOME -->
+<section id="home" class="screen active">
+  <header class="brand">
+    <h1 class="logo">TRILLION<span>.</span></h1>
+    <p class="tag">10 questions. 5 scores. One shot at <b>10,000</b>.</p>
+    <p class="sub">AQA Physics · AQA Maths · Edexcel Economics A</p>
+  </header>
+  <div id="stepSubject" class="step">
+    <h2><span class="num">1</span> Pick your subject</h2>
+    <div class="cards">
       <button class="card subj" data-subject="physics">
-        <svg viewBox="0 0 100 100" class="ico"><g fill="none" stroke="currentColor" stroke-width="3"><ellipse cx="50" cy="50" rx="44" ry="16"/><ellipse cx="50" cy="50" rx="44" ry="16" transform="rotate(60 50 50)"/><ellipse cx="50" cy="50" rx="44" ry="16" transform="rotate(120 50 50)"/></g><circle cx="50" cy="50" r="7" fill="currentColor"/><circle r="4" fill="#fff"><animateMotion dur="2s" repeatCount="indefinite" path="M6,50 a44,16 0 1,0 88,0 a44,16 0 1,0 -88,0"/></circle></svg>
-        <b>Physics</b><small>AQA · Particle Accelerator</small><i>Push a proton from 0.5c toward 0.99999…c</i>
+        <svg viewBox="0 0 100 100" class="icon rocket"><path d="M50 8 C66 22 66 52 62 70 L38 70 C34 52 34 22 50 8Z"/><circle cx="50" cy="38" r="7"/><path d="M38 58 L26 76 L38 72 M62 58 L74 76 L62 72"/><path class="flame" d="M42 74 Q50 98 58 74"/></svg>
+        <h3>Physics</h3><p class="game">Rocket to the Milky Way</p><p class="desc">Blast off from Earth and climb all the way to the galaxy</p>
+        <p class="tiers">Nebula → Main Sequence → Red Giant → Supernova → Black Hole</p>
       </button>
       <button class="card subj" data-subject="maths">
-        <svg viewBox="0 0 100 100" class="ico"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="40" cy="50" r="24"/><circle cx="74" cy="50" r="10"/><circle cx="88" cy="50" r="4"/><circle cx="40" cy="22" r="6"/><circle cx="40" cy="78" r="6"/></g><animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="3s" repeatCount="indefinite" additive="sum"/></svg>
-        <b>Maths</b><small>AQA · Infinite Fractal</small><i>Dive exponentially deeper into the Mandelbrot set</i>
+        <svg viewBox="0 0 100 100" class="icon ages"><path d="M30 10 H70 M30 90 H70 M34 10 C34 40 66 40 66 50 C66 60 34 60 34 90 M66 10 C66 40 34 40 34 50 C34 60 66 60 66 90"/><path class="sand" d="M42 84 Q50 70 58 84Z"/></svg>
+        <h3>Maths</h3><p class="game">Through the Ages</p><p class="desc">Advance civilisation from the Iron Age to the far future</p>
+        <p class="tiers">Integer → Rational → Irrational → Transcendental → Imaginary</p>
       </button>
       <button class="card subj" data-subject="economics">
-        <svg viewBox="0 0 100 100" class="ico"><g fill="currentColor"><rect x="12" y="60" width="14" height="28" rx="2"/><rect x="32" y="45" width="14" height="43" rx="2"/><rect x="52" y="30" width="14" height="58" rx="2"/><rect x="72" y="12" width="14" height="76" rx="2"><animate attributeName="height" values="60;76;60" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="28;12;28" dur="2.4s" repeatCount="indefinite"/></rect></g></svg>
-        <b>Economics</b><small>Edexcel A · Build a Monopoly</small><i>Buy out rivals from 5% to 100% market share</i>
+        <svg viewBox="0 0 100 100" class="icon chest"><path d="M14 46 H86 V84 H14Z"/><path d="M14 46 Q14 22 50 22 Q86 22 86 46"/><path d="M14 58 H86 M46 52 H54 V64 H46Z"/><circle class="gold" cx="30" cy="40" r="4"/><circle class="gold" cx="70" cy="38" r="4"/></svg>
+        <h3>Economics</h3><p class="game">Treasure Dig</p><p class="desc">Start in plain dirt and dig down to a hoard of gold &amp; jewels</p>
+        <p class="tiers">Price Taker → Market Maker → Oligopolist → Monopolist → Black Swan</p>
       </button>
     </div>
-    <div id="lenStep" class="hidden-step">
-      <h2 class="step"><span>2</span> Choose question length</h2>
-      <div class="cards lengths">
-        <button class="card len" data-len="short"><b>Short</b><em>10s</em><i>One word or a short answer</i></button>
-        <button class="card len" data-len="medium"><b>Medium</b><em>30s</em><i>A sentence or two</i></button>
-        <button class="card len" data-len="long"><b>Long</b><em>1 min</em><i>~3 sentences or a worked method</i></button>
-      </div>
-      <button id="startBtn" class="cta" disabled>Launch ▶</button>
-      <p class="fine" id="poolInfo"></p>
+  </div>
+  <div id="stepLength" class="step hidden">
+    <h2><span class="num">2</span> Pick question length <button id="backSubj" class="link">← change subject</button></h2>
+    <div class="cards">
+      <button class="card len" data-len="short"><div class="big">⚡</div><h3>Short</h3><p class="desc">One word or a short answer</p><p class="time" data-t="short"></p></button>
+      <button class="card len" data-len="medium"><div class="big">✍️</div><h3>Medium</h3><p class="desc">A sentence or two</p><p class="time" data-t="medium"></p></button>
+      <button class="card len" data-len="long"><div class="big">📜</div><h3>Long</h3><p class="desc">~3 sentences or a worked method</p><p class="time" data-t="long"></p></button>
     </div>
-  </section>
+  </div>
+  <footer class="howto">
+    <div><b>5</b> · <b>10</b> · <b>20</b> · <b>50</b> · <b>100</b> per answer, ×10 points. Difficulty rises as you go. Mark-scheme keywords score.</div>
+    <div id="bests"></div>
+  </footer>
+</section>
 
-  <!-- GAME -->
-  <section id="game" class="screen">
-    <div class="hud">
-      <div class="hud-item subjchip"><span id="hudSubj">Physics</span><small id="hudGame">Particle Accelerator</small></div>
-      <div class="hud-item"><small>Question</small><b id="hudQ">1/10</b></div>
-      <div class="hud-item"><small>Score</small><b id="hudScore">0</b><div class="bar"><i id="hudBar"></i></div></div>
-      <div class="hud-item"><small>Tier</small><b id="hudTier" class="tier t0">—</b></div>
-      <div class="hud-item timer">
-        <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" class="track"/><circle cx="30" cy="30" r="26" id="timerRing" class="ring"/></svg>
-        <b id="hudTime">10</b>
-      </div>
+<!-- GAME -->
+<section id="game" class="screen">
+  <header class="hud">
+    <div class="hud-item subjbadge"><span id="hudSubj">Physics</span><small id="hudGame">Particle Accelerator</small></div>
+    <div class="hud-item"><small>Question</small><span id="hudQ">1/10</span></div>
+    <div class="hud-item"><small>Score</small><span id="hudScore">0</span></div>
+    <div class="hud-item"><small>Tier</small><span id="hudTier">—</span></div>
+    <div class="hud-item timer">
+      <svg viewBox="0 0 44 44"><circle class="track" cx="22" cy="22" r="19"/><circle id="timerRing" class="ring" cx="22" cy="22" r="19"/></svg>
+      <span id="hudTime">30</span>
     </div>
-    <div class="climb">
-      <div class="ladder">
-        <small class="lbl">This answer</small>
-        <div class="track" id="ladTrack"><div class="fill" id="ladFill"></div><div class="puck" id="ladPuck"></div></div>
-      </div>
-      <div class="stairs">
-        <small class="lbl">Climb · <span id="climbTotal">0</span> / 10,000</small>
-        <svg id="stairs" viewBox="0 0 400 70" preserveAspectRatio="none"></svg>
-      </div>
-    </div>
+    <button id="quit" class="link quit" title="Quit to home">✕</button>
+  </header>
+  <div class="qbar"><div id="qbarFill"></div></div>
+  <main class="arena">
     <div class="stage">
-      <div class="viz">
-        <canvas id="fx"></canvas>
-        <div id="readout" class="readout"></div>
+      <canvas id="stage"></canvas>
+      <div class="stats" id="stats"></div>
+      <div id="tierPop" class="tierpop"></div>
+    </div>
+    <div class="side">
+      <div class="panel qcard" id="qcard">
+        <div class="chips"><span class="chip" id="qTopic">Topic</span><span class="chip diff" id="qDiff">★</span></div>
+        <h2 id="qText">Question</h2>
+        <textarea id="answer" rows="3" placeholder="Type your answer…" autocomplete="off" spellcheck="false"></textarea>
+        <div class="row"><small class="hint">Enter = submit · Shift+Enter = new line</small><button id="submit" class="btn">Lock in ▶</button></div>
       </div>
-      <div class="qcard" id="qcard">
-        <div id="askPane" class="pane">
-          <div class="qmeta"><span id="qTopic" class="topic"></span><span id="qDiff" class="diff"></span></div>
-          <p id="qText" class="qtext"></p>
-          <textarea id="answer" placeholder="Type your answer…" spellcheck="true"></textarea>
-          <div class="row"><span class="hint" id="hint">Ctrl/⌘ + Enter to submit</span><button id="submitBtn" class="cta small">Submit</button></div>
-        </div>
-        <div id="fbPane" class="pane hidden">
-          <div class="fbtop"><div id="fbScore" class="bigscore">+0</div><div id="fbTier" class="tier big"></div></div>
-          <p id="fbRaw" class="fine"></p>
-          <div class="marks"><div><h4>✔ Mark points hit</h4><ul id="fbHit"></ul></div><div><h4>✘ Missed</h4><ul id="fbMiss"></ul></div></div>
-          <div class="model"><h4>Model answer</h4><p id="fbModel"></p></div>
-          <div class="row"><span class="fine">Running total: <b id="fbTotal">0</b> / 10,000</span><button id="nextBtn" class="cta small">Next ▶</button></div>
-        </div>
+      <div class="panel fbcard hidden" id="fb">
+        <div class="fbtop"><div class="bigscore" id="fbScore">100</div><div><div id="fbTier" class="fbtier">Black Hole</div><div id="fbPts" class="fbpts">+1,000 pts</div></div></div>
+        <p id="fbNote" class="note"></p>
+        <div class="marks"><div><h4>✔ Hit</h4><ul id="fbHit"></ul></div><div><h4>✘ Missed</h4><ul id="fbMiss"></ul></div></div>
+        <div class="model"><h4>Model answer</h4><p id="fbModel"></p></div>
+        <div class="row"><small id="fbYour" class="hint"></small><button id="next" class="btn">Next ▶</button></div>
       </div>
     </div>
-  </section>
+  </main>
+  <div class="climb">
+    <div class="ladder"><small>This answer</small><div id="ladder" class="rungs"></div></div>
+    <div class="stairs"><small>Climb</small><svg id="stairs" viewBox="0 0 300 60" preserveAspectRatio="none"></svg></div>
+  </div>
+</section>
 
-  <!-- RESULTS -->
-  <section id="results" class="screen">
-    <div class="rescard">
-      <p class="fine" id="resSubj"></p>
-      <h1 class="restotal"><span id="resTotal">0</span><small> / 10,000</small></h1>
-      <div class="bar huge"><i id="resBar"></i></div>
-      <h2 id="resTier" class="tier big"></h2>
-      <p id="resLine" class="resline"></p>
-      <div class="cols">
-        <div><h4>💪 Strengths</h4><ul id="resStrong"></ul></div>
-        <div><h4>🎯 Weak topics</h4><ul id="resWeak"></ul></div>
-      </div>
-      <div class="breakdown" id="resBreak"></div>
-      <div class="row center">
-        <button id="replayBtn" class="cta">Replay ↻</button>
-        <button id="homeBtn" class="cta ghost">Change arena</button>
-      </div>
+<!-- RESULTS -->
+<section id="results" class="screen">
+  <div class="resultsWrap">
+    <h1 class="rtitle">Session complete</h1>
+    <div class="final"><span id="rTotal">0</span><small>/ 10,000</small></div>
+    <p id="rRank" class="rank"></p>
+    <p id="rHeadline" class="headline"></p>
+    <div class="rgrid">
+      <div class="panel"><h3>💪 Strengths</h3><ul id="rStrong"></ul></div>
+      <div class="panel"><h3>🎯 Revise next</h3><ul id="rWeak"></ul></div>
     </div>
-  </section>
-</main>
+    <div class="panel"><h3>Breakdown</h3><div id="rBreak" class="breakdown"></div></div>
+    <div class="row center"><button id="replay" class="btn">↻ Play again</button><button id="home2" class="btn ghost">⌂ Home</button></div>
+  </div>
+</section>
 
+<div id="toast" class="toast"></div>
 <script src="js/questions-data.js"></script>
-<script src="js/grader.js"></script>
 <script src="js/sfx.js"></script>
-<script src="js/fx-background.js"></script>
-<script src="js/fx-physics.js"></script>
-<script src="js/fx-maths.js"></script>
-<script src="js/fx-economics.js"></script>
+<script src="js/grader.js"></script>
+<script src="js/visuals.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

@@ -1,228 +1,168 @@
-// TRILLION — game controller
-(function () {
+/* TRILLION – game controller */
+(function(){
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const SCORES = [5,10,20,50,100];
   const SUBJ = {
-    physics: { name: 'Physics', game: 'Particle Accelerator', board: 'AQA', tiers: ['Nebula', 'Main Sequence', 'Red Giant', 'Supernova', 'Black Hole'] },
-    maths: { name: 'Maths', game: 'Infinite Fractal', board: 'AQA', tiers: ['Integer', 'Rational', 'Irrational', 'Transcendental', 'Imaginary'] },
-    economics: { name: 'Economics', game: 'Build a Monopoly', board: 'Edexcel A', tiers: ['Price Taker', 'Market Maker', 'Oligopolist', 'Monopolist', 'Black Swan'] }
+    physics:  {name:'Physics',  game:'Rocket to the Milky Way', tiers:['Nebula','Main Sequence','Red Giant','Supernova','Black Hole']},
+    maths:    {name:'Maths',    game:'Through the Ages', tiers:['Integer','Rational','Irrational','Transcendental','Imaginary']},
+    economics:{name:'Economics',game:'Treasure Dig', tiers:['Price Taker','Market Maker','Oligopolist','Monopolist','Black Swan']}
   };
-  const LEN = { short: { name: 'Short', secs: 10 }, medium: { name: 'Medium', secs: 30 }, long: { name: 'Long', secs: 60 } };
-  const SCORES = [5, 10, 20, 50, 100];
-  const QUIPS = { 100: ['Flawless. Examiners weep.', 'Mark-scheme perfect!', 'Textbook. Literally.'], 50: ['Very strong — nearly there.', 'Solid answer, a point or two short.'], 20: ['Half the marks — keep pushing.', 'Decent start.'], 10: ['A glimmer of credit.', 'One mark point found.'], 5: ['Participation points. Read the model!', 'Ouch — study that model answer.'] };
-  const S = { subject: null, len: null, qs: [], i: 0, total: 0, res: [], timer: null, left: 0, done: false, fx: null };
-  const ring = $('#timerRing'), CIRC = 163.36;
-  const muteBtn = $('#muteBtn');
-  const paintMute = () => { muteBtn.textContent = SFX.muted ? '🔇' : '🔊'; muteBtn.classList.toggle('off', SFX.muted); };
-  paintMute(); muteBtn.onclick = () => { SFX.toggle(); paintMute(); };
-  document.addEventListener('keydown', e => { if ((e.key === 'm' || e.key === 'M') && document.activeElement !== $('#answer')) { SFX.toggle(); paintMute(); } });
-  document.addEventListener('pointerdown', () => SFX.unlock(), { once: true });
-  $$('.cta').forEach(b => b.addEventListener('click', () => SFX.click()));
+  // Timers per earlier user request: Short 10s / Medium 30s / Long 60s
+  const LEN = {short:{label:'Short',secs:10}, medium:{label:'Medium',secs:30}, long:{label:'Long',secs:60}};
+  const TIER_COL = {5:'#7aa2ff',10:'#7dffb0',20:'#ffb347',50:'#ff5edb',100:'#ffffff'};
+  const tierOf = (subj, s) => SUBJ[subj].tiers[SCORES.indexOf(s)];
+  const fmt = n => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const store = { get(k,d){ try{ const v=localStorage.getItem(k); return v==null?d:JSON.parse(v); }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} } };
 
-  // ---------- question selection: no repeats until the pool is exhausted (persisted in localStorage)
-  const key = () => 'trillion_seen_' + S.subject + '_' + S.len;
-  function seen() { try { return JSON.parse(localStorage.getItem(key()) || '[]'); } catch (e) { return []; } }
-  function saveSeen(a) { try { localStorage.setItem(key(), JSON.stringify(a)); } catch (e) { } }
-  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
-  function pick() {
-    const pool = window.QBANK[S.subject][S.len], s = new Set(seen());
-    let fresh = shuffle(pool.filter(q => !s.has(q.id))), chosen;
-    if (fresh.length >= 10) { chosen = fresh.slice(0, 10); saveSeen([...s, ...chosen.map(q => q.id)]); }
-    else { // finish the cycle, then start a new one
-      const rest = shuffle(pool.filter(q => s.has(q.id))).slice(0, 10 - fresh.length);
-      chosen = fresh.concat(rest); saveSeen(rest.map(q => q.id));
+  let S = null, vis = null, homeStop = null, timerRAF = 0, statsTimer = 0;
+
+  /* ---------- screens ---------- */
+  function show(id){ $$('.screen').forEach(s => s.classList.toggle('active', s.id === id)); document.body.classList.toggle('playing', id !== 'home'); }
+  function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('show'),2200); }
+
+  /* ---------- home ---------- */
+  let pickedSubj = null;
+  function renderBests(){ const parts=[]; for(const s in SUBJ) for(const l in LEN){ const b=store.get('trillion_best_'+s+'_'+l,null); if(b!=null) parts.push(SUBJ[s].name+' '+LEN[l].label+': '+fmt(b)); }
+    $('#bests').textContent = parts.length ? 'Best — ' + parts.join(' · ') : ''; }
+  function goHome(){ stopGame(); document.body.dataset.subject=''; pickedSubj=null; $('#stepSubject').classList.remove('hidden'); $('#stepLength').classList.add('hidden'); renderBests(); show('home'); }
+  $$('.subj').forEach(b => b.addEventListener('click', () => { SFX.click(); pickedSubj=b.dataset.subject; document.body.dataset.subject=pickedSubj;
+    $('#stepSubject').classList.add('hidden'); $('#stepLength').classList.remove('hidden'); }));
+  $$('.len').forEach(b => b.addEventListener('click', () => { SFX.click(); startGame(pickedSubj, b.dataset.len); }));
+  $('#backSubj').addEventListener('click', () => { document.body.dataset.subject=''; $('#stepLength').classList.add('hidden'); $('#stepSubject').classList.remove('hidden'); });
+  $$('.time').forEach(p => p.textContent = '⏱ ' + LEN[p.dataset.t].secs + ' seconds each');
+
+  /* ---------- question selection (no repeats until pool exhausted) ---------- */
+  function pickQuestions(subj, len){
+    const pool = (window.QUESTIONS||[]).filter(q => q.subject===subj && q.length===len);
+    const key = 'trillion_seen_'+subj+'_'+len; let seen = store.get(key, []);
+    const shuffle = a => { for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+    let fresh = shuffle(pool.filter(q => !seen.includes(q.id)));
+    let chosen = fresh.slice(0,10);
+    if(chosen.length < 10){ // pool exhausted: start a new cycle
+      const extra = shuffle(pool.filter(q => !chosen.includes(q))).slice(0, 10-chosen.length);
+      seen = []; chosen = chosen.concat(extra);
     }
-    return chosen.sort((a, b) => a.d - b.d); // rising difficulty
-  }
-  function poolInfo() {
-    if (!S.subject || !S.len) return '';
-    const n = window.QBANK[S.subject][S.len].length, u = n - seen().length;
-    return n + ' questions in this bank · ' + Math.max(0, u) + ' not yet seen';
+    store.set(key, seen.concat(chosen.map(q=>q.id)).filter((v,i,a)=>a.indexOf(v)===i));
+    return chosen.sort((a,b) => a.diff - b.diff); // difficulty rises gradually
   }
 
-  // ---------- screens
-  function show(id) { $$('.screen').forEach(s => s.classList.toggle('active', s.id === id)); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-  function theme(t) { document.body.dataset.theme = t; BG.theme(); }
-
-  $$('.subj').forEach(b => b.onclick = () => {
-    $$('.subj').forEach(x => x.classList.toggle('sel', x === b)); S.subject = b.dataset.subject; theme(S.subject); SFX.select();
-    $('#lenStep').classList.add('show'); upd();
-  });
-  $$('.len').forEach(b => b.onclick = () => { $$('.len').forEach(x => x.classList.toggle('sel', x === b)); S.len = b.dataset.len; SFX.select(); upd(); });
-  function upd() { $('#startBtn').disabled = !(S.subject && S.len); $('#poolInfo').textContent = poolInfo(); }
-  $('#startBtn').onclick = start;
-  $('#replayBtn').onclick = start;
-  $('#homeBtn').onclick = () => { stopTimer(); theme(S.subject || 'home'); upd(); show('home'); };
-
-  // ---------- FX loop
-  let last = performance.now();
-  function loop(now) {
-    const dt = Math.min(.05, (now - last) / 1000); last = now;
-    if (S.fx && $('#game').classList.contains('active')) {
-      try { S.fx.frame(dt, now / 1000); $('#readout').innerHTML = S.fx.readout(); } catch (e) { console.error(e); }
-    }
-    requestAnimationFrame(loop);
-  }
-  requestAnimationFrame(loop);
-  addEventListener('resize', () => S.fx && S.fx.resize());
-
-  function start() {
-    S.qs = pick(); S.i = 0; S.total = 0; S.res = [];
-    const sj = SUBJ[S.subject];
-    $('#hudSubj').textContent = sj.name; $('#hudGame').textContent = sj.board + ' · ' + sj.game;
-    $('#hudTier').textContent = '—'; $('#hudTier').className = 'tier t0';
-    setScore(0, true);
-    SFX.start();
+  /* ---------- game ---------- */
+  function startGame(subj, len){
+    stopGame();
+    S = {subj, len, qs: pickQuestions(subj, len), i: -1, total: 0, res: [], phase: 'q', lastTier: '—'};
+    document.body.dataset.subject = subj;
+    $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = SUBJ[subj].game;
+    $('#hudScore').textContent = '0'; $('#hudTier').textContent = '—';
+    buildLadder(); drawStairs();
     show('game');
-    buildLadder();
-    requestAnimationFrame(() => { S.fx = FX[S.subject]($('#fx')); ask(); });
+    requestAnimationFrame(() => { vis = Visuals.create(subj, $('#stage')); updateStats(); statsTimer = setInterval(updateStats, 120); nextQ(); });
   }
+  function stopGame(){ cancelAnimationFrame(timerRAF); clearInterval(statsTimer); if(vis){ vis.stop(); vis=null; } }
+  function updateStats(){ if(!vis) return; $('#stats').innerHTML = vis.stats().map(s => '<div class="stat"><small>'+esc(s.l)+'</small><b>'+esc(s.v)+'</b></div>').join(''); }
 
-  // ---------- score display (count-up)
-  let shownScore = 0, anim = null;
-  function setScore(v, instant) {
-    $('#hudBar').style.width = (v / 100) + '%';
-    if (instant) { shownScore = v; $('#hudScore').textContent = v.toLocaleString(); return; }
-    const from = shownScore, t0 = performance.now(); cancelAnimationFrame(anim);
-    const step = now => { const k = Math.min(1, (now - t0) / 1200), e = 1 - Math.pow(1 - k, 3); shownScore = Math.round(from + (v - from) * e); $('#hudScore').textContent = fmt(shownScore); if (k < 1) anim = requestAnimationFrame(step); };
-    anim = requestAnimationFrame(step);
-  }
-  const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-
-  // ---------- climb scale (per-answer ladder + cumulative staircase)
-  const RC = ['var(--t0)', 'var(--t1)', 'var(--t2)', 'var(--t3)', 'var(--t4)'];
-  const rungX = i => (i / 4 * 100);
-  function buildLadder() {
-    const tiers = SUBJ[S.subject].tiers, tr = $('#ladTrack');
-    tr.querySelectorAll('.rung').forEach(r => r.remove());
-    SCORES.forEach((s, i) => { const d = document.createElement('div'); d.className = 'rung'; d.style.left = rungX(i) + '%'; d.style.setProperty('--c', RC[i]); d.innerHTML = '<i>' + s + '</i><span>' + tiers[i] + '</span>'; tr.appendChild(d); });
-    resetLadder(); drawStairs(false);
-  }
-  function resetLadder() {
-    $$('#ladTrack .rung').forEach(r => r.classList.remove('lit', 'hit'));
-    $('#ladFill').style.width = '0%'; const p = $('#ladPuck'); p.classList.remove('on'); p.style.left = '0%';
-  }
-  function climbLadder(ti) {
-    const p = $('#ladPuck'), rungs = $$('#ladTrack .rung'); p.classList.add('on');
-    let k = 0;
-    const step = () => {
-      rungs[k].classList.add('lit'); p.style.left = rungX(k) + '%'; $('#ladFill').style.width = rungX(k) + '%';
-      SFX.tick(false);
-      if (k < ti) { k++; setTimeout(step, 220); } else { rungs[k].classList.add('hit'); }
-    };
-    step();
-  }
-  const HGT = { 5: .14, 10: .3, 20: .5, 50: .75, 100: 1 };
-  function drawStairs(animateLast) {
-    const svg = $('#stairs'), W = 400, H = 70, cw = W / 10;
-    let out = '<defs><linearGradient id="sg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="var(--a)"/><stop offset="1" stop-color="var(--b)"/></linearGradient></defs>';
-    for (let i = 0; i < 10; i++) {
-      const r = S.res[i], x = i * cw + 4, w = cw - 8;
-      out += '<rect x="' + x + '" y="2" width="' + w + '" height="' + (H - 4) + '" rx="5" fill="rgba(255,255,255,.05)"' + (i === S.res.length && S.res.length < 10 ? ' stroke="var(--a)" stroke-dasharray="3 3"' : '') + '/>';
-      if (r) { const h = (H - 4) * HGT[r.score], last = animateLast && i === S.res.length - 1;
-        out += '<rect x="' + x + '" y="' + (H - 2 - h) + '" width="' + w + '" height="' + h + '" rx="5" fill="' + RC[r.ti] + '" opacity=".9">' + (last ? '<animate attributeName="height" from="0" to="' + h + '" dur=".8s" fill="freeze"/><animate attributeName="y" from="' + (H - 2) + '" to="' + (H - 2 - h) + '" dur=".8s" fill="freeze"/>' : '') + '</rect>';
-      }
-    }
-    // cumulative climbing line
-    let run = 0, pts = '0,' + H;
-    S.res.forEach((r, i) => { run += r.pts; const y = H - run / 10000 * H; pts += ' ' + (i * cw) + ',' + y + ' ' + ((i + 1) * cw) + ',' + y; });
-    out += '<polyline points="' + pts + '" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" style="filter:drop-shadow(0 0 4px var(--a))"' + (animateLast ? ' stroke-dasharray="2000" stroke-dashoffset="2000"><animate attributeName="stroke-dashoffset" from="2000" to="0" dur="1.4s" fill="freeze"/></polyline>' : '/>');
-    if (S.res.length) { const y = H - run / 10000 * H; out += '<circle cx="' + (S.res.length * cw) + '" cy="' + y + '" r="4" fill="#fff" style="filter:drop-shadow(0 0 6px var(--b))"/>'; }
-    svg.innerHTML = out;
-    $('#climbTotal').textContent = fmt(S.total);
-  }
-
-  // ---------- question flow
-  function ask() {
-    const q = S.qs[S.i]; S.done = false;
-    $('#askPane').classList.remove('hidden'); $('#fbPane').classList.add('hidden');
-    restartAnim($('#askPane'));
-    $('#hudQ').textContent = (S.i + 1) + '/10';
-    resetLadder(); drawStairs(false);
-    $('#qTopic').textContent = q.topic;
-    $('#qDiff').textContent = '◆'.repeat(q.d) + '◇'.repeat(3 - q.d);
+  function nextQ(){
+    S.i++; if(S.i >= S.qs.length) return finish();
+    const q = S.qs[S.i]; S.phase = 'q';
+    $('#hudQ').textContent = (S.i+1) + '/10'; $('#qbarFill').style.width = (S.i*10) + '%';
+    $('#qTopic').textContent = q.topic; $('#qDiff').textContent = '★'.repeat(q.diff) + '☆'.repeat(3-q.diff);
     $('#qText').textContent = q.q;
-    const ta = $('#answer'); ta.value = ''; ta.disabled = false; ta.rows = S.len === 'short' ? 2 : 6;
-    ta.style.minHeight = S.len === 'short' ? '80px' : S.len === 'medium' ? '140px' : '220px';
-    $('#hint').textContent = S.len === 'short' ? 'Enter to submit' : 'Ctrl/⌘ + Enter to submit';
-    setTimeout(() => ta.focus(), 120);
+    const a = $('#answer'); a.value=''; a.rows = S.len==='short'?1:(S.len==='medium'?3:6);
+    a.placeholder = S.len==='short' ? 'One word / short answer…' : (S.len==='medium' ? 'A sentence or two…' : 'About 3 sentences or a worked method…');
+    $('#fb').classList.add('hidden'); const qc=$('#qcard'); qc.classList.remove('hidden'); qc.style.animation='none'; void qc.offsetWidth; qc.style.animation='';
+    resetLadder();
+    setTimeout(() => a.focus(), 50);
     startTimer(LEN[S.len].secs);
   }
-  function restartAnim(el) { el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; }
-  function startTimer(secs) {
-    stopTimer(); S.left = secs; const tEl = $('#hudTime'), box = $('.timer');
-    ring.style.transition = 'none'; ring.style.strokeDashoffset = 0; void ring.offsetWidth; ring.style.transition = '';
-    const paint = () => { tEl.textContent = S.left; ring.style.strokeDashoffset = CIRC * (1 - S.left / secs); box.classList.toggle('low', S.left <= Math.min(10, secs / 4)); };
-    paint();
-    S.timer = setInterval(() => { S.left--; paint(); if (S.left > 0 && S.left <= 5) SFX.tick(true); if (S.left <= 0) { stopTimer(); submit(true); } }, 1000);
+  function startTimer(secs){
+    cancelAnimationFrame(timerRAF);
+    const end = performance.now() + secs*1000, ring = $('#timerRing'), C = 2*Math.PI*19; let lastSec = secs+1;
+    const tick = () => { const left = Math.max(0, end - performance.now()), s = Math.ceil(left/1000);
+      ring.style.strokeDashoffset = String(C * (1 - left/(secs*1000)));
+      if(s !== lastSec){ lastSec = s; $('#hudTime').textContent = s; $('.timer').classList.toggle('warn', s <= 5 && s > 0); if(s<=5 && s>0) SFX.tick(); }
+      if(left <= 0){ $('.timer').classList.remove('warn'); SFX.timeout(); submit(true); return; }
+      timerRAF = requestAnimationFrame(tick); };
+    tick();
   }
-  function stopTimer() { clearInterval(S.timer); S.timer = null; }
-
-  $('#submitBtn').onclick = () => submit(false);
-  $('#answer').addEventListener('keydown', e => {
-    if (e.key === 'Enter' && (S.len === 'short' ? !e.shiftKey : (e.ctrlKey || e.metaKey))) { e.preventDefault(); submit(false); }
-  });
-  $('#nextBtn').onclick = next;
-  document.addEventListener('keydown', e => { if (e.key === 'Enter' && !$('#fbPane').classList.contains('hidden') && $('#game').classList.contains('active') && document.activeElement !== $('#answer')) { e.preventDefault(); next(); } });
-
-  function submit(timedOut) {
-    if (S.done) return; S.done = true; stopTimer();
-    const q = S.qs[S.i], ans = $('#answer').value; $('#answer').disabled = true;
-    const g = Grader.grade(q, ans, S.len), ti = SCORES.indexOf(g.score), pts = g.score * 10;
-    S.total += pts; S.res.push({ q, ans, ...g, pts, ti });
-    if (timedOut) SFX.timeout(); else SFX.submit();
-    setTimeout(() => SFX.score(ti, S.subject), timedOut ? 400 : 150);
-    const tiers = SUBJ[S.subject].tiers;
-    // feedback
-    $('#askPane').classList.add('hidden'); const fb = $('#fbPane'); fb.classList.remove('hidden'); restartAnim(fb);
-    $('#fbScore').textContent = '+' + fmt(pts); restartAnim($('#fbScore'));
-    $('#fbTier').textContent = tiers[ti]; $('#fbTier').className = 'tier big t' + ti;
-    const quip = QUIPS[g.score][Math.random() * QUIPS[g.score].length | 0];
-    $('#fbRaw').innerHTML = (timedOut ? '⏰ Time up! ' : '') + 'Score <b>' + g.score + '</b> × 10 = <b>' + pts + '</b> pts · ' + g.hits.length + '/' + g.need + ' mark points needed' + (g.thin ? ' (all points hit, but too brief for the full 100)' : '') + '. ' + quip;
-    $('#fbHit').innerHTML = g.hits.length ? g.hits.map((h, i) => '<li style="animation-delay:' + i * 70 + 'ms">' + esc(h) + '</li>').join('') : '<li>None this time</li>';
-    $('#fbMiss').innerHTML = g.misses.length ? g.misses.map((h, i) => '<li style="animation-delay:' + i * 70 + 'ms">' + esc(h) + '</li>').join('') : '<li>Nothing — clean sweep!</li>';
+  function submit(timedOut){
+    if(!S || S.phase !== 'q') return;
+    S.phase = 'fb'; cancelAnimationFrame(timerRAF); $('.timer').classList.remove('warn');
+    const q = S.qs[S.i], ans = $('#answer').value.trim();
+    const r = Grader.grade(q, ans);
+    const pts = r.score * 10; S.total += pts;
+    const tier = tierOf(S.subj, r.score);
+    S.res.push({q, ans, score: r.score, tier, hits: r.hits, missed: r.missed});
+    if(!timedOut) SFX.submit();
+    setTimeout(() => SFX.award(r.score), 150);
+    vis && vis.award(r.score, S.total);
+    // feedback panel
+    const fb = $('#fb'); fb.style.setProperty('--tc', TIER_COL[r.score]);
+    $('#fbScore').textContent = r.score; $('#fbTier').textContent = tier; $('#fbPts').textContent = '+' + fmt(pts) + ' pts · total ' + fmt(S.total);
+    $('#fbNote').textContent = (timedOut && !ans ? '⏱ Time up! ' : (timedOut ? '⏱ Time up — answer auto-submitted. ' : '')) + (r.note||'');
+    $('#fbHit').innerHTML = r.hits.length ? r.hits.map((h,i) => '<li style="animation-delay:'+(i*80)+'ms">✔ '+esc(h)+'</li>').join('') : '<li class="hint">—</li>';
+    $('#fbMiss').innerHTML = r.missed.length ? r.missed.map((h,i) => '<li style="animation-delay:'+(i*80)+'ms">✘ '+esc(h)+'</li>').join('') : '<li style="color:var(--good)">Nothing — flawless!</li>';
     $('#fbModel').textContent = q.model;
-    $('#fbTotal').textContent = fmt(S.total);
-    $('#nextBtn').textContent = S.i === 9 ? 'See results ★' : 'Next ▶';
-    $('#hudTier').textContent = tiers[ti]; $('#hudTier').className = 'tier t' + ti;
-    setScore(S.total);
-    S.fx.setTotal(S.total, pts);
-    climbLadder(ti); drawStairs(true);
-    if (g.score >= 50) { const f = $('#flash'); f.classList.add('on'); setTimeout(() => f.classList.remove('on'), 60); }
-    if (g.score === 100) BG.confetti(90, innerWidth * .7, innerHeight * .35);
-    setTimeout(() => $('#nextBtn').focus(), 300);
+    $('#fbYour').textContent = ans ? 'You: "' + (ans.length>90 ? ans.slice(0,90)+'…' : ans) + '"' : 'No answer given';
+    $('#next').textContent = S.i === 9 ? 'See results ★' : 'Next ▶';
+    $('#qcard').classList.add('hidden'); fb.classList.remove('hidden'); fb.style.animation='none'; void fb.offsetWidth; fb.style.animation='';
+    $('#qbarFill').style.width = ((S.i+1)*10) + '%';
+    countUp($('#hudScore'), S.total - pts, S.total, 900);
+    $('#hudTier').textContent = tier; $('#hudTier').style.color = TIER_COL[r.score];
+    climbLadder(r.score); drawStairs();
+    const pop = $('#tierPop'); pop.innerHTML = esc(tier) + '<small>+' + fmt(pts) + '</small>'; pop.style.color = TIER_COL[r.score]; pop.classList.remove('show'); void pop.offsetWidth; pop.classList.add('show');
+    if(r.score === 100) confetti(40);
+    setTimeout(() => $('#next').focus(), 60);
   }
-  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  function countUp(el, from, to, ms){ const t0 = performance.now(); const f = t => { const k = Math.min(1, (t-t0)/ms), e = 1-Math.pow(1-k,3); el.textContent = fmt(from + (to-from)*e); if(k<1) requestAnimationFrame(f); }; requestAnimationFrame(f); }
 
-  function next() {
-    if (!S.done) return;
-    S.i++;
-    if (S.i < 10) ask(); else results();
+  /* ---------- climb scale ---------- */
+  function buildLadder(){ $('#ladder').innerHTML = SCORES.map((s,i) => '<div class="rung" data-s="'+s+'"><b>'+s+'</b>'+esc(SUBJ[S.subj].tiers[i])+'</div>').join(''); }
+  function resetLadder(){ $$('.rung').forEach(r => r.classList.remove('lit','top')); }
+  function climbLadder(score){ const idx = SCORES.indexOf(score); $$('.rung').forEach((r,i) => { if(i<=idx) setTimeout(() => { r.classList.add('lit'); if(i===idx) r.classList.add('top'); SFX.tick(); }, i*140); }); }
+  function drawStairs(){ const svg = $('#stairs'); if(!S) return; let h = '', cum = 0, pts = [];
+    for(let i=0;i<10;i++){ const x = i*30+3, r = S.res[i];
+      if(r){ const bh = 8 + Math.log10(r.score/5+1)/Math.log10(21)*44; cum += r.score*10; h += '<rect x="'+x+'" y="'+(58-bh)+'" width="24" height="'+bh+'" rx="3" fill="'+TIER_COL[r.score]+'" opacity=".85"/>'; }
+      else h += '<rect x="'+x+'" y="54" width="24" height="4" rx="2" fill="rgba(255,255,255,.15)"/>';
+      if(r) pts.push((x+12)+','+(58 - cum/10000*56)); }
+    if(pts.length) h += '<polyline points="'+pts.join(' ')+'" fill="none" stroke="var(--acc2)" stroke-width="2"/>';
+    svg.innerHTML = h; }
+
+  /* ---------- results ---------- */
+  function finish(){
+    S.phase = 'done'; cancelAnimationFrame(timerRAF);
+    const headline = vis ? vis.headline() : ''; stopGame();
+    const tot = S.total, key = 'trillion_best_'+S.subj+'_'+S.len, best = store.get(key, 0);
+    if(tot > best){ store.set(key, tot); setTimeout(() => toast('🏆 New personal best!'), 1500); }
+    show('results'); SFX.fanfare();
+    countUp($('#rTotal'), 0, tot, 1800);
+    const avg = tot/100; let ti = 0; SCORES.forEach((s,i) => { if(avg >= s*0.8) ti = i; });
+    $('#rRank').textContent = 'Final tier: ' + SUBJ[S.subj].tiers[ti]; $('#rRank').style.color = TIER_COL[SCORES[ti]];
+    $('#rHeadline').textContent = SUBJ[S.subj].game + ' finished at ' + headline + ' · ' + LEN[S.len].label + ' questions';
+    const topics = {}; S.res.forEach(r => { (topics[r.q.topic] = topics[r.q.topic] || []).push(r.score); });
+    const avgT = Object.entries(topics).map(([t,a]) => [t, a.reduce((x,y)=>x+y,0)/a.length]);
+    const strong = avgT.filter(([,a]) => a >= 50).sort((a,b)=>b[1]-a[1]), weak = avgT.filter(([,a]) => a < 50).sort((a,b)=>a[1]-b[1]);
+    $('#rStrong').innerHTML = strong.length ? strong.map(([t,a]) => '<li><b>'+esc(t)+'</b> — avg '+Math.round(a)+'</li>').join('') : '<li>Keep going — no topic hit 50+ yet.</li>';
+    $('#rWeak').innerHTML = weak.length ? weak.map(([t,a]) => { const miss = S.res.filter(r=>r.q.topic===t).flatMap(r=>r.missed).slice(0,2); return '<li><b>'+esc(t)+'</b> — avg '+Math.round(a)+(miss.length?' <span class="hint">(missed: '+esc(miss.join('; '))+')</span>':'')+'</li>'; }).join('') : '<li>Nothing! Every topic scored 50+. 🔥</li>';
+    $('#rBreak').innerHTML = S.res.map((r,i) => '<div class="brow" style="animation-delay:'+(i*60)+'ms"><span>'+(i+1)+'</span><div>'+esc(r.q.q)+'<div class="bar" style="width:'+r.score+'%;background:'+TIER_COL[r.score]+';animation-delay:'+(300+i*60)+'ms"></div></div><span class="sc" style="color:'+TIER_COL[r.score]+'">'+fmt(r.score*10)+'</span></div>').join('');
+    if(tot >= 5000) confetti(120);
   }
+  function confetti(n){ const cols=['#5cc8ff','#ff5edb','#ffd166','#3ef08a','#a66bff','#fff']; for(let i=0;i<n;i++){ const d=document.createElement('div'); d.className='confetti'; d.style.left=Math.random()*100+'vw'; d.style.background=cols[i%cols.length]; d.style.animationDuration=(1.8+Math.random()*2)+'s'; d.style.animationDelay=(Math.random()*0.6)+'s'; document.body.appendChild(d); setTimeout(()=>d.remove(),4600); } }
 
-  // ---------- results
-  function results() {
-    stopTimer(); show('results');
-    const sj = SUBJ[S.subject], avg = S.total / 100; // average raw score
-    let ti = 0; SCORES.forEach((s, i) => { if (avg >= s) ti = i; });
-    $('#resSubj').textContent = sj.board + ' ' + sj.name + ' · ' + sj.game + ' · ' + LEN[S.len].name + ' answers';
-    $('#resTier').textContent = 'Overall tier: ' + sj.tiers[ti]; $('#resTier').className = 'tier big t' + ti;
-    $('#resLine').textContent = S.fx.finalLine(S.total);
-    const t0 = performance.now(), el = $('#resTotal');
-    const step = now => { const k = Math.min(1, (now - t0) / 1800), e = 1 - Math.pow(1 - k, 4); el.textContent = fmt(Math.round(S.total * e)); if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-    $('#resBar').style.width = '0%'; setTimeout(() => $('#resBar').style.width = (S.total / 100) + '%', 100);
-    const topics = {};
-    S.res.forEach(r => { (topics[r.q.topic] = topics[r.q.topic] || []).push(r.score); });
-    const tl = Object.entries(topics).map(([t, a]) => ({ t, avg: a.reduce((x, y) => x + y, 0) / a.length }));
-    const strong = tl.filter(x => x.avg >= 50).sort((a, b) => b.avg - a.avg), weak = tl.filter(x => x.avg < 50).sort((a, b) => a.avg - b.avg);
-    const li = x => '<li>' + esc(x.t) + ' <span class="fine">(avg ' + Math.round(x.avg) + ')</span></li>';
-    $('#resStrong').innerHTML = strong.length ? strong.map(li).join('') : '<li>No 50+ topics yet — the model answers are your friend.</li>';
-    $('#resWeak').innerHTML = weak.length ? weak.slice(0, 6).map(li).join('') : '<li>None! Every topic scored 50+.</li>';
-    $('#resBreak').innerHTML = S.res.map((r, i) => '<div class="brow" style="animation-delay:' + i * 60 + 'ms"><span>Q' + (i + 1) + '</span><span title="' + esc(r.q.q) + '">' + esc(r.q.topic) + ' <span class="tier t' + r.ti + '">· ' + sj.tiers[r.ti] + '</span></span><span class="mini"><i style="width:' + r.score + '%"></i></span><b>' + r.pts + '</b></div>').join('');
-    if (S.total >= 5000) BG.confetti(220);
-    setTimeout(() => SFX.fanfare(S.total / 10000), 300);
-  }
+  /* ---------- controls ---------- */
+  $('#submit').addEventListener('click', () => submit(false));
+  $('#next').addEventListener('click', () => { if(S && S.phase==='fb'){ SFX.click(); nextQ(); } });
+  $('#answer').addEventListener('keydown', e => { if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); e.stopPropagation(); submit(false); } });
+  document.addEventListener('keydown', e => {
+    if(e.key==='Enter' && S && S.phase==='fb' && document.activeElement !== $('#next')){ e.preventDefault(); nextQ(); }
+    if((e.key==='m'||e.key==='M') && document.activeElement !== $('#answer')) toggleMute();
+  });
+  $('#replay').addEventListener('click', () => { SFX.click(); startGame(S.subj, S.len); });
+  $('#home2').addEventListener('click', () => { SFX.click(); goHome(); });
+  $('#quit').addEventListener('click', () => { if(confirm('Quit this session?')) goHome(); });
+  function toggleMute(){ const m = SFX.toggle(); $('#mute').textContent = m ? '🔇' : '🔊'; }
+  $('#mute').addEventListener('click', toggleMute); $('#mute').textContent = SFX.muted ? '🔇' : '🔊';
 
-  // test hook
-  window.__trillion = { S, submit, next, start };
+  homeStop = HomeBG($('#homeBg'));
+  renderBests();
+  window.__trillion = { get state(){ return S; }, startGame, submit, nextQ }; // test hook
 })();
