@@ -22530,6 +22530,6673 @@
   ]
  },
  {
+  "id": "biology-gcse-s001",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Which organelle controls the activities of the cell and contains genetic material?",
+  "model": "The nucleus",
+  "points": [
+   {
+    "label": "Nucleus",
+    "kw": [
+     "nucleus",
+     "nuclei"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s002",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Which organelle is the site of aerobic respiration?",
+  "model": "Mitochondria",
+  "points": [
+   {
+    "label": "Mitochondria",
+    "kw": [
+     "mitochondri"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s003",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Which organelle is the site of protein synthesis?",
+  "model": "Ribosomes",
+  "points": [
+   {
+    "label": "Ribosome",
+    "kw": [
+     "ribosome"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s004",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Which organelle absorbs light for photosynthesis?",
+  "model": "Chloroplasts",
+  "points": [
+   {
+    "label": "Chloroplast",
+    "kw": [
+     "chloroplast"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s005",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "What structure surrounds a plant cell and is made of cellulose?",
+  "model": "The cell wall",
+  "points": [
+   {
+    "label": "Cell wall",
+    "kw": [
+     "cell wall",
+     "wall"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s006",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "What type of cell has no nucleus: prokaryotic or eukaryotic?",
+  "model": "Prokaryotic",
+  "points": [
+   {
+    "label": "Prokaryotic",
+    "kw": [
+     "prokaryot"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s007",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Which small rings of DNA are found in bacteria?",
+  "model": "Plasmids",
+  "points": [
+   {
+    "label": "Plasmids",
+    "kw": [
+     "plasmid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s008",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "What is the name for the movement of water across a partially permeable membrane?",
+  "model": "Osmosis",
+  "points": [
+   {
+    "label": "Osmosis",
+    "kw": [
+     "osmosis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s009",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Which enzyme breaks down starch into sugars?",
+  "model": "Amylase",
+  "points": [
+   {
+    "label": "Amylase",
+    "kw": [
+     "amylase",
+     "carbohydrase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s010",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Which enzymes break down proteins into amino acids?",
+  "model": "Proteases",
+  "points": [
+   {
+    "label": "Protease",
+    "kw": [
+     "protease",
+     "pepsin",
+     "trypsin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s011",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Which blood cells carry oxygen?",
+  "model": "Red blood cells",
+  "points": [
+   {
+    "label": "Red blood cells",
+    "kw": [
+     "red",
+     "erythrocyte"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s012",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Which blood vessels carry blood away from the heart?",
+  "model": "Arteries",
+  "points": [
+   {
+    "label": "Arteries",
+    "kw": [
+     "arter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s013",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Which blood vessels have valves and carry blood back to the heart?",
+  "model": "Veins",
+  "points": [
+   {
+    "label": "Veins",
+    "kw": [
+     "vein"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s014",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Infection",
+  "q": "What type of pathogen causes measles and HIV?",
+  "model": "Viruses",
+  "points": [
+   {
+    "label": "Virus",
+    "kw": [
+     "virus",
+     "viral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s015",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Infection",
+  "q": "What type of pathogen causes malaria?",
+  "model": "A protist",
+  "points": [
+   {
+    "label": "Protist",
+    "kw": [
+     "protist",
+     "protozoa",
+     "plasmodium"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s016",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Bioenergetics",
+  "q": "What gas is produced by photosynthesis?",
+  "model": "Oxygen",
+  "points": [
+   {
+    "label": "Oxygen",
+    "kw": [
+     "oxygen",
+     "o2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s017",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Ecology",
+  "q": "What do we call an organism that makes its own food by photosynthesis?",
+  "model": "A producer",
+  "points": [
+   {
+    "label": "Producer",
+    "kw": [
+     "producer",
+     "autotroph"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s018",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "What is the process of cell division that produces two identical diploid cells?",
+  "model": "Mitosis",
+  "points": [
+   {
+    "label": "Mitosis",
+    "kw": [
+     "mitosis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s019",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "What is the name for an undifferentiated cell that can become many cell types?",
+  "model": "A stem cell",
+  "points": [
+   {
+    "label": "Stem cell",
+    "kw": [
+     "stem"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s020",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "What is the name for the movement of substances against a concentration gradient using energy?",
+  "model": "Active transport",
+  "points": [
+   {
+    "label": "Active transport",
+    "kw": [
+     "active transport"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s021",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "Which part of the heart is its natural pacemaker?",
+  "model": "A group of cells in the right atrium (the sinoatrial node)",
+  "points": [
+   {
+    "label": "Right atrium / SA node",
+    "kw": [
+     "right atrium",
+     "sinoatrial",
+     "sa node",
+     "san"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s022",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "Which organ produces bile?",
+  "model": "The liver",
+  "points": [
+   {
+    "label": "Liver",
+    "kw": [
+     "liver"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s023",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "Which plant tissue transports water and mineral ions?",
+  "model": "Xylem",
+  "points": [
+   {
+    "label": "Xylem",
+    "kw": [
+     "xylem"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s024",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "What is the movement of sugars through the phloem called?",
+  "model": "Translocation",
+  "points": [
+   {
+    "label": "Translocation",
+    "kw": [
+     "translocation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s025",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Infection",
+  "q": "Which white blood cells produce antibodies?",
+  "model": "Lymphocytes",
+  "points": [
+   {
+    "label": "Lymphocytes",
+    "kw": [
+     "lymphocyte"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s026",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Infection",
+  "q": "Which drug, discovered by Alexander Fleming, comes from mould?",
+  "model": "Penicillin",
+  "points": [
+   {
+    "label": "Penicillin",
+    "kw": [
+     "penicillin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s027",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Bioenergetics",
+  "q": "What is the word equation for anaerobic respiration in muscles?",
+  "model": "Glucose → lactic acid",
+  "points": [
+   {
+    "label": "Glucose → lactic acid",
+    "kw": [
+     "lactic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s028",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Homeostasis",
+  "q": "Which gland is often called the \"master gland\"?",
+  "model": "The pituitary gland",
+  "points": [
+   {
+    "label": "Pituitary",
+    "kw": [
+     "pituitary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s029",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Homeostasis",
+  "q": "Which hormone lowers blood glucose concentration?",
+  "model": "Insulin",
+  "points": [
+   {
+    "label": "Insulin",
+    "kw": [
+     "insulin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s030",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Inheritance",
+  "q": "What is the name for different forms of the same gene?",
+  "model": "Alleles",
+  "points": [
+   {
+    "label": "Alleles",
+    "kw": [
+     "allele"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s031",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Inheritance",
+  "q": "How many chromosomes are in a normal human body cell?",
+  "model": "46 (23 pairs)",
+  "points": [
+   {
+    "label": "46",
+    "kw": [
+     "#46",
+     "23 pairs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s032",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "What type of cell division produces gametes?",
+  "model": "Meiosis",
+  "points": [
+   {
+    "label": "Meiosis",
+    "kw": [
+     "meiosis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s033",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "Which sex chromosomes does a human male have?",
+  "model": "XY",
+  "points": [
+   {
+    "label": "XY",
+    "kw": [
+     "xy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s034",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "What is the term for an organism with two identical alleles for a gene?",
+  "model": "Homozygous",
+  "points": [
+   {
+    "label": "Homozygous",
+    "kw": [
+     "homozygous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s035",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Which hormone stimulates the release of an egg (ovulation)?",
+  "model": "LH (luteinising hormone)",
+  "points": [
+   {
+    "label": "LH",
+    "kw": [
+     "=lh",
+     "luteinising",
+     "luteinizing",
+     "lh "
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s036",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Which part of the brain monitors body temperature?",
+  "model": "The hypothalamus",
+  "points": [
+   {
+    "label": "Hypothalamus",
+    "kw": [
+     "hypothalamus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s037",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Which hormone causes the kidneys to reabsorb more water?",
+  "model": "ADH (anti-diuretic hormone)",
+  "points": [
+   {
+    "label": "ADH",
+    "kw": [
+     "adh",
+     "anti-diuretic",
+     "antidiuretic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s038",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Evolution",
+  "q": "Which scientist proposed the theory of evolution by natural selection?",
+  "model": "Charles Darwin",
+  "points": [
+   {
+    "label": "Darwin",
+    "kw": [
+     "darwin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s039",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "What is the name for all the populations of different species living in a habitat?",
+  "model": "A community",
+  "points": [
+   {
+    "label": "Community",
+    "kw": [
+     "community"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s040",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "Which process returns carbon dioxide to the atmosphere from decomposers?",
+  "model": "Respiration (decay)",
+  "points": [
+   {
+    "label": "Respiration",
+    "kw": [
+     "respiration",
+     "decay",
+     "decompos"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-s041",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Bioenergetics",
+  "q": "What is the term for the extra oxygen needed after exercise to break down lactic acid?",
+  "model": "Oxygen debt",
+  "points": [
+   {
+    "label": "Oxygen debt",
+    "kw": [
+     "oxygen debt",
+     "epoc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m001",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Name two differences between plant and animal cells.",
+  "model": "Plant cells have a cellulose cell wall, chloroplasts and a permanent vacuole; animal cells do not.",
+  "points": [
+   {
+    "label": "Cell wall",
+    "kw": [
+     "wall"
+    ]
+   },
+   {
+    "label": "Chloroplasts or permanent vacuole",
+    "kw": [
+     "chloroplast",
+     "vacuole"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m002",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Define diffusion.",
+  "model": "The net movement of particles from an area of higher concentration to an area of lower concentration.",
+  "points": [
+   {
+    "label": "Net movement of particles",
+    "kw": [
+     "movement",
+     "spread"
+    ]
+   },
+   {
+    "label": "High → low concentration",
+    "kw": [
+     "high && low"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m003",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Why is a microscope with higher resolution useful?",
+  "model": "Higher resolution lets you distinguish two points that are close together, so you see more detail (e.g. electron microscopes show organelles).",
+  "points": [
+   {
+    "label": "Distinguish close points / more detail",
+    "kw": [
+     "detail",
+     "distinguish",
+     "close together",
+     "clearer"
+    ]
+   },
+   {
+    "label": "Electron microscope example",
+    "kw": [
+     "electron",
+     "organelle",
+     "sub-cellular",
+     "subcellular"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m004",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "What is an enzyme?",
+  "model": "A biological catalyst (a protein) that speeds up reactions without being used up.",
+  "points": [
+   {
+    "label": "Biological catalyst",
+    "kw": [
+     "catalyst"
+    ]
+   },
+   {
+    "label": "Speeds up reactions",
+    "kw": [
+     "speed",
+     "rate",
+     "faster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m005",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Why do enzymes stop working at high temperatures?",
+  "model": "The active site changes shape (the enzyme is denatured), so the substrate no longer fits.",
+  "points": [
+   {
+    "label": "Denatured / active site changes shape",
+    "kw": [
+     "denatur",
+     "shape"
+    ]
+   },
+   {
+    "label": "Substrate no longer fits",
+    "kw": [
+     "fit",
+     "substrate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m006",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "What is the function of the alveoli?",
+  "model": "They are the site of gas exchange in the lungs: oxygen diffuses into the blood and carbon dioxide diffuses out.",
+  "points": [
+   {
+    "label": "Gas exchange",
+    "kw": [
+     "gas exchange",
+     "exchange"
+    ]
+   },
+   {
+    "label": "O₂ into blood, CO₂ out",
+    "kw": [
+     "oxygen",
+     "carbon dioxide"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m007",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Infection",
+  "q": "Name two ways pathogens can be spread.",
+  "model": "By direct contact, by water, by air (droplets) or by vectors such as mosquitoes.",
+  "points": [
+   {
+    "label": "Way 1",
+    "kw": [
+     "contact",
+     "water",
+     "air",
+     "droplet",
+     "vector",
+     "insect",
+     "mosquito",
+     "food"
+    ]
+   },
+   {
+    "label": "Way 2",
+    "kw": [
+     "contact && water",
+     "air && water",
+     "air && contact",
+     "vector",
+     "droplet && contact",
+     "food && water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m008",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Bioenergetics",
+  "q": "Write the word equation for photosynthesis.",
+  "model": "Carbon dioxide + water → glucose + oxygen (using light energy).",
+  "points": [
+   {
+    "label": "CO₂ + water",
+    "kw": [
+     "carbon dioxide && water"
+    ]
+   },
+   {
+    "label": "→ glucose + oxygen",
+    "kw": [
+     "glucose && oxygen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m009",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Bioenergetics",
+  "q": "Write the word equation for aerobic respiration.",
+  "model": "Glucose + oxygen → carbon dioxide + water (releasing energy).",
+  "points": [
+   {
+    "label": "Glucose + oxygen",
+    "kw": [
+     "glucose && oxygen"
+    ]
+   },
+   {
+    "label": "→ CO₂ + water",
+    "kw": [
+     "carbon dioxide && water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m010",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ecology",
+  "q": "What is meant by biodiversity and why is it important?",
+  "model": "Biodiversity is the variety of all the different species in an ecosystem; high biodiversity makes ecosystems more stable because species depend on each other.",
+  "points": [
+   {
+    "label": "Variety of species",
+    "kw": [
+     "variety",
+     "range",
+     "number of different species",
+     "different species"
+    ]
+   },
+   {
+    "label": "Stability / interdependence",
+    "kw": [
+     "stable",
+     "stability",
+     "depend",
+     "interdependen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m011",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "How is a root hair cell adapted for its function?",
+  "model": "It has a long projection giving a large surface area for absorbing water and mineral ions, and many mitochondria for active transport.",
+  "points": [
+   {
+    "label": "Large surface area",
+    "kw": [
+     "surface area"
+    ]
+   },
+   {
+    "label": "Absorb water and minerals",
+    "kw": [
+     "water",
+     "mineral"
+    ]
+   },
+   {
+    "label": "Mitochondria for active transport",
+    "kw": [
+     "mitochondri",
+     "active transport"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m012",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "Why are stem cells from embryos useful in medicine?",
+  "model": "They can differentiate into any type of cell, so they could replace damaged cells, e.g. to treat diabetes or paralysis.",
+  "points": [
+   {
+    "label": "Can become any cell type",
+    "kw": [
+     "any type",
+     "any cell",
+     "differentiat",
+     "many types"
+    ]
+   },
+   {
+    "label": "Treat disease / replace cells",
+    "kw": [
+     "diabetes",
+     "paralysis",
+     "replace",
+     "treat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m013",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "Why does the left ventricle have a thicker wall than the right?",
+  "model": "It pumps blood all around the body at high pressure, whereas the right ventricle only pumps to the nearby lungs.",
+  "points": [
+   {
+    "label": "Pumps to whole body",
+    "kw": [
+     "body"
+    ]
+   },
+   {
+    "label": "Higher pressure",
+    "kw": [
+     "pressure",
+     "further",
+     "force"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m014",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "Explain the role of bile in digestion.",
+  "model": "Bile neutralises stomach acid, giving alkaline conditions for enzymes in the small intestine, and emulsifies fats into droplets to increase surface area for lipase.",
+  "points": [
+   {
+    "label": "Neutralises acid / alkaline",
+    "kw": [
+     "neutralis",
+     "alkali"
+    ]
+   },
+   {
+    "label": "Emulsifies fats",
+    "kw": [
+     "emulsif"
+    ]
+   },
+   {
+    "label": "Increases surface area for lipase",
+    "kw": [
+     "surface area",
+     "lipase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m015",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "How do stomata and guard cells control transpiration?",
+  "model": "Guard cells open and close the stomata; closing them reduces water loss by transpiration, while open stomata allow gas exchange.",
+  "points": [
+   {
+    "label": "Guard cells open/close stomata",
+    "kw": [
+     "guard cell",
+     "open",
+     "close"
+    ]
+   },
+   {
+    "label": "Controls water loss / gas exchange",
+    "kw": [
+     "water loss",
+     "lose water",
+     "gas exchange",
+     "carbon dioxide"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m016",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Infection",
+  "q": "How do vaccines protect against disease?",
+  "model": "A vaccine contains dead or inactive pathogens; white blood cells produce antibodies and memory cells, so the body responds quickly if infected later.",
+  "points": [
+   {
+    "label": "Dead / inactive pathogen",
+    "kw": [
+     "dead",
+     "inactive",
+     "weakened",
+     "antigen"
+    ]
+   },
+   {
+    "label": "Antibodies produced",
+    "kw": [
+     "antibod"
+    ]
+   },
+   {
+    "label": "Memory cells → fast response",
+    "kw": [
+     "memory",
+     "quick",
+     "rapid",
+     "faster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m017",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Infection",
+  "q": "Why can't antibiotics be used to treat viral infections?",
+  "model": "Antibiotics kill bacteria, but viruses live and reproduce inside cells, so antibiotics cannot reach them without damaging body tissue.",
+  "points": [
+   {
+    "label": "Antibiotics only kill bacteria",
+    "kw": [
+     "bacteria"
+    ]
+   },
+   {
+    "label": "Viruses inside cells",
+    "kw": [
+     "inside",
+     "cells"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m018",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Homeostasis",
+  "q": "What is homeostasis?",
+  "model": "The regulation of internal conditions of the body (such as temperature and blood glucose) to keep optimal conditions for enzymes and cells, in response to changes.",
+  "points": [
+   {
+    "label": "Regulation of internal conditions",
+    "kw": [
+     "internal",
+     "regulat",
+     "constant"
+    ]
+   },
+   {
+    "label": "Example: temperature / glucose / water",
+    "kw": [
+     "temperature",
+     "glucose",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m019",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Homeostasis",
+  "q": "Describe the path of a reflex arc.",
+  "model": "Stimulus → receptor → sensory neurone → relay neurone (in the spinal cord) → motor neurone → effector → response.",
+  "points": [
+   {
+    "label": "Receptor and sensory neurone",
+    "kw": [
+     "sensory"
+    ]
+   },
+   {
+    "label": "Relay neurone",
+    "kw": [
+     "relay"
+    ]
+   },
+   {
+    "label": "Motor neurone and effector",
+    "kw": [
+     "motor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m020",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Inheritance",
+  "q": "What is the difference between genotype and phenotype?",
+  "model": "Genotype is the combination of alleles an organism has; phenotype is the observable characteristic that results.",
+  "points": [
+   {
+    "label": "Genotype = alleles",
+    "kw": [
+     "allele"
+    ]
+   },
+   {
+    "label": "Phenotype = characteristic shown",
+    "kw": [
+     "characteristic",
+     "observable",
+     "physical",
+     "appearance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m021",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "What is a dominant allele?",
+  "model": "An allele that is always expressed, even if only one copy is present (e.g. in a heterozygous individual).",
+  "points": [
+   {
+    "label": "Always expressed",
+    "kw": [
+     "expressed",
+     "shows",
+     "always"
+    ]
+   },
+   {
+    "label": "Only one copy needed",
+    "kw": [
+     "one copy",
+     "only one",
+     "heterozygous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m022",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "What is a mutation and how can it affect a protein?",
+  "model": "A mutation is a change in the DNA base sequence; it can change the amino acid sequence, altering the protein's shape so it may not work.",
+  "points": [
+   {
+    "label": "Change in DNA",
+    "kw": [
+     "dna",
+     "base"
+    ]
+   },
+   {
+    "label": "Changes amino acid / protein shape",
+    "kw": [
+     "amino acid",
+     "shape",
+     "protein"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m023",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Evolution",
+  "q": "What is the difference between natural selection and selective breeding?",
+  "model": "In natural selection the environment determines which organisms survive and reproduce; in selective breeding humans choose organisms with desired characteristics to breed.",
+  "points": [
+   {
+    "label": "Natural: environment / survival",
+    "kw": [
+     "environment",
+     "surviv",
+     "nature"
+    ]
+   },
+   {
+    "label": "Selective breeding: humans choose",
+    "kw": [
+     "human",
+     "choose",
+     "chosen",
+     "farmer",
+     "breeder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m024",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Evolution",
+  "q": "Give two pieces of evidence for evolution.",
+  "model": "Fossils show how species changed over time, and antibiotic-resistant bacteria show evolution happening quickly.",
+  "points": [
+   {
+    "label": "Fossils",
+    "kw": [
+     "fossil"
+    ]
+   },
+   {
+    "label": "Antibiotic resistance",
+    "kw": [
+     "resist",
+     "antibiotic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m025",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "How does the body respond if body temperature is too high?",
+  "model": "Blood vessels near the skin dilate (vasodilation) to lose more heat, sweating increases so evaporation cools the skin, and shivering stops.",
+  "points": [
+   {
+    "label": "Vasodilation",
+    "kw": [
+     "dilat",
+     "vasodilation"
+    ]
+   },
+   {
+    "label": "Sweating",
+    "kw": [
+     "sweat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m026",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "What is the difference between type 1 and type 2 diabetes?",
+  "model": "In type 1 the pancreas does not produce enough insulin; in type 2 the body cells no longer respond to insulin.",
+  "points": [
+   {
+    "label": "Type 1: pancreas makes little insulin",
+    "kw": [
+     "not produce",
+     "no insulin",
+     "doesn't produce",
+     "does not produce",
+     "little insulin",
+     "fails to produce",
+     "enough insulin"
+    ]
+   },
+   {
+    "label": "Type 2: cells don't respond",
+    "kw": [
+     "respond",
+     "resistan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m027",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "Why is only about 10% of energy passed on between trophic levels?",
+  "model": "Energy is lost through respiration (as heat), movement, and in waste and parts that are not eaten, such as bones.",
+  "points": [
+   {
+    "label": "Respiration / heat",
+    "kw": [
+     "respiration",
+     "heat"
+    ]
+   },
+   {
+    "label": "Waste / not eaten / movement",
+    "kw": [
+     "waste",
+     "eaten",
+     "faeces",
+     "urine",
+     "movement",
+     "bone"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m028",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "What is a quadrat used for and how should it be placed?",
+  "model": "A quadrat is used to estimate the abundance of organisms (e.g. plants) in an area; it should be placed randomly, using random coordinates, to avoid bias.",
+  "points": [
+   {
+    "label": "Estimate population / abundance",
+    "kw": [
+     "estimate",
+     "abundance",
+     "population",
+     "number",
+     "count"
+    ]
+   },
+   {
+    "label": "Placed randomly",
+    "kw": [
+     "random"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m029",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Bioenergetics",
+  "q": "Name three factors that limit the rate of photosynthesis.",
+  "model": "Light intensity, carbon dioxide concentration and temperature (and the amount of chlorophyll).",
+  "points": [
+   {
+    "label": "Light intensity",
+    "kw": [
+     "light"
+    ]
+   },
+   {
+    "label": "CO₂ concentration",
+    "kw": [
+     "carbon dioxide",
+     "co2"
+    ]
+   },
+   {
+    "label": "Temperature",
+    "kw": [
+     "temperature"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m030",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Organisation",
+  "q": "Describe the structure of an artery and why it suits its function.",
+  "model": "Arteries have thick, muscular and elastic walls with a narrow lumen, so they can withstand and maintain the high pressure of blood leaving the heart.",
+  "points": [
+   {
+    "label": "Thick muscular / elastic walls",
+    "kw": [
+     "thick",
+     "elastic",
+     "muscle",
+     "muscular"
+    ]
+   },
+   {
+    "label": "High pressure",
+    "kw": [
+     "pressure"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l001",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Describe how to prepare and view an onion cell slide under a light microscope.",
+  "model": "Peel a thin layer of onion epidermis and place it flat on a microscope slide. Add a drop of iodine solution to stain the cells. Lower a coverslip carefully at an angle to avoid air bubbles. Start with the lowest-power objective lens and focus using the coarse focus knob. Then switch to a higher magnification and use the fine focus to see detail.",
+  "points": [
+   {
+    "label": "Thin layer of onion on slide",
+    "kw": [
+     "thin",
+     "layer",
+     "epidermis"
+    ]
+   },
+   {
+    "label": "Stain with iodine",
+    "kw": [
+     "iodine",
+     "stain"
+    ]
+   },
+   {
+    "label": "Coverslip, avoid air bubbles",
+    "kw": [
+     "coverslip",
+     "cover slip",
+     "bubble"
+    ]
+   },
+   {
+    "label": "Start on lowest power",
+    "kw": [
+     "low"
+    ]
+   },
+   {
+    "label": "Focus: coarse then fine",
+    "kw": [
+     "focus",
+     "fine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l002",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Describe the journey of blood through the heart.",
+  "model": "Deoxygenated blood from the body enters the right atrium through the vena cava. It passes through a valve into the right ventricle, which pumps it to the lungs through the pulmonary artery. Oxygenated blood returns in the pulmonary vein to the left atrium. It then passes to the left ventricle, which pumps it to the body through the aorta.",
+  "points": [
+   {
+    "label": "Vena cava → right atrium",
+    "kw": [
+     "vena cava",
+     "right atrium"
+    ]
+   },
+   {
+    "label": "Right ventricle → pulmonary artery → lungs",
+    "kw": [
+     "pulmonary artery",
+     "lungs"
+    ]
+   },
+   {
+    "label": "Pulmonary vein → left atrium",
+    "kw": [
+     "pulmonary vein",
+     "left atrium"
+    ]
+   },
+   {
+    "label": "Left ventricle",
+    "kw": [
+     "left ventricle"
+    ]
+   },
+   {
+    "label": "Aorta → body",
+    "kw": [
+     "aorta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l003",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "Describe how to test a food sample for starch, sugar and protein.",
+  "model": "Add iodine solution for starch: it turns from orange-brown to blue-black if starch is present. For sugars, add Benedict's solution and heat in a water bath: it changes from blue to green, yellow or brick-red. For protein, add Biuret reagent: it turns from blue to purple if protein is present.",
+  "points": [
+   {
+    "label": "Iodine for starch",
+    "kw": [
+     "iodine"
+    ]
+   },
+   {
+    "label": "Blue-black",
+    "kw": [
+     "blue-black",
+     "blue black"
+    ]
+   },
+   {
+    "label": "Benedict's + heat for sugar",
+    "kw": [
+     "benedict"
+    ]
+   },
+   {
+    "label": "Brick-red / orange",
+    "kw": [
+     "brick",
+     "red",
+     "orange"
+    ]
+   },
+   {
+    "label": "Biuret → purple for protein",
+    "kw": [
+     "biuret",
+     "purple",
+     "lilac"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l004",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Infection",
+  "q": "Describe how the body defends itself against pathogens entering it.",
+  "model": "The skin acts as a barrier and produces antimicrobial secretions. The nose has hairs and mucus to trap particles. The trachea and bronchi have cilia and mucus that trap pathogens and move them away from the lungs. The stomach produces hydrochloric acid that kills pathogens. If these fail, white blood cells defend the body.",
+  "points": [
+   {
+    "label": "Skin barrier",
+    "kw": [
+     "skin"
+    ]
+   },
+   {
+    "label": "Nose hairs / mucus",
+    "kw": [
+     "nose",
+     "mucus"
+    ]
+   },
+   {
+    "label": "Cilia in trachea",
+    "kw": [
+     "cilia"
+    ]
+   },
+   {
+    "label": "Stomach acid",
+    "kw": [
+     "acid"
+    ]
+   },
+   {
+    "label": "White blood cells",
+    "kw": [
+     "white blood"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l005",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Ecology",
+  "q": "Explain how a food chain shows the transfer of biomass and why chains are short.",
+  "model": "A food chain starts with a producer, such as a plant, that makes biomass by photosynthesis. Primary consumers eat producers, and secondary consumers eat primary consumers. At each trophic level, biomass and energy are lost through respiration, movement and waste. Because so little is passed on, there is not enough biomass to support many levels, so food chains are usually short.",
+  "points": [
+   {
+    "label": "Starts with producer",
+    "kw": [
+     "producer"
+    ]
+   },
+   {
+    "label": "Consumers at trophic levels",
+    "kw": [
+     "consumer",
+     "trophic"
+    ]
+   },
+   {
+    "label": "Biomass/energy lost at each level",
+    "kw": [
+     "lost",
+     "loss"
+    ]
+   },
+   {
+    "label": "Respiration / waste / movement",
+    "kw": [
+     "respiration",
+     "waste",
+     "movement",
+     "heat"
+    ]
+   },
+   {
+    "label": "Not enough to support many levels",
+    "kw": [
+     "not enough",
+     "short",
+     "few levels",
+     "limit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l006",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Bioenergetics",
+  "q": "Describe how to investigate the effect of light intensity on the rate of photosynthesis.",
+  "model": "Place a piece of pondweed in water and position a lamp at a measured distance. Count the number of oxygen bubbles produced per minute. Repeat at different distances from the lamp to vary the light intensity. Keep the temperature and carbon dioxide concentration constant as control variables. More bubbles per minute shows a faster rate of photosynthesis.",
+  "points": [
+   {
+    "label": "Pondweed in water",
+    "kw": [
+     "pondweed",
+     "elodea",
+     "cabomba"
+    ]
+   },
+   {
+    "label": "Lamp at measured distances",
+    "kw": [
+     "distance",
+     "lamp"
+    ]
+   },
+   {
+    "label": "Count bubbles / oxygen per minute",
+    "kw": [
+     "bubble",
+     "oxygen"
+    ]
+   },
+   {
+    "label": "Control temperature / CO₂",
+    "kw": [
+     "temperature",
+     "control",
+     "carbon dioxide"
+    ]
+   },
+   {
+    "label": "More bubbles = faster rate",
+    "kw": [
+     "rate",
+     "faster",
+     "more"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l007",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Homeostasis",
+  "q": "Describe how blood glucose concentration is controlled when it rises after a meal.",
+  "model": "After a meal, blood glucose concentration rises. The pancreas detects this and releases the hormone insulin into the blood. Insulin causes glucose to move from the blood into cells. In the liver and muscles, excess glucose is converted to glycogen for storage. This brings blood glucose back down to normal.",
+  "points": [
+   {
+    "label": "Pancreas detects rise",
+    "kw": [
+     "pancreas"
+    ]
+   },
+   {
+    "label": "Releases insulin",
+    "kw": [
+     "insulin"
+    ]
+   },
+   {
+    "label": "Glucose moves into cells",
+    "kw": [
+     "into cells",
+     "into the cells",
+     "taken up"
+    ]
+   },
+   {
+    "label": "Converted to glycogen in liver/muscles",
+    "kw": [
+     "glycogen"
+    ]
+   },
+   {
+    "label": "Returns to normal",
+    "kw": [
+     "normal",
+     "decrease",
+     "falls",
+     "lower"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l008",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "Explain how mitosis and the cell cycle produce new cells.",
+  "model": "First, the cell grows and increases the number of sub-cellular structures such as ribosomes and mitochondria. The DNA replicates to form two copies of each chromosome. In mitosis, one set of chromosomes is pulled to each end of the cell and the nucleus divides. Finally, the cytoplasm and cell membrane divide to form two genetically identical daughter cells.",
+  "points": [
+   {
+    "label": "Cell grows, organelles copied",
+    "kw": [
+     "grow",
+     "ribosome",
+     "mitochondri"
+    ]
+   },
+   {
+    "label": "DNA replicates",
+    "kw": [
+     "replicat",
+     "copies",
+     "copy"
+    ]
+   },
+   {
+    "label": "Chromosomes pulled to each end",
+    "kw": [
+     "pulled",
+     "each end",
+     "opposite",
+     "separate"
+    ]
+   },
+   {
+    "label": "Cytoplasm divides",
+    "kw": [
+     "cytoplasm",
+     "cell membrane"
+    ]
+   },
+   {
+    "label": "Two identical cells",
+    "kw": [
+     "identical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l009",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "Describe how to investigate osmosis using potato cylinders in sugar solutions.",
+  "model": "Cut equal-sized potato cylinders and measure the starting mass of each. Place each in a different concentration of sugar solution for a set time, such as 24 hours. Remove them, blot dry and reweigh. Calculate the percentage change in mass. Cylinders gain mass in dilute solutions as water enters by osmosis, and lose mass in concentrated solutions.",
+  "points": [
+   {
+    "label": "Measure starting mass",
+    "kw": [
+     "mass",
+     "weigh"
+    ]
+   },
+   {
+    "label": "Range of concentrations",
+    "kw": [
+     "concentration"
+    ]
+   },
+   {
+    "label": "Blot dry and reweigh",
+    "kw": [
+     "blot",
+     "dry",
+     "reweigh"
+    ]
+   },
+   {
+    "label": "Percentage change in mass",
+    "kw": [
+     "percentage"
+    ]
+   },
+   {
+    "label": "Gain in dilute / lose in concentrated",
+    "kw": [
+     "gain",
+     "lose",
+     "dilute"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l010",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Organisation",
+  "q": "Explain how the small intestine is adapted for absorption.",
+  "model": "The small intestine is lined with millions of villi, which greatly increase the surface area. Villi have microvilli that increase the surface area further. Each villus has a thin wall, only one cell thick, giving a short diffusion distance. They have a good blood supply which maintains a steep concentration gradient. Many mitochondria provide energy for active transport.",
+  "points": [
+   {
+    "label": "Villi increase surface area",
+    "kw": [
+     "villi",
+     "villus",
+     "surface area"
+    ]
+   },
+   {
+    "label": "Microvilli",
+    "kw": [
+     "microvilli"
+    ]
+   },
+   {
+    "label": "Thin wall / short diffusion distance",
+    "kw": [
+     "thin",
+     "one cell",
+     "short"
+    ]
+   },
+   {
+    "label": "Good blood supply / concentration gradient",
+    "kw": [
+     "blood supply",
+     "capillar",
+     "gradient"
+    ]
+   },
+   {
+    "label": "Mitochondria for active transport",
+    "kw": [
+     "mitochondri",
+     "active transport"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l011",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Infection",
+  "q": "Describe how a new drug is tested before it can be used.",
+  "model": "First, preclinical testing is done on cells, tissues and live animals to check toxicity and efficacy. Then clinical trials are carried out on healthy volunteers at very low doses to check for side effects. Next, it is tested on patients to find the optimum dose. Double-blind trials with a placebo are used so that neither doctors nor patients know who has the drug. Results are peer reviewed before the drug is approved.",
+  "points": [
+   {
+    "label": "Preclinical: cells, tissues, animals",
+    "kw": [
+     "cells",
+     "tissue",
+     "animal",
+     "preclinical"
+    ]
+   },
+   {
+    "label": "Toxicity / efficacy / dose",
+    "kw": [
+     "toxic",
+     "efficac",
+     "dose"
+    ]
+   },
+   {
+    "label": "Healthy volunteers, low dose",
+    "kw": [
+     "volunteer",
+     "healthy"
+    ]
+   },
+   {
+    "label": "Double-blind with placebo",
+    "kw": [
+     "double blind",
+     "double-blind",
+     "placebo"
+    ]
+   },
+   {
+    "label": "Peer review",
+    "kw": [
+     "peer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l012",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Homeostasis",
+  "q": "Explain how the menstrual cycle is controlled by hormones.",
+  "model": "FSH from the pituitary gland causes an egg to mature in the ovary and stimulates the ovaries to produce oestrogen. Oestrogen causes the lining of the uterus to thicken and inhibits FSH. It also stimulates the release of LH, which triggers ovulation. Progesterone then maintains the uterus lining and inhibits both FSH and LH.",
+  "points": [
+   {
+    "label": "FSH matures egg",
+    "kw": [
+     "fsh"
+    ]
+   },
+   {
+    "label": "Oestrogen thickens lining",
+    "kw": [
+     "oestrogen",
+     "estrogen"
+    ]
+   },
+   {
+    "label": "LH triggers ovulation",
+    "kw": [
+     "lh ",
+     "luteinising",
+     "luteinizing",
+     "=lh",
+     "ovulation"
+    ]
+   },
+   {
+    "label": "Progesterone maintains lining",
+    "kw": [
+     "progesterone"
+    ]
+   },
+   {
+    "label": "Pituitary / ovary sources",
+    "kw": [
+     "pituitary",
+     "ovar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l013",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Inheritance",
+  "q": "Two parents are heterozygous (Bb) for brown eyes, which is dominant. Explain the possible genotypes and phenotypes of their children.",
+  "model": "Each parent can pass on either a B or a b allele in their gametes. A Punnett square gives the genotypes BB, Bb, Bb and bb. So the ratio of genotypes is 1 BB : 2 Bb : 1 bb. Children with BB or Bb will have brown eyes, and bb will have blue eyes. This gives a 3:1 ratio, or a 75% chance of brown eyes.",
+  "points": [
+   {
+    "label": "Gametes B or b",
+    "kw": [
+     "gamete",
+     "b or b"
+    ]
+   },
+   {
+    "label": "Punnett square",
+    "kw": [
+     "punnett"
+    ]
+   },
+   {
+    "label": "BB, Bb, bb (1:2:1)",
+    "kw": [
+     "1:2:1",
+     "bb, bb",
+     "2 bb"
+    ]
+   },
+   {
+    "label": "3:1 ratio",
+    "kw": [
+     "3:1",
+     "75"
+    ]
+   },
+   {
+    "label": "bb shows recessive phenotype",
+    "kw": [
+     "recessive",
+     "bb will",
+     "blue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l014",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ecology",
+  "q": "Describe the carbon cycle.",
+  "model": "Plants take in carbon dioxide from the air during photosynthesis and use it to make glucose. Carbon passes along food chains when animals eat plants. Plants and animals release carbon dioxide through respiration. When organisms die, decomposers break them down and release carbon dioxide through respiration. Burning fossil fuels and wood (combustion) also releases carbon dioxide.",
+  "points": [
+   {
+    "label": "Photosynthesis removes CO₂",
+    "kw": [
+     "photosynthesis"
+    ]
+   },
+   {
+    "label": "Feeding passes carbon along chains",
+    "kw": [
+     "eat",
+     "food chain",
+     "feeding",
+     "consum"
+    ]
+   },
+   {
+    "label": "Respiration releases CO₂",
+    "kw": [
+     "respiration"
+    ]
+   },
+   {
+    "label": "Decomposers / decay",
+    "kw": [
+     "decompos",
+     "decay",
+     "microorganism"
+    ]
+   },
+   {
+    "label": "Combustion of fossil fuels",
+    "kw": [
+     "combustion",
+     "burn",
+     "fossil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l015",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Evolution",
+  "q": "Explain how antibiotic resistance develops in bacteria.",
+  "model": "A random mutation in a bacterium's DNA makes it resistant to an antibiotic. When the antibiotic is used, non-resistant bacteria are killed but the resistant one survives. It reproduces rapidly by binary fission, passing on the resistance gene. The population of resistant bacteria increases. This is natural selection, and is made worse by overuse of antibiotics and not finishing the course.",
+  "points": [
+   {
+    "label": "Random mutation",
+    "kw": [
+     "mutation"
+    ]
+   },
+   {
+    "label": "Resistant bacteria survive",
+    "kw": [
+     "surviv"
+    ]
+   },
+   {
+    "label": "Reproduce and pass on gene",
+    "kw": [
+     "reproduc",
+     "pass on",
+     "passed on"
+    ]
+   },
+   {
+    "label": "Population of resistant bacteria increases",
+    "kw": [
+     "increase",
+     "spread",
+     "population"
+    ]
+   },
+   {
+    "label": "Natural selection / overuse",
+    "kw": [
+     "natural selection",
+     "overuse",
+     "overprescri",
+     "course"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l016",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Evolution",
+  "q": "Explain how natural selection leads to evolution.",
+  "model": "There is variation within a population due to mutations in genes. Some individuals have characteristics that make them better adapted to their environment. These individuals are more likely to survive, compete successfully and reproduce. They pass on their advantageous alleles to their offspring. Over many generations, the frequency of these alleles increases, and the species evolves.",
+  "points": [
+   {
+    "label": "Variation from mutations",
+    "kw": [
+     "variation",
+     "mutation"
+    ]
+   },
+   {
+    "label": "Better adapted",
+    "kw": [
+     "adapt"
+    ]
+   },
+   {
+    "label": "Survive and reproduce",
+    "kw": [
+     "surviv",
+     "reproduc"
+    ]
+   },
+   {
+    "label": "Pass on alleles",
+    "kw": [
+     "pass on",
+     "passed on",
+     "offspring"
+    ]
+   },
+   {
+    "label": "Over many generations",
+    "kw": [
+     "generation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l017",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Explain how the kidneys control the water content of the blood.",
+  "model": "The hypothalamus detects when the water content of the blood is too low. The pituitary gland releases more ADH into the blood. ADH makes the kidney tubules more permeable to water. More water is reabsorbed back into the blood. This produces a small volume of concentrated urine, so the water content returns to normal.",
+  "points": [
+   {
+    "label": "Hypothalamus detects",
+    "kw": [
+     "hypothalamus"
+    ]
+   },
+   {
+    "label": "Pituitary releases ADH",
+    "kw": [
+     "pituitary",
+     "adh"
+    ]
+   },
+   {
+    "label": "Tubules more permeable",
+    "kw": [
+     "permeable"
+    ]
+   },
+   {
+    "label": "More water reabsorbed",
+    "kw": [
+     "reabsorb"
+    ]
+   },
+   {
+    "label": "Small volume of concentrated urine",
+    "kw": [
+     "concentrated",
+     "small volume",
+     "less urine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l018",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Explain how the eye focuses on a near object.",
+  "model": "The ciliary muscles contract. This causes the suspensory ligaments to slacken. The lens becomes thicker and more curved. This refracts light more strongly. So light rays focus on the retina, giving a clear image of the near object.",
+  "points": [
+   {
+    "label": "Ciliary muscles contract",
+    "kw": [
+     "ciliary"
+    ]
+   },
+   {
+    "label": "Suspensory ligaments slacken",
+    "kw": [
+     "suspensory",
+     "slack",
+     "loosen"
+    ]
+   },
+   {
+    "label": "Lens thicker / more curved",
+    "kw": [
+     "thick",
+     "fat",
+     "curved",
+     "round"
+    ]
+   },
+   {
+    "label": "Refracts light more",
+    "kw": [
+     "refract",
+     "bend"
+    ]
+   },
+   {
+    "label": "Focused on retina",
+    "kw": [
+     "retina"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l019",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "Describe the main stages of genetic engineering to produce human insulin.",
+  "model": "The gene for human insulin is cut out of human DNA using restriction enzymes. A bacterial plasmid is cut open with the same restriction enzyme, leaving matching sticky ends. The insulin gene is inserted into the plasmid and joined using ligase enzymes. The recombinant plasmid acts as a vector and is put into a bacterium. The bacteria multiply in a fermenter and produce human insulin.",
+  "points": [
+   {
+    "label": "Restriction enzymes cut gene",
+    "kw": [
+     "restriction"
+    ]
+   },
+   {
+    "label": "Plasmid cut / sticky ends",
+    "kw": [
+     "plasmid",
+     "sticky"
+    ]
+   },
+   {
+    "label": "Ligase joins",
+    "kw": [
+     "ligase"
+    ]
+   },
+   {
+    "label": "Vector put into bacterium",
+    "kw": [
+     "vector",
+     "bacteri"
+    ]
+   },
+   {
+    "label": "Bacteria multiply, produce insulin",
+    "kw": [
+     "multiply",
+     "fermenter",
+     "reproduce",
+     "produce insulin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l020",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "Evaluate the effects of deforestation.",
+  "model": "Deforestation is done to provide land for cattle and rice fields and to grow crops for biofuels. It reduces biodiversity because habitats are destroyed. Less carbon dioxide is removed by photosynthesis, and burning trees releases more carbon dioxide, contributing to global warming. Fewer trees also lock up less carbon. However, it can provide land and income for local people.",
+  "points": [
+   {
+    "label": "Reasons: farming / biofuels",
+    "kw": [
+     "cattle",
+     "rice",
+     "crop",
+     "farm",
+     "biofuel",
+     "land"
+    ]
+   },
+   {
+    "label": "Habitat loss, reduced biodiversity",
+    "kw": [
+     "biodiversity",
+     "habitat"
+    ]
+   },
+   {
+    "label": "Less CO₂ removed by photosynthesis",
+    "kw": [
+     "photosynthesis",
+     "removed"
+    ]
+   },
+   {
+    "label": "Burning releases CO₂ / global warming",
+    "kw": [
+     "burn",
+     "global warming",
+     "climate"
+    ]
+   },
+   {
+    "label": "Evaluation: income / land for people",
+    "kw": [
+     "income",
+     "however",
+     "people",
+     "economic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l021",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Bioenergetics",
+  "q": "Explain what happens in the body during vigorous exercise.",
+  "model": "During exercise, muscles need more energy so the rate of respiration increases. The heart rate and breathing rate increase to supply more oxygen and glucose and remove carbon dioxide. If not enough oxygen is supplied, muscles respire anaerobically, producing lactic acid. This causes muscle fatigue. After exercise, an oxygen debt must be repaid to break down the lactic acid in the liver.",
+  "points": [
+   {
+    "label": "More respiration / energy needed",
+    "kw": [
+     "respiration",
+     "energy"
+    ]
+   },
+   {
+    "label": "Heart and breathing rate rise",
+    "kw": [
+     "heart rate",
+     "breathing"
+    ]
+   },
+   {
+    "label": "Anaerobic respiration → lactic acid",
+    "kw": [
+     "anaerobic",
+     "lactic"
+    ]
+   },
+   {
+    "label": "Muscle fatigue",
+    "kw": [
+     "fatigue",
+     "tired"
+    ]
+   },
+   {
+    "label": "Oxygen debt repaid in liver",
+    "kw": [
+     "oxygen debt",
+     "liver"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l022",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Organisation",
+  "q": "Explain the factors that affect the rate of transpiration.",
+  "model": "Transpiration is the loss of water vapour from leaves through the stomata. Higher temperature increases the rate because water molecules evaporate and diffuse faster. Higher light intensity opens more stomata. Wind (air movement) removes water vapour, keeping a steep concentration gradient. Higher humidity decreases the rate because the concentration gradient is smaller.",
+  "points": [
+   {
+    "label": "Water lost through stomata",
+    "kw": [
+     "stomata"
+    ]
+   },
+   {
+    "label": "Temperature",
+    "kw": [
+     "temperature"
+    ]
+   },
+   {
+    "label": "Light intensity",
+    "kw": [
+     "light"
+    ]
+   },
+   {
+    "label": "Wind / air movement",
+    "kw": [
+     "wind",
+     "air movement"
+    ]
+   },
+   {
+    "label": "Humidity",
+    "kw": [
+     "humid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m031",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Organisation",
+  "q": "What are the four main components of blood?",
+  "model": "Red blood cells, white blood cells, platelets and plasma.",
+  "points": [
+   {
+    "label": "Red and white blood cells",
+    "kw": [
+     "red && white"
+    ]
+   },
+   {
+    "label": "Platelets",
+    "kw": [
+     "platelet"
+    ]
+   },
+   {
+    "label": "Plasma",
+    "kw": [
+     "plasma"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m032",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Infection",
+  "q": "What is a monoclonal antibody and give one use?",
+  "model": "An antibody produced from a single clone of cells that targets one specific antigen; used in pregnancy tests or to target cancer cells.",
+  "points": [
+   {
+    "label": "Single clone / one specific antigen",
+    "kw": [
+     "clone",
+     "specific"
+    ]
+   },
+   {
+    "label": "Use: pregnancy test / cancer / diagnosis",
+    "kw": [
+     "pregnancy",
+     "cancer",
+     "diagnos",
+     "detect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m033",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ecology",
+  "q": "Distinguish between biotic and abiotic factors, with an example of each.",
+  "model": "Biotic factors are living factors, such as predators or disease; abiotic factors are non-living, such as temperature or light intensity.",
+  "points": [
+   {
+    "label": "Biotic = living, e.g. predators",
+    "kw": [
+     "living && predator",
+     "living && disease",
+     "living && competition",
+     "living && food"
+    ]
+   },
+   {
+    "label": "Abiotic = non-living, e.g. temperature",
+    "kw": [
+     "non-living",
+     "nonliving"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-m034",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "Why is sexual reproduction an advantage for a species?",
+  "model": "It produces genetic variation in the offspring, so if the environment changes some individuals are likely to survive (natural selection).",
+  "points": [
+   {
+    "label": "Genetic variation",
+    "kw": [
+     "variation"
+    ]
+   },
+   {
+    "label": "Survive environmental change",
+    "kw": [
+     "surviv",
+     "environment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l023",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ecology",
+  "q": "Describe how to estimate the population of daisies on a school field using quadrats.",
+  "model": "Measure the area of the field. Place a 1 m² quadrat at random coordinates, using a random number generator, to avoid bias. Count the daisies in each quadrat and repeat for at least ten quadrats. Calculate the mean number of daisies per quadrat. Multiply the mean by the total area of the field to estimate the population.",
+  "points": [
+   {
+    "label": "Measure field area",
+    "kw": [
+     "area of the field",
+     "total area",
+     "measure the area"
+    ]
+   },
+   {
+    "label": "Random placement",
+    "kw": [
+     "random"
+    ]
+   },
+   {
+    "label": "Count in many quadrats",
+    "kw": [
+     "count",
+     "repeat",
+     "ten"
+    ]
+   },
+   {
+    "label": "Mean per quadrat",
+    "kw": [
+     "mean",
+     "average"
+    ]
+   },
+   {
+    "label": "Mean × total area",
+    "kw": [
+     "multiply",
+     "×",
+     "x the"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l024",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Cells",
+  "q": "Explain how the structure of a sperm cell and a nerve cell relate to their functions.",
+  "model": "A sperm cell has a tail to swim to the egg and many mitochondria to release energy for movement. Its acrosome contains enzymes to digest through the egg's membrane. A nerve cell has a long axon to carry electrical impulses over long distances. It has branched dendrites to connect with many other nerve cells.",
+  "points": [
+   {
+    "label": "Sperm tail to swim",
+    "kw": [
+     "tail"
+    ]
+   },
+   {
+    "label": "Many mitochondria for energy",
+    "kw": [
+     "mitochondri"
+    ]
+   },
+   {
+    "label": "Acrosome enzymes",
+    "kw": [
+     "acrosome",
+     "enzyme"
+    ]
+   },
+   {
+    "label": "Long axon carries impulses",
+    "kw": [
+     "axon",
+     "long"
+    ]
+   },
+   {
+    "label": "Dendrites connect to other cells",
+    "kw": [
+     "dendrite",
+     "branch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-gcse-l025",
+  "subject": "biology",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Inheritance",
+  "q": "Describe the structure of DNA and how it codes for proteins.",
+  "model": "DNA is a polymer made of two strands forming a double helix. It is made of repeating units called nucleotides, each with a sugar, a phosphate and one of four bases (A, T, C, G). The bases pair up, with A pairing with T and C with G. A sequence of three bases codes for one amino acid. The order of bases in a gene determines the order of amino acids in a protein.",
+  "points": [
+   {
+    "label": "Double helix polymer",
+    "kw": [
+     "double helix",
+     "polymer"
+    ]
+   },
+   {
+    "label": "Nucleotides: sugar, phosphate, base",
+    "kw": [
+     "nucleotide",
+     "phosphate"
+    ]
+   },
+   {
+    "label": "A–T and C–G pairing",
+    "kw": [
+     "a with t",
+     "a-t",
+     "a and t",
+     "pairs with",
+     "pairing with t",
+     "a pairs"
+    ]
+   },
+   {
+    "label": "Three bases code for one amino acid",
+    "kw": [
+     "three bases",
+     "triplet",
+     "3 bases"
+    ]
+   },
+   {
+    "label": "Base order → amino acid order",
+    "kw": [
+     "order",
+     "sequence"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s001",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "What is the relative charge of an electron?",
+  "model": "−1",
+  "points": [
+   {
+    "label": "−1",
+    "kw": [
+     "#-1",
+     "minus one",
+     "negative one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s002",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "What is the relative mass of a proton?",
+  "model": "1",
+  "points": [
+   {
+    "label": "1",
+    "kw": [
+     "=1",
+     "=one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s003",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "What does the atomic number of an element tell you?",
+  "model": "The number of protons",
+  "points": [
+   {
+    "label": "Number of protons",
+    "kw": [
+     "proton"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s004",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "What is the chemical symbol for sodium?",
+  "model": "Na",
+  "points": [
+   {
+    "label": "Na",
+    "kw": [
+     "=na",
+     "=na+",
+     "is na"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s005",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Periodic table",
+  "q": "What is the name of Group 1 of the periodic table?",
+  "model": "The alkali metals",
+  "points": [
+   {
+    "label": "Alkali metals",
+    "kw": [
+     "alkali"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s006",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Periodic table",
+  "q": "What is the name of Group 7 of the periodic table?",
+  "model": "The halogens",
+  "points": [
+   {
+    "label": "Halogens",
+    "kw": [
+     "halogen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s007",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Periodic table",
+  "q": "What is the name of Group 0 of the periodic table?",
+  "model": "The noble gases",
+  "points": [
+   {
+    "label": "Noble gases",
+    "kw": [
+     "noble"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s008",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "What type of bonding occurs between a metal and a non-metal?",
+  "model": "Ionic bonding",
+  "points": [
+   {
+    "label": "Ionic",
+    "kw": [
+     "ionic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s009",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "What type of bonding occurs between two non-metals?",
+  "model": "Covalent bonding",
+  "points": [
+   {
+    "label": "Covalent",
+    "kw": [
+     "covalent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s010",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Chemical changes",
+  "q": "What is the pH of a neutral solution?",
+  "model": "7",
+  "points": [
+   {
+    "label": "7",
+    "kw": [
+     "#7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s011",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Chemical changes",
+  "q": "What colour is universal indicator in a strong acid?",
+  "model": "Red",
+  "points": [
+   {
+    "label": "Red",
+    "kw": [
+     "red"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s012",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Chemical changes",
+  "q": "Which gas is produced when a metal reacts with an acid?",
+  "model": "Hydrogen",
+  "points": [
+   {
+    "label": "Hydrogen",
+    "kw": [
+     "hydrogen",
+     "h2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s013",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atmosphere",
+  "q": "What is the approximate percentage of nitrogen in the atmosphere?",
+  "model": "About 78% (four-fifths)",
+  "points": [
+   {
+    "label": "78% / 80%",
+    "kw": [
+     "#78",
+     "#80",
+     "four fifths",
+     "4/5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s014",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Analysis",
+  "q": "Which gas relights a glowing splint?",
+  "model": "Oxygen",
+  "points": [
+   {
+    "label": "Oxygen",
+    "kw": [
+     "oxygen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s015",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Analysis",
+  "q": "Which gas turns limewater milky (cloudy)?",
+  "model": "Carbon dioxide",
+  "points": [
+   {
+    "label": "Carbon dioxide",
+    "kw": [
+     "carbon dioxide",
+     "co2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s016",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Analysis",
+  "q": "Which gas burns with a squeaky pop?",
+  "model": "Hydrogen",
+  "points": [
+   {
+    "label": "Hydrogen",
+    "kw": [
+     "hydrogen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s017",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "What is the main source of hydrocarbons such as alkanes?",
+  "model": "Crude oil",
+  "points": [
+   {
+    "label": "Crude oil",
+    "kw": [
+     "crude oil",
+     "oil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s018",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Atomic structure",
+  "q": "What are atoms of the same element with different numbers of neutrons called?",
+  "model": "Isotopes",
+  "points": [
+   {
+    "label": "Isotopes",
+    "kw": [
+     "isotope"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s019",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Atomic structure",
+  "q": "What is the electronic configuration of sodium (atomic number 11)?",
+  "model": "2,8,1",
+  "points": [
+   {
+    "label": "2,8,1",
+    "kw": [
+     "2,8,1",
+     "2.8.1",
+     "2 8 1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s020",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Quantitative",
+  "q": "What is the relative formula mass of H₂O (H = 1, O = 16)?",
+  "model": "18",
+  "points": [
+   {
+    "label": "18",
+    "kw": [
+     "#18"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s021",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Quantitative",
+  "q": "What is the relative formula mass of CO₂ (C = 12, O = 16)?",
+  "model": "44",
+  "points": [
+   {
+    "label": "44",
+    "kw": [
+     "#44"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s022",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Quantitative",
+  "q": "What is the value of the Avogadro constant?",
+  "model": "6.02 × 10²³ per mole",
+  "points": [
+   {
+    "label": "6.02 × 10²³",
+    "kw": [
+     "6.02",
+     "#6.02e23"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s023",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Bonding",
+  "q": "What is the name of the regular structure of oppositely charged ions in a compound such as NaCl?",
+  "model": "A giant ionic lattice",
+  "points": [
+   {
+    "label": "Giant ionic lattice",
+    "kw": [
+     "lattice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s024",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Bonding",
+  "q": "Which form of carbon has layers and conducts electricity?",
+  "model": "Graphite",
+  "points": [
+   {
+    "label": "Graphite",
+    "kw": [
+     "graphite",
+     "graphene"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s025",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Chemical changes",
+  "q": "What ion makes a solution acidic?",
+  "model": "H⁺ (hydrogen ion)",
+  "points": [
+   {
+    "label": "H⁺",
+    "kw": [
+     "h+",
+     "hydrogen ion",
+     "h^+"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s026",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Chemical changes",
+  "q": "What ion makes a solution alkaline?",
+  "model": "OH⁻ (hydroxide ion)",
+  "points": [
+   {
+    "label": "OH⁻",
+    "kw": [
+     "oh-",
+     "hydroxide",
+     "oh^-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s027",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Chemical changes",
+  "q": "What is the salt formed when hydrochloric acid reacts with sodium hydroxide?",
+  "model": "Sodium chloride",
+  "points": [
+   {
+    "label": "Sodium chloride",
+    "kw": [
+     "sodium chloride",
+     "nacl"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s028",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Energy changes",
+  "q": "What type of reaction releases energy to the surroundings?",
+  "model": "Exothermic",
+  "points": [
+   {
+    "label": "Exothermic",
+    "kw": [
+     "exothermic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s029",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Rates",
+  "q": "What is a substance that speeds up a reaction without being used up called?",
+  "model": "A catalyst",
+  "points": [
+   {
+    "label": "Catalyst",
+    "kw": [
+     "catalyst"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s030",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "What is the general formula of the alkanes?",
+  "model": "CnH2n+2",
+  "points": [
+   {
+    "label": "CnH2n+2",
+    "kw": [
+     "cnh2n+2",
+     "c_nh_2n+2",
+     "cnh(2n+2)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s031",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Which reagent tests for alkenes, turning from orange to colourless?",
+  "model": "Bromine water",
+  "points": [
+   {
+    "label": "Bromine water",
+    "kw": [
+     "bromine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s032",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "What is the functional group of alcohols?",
+  "model": "–OH (hydroxyl group)",
+  "points": [
+   {
+    "label": "–OH",
+    "kw": [
+     "-oh",
+     "oh group",
+     "hydroxyl"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s033",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Electrolysis",
+  "q": "In electrolysis, which electrode do positive ions move to?",
+  "model": "The cathode (negative electrode)",
+  "points": [
+   {
+    "label": "Cathode",
+    "kw": [
+     "cathode",
+     "negative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s034",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Electrolysis",
+  "q": "Why is cryolite used in the extraction of aluminium?",
+  "model": "To lower the melting point of aluminium oxide",
+  "points": [
+   {
+    "label": "Lowers melting point",
+    "kw": [
+     "melting point",
+     "lower"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s035",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Reactivity",
+  "q": "Which metal is extracted from its ore by electrolysis rather than by reduction with carbon: iron or aluminium?",
+  "model": "Aluminium",
+  "points": [
+   {
+    "label": "Aluminium",
+    "kw": [
+     "aluminium",
+     "aluminum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s036",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Quantitative",
+  "q": "How many moles are in 36 g of water (Mr = 18)?",
+  "model": "2 moles",
+  "points": [
+   {
+    "label": "2",
+    "kw": [
+     "#2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s037",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Equilibrium",
+  "q": "What symbol shows a reversible reaction?",
+  "model": "⇌",
+  "points": [
+   {
+    "label": "⇌",
+    "kw": [
+     "⇌",
+     "two arrows",
+     "double arrow",
+     "reversible arrow",
+     "half arrows"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s038",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Analysis",
+  "q": "What colour flame does a potassium compound give?",
+  "model": "Lilac",
+  "points": [
+   {
+    "label": "Lilac",
+    "kw": [
+     "lilac"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s039",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Analysis",
+  "q": "What colour precipitate forms when sodium hydroxide is added to copper(II) ions?",
+  "model": "Blue",
+  "points": [
+   {
+    "label": "Blue",
+    "kw": [
+     "blue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s040",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Analysis",
+  "q": "What does a silver nitrate test give with chloride ions?",
+  "model": "A white precipitate",
+  "points": [
+   {
+    "label": "White precipitate",
+    "kw": [
+     "white"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-s041",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Atmosphere",
+  "q": "Name a greenhouse gas other than carbon dioxide.",
+  "model": "Methane (or water vapour)",
+  "points": [
+   {
+    "label": "Methane / water vapour",
+    "kw": [
+     "methane",
+     "water vapour",
+     "water vapor",
+     "nitrous oxide"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m001",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "Describe the plum pudding model of the atom.",
+  "model": "A ball of positive charge with negative electrons embedded in it.",
+  "points": [
+   {
+    "label": "Ball of positive charge",
+    "kw": [
+     "positive"
+    ]
+   },
+   {
+    "label": "Electrons embedded",
+    "kw": [
+     "electron",
+     "negative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m002",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "What is the difference between an element, a compound and a mixture?",
+  "model": "An element contains only one type of atom; a compound has two or more elements chemically combined; a mixture has substances not chemically combined.",
+  "points": [
+   {
+    "label": "Element: one type of atom",
+    "kw": [
+     "one type"
+    ]
+   },
+   {
+    "label": "Compound: chemically combined",
+    "kw": [
+     "chemically combined",
+     "chemically bonded",
+     "bonded"
+    ]
+   },
+   {
+    "label": "Mixture: not chemically combined",
+    "kw": [
+     "not chemically",
+     "not combined",
+     "not bonded"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m003",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Separation",
+  "q": "How would you separate salt from salt water?",
+  "model": "Use crystallisation (or evaporation): heat the solution to evaporate the water, leaving salt crystals.",
+  "points": [
+   {
+    "label": "Crystallisation / evaporation",
+    "kw": [
+     "crystallis",
+     "evaporat"
+    ]
+   },
+   {
+    "label": "Heat to remove water",
+    "kw": [
+     "heat",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m004",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Separation",
+  "q": "What is chromatography used for?",
+  "model": "To separate mixtures of soluble substances, such as dyes in ink, based on how they move through the paper with a solvent.",
+  "points": [
+   {
+    "label": "Separate soluble mixtures",
+    "kw": [
+     "separate",
+     "mixture"
+    ]
+   },
+   {
+    "label": "Dyes / inks / solvent",
+    "kw": [
+     "dye",
+     "ink",
+     "solvent",
+     "paper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m005",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Periodic table",
+  "q": "Why do elements in the same group have similar chemical properties?",
+  "model": "They have the same number of electrons in their outer shell.",
+  "points": [
+   {
+    "label": "Same number of outer electrons",
+    "kw": [
+     "outer shell",
+     "outer electron",
+     "same number of electrons"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m006",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Chemical changes",
+  "q": "Write the general word equation for acid + metal hydroxide.",
+  "model": "Acid + metal hydroxide → salt + water",
+  "points": [
+   {
+    "label": "Salt",
+    "kw": [
+     "salt"
+    ]
+   },
+   {
+    "label": "Water",
+    "kw": [
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m007",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Chemical changes",
+  "q": "Write the general word equation for acid + metal carbonate.",
+  "model": "Acid + metal carbonate → salt + water + carbon dioxide",
+  "points": [
+   {
+    "label": "Salt + water",
+    "kw": [
+     "salt && water"
+    ]
+   },
+   {
+    "label": "Carbon dioxide",
+    "kw": [
+     "carbon dioxide",
+     "co2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m008",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Rates",
+  "q": "Name four factors that affect the rate of a reaction.",
+  "model": "Temperature, concentration (or pressure for gases), surface area and the presence of a catalyst.",
+  "points": [
+   {
+    "label": "Temperature",
+    "kw": [
+     "temperature"
+    ]
+   },
+   {
+    "label": "Concentration / pressure",
+    "kw": [
+     "concentration",
+     "pressure"
+    ]
+   },
+   {
+    "label": "Surface area",
+    "kw": [
+     "surface area"
+    ]
+   },
+   {
+    "label": "Catalyst",
+    "kw": [
+     "catalyst"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m009",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Atmosphere",
+  "q": "What is a pure substance in chemistry?",
+  "model": "A single element or compound that is not mixed with any other substance; it melts and boils at a fixed temperature.",
+  "points": [
+   {
+    "label": "Single element or compound",
+    "kw": [
+     "single",
+     "one substance",
+     "only one"
+    ]
+   },
+   {
+    "label": "Fixed melting/boiling point",
+    "kw": [
+     "melting point",
+     "boiling point",
+     "fixed",
+     "specific"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m010",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "What is fractional distillation used for?",
+  "model": "To separate crude oil into fractions of hydrocarbons with similar boiling points.",
+  "points": [
+   {
+    "label": "Separate crude oil",
+    "kw": [
+     "crude oil"
+    ]
+   },
+   {
+    "label": "Into fractions by boiling point",
+    "kw": [
+     "fraction",
+     "boiling point"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m011",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Atomic structure",
+  "q": "What did Rutherford's alpha scattering experiment show?",
+  "model": "Most alpha particles passed straight through, so the atom is mostly empty space; a few were deflected, showing a small, dense, positive nucleus.",
+  "points": [
+   {
+    "label": "Mostly empty space",
+    "kw": [
+     "empty space"
+    ]
+   },
+   {
+    "label": "Small, dense, positive nucleus",
+    "kw": [
+     "nucleus",
+     "positive",
+     "dense"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m012",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Bonding",
+  "q": "Why do ionic compounds have high melting points?",
+  "model": "They have strong electrostatic forces of attraction between oppositely charged ions in a giant lattice, which need lots of energy to overcome.",
+  "points": [
+   {
+    "label": "Strong electrostatic attraction",
+    "kw": [
+     "electrostatic",
+     "strong"
+    ]
+   },
+   {
+    "label": "Oppositely charged ions / lattice",
+    "kw": [
+     "ions",
+     "lattice"
+    ]
+   },
+   {
+    "label": "Lots of energy to overcome",
+    "kw": [
+     "energy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m013",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Bonding",
+  "q": "Why can ionic compounds conduct electricity when molten but not when solid?",
+  "model": "When molten (or dissolved) the ions are free to move and carry charge; in a solid they are fixed in the lattice.",
+  "points": [
+   {
+    "label": "Molten: ions free to move",
+    "kw": [
+     "free to move",
+     "move"
+    ]
+   },
+   {
+    "label": "Solid: ions fixed",
+    "kw": [
+     "fixed",
+     "can't move",
+     "cannot move",
+     "held"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m014",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Bonding",
+  "q": "Why do simple molecular substances have low boiling points?",
+  "model": "Only weak intermolecular forces between molecules need to be overcome, not the strong covalent bonds.",
+  "points": [
+   {
+    "label": "Weak intermolecular forces",
+    "kw": [
+     "intermolecular",
+     "between molecules"
+    ]
+   },
+   {
+    "label": "Covalent bonds not broken",
+    "kw": [
+     "covalent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m015",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Bonding",
+  "q": "Explain why metals conduct electricity.",
+  "model": "Metals contain delocalised electrons which are free to move through the structure and carry charge.",
+  "points": [
+   {
+    "label": "Delocalised electrons",
+    "kw": [
+     "delocalised",
+     "delocalized",
+     "free electrons",
+     "sea of electrons"
+    ]
+   },
+   {
+    "label": "Move and carry charge",
+    "kw": [
+     "move",
+     "carry"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m016",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Quantitative",
+  "q": "State the law of conservation of mass.",
+  "model": "No atoms are lost or made during a chemical reaction, so the mass of the products equals the mass of the reactants.",
+  "points": [
+   {
+    "label": "No atoms lost or made",
+    "kw": [
+     "atoms"
+    ]
+   },
+   {
+    "label": "Mass products = mass reactants",
+    "kw": [
+     "products && reactants",
+     "equal",
+     "same"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m017",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Reactivity",
+  "q": "What is meant by oxidation and reduction in terms of oxygen?",
+  "model": "Oxidation is the gain of oxygen; reduction is the loss of oxygen.",
+  "points": [
+   {
+    "label": "Oxidation = gain of oxygen",
+    "kw": [
+     "gain"
+    ]
+   },
+   {
+    "label": "Reduction = loss of oxygen",
+    "kw": [
+     "loss",
+     "lose"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m018",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Reactivity",
+  "q": "Why does a more reactive metal displace a less reactive one from a solution of its salt?",
+  "model": "The more reactive metal loses electrons more easily, so it forms ions and pushes the less reactive metal out of the compound.",
+  "points": [
+   {
+    "label": "More reactive metal",
+    "kw": [
+     "more reactive"
+    ]
+   },
+   {
+    "label": "Loses electrons / forms ions more easily",
+    "kw": [
+     "electron",
+     "ion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m019",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Energy changes",
+  "q": "What is activation energy?",
+  "model": "The minimum amount of energy that particles must have to react when they collide.",
+  "points": [
+   {
+    "label": "Minimum energy",
+    "kw": [
+     "minimum"
+    ]
+   },
+   {
+    "label": "Needed to react on collision",
+    "kw": [
+     "react",
+     "collide",
+     "collision"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m020",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Electrolysis",
+  "q": "What is electrolysis?",
+  "model": "The decomposition of an ionic compound, when molten or in solution, using electricity.",
+  "points": [
+   {
+    "label": "Breaking down / decomposing a compound",
+    "kw": [
+     "break",
+     "decompos",
+     "split"
+    ]
+   },
+   {
+    "label": "Using electricity / electric current",
+    "kw": [
+     "electric",
+     "current"
+    ]
+   },
+   {
+    "label": "Ionic compound molten or dissolved",
+    "kw": [
+     "ionic",
+     "molten",
+     "solution",
+     "aqueous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m021",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Chemical changes",
+  "q": "What is the difference between a strong and a weak acid?",
+  "model": "A strong acid is fully ionised in water (e.g. hydrochloric acid); a weak acid is only partially ionised (e.g. ethanoic acid).",
+  "points": [
+   {
+    "label": "Strong: fully ionised",
+    "kw": [
+     "fully",
+     "completely"
+    ]
+   },
+   {
+    "label": "Weak: partially ionised",
+    "kw": [
+     "partial"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m022",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Chemical changes",
+  "q": "What is the difference between a dilute and a weak acid?",
+  "model": "Dilute refers to a low concentration of acid in water; weak refers to how much the acid ionises (only partially).",
+  "points": [
+   {
+    "label": "Dilute = low concentration",
+    "kw": [
+     "concentration",
+     "amount"
+    ]
+   },
+   {
+    "label": "Weak = partially ionises",
+    "kw": [
+     "ionis",
+     "ioniz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m023",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Rates",
+  "q": "Use collision theory to explain why increasing temperature increases the rate of reaction.",
+  "model": "Particles move faster, so they collide more frequently, and more collisions have energy greater than the activation energy, so more are successful.",
+  "points": [
+   {
+    "label": "Particles move faster",
+    "kw": [
+     "faster",
+     "more energy",
+     "kinetic"
+    ]
+   },
+   {
+    "label": "More frequent collisions",
+    "kw": [
+     "frequent",
+     "more collisions"
+    ]
+   },
+   {
+    "label": "More collisions exceed activation energy",
+    "kw": [
+     "activation",
+     "successful"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m024",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Equilibrium",
+  "q": "What is dynamic equilibrium?",
+  "model": "In a reversible reaction in a closed system, the forward and reverse reactions happen at the same rate, so concentrations stay constant.",
+  "points": [
+   {
+    "label": "Forward and reverse rates equal",
+    "kw": [
+     "same rate",
+     "equal rate",
+     "rates are equal",
+     "forward && reverse"
+    ]
+   },
+   {
+    "label": "Closed system / concentrations constant",
+    "kw": [
+     "closed",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m025",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Equilibrium",
+  "q": "State Le Chatelier's principle.",
+  "model": "If a system at equilibrium is subjected to a change in conditions, the position of equilibrium shifts to counteract the change.",
+  "points": [
+   {
+    "label": "Change in conditions",
+    "kw": [
+     "change"
+    ]
+   },
+   {
+    "label": "Equilibrium shifts to counteract/oppose it",
+    "kw": [
+     "counteract",
+     "oppose",
+     "reduce the effect",
+     "shifts"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m026",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "What is cracking and why is it useful?",
+  "model": "Cracking breaks long-chain hydrocarbons into shorter, more useful ones such as petrol and alkenes, using heat and a catalyst; demand for short chains exceeds supply.",
+  "points": [
+   {
+    "label": "Breaks long chains into shorter ones",
+    "kw": [
+     "long",
+     "short",
+     "break"
+    ]
+   },
+   {
+    "label": "Produces alkenes / petrol, meets demand",
+    "kw": [
+     "alkene",
+     "petrol",
+     "demand",
+     "useful"
+    ]
+   },
+   {
+    "label": "Heat and catalyst / steam",
+    "kw": [
+     "catalyst",
+     "heat",
+     "steam"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m027",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "What is the difference between an alkane and an alkene?",
+  "model": "Alkanes are saturated hydrocarbons with only single C–C bonds; alkenes are unsaturated with a C=C double bond.",
+  "points": [
+   {
+    "label": "Alkanes saturated / single bonds",
+    "kw": [
+     "saturated",
+     "single"
+    ]
+   },
+   {
+    "label": "Alkenes have C=C double bond",
+    "kw": [
+     "double",
+     "c=c",
+     "unsaturated"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m028",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Atmosphere",
+  "q": "Describe how the early atmosphere changed to today's atmosphere.",
+  "model": "Volcanoes released carbon dioxide and water vapour; water condensed to form oceans that dissolved CO₂; algae and plants then photosynthesised, removing CO₂ and producing oxygen.",
+  "points": [
+   {
+    "label": "Volcanoes released CO₂",
+    "kw": [
+     "volcan"
+    ]
+   },
+   {
+    "label": "Oceans dissolved CO₂",
+    "kw": [
+     "ocean",
+     "dissolved"
+    ]
+   },
+   {
+    "label": "Photosynthesis produced oxygen",
+    "kw": [
+     "photosynthes",
+     "algae",
+     "plants"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m029",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Using resources",
+  "q": "What is a life cycle assessment (LCA)?",
+  "model": "An assessment of the environmental impact of a product at each stage: extracting raw materials, manufacturing, use and disposal.",
+  "points": [
+   {
+    "label": "Environmental impact",
+    "kw": [
+     "environment",
+     "impact"
+    ]
+   },
+   {
+    "label": "Stages: raw materials, manufacture, use, disposal",
+    "kw": [
+     "raw material",
+     "manufactur",
+     "disposal",
+     "stage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m030",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Using resources",
+  "q": "How is potable water produced from fresh water in the UK?",
+  "model": "Choose a suitable source, pass the water through filter beds to remove solids, then sterilise it with chlorine, ozone or UV light.",
+  "points": [
+   {
+    "label": "Filtering / filter beds",
+    "kw": [
+     "filter"
+    ]
+   },
+   {
+    "label": "Sterilising (chlorine, ozone, UV)",
+    "kw": [
+     "sterilis",
+     "chlorine",
+     "ozone",
+     "uv",
+     "ultraviolet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l001",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "Describe how sodium and chlorine form an ionic bond.",
+  "model": "Sodium is in Group 1 and has one electron in its outer shell. Chlorine is in Group 7 and has seven outer electrons. Sodium transfers its outer electron to chlorine. This forms a sodium ion, Na⁺, and a chloride ion, Cl⁻, both with full outer shells. The oppositely charged ions are held together by strong electrostatic attraction.",
+  "points": [
+   {
+    "label": "Na has 1 outer electron",
+    "kw": [
+     "one electron",
+     "1 electron",
+     "one outer",
+     "group 1"
+    ]
+   },
+   {
+    "label": "Cl has 7 outer electrons",
+    "kw": [
+     "seven",
+     "7"
+    ]
+   },
+   {
+    "label": "Electron transferred Na → Cl",
+    "kw": [
+     "transfer",
+     "gives",
+     "loses"
+    ]
+   },
+   {
+    "label": "Na⁺ and Cl⁻ ions",
+    "kw": [
+     "na+",
+     "cl-",
+     "na^+",
+     "cl^-",
+     "positive && negative"
+    ]
+   },
+   {
+    "label": "Electrostatic attraction",
+    "kw": [
+     "electrostatic",
+     "attract"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l002",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Chemical changes",
+  "q": "Describe how to make pure, dry crystals of copper sulfate from copper oxide and sulfuric acid.",
+  "model": "Warm the dilute sulfuric acid in a beaker. Add insoluble copper oxide a little at a time, stirring, until it is in excess and no more dissolves. Filter the mixture to remove the excess copper oxide. Heat the filtrate gently to evaporate some water, then leave it to cool and crystallise. Pat the crystals dry with filter paper.",
+  "points": [
+   {
+    "label": "Warm acid",
+    "kw": [
+     "warm",
+     "heat"
+    ]
+   },
+   {
+    "label": "Add copper oxide in excess",
+    "kw": [
+     "excess"
+    ]
+   },
+   {
+    "label": "Filter off excess",
+    "kw": [
+     "filter"
+    ]
+   },
+   {
+    "label": "Evaporate then crystallise",
+    "kw": [
+     "evaporat",
+     "crystal"
+    ]
+   },
+   {
+    "label": "Dry crystals",
+    "kw": [
+     "dry"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l003",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Periodic table",
+  "q": "Describe the trend in reactivity of the Group 1 metals and explain it.",
+  "model": "Reactivity increases going down Group 1. The atoms get larger with more electron shells. The outer electron is further from the nucleus and more shielded by inner shells. So the attraction between the nucleus and the outer electron is weaker. This means the outer electron is lost more easily.",
+  "points": [
+   {
+    "label": "Reactivity increases down the group",
+    "kw": [
+     "increase"
+    ]
+   },
+   {
+    "label": "More shells / larger atoms",
+    "kw": [
+     "shell",
+     "larger",
+     "bigger"
+    ]
+   },
+   {
+    "label": "Outer electron further from nucleus",
+    "kw": [
+     "further",
+     "distance"
+    ]
+   },
+   {
+    "label": "Weaker attraction / shielding",
+    "kw": [
+     "weaker",
+     "shield"
+    ]
+   },
+   {
+    "label": "Electron lost more easily",
+    "kw": [
+     "lost",
+     "lose",
+     "easier"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l004",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Rates",
+  "q": "Describe how to investigate the effect of concentration on the rate of reaction between sodium thiosulfate and hydrochloric acid.",
+  "model": "Draw a black cross on paper and put a conical flask on top. Add a measured volume of sodium thiosulfate solution and then hydrochloric acid, starting a stopwatch. Time how long it takes for the cross to disappear as the solution goes cloudy. Repeat with different concentrations of sodium thiosulfate. Keep the volume and temperature the same for a fair test.",
+  "points": [
+   {
+    "label": "Black cross under flask",
+    "kw": [
+     "cross"
+    ]
+   },
+   {
+    "label": "Start stopwatch when acid added",
+    "kw": [
+     "stopwatch",
+     "timer",
+     "time"
+    ]
+   },
+   {
+    "label": "Cross disappears / cloudy",
+    "kw": [
+     "disappear",
+     "cloudy",
+     "precipitate"
+    ]
+   },
+   {
+    "label": "Vary concentration",
+    "kw": [
+     "concentration"
+    ]
+   },
+   {
+    "label": "Control volume and temperature",
+    "kw": [
+     "volume",
+     "temperature",
+     "fair"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l005",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Separation",
+  "q": "Describe how to carry out paper chromatography and calculate an Rf value.",
+  "model": "Draw a pencil line near the bottom of the chromatography paper and put a spot of the ink on it. Place the paper in a beaker of solvent with the solvent below the pencil line. Let the solvent move up the paper, carrying the dyes different distances. Remove the paper and mark the solvent front. Rf = distance moved by the spot ÷ distance moved by the solvent.",
+  "points": [
+   {
+    "label": "Pencil line",
+    "kw": [
+     "pencil"
+    ]
+   },
+   {
+    "label": "Solvent below the line",
+    "kw": [
+     "solvent",
+     "below"
+    ]
+   },
+   {
+    "label": "Dyes travel different distances",
+    "kw": [
+     "dye",
+     "different"
+    ]
+   },
+   {
+    "label": "Mark solvent front",
+    "kw": [
+     "solvent front",
+     "front"
+    ]
+   },
+   {
+    "label": "Rf = spot distance ÷ solvent distance",
+    "kw": [
+     "rf",
+     "distance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l006",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Atmosphere",
+  "q": "Explain how human activities increase the greenhouse effect and its possible consequences.",
+  "model": "Burning fossil fuels releases carbon dioxide, and farming cattle and landfill release methane. These greenhouse gases absorb infrared radiation emitted from the Earth's surface and re-emit it, warming the atmosphere. This leads to global warming and climate change. Consequences include rising sea levels, extreme weather and changes to habitats and food production.",
+  "points": [
+   {
+    "label": "Burning fossil fuels → CO₂",
+    "kw": [
+     "fossil",
+     "burn",
+     "combustion"
+    ]
+   },
+   {
+    "label": "Methane from farming / landfill",
+    "kw": [
+     "methane",
+     "cattle",
+     "landfill"
+    ]
+   },
+   {
+    "label": "Absorb infrared radiation",
+    "kw": [
+     "infrared",
+     "absorb",
+     "radiation"
+    ]
+   },
+   {
+    "label": "Global warming / climate change",
+    "kw": [
+     "global warming",
+     "climate"
+    ]
+   },
+   {
+    "label": "Consequence: sea levels / weather / habitats",
+    "kw": [
+     "sea level",
+     "weather",
+     "habitat",
+     "flood",
+     "ice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l007",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Quantitative",
+  "q": "Calculate the mass of magnesium oxide formed when 12 g of magnesium burns (2Mg + O₂ → 2MgO; Mg = 24, O = 16).",
+  "model": "Moles of magnesium = mass ÷ Ar = 12 ÷ 24 = 0.5 mol. From the equation, 2 mol of Mg gives 2 mol of MgO, so the ratio is 1:1 and 0.5 mol of MgO forms. The Mr of MgO is 24 + 16 = 40. Mass = moles × Mr = 0.5 × 40 = 20 g.",
+  "points": [
+   {
+    "label": "Moles Mg = 12 ÷ 24",
+    "kw": [
+     "12/24",
+     "12 ÷ 24",
+     "12 / 24"
+    ]
+   },
+   {
+    "label": "0.5 mol",
+    "kw": [
+     "#0.5"
+    ]
+   },
+   {
+    "label": "1:1 ratio",
+    "kw": [
+     "1:1",
+     "ratio"
+    ]
+   },
+   {
+    "label": "Mr MgO = 40",
+    "kw": [
+     "#40"
+    ]
+   },
+   {
+    "label": "Mass = 20 g",
+    "kw": [
+     "#20"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l008",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Bonding",
+  "q": "Explain the properties of diamond and graphite in terms of their structures.",
+  "model": "Both are giant covalent structures of carbon. In diamond, each carbon forms four strong covalent bonds, making it very hard with a high melting point. Diamond has no free electrons so it does not conduct electricity. In graphite, each carbon forms three bonds in layers with weak forces between them, so layers slide and it is soft. Each carbon has one delocalised electron, so graphite conducts electricity.",
+  "points": [
+   {
+    "label": "Giant covalent",
+    "kw": [
+     "giant covalent",
+     "covalent"
+    ]
+   },
+   {
+    "label": "Diamond: 4 bonds → hard, high mp",
+    "kw": [
+     "four",
+     "4 bonds",
+     "hard"
+    ]
+   },
+   {
+    "label": "Diamond does not conduct",
+    "kw": [
+     "no free",
+     "not conduct",
+     "doesn't conduct",
+     "does not conduct"
+    ]
+   },
+   {
+    "label": "Graphite: layers slide",
+    "kw": [
+     "layer",
+     "slide"
+    ]
+   },
+   {
+    "label": "Graphite: delocalised electrons conduct",
+    "kw": [
+     "delocalised",
+     "delocalized",
+     "free electron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l009",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Electrolysis",
+  "q": "Explain what happens during the electrolysis of molten lead bromide.",
+  "model": "When molten, the Pb²⁺ and Br⁻ ions are free to move. Positive lead ions move to the cathode, where they gain electrons and are reduced to lead metal. Negative bromide ions move to the anode, where they lose electrons and are oxidised to bromine. Bromine is seen as a brown gas at the anode, and molten lead collects at the cathode.",
+  "points": [
+   {
+    "label": "Ions free to move when molten",
+    "kw": [
+     "free to move",
+     "molten"
+    ]
+   },
+   {
+    "label": "Pb²⁺ to cathode, gains electrons",
+    "kw": [
+     "cathode",
+     "gain"
+    ]
+   },
+   {
+    "label": "Reduced to lead",
+    "kw": [
+     "reduc",
+     "lead"
+    ]
+   },
+   {
+    "label": "Br⁻ to anode, loses electrons",
+    "kw": [
+     "anode",
+     "lose"
+    ]
+   },
+   {
+    "label": "Oxidised to bromine",
+    "kw": [
+     "oxidis",
+     "oxidiz",
+     "bromine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l010",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Energy changes",
+  "q": "Describe how to investigate the temperature change when an acid reacts with an alkali.",
+  "model": "Measure a set volume of hydrochloric acid into a polystyrene cup placed in a beaker to reduce heat loss. Record the starting temperature with a thermometer. Add a measured volume of sodium hydroxide, stir and record the highest temperature reached. Calculate the temperature change. Repeat with different volumes and use a lid to reduce heat loss.",
+  "points": [
+   {
+    "label": "Polystyrene cup",
+    "kw": [
+     "polystyrene",
+     "insulat"
+    ]
+   },
+   {
+    "label": "Starting temperature",
+    "kw": [
+     "starting",
+     "initial"
+    ]
+   },
+   {
+    "label": "Add alkali and stir",
+    "kw": [
+     "stir",
+     "add"
+    ]
+   },
+   {
+    "label": "Highest temperature / change",
+    "kw": [
+     "highest",
+     "maximum",
+     "change"
+    ]
+   },
+   {
+    "label": "Lid / reduce heat loss",
+    "kw": [
+     "lid",
+     "heat loss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l011",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Reactivity",
+  "q": "Explain how iron is extracted from its ore in a blast furnace.",
+  "model": "Iron is less reactive than carbon, so it can be extracted by reduction with carbon. Coke (carbon) burns to form carbon dioxide, which reacts with more coke to form carbon monoxide. Carbon monoxide reduces iron(III) oxide to iron, forming carbon dioxide. The iron oxide loses oxygen, so it is reduced. Molten iron collects at the bottom of the furnace.",
+  "points": [
+   {
+    "label": "Iron less reactive than carbon",
+    "kw": [
+     "less reactive"
+    ]
+   },
+   {
+    "label": "Coke / carbon used",
+    "kw": [
+     "coke",
+     "carbon"
+    ]
+   },
+   {
+    "label": "Carbon monoxide reduces iron oxide",
+    "kw": [
+     "carbon monoxide",
+     "reduc"
+    ]
+   },
+   {
+    "label": "Iron oxide loses oxygen",
+    "kw": [
+     "lose",
+     "loses oxygen"
+    ]
+   },
+   {
+    "label": "Molten iron collects",
+    "kw": [
+     "molten",
+     "bottom",
+     "collect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l012",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "Describe the complete combustion of methane and why incomplete combustion is dangerous.",
+  "model": "In complete combustion, methane reacts with plenty of oxygen to produce carbon dioxide and water: CH₄ + 2O₂ → CO₂ + 2H₂O. When oxygen is limited, incomplete combustion produces carbon monoxide and soot (carbon). Carbon monoxide is toxic because it binds to haemoglobin, reducing the oxygen the blood can carry. It is colourless and odourless, so it is hard to detect.",
+  "points": [
+   {
+    "label": "Complete: plenty of oxygen",
+    "kw": [
+     "oxygen"
+    ]
+   },
+   {
+    "label": "CO₂ + water",
+    "kw": [
+     "carbon dioxide && water",
+     "co2 + 2h2o",
+     "co2+2h2o"
+    ]
+   },
+   {
+    "label": "Incomplete: carbon monoxide / soot",
+    "kw": [
+     "carbon monoxide",
+     "soot"
+    ]
+   },
+   {
+    "label": "Toxic: binds haemoglobin",
+    "kw": [
+     "haemoglobin",
+     "hemoglobin",
+     "toxic",
+     "poison"
+    ]
+   },
+   {
+    "label": "Colourless / odourless",
+    "kw": [
+     "colourless",
+     "odourless",
+     "odorless",
+     "colorless"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l013",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Analysis",
+  "q": "Describe how to identify the metal ion in an unknown compound using a flame test.",
+  "model": "Clean a nichrome wire loop by dipping it in hydrochloric acid and holding it in a blue Bunsen flame. Dip the loop into the solid sample. Hold it in the edge of the blue flame and observe the colour. Lithium gives crimson, sodium gives yellow, potassium gives lilac, calcium gives orange-red and copper gives green.",
+  "points": [
+   {
+    "label": "Clean nichrome wire in acid",
+    "kw": [
+     "nichrome",
+     "clean",
+     "wire"
+    ]
+   },
+   {
+    "label": "Blue Bunsen flame",
+    "kw": [
+     "blue flame",
+     "bunsen"
+    ]
+   },
+   {
+    "label": "Lithium crimson / sodium yellow",
+    "kw": [
+     "crimson",
+     "yellow"
+    ]
+   },
+   {
+    "label": "Potassium lilac",
+    "kw": [
+     "lilac"
+    ]
+   },
+   {
+    "label": "Calcium orange-red / copper green",
+    "kw": [
+     "orange",
+     "green"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l014",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Quantitative",
+  "q": "In a titration, 25.0 cm³ of NaOH was neutralised by 20.0 cm³ of 0.100 mol/dm³ HCl. Find the concentration of the NaOH.",
+  "model": "Moles of HCl = concentration × volume = 0.100 × (20.0 ÷ 1000) = 0.00200 mol. The equation NaOH + HCl → NaCl + H₂O shows a 1:1 ratio, so moles of NaOH = 0.00200 mol. Concentration = moles ÷ volume = 0.00200 ÷ (25.0 ÷ 1000). So the concentration of NaOH is 0.0800 mol/dm³.",
+  "points": [
+   {
+    "label": "Convert cm³ to dm³ (÷ 1000)",
+    "kw": [
+     "1000"
+    ]
+   },
+   {
+    "label": "Moles HCl = 0.00200",
+    "kw": [
+     "#0.002"
+    ]
+   },
+   {
+    "label": "1:1 ratio",
+    "kw": [
+     "1:1",
+     "ratio"
+    ]
+   },
+   {
+    "label": "Divide by 0.025 dm³",
+    "kw": [
+     "0.025",
+     "25.0 ÷ 1000",
+     "25/1000",
+     "25.0/1000"
+    ]
+   },
+   {
+    "label": "0.0800 mol/dm³",
+    "kw": [
+     "#0.08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l015",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Equilibrium",
+  "q": "Explain how changing conditions affects the yield of ammonia in the Haber process (N₂ + 3H₂ ⇌ 2NH₃, forward reaction exothermic).",
+  "model": "Increasing the pressure shifts the equilibrium to the right because there are fewer moles of gas on the product side, increasing the yield. Lowering the temperature also increases the yield because the forward reaction is exothermic. However, a low temperature makes the rate too slow, so a compromise of about 450 °C is used. A pressure of about 200 atmospheres is used, since higher pressures are expensive and dangerous. An iron catalyst increases the rate but does not affect the yield.",
+  "points": [
+   {
+    "label": "Higher pressure → fewer moles of gas, more yield",
+    "kw": [
+     "fewer moles",
+     "fewer molecules",
+     "pressure"
+    ]
+   },
+   {
+    "label": "Lower temperature → more yield (exothermic)",
+    "kw": [
+     "exothermic",
+     "lower temperature"
+    ]
+   },
+   {
+    "label": "Compromise ~450 °C for rate",
+    "kw": [
+     "450",
+     "compromise",
+     "rate"
+    ]
+   },
+   {
+    "label": "~200 atm, cost / safety",
+    "kw": [
+     "200",
+     "expensive",
+     "cost",
+     "danger",
+     "safety"
+    ]
+   },
+   {
+    "label": "Iron catalyst: rate not yield",
+    "kw": [
+     "iron",
+     "catalyst"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l016",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Electrolysis",
+  "q": "Predict and explain the products of electrolysing aqueous sodium chloride.",
+  "model": "The solution contains Na⁺, H⁺, Cl⁻ and OH⁻ ions. At the cathode, hydrogen is produced because hydrogen is less reactive than sodium. At the anode, chlorine is produced because chloride ions are halide ions and are discharged in preference to hydroxide. Sodium hydroxide solution remains. Chlorine bleaches damp litmus paper and hydrogen burns with a squeaky pop.",
+  "points": [
+   {
+    "label": "Ions present incl. H⁺ and OH⁻",
+    "kw": [
+     "h+",
+     "oh-",
+     "h^+",
+     "oh^-",
+     "hydrogen ion",
+     "hydroxide"
+    ]
+   },
+   {
+    "label": "Hydrogen at cathode",
+    "kw": [
+     "hydrogen && cathode"
+    ]
+   },
+   {
+    "label": "Sodium more reactive than hydrogen",
+    "kw": [
+     "less reactive",
+     "more reactive"
+    ]
+   },
+   {
+    "label": "Chlorine at anode (halide)",
+    "kw": [
+     "chlorine && anode"
+    ]
+   },
+   {
+    "label": "Sodium hydroxide remains",
+    "kw": [
+     "sodium hydroxide",
+     "naoh"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l017",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Describe how ethanol can be made by fermentation and state the conditions.",
+  "model": "Sugar (glucose) solution is mixed with yeast. Yeast contains enzymes that convert glucose into ethanol and carbon dioxide. The mixture is kept at around 30–35 °C, the optimum temperature for the enzymes. Anaerobic conditions are needed so the ethanol is not oxidised to ethanoic acid. When the ethanol concentration gets too high the yeast dies, so it is purified by fractional distillation.",
+  "points": [
+   {
+    "label": "Sugar + yeast",
+    "kw": [
+     "yeast"
+    ]
+   },
+   {
+    "label": "Glucose → ethanol + CO₂",
+    "kw": [
+     "carbon dioxide",
+     "co2"
+    ]
+   },
+   {
+    "label": "About 30–35 °C",
+    "kw": [
+     "30",
+     "35",
+     "37",
+     "warm"
+    ]
+   },
+   {
+    "label": "Anaerobic conditions",
+    "kw": [
+     "anaerobic",
+     "no oxygen",
+     "without oxygen",
+     "absence of oxygen"
+    ]
+   },
+   {
+    "label": "Fractional distillation to purify",
+    "kw": [
+     "distill",
+     "distil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l018",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Atomic structure",
+  "q": "Describe how the model of the atom developed from Dalton to Chadwick.",
+  "model": "Dalton described atoms as tiny solid spheres that could not be divided. Thomson discovered the electron and proposed the plum pudding model. Rutherford's alpha scattering experiment showed that the atom has a small, dense, positive nucleus. Bohr suggested that electrons orbit the nucleus at specific distances in shells. Chadwick later provided evidence for neutrons in the nucleus.",
+  "points": [
+   {
+    "label": "Dalton: solid spheres",
+    "kw": [
+     "dalton",
+     "solid sphere"
+    ]
+   },
+   {
+    "label": "Thomson: electron / plum pudding",
+    "kw": [
+     "plum pudding",
+     "thomson"
+    ]
+   },
+   {
+    "label": "Rutherford: nuclear model",
+    "kw": [
+     "rutherford",
+     "nucleus"
+    ]
+   },
+   {
+    "label": "Bohr: electron shells",
+    "kw": [
+     "bohr",
+     "shell",
+     "orbit"
+    ]
+   },
+   {
+    "label": "Chadwick: neutrons",
+    "kw": [
+     "chadwick",
+     "neutron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l019",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Rates",
+  "q": "Explain how a catalyst increases the rate of a reaction, using a reaction profile.",
+  "model": "A catalyst provides an alternative reaction pathway with a lower activation energy. On a reaction profile, the peak of the curve is lower with a catalyst, but the energies of the reactants and products are unchanged. More particles now have energy greater than the activation energy. So a greater proportion of collisions are successful, increasing the rate. The catalyst is not used up in the reaction.",
+  "points": [
+   {
+    "label": "Alternative pathway",
+    "kw": [
+     "alternative",
+     "pathway",
+     "route"
+    ]
+   },
+   {
+    "label": "Lower activation energy",
+    "kw": [
+     "lower activation",
+     "activation energy"
+    ]
+   },
+   {
+    "label": "Lower peak on profile",
+    "kw": [
+     "peak",
+     "hump",
+     "profile"
+    ]
+   },
+   {
+    "label": "More successful collisions",
+    "kw": [
+     "successful"
+    ]
+   },
+   {
+    "label": "Not used up",
+    "kw": [
+     "not used up",
+     "unchanged",
+     "not consumed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l020",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Using resources",
+  "q": "Compare the advantages and disadvantages of recycling metals such as aluminium.",
+  "model": "Recycling aluminium uses much less energy than extracting it from its ore by electrolysis. It conserves limited raw materials such as bauxite. It reduces waste going to landfill and reduces the environmental damage from mining. However, collecting, transporting and sorting the metal uses energy and costs money. It also requires people to separate their waste.",
+  "points": [
+   {
+    "label": "Less energy than extraction",
+    "kw": [
+     "less energy",
+     "energy"
+    ]
+   },
+   {
+    "label": "Conserves raw materials / ore",
+    "kw": [
+     "raw material",
+     "ore",
+     "bauxite",
+     "finite",
+     "limited"
+    ]
+   },
+   {
+    "label": "Less landfill / mining damage",
+    "kw": [
+     "landfill",
+     "mining",
+     "quarry"
+    ]
+   },
+   {
+    "label": "Disadvantage: collecting / transport / sorting",
+    "kw": [
+     "collect",
+     "transport",
+     "sort"
+    ]
+   },
+   {
+    "label": "Costs / effort",
+    "kw": [
+     "cost",
+     "money",
+     "effort"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l021",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Bonding",
+  "q": "Explain why nanoparticles have different properties from the same material in bulk.",
+  "model": "Nanoparticles are 1–100 nm in size, containing only a few hundred atoms. They have a very high surface area to volume ratio. This means a greater proportion of their atoms are on the surface, so they can be more reactive. This makes them useful as catalysts, as less material is needed. However, their effects on health are not fully understood.",
+  "points": [
+   {
+    "label": "1–100 nm",
+    "kw": [
+     "100 nm",
+     "1-100",
+     "nm",
+     "nanometre"
+    ]
+   },
+   {
+    "label": "High surface area to volume ratio",
+    "kw": [
+     "surface area to volume",
+     "surface area"
+    ]
+   },
+   {
+    "label": "More atoms on surface → more reactive",
+    "kw": [
+     "reactive",
+     "surface"
+    ]
+   },
+   {
+    "label": "Useful as catalysts / less material",
+    "kw": [
+     "catalyst",
+     "less material"
+    ]
+   },
+   {
+    "label": "Health risks unknown",
+    "kw": [
+     "health",
+     "risk",
+     "unknown"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l022",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Chemical changes",
+  "q": "Describe how to test the pH of solutions and classify them as acidic, neutral or alkaline.",
+  "model": "Add a few drops of universal indicator to each solution, or dip in universal indicator paper. Compare the colour with a pH colour chart to find the pH. Solutions with a pH below 7 are acidic and turn red, orange or yellow. A pH of 7 is neutral and green. Solutions above 7 are alkaline, turning blue or purple. A pH probe gives a more accurate reading.",
+  "points": [
+   {
+    "label": "Universal indicator",
+    "kw": [
+     "universal indicator"
+    ]
+   },
+   {
+    "label": "Compare with colour chart",
+    "kw": [
+     "chart",
+     "compare"
+    ]
+   },
+   {
+    "label": "Below 7 acidic (red)",
+    "kw": [
+     "below 7",
+     "less than 7",
+     "acid"
+    ]
+   },
+   {
+    "label": "7 neutral (green)",
+    "kw": [
+     "neutral",
+     "green"
+    ]
+   },
+   {
+    "label": "Above 7 alkaline (blue/purple); pH probe",
+    "kw": [
+     "alkali",
+     "purple",
+     "blue",
+     "probe",
+     "meter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m031",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Periodic table",
+  "q": "Why are noble gases unreactive?",
+  "model": "They have a full outer shell of electrons, so they do not need to lose, gain or share electrons.",
+  "points": [
+   {
+    "label": "Full outer shell",
+    "kw": [
+     "full outer",
+     "full shell",
+     "stable"
+    ]
+   },
+   {
+    "label": "No need to gain/lose/share electrons",
+    "kw": [
+     "gain",
+     "lose",
+     "share"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m032",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Periodic table",
+  "q": "Describe the trend in reactivity of the halogens down Group 7.",
+  "model": "Reactivity decreases down the group because the outer shell is further from the nucleus, so it is harder to gain an electron.",
+  "points": [
+   {
+    "label": "Reactivity decreases",
+    "kw": [
+     "decrease",
+     "less reactive"
+    ]
+   },
+   {
+    "label": "Harder to gain an electron / further from nucleus",
+    "kw": [
+     "gain",
+     "further",
+     "shield"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m033",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Quantitative",
+  "q": "What is a limiting reactant?",
+  "model": "The reactant that is completely used up first, which limits the amount of product formed; the other reactant is in excess.",
+  "points": [
+   {
+    "label": "Used up first",
+    "kw": [
+     "used up",
+     "runs out"
+    ]
+   },
+   {
+    "label": "Limits amount of product",
+    "kw": [
+     "product",
+     "limit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-m034",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Using resources",
+  "q": "What is the difference between a finite and a renewable resource? Give an example of each.",
+  "model": "A finite resource will run out, such as crude oil; a renewable resource can be replaced as fast as it is used, such as timber.",
+  "points": [
+   {
+    "label": "Finite will run out (e.g. crude oil)",
+    "kw": [
+     "run out",
+     "oil",
+     "coal",
+     "gas"
+    ]
+   },
+   {
+    "label": "Renewable replaced (e.g. timber)",
+    "kw": [
+     "replace",
+     "timber",
+     "wood",
+     "crops",
+     "renewable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l023",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Atomic structure",
+  "q": "Describe the structure of an atom and the properties of its subatomic particles.",
+  "model": "An atom has a tiny nucleus at its centre containing protons and neutrons. Protons have a relative mass of 1 and a charge of +1. Neutrons have a relative mass of 1 and no charge. Electrons orbit the nucleus in shells and have a very small mass and a charge of −1. Atoms have equal numbers of protons and electrons, so they have no overall charge.",
+  "points": [
+   {
+    "label": "Nucleus of protons and neutrons",
+    "kw": [
+     "nucleus"
+    ]
+   },
+   {
+    "label": "Proton: mass 1, +1",
+    "kw": [
+     "proton"
+    ]
+   },
+   {
+    "label": "Neutron: mass 1, 0",
+    "kw": [
+     "neutron"
+    ]
+   },
+   {
+    "label": "Electron: tiny mass, −1, in shells",
+    "kw": [
+     "electron",
+     "shell"
+    ]
+   },
+   {
+    "label": "Neutral overall: equal protons and electrons",
+    "kw": [
+     "equal",
+     "no overall",
+     "neutral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l024",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Quantitative",
+  "q": "A reaction could make 50 g of product but only 40 g was obtained. Find the percentage yield and give reasons it is below 100%.",
+  "model": "Percentage yield = actual yield ÷ theoretical yield × 100. So percentage yield = 40 ÷ 50 × 100 = 80%. It is less than 100% because the reaction may be reversible and not go to completion. Some product may be lost when separating it from the mixture, for example during filtering. There may also be side reactions producing unwanted products.",
+  "points": [
+   {
+    "label": "Actual ÷ theoretical × 100",
+    "kw": [
+     "actual",
+     "theoretical"
+    ]
+   },
+   {
+    "label": "80%",
+    "kw": [
+     "#80"
+    ]
+   },
+   {
+    "label": "Reversible / incomplete",
+    "kw": [
+     "reversible",
+     "completion",
+     "incomplete"
+    ]
+   },
+   {
+    "label": "Lost during separation / filtering",
+    "kw": [
+     "lost",
+     "filter",
+     "separat",
+     "transfer"
+    ]
+   },
+   {
+    "label": "Side reactions",
+    "kw": [
+     "side reaction",
+     "unexpected",
+     "unwanted"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-gcse-l025",
+  "subject": "chemistry",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Chemical changes",
+  "q": "Explain what happens to the ions during neutralisation and write the ionic equation.",
+  "model": "An acid contains hydrogen ions, H⁺, and an alkali contains hydroxide ions, OH⁻. During neutralisation, these ions react together to form water. The ionic equation is H⁺(aq) + OH⁻(aq) → H₂O(l). The remaining positive metal ion and negative ion from the acid form a salt. The pH moves towards 7.",
+  "points": [
+   {
+    "label": "Acid has H⁺",
+    "kw": [
+     "h+",
+     "h^+",
+     "hydrogen ion"
+    ]
+   },
+   {
+    "label": "Alkali has OH⁻",
+    "kw": [
+     "oh-",
+     "oh^-",
+     "hydroxide"
+    ]
+   },
+   {
+    "label": "Form water",
+    "kw": [
+     "water",
+     "h2o"
+    ]
+   },
+   {
+    "label": "H⁺ + OH⁻ → H₂O",
+    "kw": [
+     "h^+(aq)+oh^-(aq)",
+     "h+ + oh-",
+     "h^+ + oh^-",
+     "h+(aq) + oh-(aq)",
+     "h⁺(aq) + oh⁻(aq)"
+    ]
+   },
+   {
+    "label": "Salt formed / pH 7",
+    "kw": [
+     "salt",
+     "ph"
+    ]
+   }
+  ]
+ },
+ {
   "id": "maths-gcse-s001",
   "subject": "maths",
   "level": "gcse",

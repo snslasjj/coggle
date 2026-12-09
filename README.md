@@ -19,7 +19,7 @@ No dependencies, no build step.
 - Keys: Enter submit/next · Shift+Enter new line · M mute · Esc quit
 - No repeats: never-asked questions always come first; only after the whole bank is used do the longest-ago ones return ("Reset progress" clears history)
 
-## Question bank (737 questions)
+## Question bank (937 questions)
 Questions are shared between AQA and Edexcel unless tagged with boards=. New banks go in tools/banks/<subject>.py using G(subject, level, length, ...).
 Edit tools/build_questions.py (or the tools/extra_*.py files it loads), run it (writes data/questions.json + js/questions-data.js), then run
 `node tools/selftest.js` — every model answer must score 100.
