@@ -18,6 +18,6 @@ No dependencies, no build step.
 - Keys: Enter submit/next · Shift+Enter new line · M mute · Esc quit
 - No repeats: never-asked questions always come first; only after the whole bank is used do the longest-ago ones return ("Reset progress" clears history)
 
-## Question bank (384 questions, 39–48 per subject × length)
-Edit tools/build_questions.py, run it (writes data/questions.json + js/questions-data.js), then run
+## Question bank (635 questions, 61–78 per subject × length)
+Edit tools/build_questions.py (or the tools/extra_*.py files it loads), run it (writes data/questions.json + js/questions-data.js), then run
 `node tools/selftest.js` — every model answer must score 100.
