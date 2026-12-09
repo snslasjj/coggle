@@ -3,6 +3,11 @@ window.QUESTIONS = [
  {
   "id": "ps01",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Electricity",
@@ -21,6 +26,11 @@ window.QUESTIONS = [
  {
   "id": "ps02",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Particles",
@@ -38,6 +48,11 @@ window.QUESTIONS = [
  {
   "id": "ps03",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Particles",
@@ -58,6 +73,11 @@ window.QUESTIONS = [
  {
   "id": "ps04",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Particles",
@@ -77,6 +97,11 @@ window.QUESTIONS = [
  {
   "id": "ps05",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -94,6 +119,11 @@ window.QUESTIONS = [
  {
   "id": "ps06",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Radioactivity",
@@ -112,6 +142,11 @@ window.QUESTIONS = [
  {
   "id": "ps07",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Quantum",
@@ -132,6 +167,11 @@ window.QUESTIONS = [
  {
   "id": "ps08",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -150,6 +190,11 @@ window.QUESTIONS = [
  {
   "id": "ps09",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -167,6 +212,11 @@ window.QUESTIONS = [
  {
   "id": "ps10",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Materials",
@@ -184,6 +234,11 @@ window.QUESTIONS = [
  {
   "id": "ps11",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -202,6 +257,11 @@ window.QUESTIONS = [
  {
   "id": "ps12",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Fields",
@@ -220,6 +280,11 @@ window.QUESTIONS = [
  {
   "id": "ps13",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Oscillations",
@@ -237,6 +302,11 @@ window.QUESTIONS = [
  {
   "id": "ps14",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Capacitors",
@@ -256,6 +326,11 @@ window.QUESTIONS = [
  {
   "id": "ps15",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Radioactivity",
@@ -273,6 +348,11 @@ window.QUESTIONS = [
  {
   "id": "ps16",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Nuclear",
@@ -294,6 +374,11 @@ window.QUESTIONS = [
  {
   "id": "ps17",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Thermal",
@@ -314,6 +399,11 @@ window.QUESTIONS = [
  {
   "id": "ps18",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Fields",
@@ -333,6 +423,11 @@ window.QUESTIONS = [
  {
   "id": "pm01",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Thermal",
@@ -376,6 +471,11 @@ window.QUESTIONS = [
  {
   "id": "pm02",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -408,6 +508,11 @@ window.QUESTIONS = [
  {
   "id": "pm03",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -443,6 +548,11 @@ window.QUESTIONS = [
  {
   "id": "pm04",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Waves",
@@ -470,6 +580,11 @@ window.QUESTIONS = [
  {
   "id": "pm05",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Electricity",
@@ -498,6 +613,11 @@ window.QUESTIONS = [
  {
   "id": "pm06",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Quantum",
@@ -532,6 +652,11 @@ window.QUESTIONS = [
  {
   "id": "pm07",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Electricity",
@@ -568,6 +693,11 @@ window.QUESTIONS = [
  {
   "id": "pm08",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Oscillations",
@@ -599,6 +729,11 @@ window.QUESTIONS = [
  {
   "id": "pm09",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Quantum",
@@ -633,6 +768,11 @@ window.QUESTIONS = [
  {
   "id": "pm10",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Fields",
@@ -662,6 +802,11 @@ window.QUESTIONS = [
  {
   "id": "pm11",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -695,6 +840,11 @@ window.QUESTIONS = [
  {
   "id": "pm12",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Radioactivity",
@@ -730,6 +880,11 @@ window.QUESTIONS = [
  {
   "id": "pm13",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Oscillations",
@@ -764,6 +919,11 @@ window.QUESTIONS = [
  {
   "id": "pm14",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -788,6 +948,11 @@ window.QUESTIONS = [
  {
   "id": "pm15",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -821,6 +986,11 @@ window.QUESTIONS = [
  {
   "id": "pm16",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Thermal",
@@ -854,6 +1024,11 @@ window.QUESTIONS = [
  {
   "id": "pl01",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -910,6 +1085,11 @@ window.QUESTIONS = [
  {
   "id": "pl02",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -967,6 +1147,11 @@ window.QUESTIONS = [
  {
   "id": "pl03",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Waves",
@@ -1012,6 +1197,11 @@ window.QUESTIONS = [
  {
   "id": "pl04",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Quantum",
@@ -1058,6 +1248,11 @@ window.QUESTIONS = [
  {
   "id": "pl05",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Particles",
@@ -1106,6 +1301,11 @@ window.QUESTIONS = [
  {
   "id": "pl06",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Materials",
@@ -1148,6 +1348,11 @@ window.QUESTIONS = [
  {
   "id": "pl07",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Mechanics",
@@ -1195,6 +1400,11 @@ window.QUESTIONS = [
  {
   "id": "pl08",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Electricity",
@@ -1244,6 +1454,11 @@ window.QUESTIONS = [
  {
   "id": "pl09",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Capacitors",
@@ -1289,6 +1504,11 @@ window.QUESTIONS = [
  {
   "id": "pl10",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Thermal",
@@ -1333,6 +1553,11 @@ window.QUESTIONS = [
  {
   "id": "pl11",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fields",
@@ -1377,6 +1602,11 @@ window.QUESTIONS = [
  {
   "id": "pl12",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Nuclear",
@@ -1428,6 +1658,11 @@ window.QUESTIONS = [
  {
   "id": "pl13",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Waves",
@@ -1475,6 +1710,11 @@ window.QUESTIONS = [
  {
   "id": "pl14",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Particles",
@@ -1524,6 +1764,11 @@ window.QUESTIONS = [
  {
   "id": "ms01",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Differentiation",
@@ -1543,6 +1788,11 @@ window.QUESTIONS = [
  {
   "id": "ms02",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Integration",
@@ -1561,6 +1811,11 @@ window.QUESTIONS = [
  {
   "id": "ms03",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Trigonometry",
@@ -1580,6 +1835,11 @@ window.QUESTIONS = [
  {
   "id": "ms04",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Logs",
@@ -1597,6 +1857,11 @@ window.QUESTIONS = [
  {
   "id": "ms05",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Combinatorics",
@@ -1614,6 +1879,11 @@ window.QUESTIONS = [
  {
   "id": "ms06",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Differentiation",
@@ -1631,6 +1901,11 @@ window.QUESTIONS = [
  {
   "id": "ms07",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Coordinate geometry",
@@ -1651,6 +1926,11 @@ window.QUESTIONS = [
  {
   "id": "ms08",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Differentiation",
@@ -1671,6 +1951,11 @@ window.QUESTIONS = [
  {
   "id": "ms09",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Quadratics",
@@ -1693,6 +1978,11 @@ window.QUESTIONS = [
  {
   "id": "ms10",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Sequences",
@@ -1710,6 +2000,11 @@ window.QUESTIONS = [
  {
   "id": "ms11",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Statistics",
@@ -1729,6 +2024,11 @@ window.QUESTIONS = [
  {
   "id": "ms12",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trigonometry",
@@ -1748,6 +2048,11 @@ window.QUESTIONS = [
  {
   "id": "ms13",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Differentiation",
@@ -1767,6 +2072,11 @@ window.QUESTIONS = [
  {
   "id": "ms14",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Integration",
@@ -1790,6 +2100,11 @@ window.QUESTIONS = [
  {
   "id": "ms15",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Differentiation",
@@ -1810,6 +2125,11 @@ window.QUESTIONS = [
  {
   "id": "ms16",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Mechanics",
@@ -1835,6 +2155,11 @@ window.QUESTIONS = [
  {
   "id": "ms17",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Binomial",
@@ -1852,6 +2177,11 @@ window.QUESTIONS = [
  {
   "id": "ms18",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Statistics",
@@ -1869,6 +2199,11 @@ window.QUESTIONS = [
  {
   "id": "mm01",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Algebra",
@@ -1896,6 +2231,11 @@ window.QUESTIONS = [
  {
   "id": "mm02",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Differentiation",
@@ -1929,6 +2269,11 @@ window.QUESTIONS = [
  {
   "id": "mm03",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Sequences",
@@ -1958,6 +2303,11 @@ window.QUESTIONS = [
  {
   "id": "mm04",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Sequences",
@@ -1985,6 +2335,11 @@ window.QUESTIONS = [
  {
   "id": "mm05",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Statistics",
@@ -2009,6 +2364,11 @@ window.QUESTIONS = [
  {
   "id": "mm06",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Proof",
@@ -2039,6 +2399,11 @@ window.QUESTIONS = [
  {
   "id": "mm07",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Differentiation",
@@ -2076,6 +2441,11 @@ window.QUESTIONS = [
  {
   "id": "mm08",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Differentiation",
@@ -2103,6 +2473,11 @@ window.QUESTIONS = [
  {
   "id": "mm09",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Logs",
@@ -2128,6 +2503,11 @@ window.QUESTIONS = [
  {
   "id": "mm10",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Binomial",
@@ -2158,6 +2538,11 @@ window.QUESTIONS = [
  {
   "id": "mm11",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Statistics",
@@ -2190,6 +2575,11 @@ window.QUESTIONS = [
  {
   "id": "mm12",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Mechanics",
@@ -2225,6 +2615,11 @@ window.QUESTIONS = [
  {
   "id": "mm13",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Mechanics",
@@ -2256,6 +2651,11 @@ window.QUESTIONS = [
  {
   "id": "mm14",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Integration",
@@ -2285,6 +2685,11 @@ window.QUESTIONS = [
  {
   "id": "mm15",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Functions",
@@ -2312,6 +2717,11 @@ window.QUESTIONS = [
  {
   "id": "mm16",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Statistics",
@@ -2346,6 +2756,11 @@ window.QUESTIONS = [
  {
   "id": "ml01",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Differentiation",
@@ -2392,6 +2807,11 @@ window.QUESTIONS = [
  {
   "id": "ml02",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Coordinate geometry",
@@ -2435,6 +2855,11 @@ window.QUESTIONS = [
  {
   "id": "ml03",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Sequences",
@@ -2480,6 +2905,11 @@ window.QUESTIONS = [
  {
   "id": "ml04",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Integration",
@@ -2526,6 +2956,11 @@ window.QUESTIONS = [
  {
   "id": "ml05",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Trigonometry",
@@ -2571,6 +3006,11 @@ window.QUESTIONS = [
  {
   "id": "ml06",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Algebra",
@@ -2615,6 +3055,11 @@ window.QUESTIONS = [
  {
   "id": "ml07",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Exponentials",
@@ -2654,6 +3099,11 @@ window.QUESTIONS = [
  {
   "id": "ml08",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Mechanics",
@@ -2697,6 +3147,11 @@ window.QUESTIONS = [
  {
   "id": "ml09",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Proof",
@@ -2743,6 +3198,11 @@ window.QUESTIONS = [
  {
   "id": "ml10",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Statistics",
@@ -2788,6 +3248,11 @@ window.QUESTIONS = [
  {
   "id": "ml11",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Numerical methods",
@@ -2832,6 +3297,11 @@ window.QUESTIONS = [
  {
   "id": "ml12",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Integration",
@@ -2879,6 +3349,11 @@ window.QUESTIONS = [
  {
   "id": "ml13",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Mechanics",
@@ -2915,6 +3390,11 @@ window.QUESTIONS = [
  {
   "id": "ml14",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Differentiation",
@@ -2953,6 +3433,11 @@ window.QUESTIONS = [
  {
   "id": "ml15",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Statistics",
@@ -2994,6 +3479,11 @@ window.QUESTIONS = [
  {
   "id": "es01",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Basic economic problem",
@@ -3011,6 +3501,11 @@ window.QUESTIONS = [
  {
   "id": "es02",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Elasticity",
@@ -3029,6 +3524,11 @@ window.QUESTIONS = [
  {
   "id": "es03",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Demand",
@@ -3046,6 +3546,11 @@ window.QUESTIONS = [
  {
   "id": "es04",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Market failure",
@@ -3064,6 +3569,11 @@ window.QUESTIONS = [
  {
   "id": "es05",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Macro",
@@ -3084,6 +3594,11 @@ window.QUESTIONS = [
  {
   "id": "es06",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Macro",
@@ -3101,6 +3616,11 @@ window.QUESTIONS = [
  {
   "id": "es07",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Market failure",
@@ -3118,6 +3638,11 @@ window.QUESTIONS = [
  {
   "id": "es08",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Macro",
@@ -3136,6 +3661,11 @@ window.QUESTIONS = [
  {
   "id": "es09",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Business objectives",
@@ -3154,6 +3684,11 @@ window.QUESTIONS = [
  {
   "id": "es10",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Business objectives",
@@ -3174,6 +3709,11 @@ window.QUESTIONS = [
  {
   "id": "es11",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Macro",
@@ -3192,6 +3732,11 @@ window.QUESTIONS = [
  {
   "id": "es12",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Macro",
@@ -3209,6 +3754,11 @@ window.QUESTIONS = [
  {
   "id": "es13",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market structures",
@@ -3226,6 +3776,11 @@ window.QUESTIONS = [
  {
   "id": "es14",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Pricing",
@@ -3245,6 +3800,11 @@ window.QUESTIONS = [
  {
   "id": "es15",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Inequality",
@@ -3262,6 +3822,11 @@ window.QUESTIONS = [
  {
   "id": "es16",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Efficiency",
@@ -3279,6 +3844,11 @@ window.QUESTIONS = [
  {
   "id": "es17",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Costs",
@@ -3297,6 +3867,11 @@ window.QUESTIONS = [
  {
   "id": "es18",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Government intervention",
@@ -3315,6 +3890,11 @@ window.QUESTIONS = [
  {
   "id": "em01",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Efficiency",
@@ -3346,6 +3926,11 @@ window.QUESTIONS = [
  {
   "id": "em02",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Market failure",
@@ -3376,6 +3961,11 @@ window.QUESTIONS = [
  {
   "id": "em03",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Macro",
@@ -3409,6 +3999,11 @@ window.QUESTIONS = [
  {
   "id": "em04",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Elasticity",
@@ -3445,6 +4040,11 @@ window.QUESTIONS = [
  {
   "id": "em05",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Inflation",
@@ -3480,6 +4080,11 @@ window.QUESTIONS = [
  {
   "id": "em06",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Macro",
@@ -3526,6 +4131,11 @@ window.QUESTIONS = [
  {
   "id": "em07",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Market structures",
@@ -3558,6 +4168,11 @@ window.QUESTIONS = [
  {
   "id": "em08",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Market failure",
@@ -3584,6 +4199,11 @@ window.QUESTIONS = [
  {
   "id": "em09",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Monetary policy",
@@ -3620,6 +4240,11 @@ window.QUESTIONS = [
  {
   "id": "em10",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Labour market",
@@ -3653,6 +4278,11 @@ window.QUESTIONS = [
  {
   "id": "em11",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Market structures",
@@ -3681,6 +4311,11 @@ window.QUESTIONS = [
  {
   "id": "em12",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Profit",
@@ -3722,6 +4357,11 @@ window.QUESTIONS = [
  {
   "id": "em13",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Trade",
@@ -3754,6 +4394,11 @@ window.QUESTIONS = [
  {
   "id": "em14",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Oligopoly",
@@ -3789,6 +4434,11 @@ window.QUESTIONS = [
  {
   "id": "em15",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Exchange rates",
@@ -3827,6 +4477,11 @@ window.QUESTIONS = [
  {
   "id": "em16",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Business objectives",
@@ -3863,6 +4518,11 @@ window.QUESTIONS = [
  {
   "id": "el01",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Market failure",
@@ -3912,6 +4572,11 @@ window.QUESTIONS = [
  {
   "id": "el02",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Subsidies",
@@ -3964,6 +4629,11 @@ window.QUESTIONS = [
  {
   "id": "el03",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Trade",
@@ -4011,6 +4681,11 @@ window.QUESTIONS = [
  {
   "id": "el04",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Monopoly",
@@ -4060,6 +4735,11 @@ window.QUESTIONS = [
  {
   "id": "el05",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Monetary policy",
@@ -4113,6 +4793,11 @@ window.QUESTIONS = [
  {
   "id": "el06",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Labour market",
@@ -4160,6 +4845,11 @@ window.QUESTIONS = [
  {
   "id": "el07",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Oligopoly",
@@ -4206,6 +4896,11 @@ window.QUESTIONS = [
  {
   "id": "el08",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Macro",
@@ -4253,6 +4948,11 @@ window.QUESTIONS = [
  {
   "id": "el09",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Supply side",
@@ -4301,6 +5001,11 @@ window.QUESTIONS = [
  {
   "id": "el10",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Pricing",
@@ -4348,6 +5053,11 @@ window.QUESTIONS = [
  {
   "id": "el11",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Agriculture",
@@ -4398,6 +5108,11 @@ window.QUESTIONS = [
  {
   "id": "el12",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Inflation",
@@ -4449,6 +5164,11 @@ window.QUESTIONS = [
  {
   "id": "el13",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Inequality",
@@ -4495,6 +5215,11 @@ window.QUESTIONS = [
  {
   "id": "el14",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Exchange rates",
@@ -4545,6 +5270,11 @@ window.QUESTIONS = [
  {
   "id": "ps19",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Electricity",
@@ -4563,6 +5293,11 @@ window.QUESTIONS = [
  {
   "id": "ps20",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Electricity",
@@ -4581,6 +5316,11 @@ window.QUESTIONS = [
  {
   "id": "ps21",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Particles",
@@ -4598,6 +5338,11 @@ window.QUESTIONS = [
  {
   "id": "ps22",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Particles",
@@ -4615,6 +5360,11 @@ window.QUESTIONS = [
  {
   "id": "ps23",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -4632,6 +5382,11 @@ window.QUESTIONS = [
  {
   "id": "ps24",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Electricity",
@@ -4649,6 +5404,11 @@ window.QUESTIONS = [
  {
   "id": "ps25",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Waves",
@@ -4666,6 +5426,11 @@ window.QUESTIONS = [
  {
   "id": "ps26",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Capacitors",
@@ -4684,6 +5449,11 @@ window.QUESTIONS = [
  {
   "id": "ps27",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Particles",
@@ -4701,6 +5471,11 @@ window.QUESTIONS = [
  {
   "id": "ps28",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Particles",
@@ -4725,6 +5500,11 @@ window.QUESTIONS = [
  {
   "id": "ps29",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Particles",
@@ -4743,6 +5523,11 @@ window.QUESTIONS = [
  {
   "id": "ps30",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -4760,6 +5545,11 @@ window.QUESTIONS = [
  {
   "id": "ps31",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -4777,6 +5567,11 @@ window.QUESTIONS = [
  {
   "id": "ps32",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -4795,6 +5590,11 @@ window.QUESTIONS = [
  {
   "id": "ps33",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Mechanics",
@@ -4813,6 +5613,11 @@ window.QUESTIONS = [
  {
   "id": "ps34",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Mechanics",
@@ -4830,6 +5635,11 @@ window.QUESTIONS = [
  {
   "id": "ps35",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Mechanics",
@@ -4849,6 +5659,11 @@ window.QUESTIONS = [
  {
   "id": "ps36",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Mechanics",
@@ -4866,6 +5681,11 @@ window.QUESTIONS = [
  {
   "id": "ps37",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Quantum",
@@ -4884,6 +5704,11 @@ window.QUESTIONS = [
  {
   "id": "ps38",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Quantum",
@@ -4905,6 +5730,11 @@ window.QUESTIONS = [
  {
   "id": "ps39",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Fields",
@@ -4931,6 +5761,11 @@ window.QUESTIONS = [
  {
   "id": "ps40",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Fields",
@@ -4949,6 +5784,11 @@ window.QUESTIONS = [
  {
   "id": "ps41",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Thermal",
@@ -4966,6 +5806,11 @@ window.QUESTIONS = [
  {
   "id": "ps42",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Thermal",
@@ -4983,6 +5828,11 @@ window.QUESTIONS = [
  {
   "id": "ps43",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Capacitors",
@@ -5008,6 +5858,11 @@ window.QUESTIONS = [
  {
   "id": "ps44",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Particles",
@@ -5028,6 +5883,11 @@ window.QUESTIONS = [
  {
   "id": "ps45",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Mechanics",
@@ -5046,6 +5906,11 @@ window.QUESTIONS = [
  {
   "id": "ps46",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Electricity",
@@ -5063,6 +5928,11 @@ window.QUESTIONS = [
  {
   "id": "pm17",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -5089,6 +5959,11 @@ window.QUESTIONS = [
  {
   "id": "pm18",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -5121,6 +5996,11 @@ window.QUESTIONS = [
  {
   "id": "pm19",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -5147,6 +6027,11 @@ window.QUESTIONS = [
  {
   "id": "pm20",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -5170,6 +6055,11 @@ window.QUESTIONS = [
  {
   "id": "pm21",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Electricity",
@@ -5195,6 +6085,11 @@ window.QUESTIONS = [
  {
   "id": "pm22",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Electricity",
@@ -5221,6 +6116,11 @@ window.QUESTIONS = [
  {
   "id": "pm23",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Materials",
@@ -5247,6 +6147,11 @@ window.QUESTIONS = [
  {
   "id": "pm24",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Materials",
@@ -5275,6 +6180,11 @@ window.QUESTIONS = [
  {
   "id": "pm25",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Mechanics",
@@ -5301,6 +6211,11 @@ window.QUESTIONS = [
  {
   "id": "pm26",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Materials",
@@ -5327,6 +6242,11 @@ window.QUESTIONS = [
  {
   "id": "pm27",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Waves",
@@ -5354,6 +6274,11 @@ window.QUESTIONS = [
  {
   "id": "pm28",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Waves",
@@ -5384,6 +6309,11 @@ window.QUESTIONS = [
  {
   "id": "pm29",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Quantum",
@@ -5418,6 +6348,11 @@ window.QUESTIONS = [
  {
   "id": "pm30",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Quantum",
@@ -5450,6 +6385,11 @@ window.QUESTIONS = [
  {
   "id": "pm31",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Electricity",
@@ -5475,6 +6415,11 @@ window.QUESTIONS = [
  {
   "id": "pm32",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Electricity",
@@ -5500,6 +6445,11 @@ window.QUESTIONS = [
  {
   "id": "pm33",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Capacitors",
@@ -5527,6 +6477,11 @@ window.QUESTIONS = [
  {
   "id": "pm34",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Thermal",
@@ -5561,6 +6516,11 @@ window.QUESTIONS = [
  {
   "id": "pm35",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Thermal",
@@ -5588,6 +6548,11 @@ window.QUESTIONS = [
  {
   "id": "pm36",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -5614,6 +6579,11 @@ window.QUESTIONS = [
  {
   "id": "pm37",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -5640,6 +6610,11 @@ window.QUESTIONS = [
  {
   "id": "pm38",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -5672,6 +6647,11 @@ window.QUESTIONS = [
  {
   "id": "pm39",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Thermal",
@@ -5705,6 +6685,11 @@ window.QUESTIONS = [
  {
   "id": "pm40",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Nuclear",
@@ -5739,6 +6724,11 @@ window.QUESTIONS = [
  {
   "id": "pm41",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Radioactivity",
@@ -5762,6 +6752,11 @@ window.QUESTIONS = [
  {
   "id": "pm42",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Particles",
@@ -5785,6 +6780,11 @@ window.QUESTIONS = [
  {
   "id": "pm43",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Particles",
@@ -5811,6 +6811,11 @@ window.QUESTIONS = [
  {
   "id": "pm44",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Waves",
@@ -5836,6 +6841,11 @@ window.QUESTIONS = [
  {
   "id": "pl15",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Thermal",
@@ -5887,6 +6897,11 @@ window.QUESTIONS = [
  {
   "id": "pl16",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Electricity",
@@ -5932,6 +6947,11 @@ window.QUESTIONS = [
  {
   "id": "pl17",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Electricity",
@@ -5978,6 +6998,11 @@ window.QUESTIONS = [
  {
   "id": "pl18",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -6019,6 +7044,11 @@ window.QUESTIONS = [
  {
   "id": "pl19",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -6063,6 +7093,11 @@ window.QUESTIONS = [
  {
   "id": "pl20",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Quantum",
@@ -6111,6 +7146,11 @@ window.QUESTIONS = [
  {
   "id": "pl21",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Quantum",
@@ -6155,6 +7195,11 @@ window.QUESTIONS = [
  {
   "id": "pl22",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Quantum",
@@ -6204,6 +7249,11 @@ window.QUESTIONS = [
  {
   "id": "pl23",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Waves",
@@ -6248,6 +7298,11 @@ window.QUESTIONS = [
  {
   "id": "pl24",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Oscillations",
@@ -6292,6 +7347,11 @@ window.QUESTIONS = [
  {
   "id": "pl25",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Oscillations",
@@ -6336,6 +7396,11 @@ window.QUESTIONS = [
  {
   "id": "pl26",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Fields",
@@ -6380,6 +7445,11 @@ window.QUESTIONS = [
  {
   "id": "pl27",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fields",
@@ -6422,6 +7492,11 @@ window.QUESTIONS = [
  {
   "id": "pl28",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fields",
@@ -6469,6 +7544,11 @@ window.QUESTIONS = [
  {
   "id": "pl29",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fields",
@@ -6514,6 +7594,11 @@ window.QUESTIONS = [
  {
   "id": "pl30",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Thermal",
@@ -6556,6 +7641,11 @@ window.QUESTIONS = [
  {
   "id": "pl31",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Thermal",
@@ -6602,6 +7692,11 @@ window.QUESTIONS = [
  {
   "id": "pl32",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Radioactivity",
@@ -6651,6 +7746,11 @@ window.QUESTIONS = [
  {
   "id": "pl33",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Radioactivity",
@@ -6698,6 +7798,11 @@ window.QUESTIONS = [
  {
   "id": "pl34",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Radioactivity",
@@ -6744,6 +7849,11 @@ window.QUESTIONS = [
  {
   "id": "pl35",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Nuclear",
@@ -6798,6 +7908,11 @@ window.QUESTIONS = [
  {
   "id": "pl36",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Nuclear",
@@ -6844,6 +7959,11 @@ window.QUESTIONS = [
  {
   "id": "pl37",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Nuclear",
@@ -6889,6 +8009,11 @@ window.QUESTIONS = [
  {
   "id": "pl38",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Particles",
@@ -6933,6 +8058,11 @@ window.QUESTIONS = [
  {
   "id": "pl39",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Waves",
@@ -6983,6 +8113,11 @@ window.QUESTIONS = [
  {
   "id": "ms19",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Differentiation",
@@ -7000,6 +8135,11 @@ window.QUESTIONS = [
  {
   "id": "ms20",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Integration",
@@ -7017,6 +8157,11 @@ window.QUESTIONS = [
  {
   "id": "ms21",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Trigonometry",
@@ -7034,6 +8179,11 @@ window.QUESTIONS = [
  {
   "id": "ms22",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Logs",
@@ -7051,6 +8201,11 @@ window.QUESTIONS = [
  {
   "id": "ms23",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Logs",
@@ -7068,6 +8223,11 @@ window.QUESTIONS = [
  {
   "id": "ms24",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Algebra",
@@ -7085,6 +8245,11 @@ window.QUESTIONS = [
  {
   "id": "ms25",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Coordinate geometry",
@@ -7102,6 +8267,11 @@ window.QUESTIONS = [
  {
   "id": "ms26",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Coordinate geometry",
@@ -7119,6 +8289,11 @@ window.QUESTIONS = [
  {
   "id": "ms27",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Statistics",
@@ -7136,6 +8311,11 @@ window.QUESTIONS = [
  {
   "id": "ms28",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Statistics",
@@ -7153,6 +8333,11 @@ window.QUESTIONS = [
  {
   "id": "ms29",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -7170,6 +8355,11 @@ window.QUESTIONS = [
  {
   "id": "ms30",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trigonometry",
@@ -7187,6 +8377,11 @@ window.QUESTIONS = [
  {
   "id": "ms31",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Quadratics",
@@ -7205,6 +8400,11 @@ window.QUESTIONS = [
  {
   "id": "ms32",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Circles",
@@ -7222,6 +8422,11 @@ window.QUESTIONS = [
  {
   "id": "ms33",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Circles",
@@ -7240,6 +8445,11 @@ window.QUESTIONS = [
  {
   "id": "ms34",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trigonometry",
@@ -7259,6 +8469,11 @@ window.QUESTIONS = [
  {
   "id": "ms35",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Combinatorics",
@@ -7276,6 +8491,11 @@ window.QUESTIONS = [
  {
   "id": "ms36",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Statistics",
@@ -7293,6 +8513,11 @@ window.QUESTIONS = [
  {
   "id": "ms37",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Differentiation",
@@ -7310,6 +8535,11 @@ window.QUESTIONS = [
  {
   "id": "ms38",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Differentiation",
@@ -7327,6 +8557,11 @@ window.QUESTIONS = [
  {
   "id": "ms39",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trigonometry",
@@ -7346,6 +8581,11 @@ window.QUESTIONS = [
  {
   "id": "ms40",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trigonometry",
@@ -7369,6 +8609,11 @@ window.QUESTIONS = [
  {
   "id": "ms41",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trigonometry",
@@ -7392,6 +8637,11 @@ window.QUESTIONS = [
  {
   "id": "ms42",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Statistics",
@@ -7409,6 +8659,11 @@ window.QUESTIONS = [
  {
   "id": "ms43",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Differentiation",
@@ -7428,6 +8683,11 @@ window.QUESTIONS = [
  {
   "id": "ms44",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Logs",
@@ -7451,6 +8711,11 @@ window.QUESTIONS = [
  {
   "id": "ms45",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trigonometry",
@@ -7472,6 +8737,11 @@ window.QUESTIONS = [
  {
   "id": "ms46",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Integration",
@@ -7489,6 +8759,11 @@ window.QUESTIONS = [
  {
   "id": "ms47",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Combinatorics",
@@ -7506,6 +8781,11 @@ window.QUESTIONS = [
  {
   "id": "ms48",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Mechanics",
@@ -7524,6 +8804,11 @@ window.QUESTIONS = [
  {
   "id": "mm17",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Quadratics",
@@ -7554,6 +8839,11 @@ window.QUESTIONS = [
  {
   "id": "mm18",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Differentiation",
@@ -7582,6 +8872,11 @@ window.QUESTIONS = [
  {
   "id": "mm19",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Functions",
@@ -7612,6 +8907,11 @@ window.QUESTIONS = [
  {
   "id": "mm20",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Functions",
@@ -7638,6 +8938,11 @@ window.QUESTIONS = [
  {
   "id": "mm21",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Functions",
@@ -7669,6 +8974,11 @@ window.QUESTIONS = [
  {
   "id": "mm22",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Sequences",
@@ -7696,6 +9006,11 @@ window.QUESTIONS = [
  {
   "id": "mm23",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -7724,6 +9039,11 @@ window.QUESTIONS = [
  {
   "id": "mm24",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -7750,6 +9070,11 @@ window.QUESTIONS = [
  {
   "id": "mm25",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Differentiation",
@@ -7778,6 +9103,11 @@ window.QUESTIONS = [
  {
   "id": "mm26",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Differentiation",
@@ -7804,6 +9134,11 @@ window.QUESTIONS = [
  {
   "id": "mm27",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Differentiation",
@@ -7831,6 +9166,11 @@ window.QUESTIONS = [
  {
   "id": "mm28",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Integration",
@@ -7861,6 +9201,11 @@ window.QUESTIONS = [
  {
   "id": "mm29",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Integration",
@@ -7893,6 +9238,11 @@ window.QUESTIONS = [
  {
   "id": "mm30",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Statistics",
@@ -7920,6 +9270,11 @@ window.QUESTIONS = [
  {
   "id": "mm31",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Statistics",
@@ -7945,6 +9300,11 @@ window.QUESTIONS = [
  {
   "id": "mm32",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Statistics",
@@ -7975,6 +9335,11 @@ window.QUESTIONS = [
  {
   "id": "mm33",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Probability",
@@ -8004,6 +9369,11 @@ window.QUESTIONS = [
  {
   "id": "mm34",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Probability",
@@ -8031,6 +9401,11 @@ window.QUESTIONS = [
  {
   "id": "mm35",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Statistics",
@@ -8069,6 +9444,11 @@ window.QUESTIONS = [
  {
   "id": "mm36",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Statistics",
@@ -8100,6 +9480,11 @@ window.QUESTIONS = [
  {
   "id": "mm37",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Numerical methods",
@@ -8128,6 +9513,11 @@ window.QUESTIONS = [
  {
   "id": "mm38",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Mechanics",
@@ -8152,6 +9542,11 @@ window.QUESTIONS = [
  {
   "id": "mm39",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Mechanics",
@@ -8178,6 +9573,11 @@ window.QUESTIONS = [
  {
   "id": "mm40",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Mechanics",
@@ -8206,6 +9606,11 @@ window.QUESTIONS = [
  {
   "id": "mm41",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Functions",
@@ -8233,6 +9638,11 @@ window.QUESTIONS = [
  {
   "id": "ml16",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Quadratics",
@@ -8279,6 +9689,11 @@ window.QUESTIONS = [
  {
   "id": "ml17",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Algebra",
@@ -8320,6 +9735,11 @@ window.QUESTIONS = [
  {
   "id": "ml18",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Integration",
@@ -8360,6 +9780,11 @@ window.QUESTIONS = [
  {
   "id": "ml19",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -8398,6 +9823,11 @@ window.QUESTIONS = [
  {
   "id": "ml20",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Statistics",
@@ -8434,6 +9864,11 @@ window.QUESTIONS = [
  {
   "id": "ml21",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Proof",
@@ -8470,6 +9905,11 @@ window.QUESTIONS = [
  {
   "id": "ml22",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Circles",
@@ -8515,6 +9955,11 @@ window.QUESTIONS = [
  {
   "id": "ml23",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Sequences",
@@ -8553,6 +9998,11 @@ window.QUESTIONS = [
  {
   "id": "ml24",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Binomial",
@@ -8591,6 +10041,11 @@ window.QUESTIONS = [
  {
   "id": "ml25",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Differentiation",
@@ -8630,6 +10085,11 @@ window.QUESTIONS = [
  {
   "id": "ml26",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Exponentials",
@@ -8678,6 +10138,11 @@ window.QUESTIONS = [
  {
   "id": "ml27",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Trigonometry",
@@ -8714,6 +10179,11 @@ window.QUESTIONS = [
  {
   "id": "ml28",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Coordinate geometry",
@@ -8752,6 +10222,11 @@ window.QUESTIONS = [
  {
   "id": "ml29",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Logs",
@@ -8797,6 +10272,11 @@ window.QUESTIONS = [
  {
   "id": "ml30",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Probability",
@@ -8836,6 +10316,11 @@ window.QUESTIONS = [
  {
   "id": "ml31",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Differentiation",
@@ -8878,6 +10363,11 @@ window.QUESTIONS = [
  {
   "id": "ml32",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Kinematics",
@@ -8924,6 +10414,11 @@ window.QUESTIONS = [
  {
   "id": "ml33",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Mechanics",
@@ -8963,6 +10458,11 @@ window.QUESTIONS = [
  {
   "id": "ml34",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Moments",
@@ -9011,6 +10511,11 @@ window.QUESTIONS = [
  {
   "id": "ml35",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Hypothesis testing",
@@ -9056,6 +10561,11 @@ window.QUESTIONS = [
  {
   "id": "ml36",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Numerical methods",
@@ -9101,6 +10611,11 @@ window.QUESTIONS = [
  {
   "id": "ml37",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Parametric",
@@ -9139,6 +10654,11 @@ window.QUESTIONS = [
  {
   "id": "ml38",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Vectors",
@@ -9185,6 +10705,11 @@ window.QUESTIONS = [
  {
   "id": "ml39",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Differential equations",
@@ -9234,6 +10759,11 @@ window.QUESTIONS = [
  {
   "id": "es19",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Demand",
@@ -9251,6 +10781,11 @@ window.QUESTIONS = [
  {
   "id": "es20",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Demand",
@@ -9268,6 +10803,11 @@ window.QUESTIONS = [
  {
   "id": "es21",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Macro",
@@ -9285,6 +10825,11 @@ window.QUESTIONS = [
  {
   "id": "es22",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Macro",
@@ -9303,6 +10848,11 @@ window.QUESTIONS = [
  {
   "id": "es23",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Macro",
@@ -9321,6 +10871,11 @@ window.QUESTIONS = [
  {
   "id": "es24",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Market structures",
@@ -9338,6 +10893,11 @@ window.QUESTIONS = [
  {
   "id": "es25",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Market structures",
@@ -9355,6 +10915,11 @@ window.QUESTIONS = [
  {
   "id": "es26",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Trade",
@@ -9372,6 +10937,11 @@ window.QUESTIONS = [
  {
   "id": "es27",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Costs",
@@ -9389,6 +10959,11 @@ window.QUESTIONS = [
  {
   "id": "es28",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Elasticity",
@@ -9407,6 +10982,11 @@ window.QUESTIONS = [
  {
   "id": "es29",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Elasticity",
@@ -9425,6 +11005,11 @@ window.QUESTIONS = [
  {
   "id": "es30",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Fiscal policy",
@@ -9442,6 +11027,11 @@ window.QUESTIONS = [
  {
   "id": "es31",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Fiscal policy",
@@ -9459,6 +11049,11 @@ window.QUESTIONS = [
  {
   "id": "es32",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Costs",
@@ -9477,6 +11072,11 @@ window.QUESTIONS = [
  {
   "id": "es33",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Market structures",
@@ -9495,6 +11095,11 @@ window.QUESTIONS = [
  {
   "id": "es34",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Oligopoly",
@@ -9513,6 +11118,11 @@ window.QUESTIONS = [
  {
   "id": "es35",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Labour market",
@@ -9530,6 +11140,11 @@ window.QUESTIONS = [
  {
   "id": "es36",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trade",
@@ -9547,6 +11162,11 @@ window.QUESTIONS = [
  {
   "id": "es37",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trade",
@@ -9564,6 +11184,11 @@ window.QUESTIONS = [
  {
   "id": "es38",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Labour market",
@@ -9583,6 +11208,11 @@ window.QUESTIONS = [
  {
   "id": "es39",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Exchange rates",
@@ -9600,6 +11230,11 @@ window.QUESTIONS = [
  {
   "id": "es40",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trade",
@@ -9617,6 +11252,11 @@ window.QUESTIONS = [
  {
   "id": "es41",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Money",
@@ -9635,6 +11275,11 @@ window.QUESTIONS = [
  {
   "id": "es42",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market structures",
@@ -9653,6 +11298,11 @@ window.QUESTIONS = [
  {
   "id": "es43",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market failure",
@@ -9671,6 +11321,11 @@ window.QUESTIONS = [
  {
   "id": "es44",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market failure",
@@ -9688,6 +11343,11 @@ window.QUESTIONS = [
  {
   "id": "es45",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Fiscal policy",
@@ -9705,6 +11365,11 @@ window.QUESTIONS = [
  {
   "id": "es46",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market structures",
@@ -9722,6 +11387,11 @@ window.QUESTIONS = [
  {
   "id": "em17",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Elasticity",
@@ -9753,6 +11423,11 @@ window.QUESTIONS = [
  {
   "id": "em18",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Elasticity",
@@ -9784,6 +11459,11 @@ window.QUESTIONS = [
  {
   "id": "em19",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Welfare",
@@ -9816,6 +11496,11 @@ window.QUESTIONS = [
  {
   "id": "em20",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Welfare",
@@ -9849,6 +11534,11 @@ window.QUESTIONS = [
  {
   "id": "em21",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Macro",
@@ -9874,6 +11564,11 @@ window.QUESTIONS = [
  {
   "id": "em22",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Fiscal policy",
@@ -9908,6 +11603,11 @@ window.QUESTIONS = [
  {
   "id": "em23",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Monetary policy",
@@ -9935,6 +11635,11 @@ window.QUESTIONS = [
  {
   "id": "em24",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Trade",
@@ -9960,6 +11665,11 @@ window.QUESTIONS = [
  {
   "id": "em25",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Elasticity",
@@ -9993,6 +11703,11 @@ window.QUESTIONS = [
  {
   "id": "em26",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Market failure",
@@ -10029,6 +11744,11 @@ window.QUESTIONS = [
  {
   "id": "em27",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Market failure",
@@ -10057,6 +11777,11 @@ window.QUESTIONS = [
  {
   "id": "em28",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Government intervention",
@@ -10093,6 +11818,11 @@ window.QUESTIONS = [
  {
   "id": "em29",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Macro",
@@ -10126,6 +11856,11 @@ window.QUESTIONS = [
  {
   "id": "em30",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Inflation",
@@ -10159,6 +11894,11 @@ window.QUESTIONS = [
  {
   "id": "em31",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Trade",
@@ -10190,6 +11930,11 @@ window.QUESTIONS = [
  {
   "id": "em32",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Fiscal policy",
@@ -10214,6 +11959,11 @@ window.QUESTIONS = [
  {
   "id": "em33",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Business objectives",
@@ -10248,6 +11998,11 @@ window.QUESTIONS = [
  {
   "id": "em34",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Costs",
@@ -10277,6 +12032,11 @@ window.QUESTIONS = [
  {
   "id": "em35",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Pricing",
@@ -10303,6 +12063,11 @@ window.QUESTIONS = [
  {
   "id": "em36",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Pricing",
@@ -10338,6 +12103,11 @@ window.QUESTIONS = [
  {
   "id": "em37",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Business growth",
@@ -10370,6 +12140,11 @@ window.QUESTIONS = [
  {
   "id": "em38",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Business growth",
@@ -10394,6 +12169,11 @@ window.QUESTIONS = [
  {
   "id": "em39",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Labour market",
@@ -10421,6 +12201,11 @@ window.QUESTIONS = [
  {
   "id": "em40",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fiscal policy",
@@ -10453,6 +12238,11 @@ window.QUESTIONS = [
  {
   "id": "em41",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Trade",
@@ -10486,6 +12276,11 @@ window.QUESTIONS = [
  {
   "id": "em42",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Inequality",
@@ -10511,6 +12306,11 @@ window.QUESTIONS = [
  {
   "id": "el15",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Demand",
@@ -10557,6 +12357,11 @@ window.QUESTIONS = [
  {
   "id": "el16",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Price mechanism",
@@ -10600,6 +12405,11 @@ window.QUESTIONS = [
  {
   "id": "el17",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Government intervention",
@@ -10647,6 +12457,11 @@ window.QUESTIONS = [
  {
   "id": "el18",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Macro",
@@ -10694,6 +12509,11 @@ window.QUESTIONS = [
  {
   "id": "el19",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Macro",
@@ -10738,6 +12558,11 @@ window.QUESTIONS = [
  {
   "id": "el20",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Market failure",
@@ -10787,6 +12612,11 @@ window.QUESTIONS = [
  {
   "id": "el21",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Market failure",
@@ -10834,6 +12664,11 @@ window.QUESTIONS = [
  {
   "id": "el22",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Fiscal policy",
@@ -10881,6 +12716,11 @@ window.QUESTIONS = [
  {
   "id": "el23",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Macro",
@@ -10926,6 +12766,11 @@ window.QUESTIONS = [
  {
   "id": "el24",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Inflation",
@@ -10972,6 +12817,11 @@ window.QUESTIONS = [
  {
   "id": "el25",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Costs",
@@ -11016,6 +12866,11 @@ window.QUESTIONS = [
  {
   "id": "el26",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Market structures",
@@ -11062,6 +12917,11 @@ window.QUESTIONS = [
  {
   "id": "el27",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Oligopoly",
@@ -11107,6 +12967,11 @@ window.QUESTIONS = [
  {
   "id": "el28",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Competition policy",
@@ -11155,6 +13020,11 @@ window.QUESTIONS = [
  {
   "id": "el29",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Labour market",
@@ -11201,6 +13071,11 @@ window.QUESTIONS = [
  {
   "id": "el30",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Labour market",
@@ -11242,6 +13117,11 @@ window.QUESTIONS = [
  {
   "id": "el31",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Globalisation",
@@ -11289,6 +13169,11 @@ window.QUESTIONS = [
  {
   "id": "el32",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Trade",
@@ -11335,6 +13220,11 @@ window.QUESTIONS = [
  {
   "id": "el33",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Development",
@@ -11380,6 +13270,11 @@ window.QUESTIONS = [
  {
   "id": "el34",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Financial markets",
@@ -11428,6 +13323,11 @@ window.QUESTIONS = [
  {
   "id": "el35",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Financial markets",
@@ -11472,6 +13372,11 @@ window.QUESTIONS = [
  {
   "id": "el36",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Macro",
@@ -11516,6 +13421,11 @@ window.QUESTIONS = [
  {
   "id": "el37",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fiscal policy",
@@ -11560,6 +13470,11 @@ window.QUESTIONS = [
  {
   "id": "el38",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Business growth",
@@ -11604,6 +13519,11 @@ window.QUESTIONS = [
  {
   "id": "el39",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Macro",
@@ -11650,6 +13570,11 @@ window.QUESTIONS = [
  {
   "id": "ps47",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -11668,6 +13593,11 @@ window.QUESTIONS = [
  {
   "id": "ps48",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -11686,6 +13616,11 @@ window.QUESTIONS = [
  {
   "id": "ps49",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -11703,6 +13638,11 @@ window.QUESTIONS = [
  {
   "id": "ps50",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -11720,6 +13660,11 @@ window.QUESTIONS = [
  {
   "id": "ps51",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -11738,6 +13683,11 @@ window.QUESTIONS = [
  {
   "id": "ps52",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Electricity",
@@ -11756,6 +13706,11 @@ window.QUESTIONS = [
  {
   "id": "ps53",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Electricity",
@@ -11776,6 +13731,11 @@ window.QUESTIONS = [
  {
   "id": "ps54",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Waves",
@@ -11793,6 +13753,11 @@ window.QUESTIONS = [
  {
   "id": "ps55",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Waves",
@@ -11811,6 +13776,11 @@ window.QUESTIONS = [
  {
   "id": "ps56",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Particles",
@@ -11831,6 +13801,11 @@ window.QUESTIONS = [
  {
   "id": "ps57",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Particles",
@@ -11851,6 +13826,11 @@ window.QUESTIONS = [
  {
   "id": "ps58",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Particles",
@@ -11868,6 +13848,11 @@ window.QUESTIONS = [
  {
   "id": "ps59",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Particles",
@@ -11885,6 +13870,11 @@ window.QUESTIONS = [
  {
   "id": "ps60",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -11906,6 +13896,11 @@ window.QUESTIONS = [
  {
   "id": "ps61",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Waves",
@@ -11923,6 +13918,11 @@ window.QUESTIONS = [
  {
   "id": "ps62",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Electricity",
@@ -11940,6 +13940,11 @@ window.QUESTIONS = [
  {
   "id": "ps63",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Electricity",
@@ -11957,6 +13962,11 @@ window.QUESTIONS = [
  {
   "id": "ps64",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Mechanics",
@@ -11974,6 +13984,11 @@ window.QUESTIONS = [
  {
   "id": "ps65",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Materials",
@@ -11992,6 +14007,11 @@ window.QUESTIONS = [
  {
   "id": "ps66",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Mechanics",
@@ -12012,6 +14032,11 @@ window.QUESTIONS = [
  {
   "id": "ps67",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Fields",
@@ -12036,6 +14061,11 @@ window.QUESTIONS = [
  {
   "id": "ps68",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Circular motion",
@@ -12056,6 +14086,11 @@ window.QUESTIONS = [
  {
   "id": "ps69",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "SHM",
@@ -12074,6 +14109,11 @@ window.QUESTIONS = [
  {
   "id": "ps70",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Thermal",
@@ -12096,6 +14136,11 @@ window.QUESTIONS = [
  {
   "id": "ps71",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Nuclear",
@@ -12116,6 +14161,11 @@ window.QUESTIONS = [
  {
   "id": "ps72",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Fields",
@@ -12137,6 +14187,11 @@ window.QUESTIONS = [
  {
   "id": "ps73",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Fields",
@@ -12155,6 +14210,11 @@ window.QUESTIONS = [
  {
   "id": "ps74",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Capacitors",
@@ -12175,6 +14235,11 @@ window.QUESTIONS = [
  {
   "id": "ps75",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Nuclear",
@@ -12194,6 +14259,11 @@ window.QUESTIONS = [
  {
   "id": "ps76",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Astro",
@@ -12211,6 +14281,11 @@ window.QUESTIONS = [
  {
   "id": "pm45",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -12237,6 +14312,11 @@ window.QUESTIONS = [
  {
   "id": "pm46",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -12263,6 +14343,11 @@ window.QUESTIONS = [
  {
   "id": "pm47",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -12296,6 +14381,11 @@ window.QUESTIONS = [
  {
   "id": "pm48",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Energy",
@@ -12323,6 +14413,11 @@ window.QUESTIONS = [
  {
   "id": "pm49",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Electricity",
@@ -12348,6 +14443,11 @@ window.QUESTIONS = [
  {
   "id": "pm50",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Waves",
@@ -12376,6 +14476,11 @@ window.QUESTIONS = [
  {
   "id": "pm51",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Waves",
@@ -12405,6 +14510,11 @@ window.QUESTIONS = [
  {
   "id": "pm52",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Materials",
@@ -12431,6 +14541,11 @@ window.QUESTIONS = [
  {
   "id": "pm53",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Particles",
@@ -12461,6 +14576,11 @@ window.QUESTIONS = [
  {
   "id": "pm54",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Waves",
@@ -12487,6 +14607,11 @@ window.QUESTIONS = [
  {
   "id": "pm55",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Waves",
@@ -12520,6 +14645,11 @@ window.QUESTIONS = [
  {
   "id": "pm56",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Waves",
@@ -12546,6 +14676,11 @@ window.QUESTIONS = [
  {
   "id": "pm57",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Electricity",
@@ -12571,6 +14706,11 @@ window.QUESTIONS = [
  {
   "id": "pm58",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Electricity",
@@ -12595,6 +14735,11 @@ window.QUESTIONS = [
  {
   "id": "pm59",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Electricity",
@@ -12624,6 +14769,11 @@ window.QUESTIONS = [
  {
   "id": "pm60",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Mechanics",
@@ -12650,6 +14800,11 @@ window.QUESTIONS = [
  {
   "id": "pm61",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Mechanics",
@@ -12685,6 +14840,11 @@ window.QUESTIONS = [
  {
   "id": "pm62",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Quantum",
@@ -12714,6 +14874,11 @@ window.QUESTIONS = [
  {
   "id": "pm63",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Quantum",
@@ -12741,6 +14906,11 @@ window.QUESTIONS = [
  {
   "id": "pm64",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Quantum",
@@ -12770,6 +14940,11 @@ window.QUESTIONS = [
  {
   "id": "pm65",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -12800,6 +14975,11 @@ window.QUESTIONS = [
  {
   "id": "pm66",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -12835,6 +15015,11 @@ window.QUESTIONS = [
  {
   "id": "pm67",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -12864,6 +15049,11 @@ window.QUESTIONS = [
  {
   "id": "pm68",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Capacitors",
@@ -12889,6 +15079,11 @@ window.QUESTIONS = [
  {
   "id": "pm69",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Nuclear",
@@ -12922,6 +15117,11 @@ window.QUESTIONS = [
  {
   "id": "pm70",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "SHM",
@@ -12956,6 +15156,11 @@ window.QUESTIONS = [
  {
   "id": "pm71",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Thermal",
@@ -12987,6 +15192,11 @@ window.QUESTIONS = [
  {
   "id": "pm72",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Thermal",
@@ -13012,6 +15222,11 @@ window.QUESTIONS = [
  {
   "id": "pm73",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Astro",
@@ -13049,6 +15264,11 @@ window.QUESTIONS = [
  {
   "id": "pm74",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Fields",
@@ -13083,6 +15303,11 @@ window.QUESTIONS = [
  {
   "id": "pl40",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -13128,6 +15353,11 @@ window.QUESTIONS = [
  {
   "id": "pl41",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Energy",
@@ -13177,6 +15407,11 @@ window.QUESTIONS = [
  {
   "id": "pl42",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Electricity",
@@ -13225,6 +15460,11 @@ window.QUESTIONS = [
  {
   "id": "pl43",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Waves",
@@ -13276,6 +15516,11 @@ window.QUESTIONS = [
  {
   "id": "pl44",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Materials",
@@ -13322,6 +15567,11 @@ window.QUESTIONS = [
  {
   "id": "pl45",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Particles",
@@ -13368,6 +15618,11 @@ window.QUESTIONS = [
  {
   "id": "pl46",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -13417,6 +15672,11 @@ window.QUESTIONS = [
  {
   "id": "pl47",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Quantum",
@@ -13460,6 +15720,11 @@ window.QUESTIONS = [
  {
   "id": "pl48",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Electricity",
@@ -13511,6 +15776,11 @@ window.QUESTIONS = [
  {
   "id": "pl49",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Mechanics",
@@ -13565,6 +15835,11 @@ window.QUESTIONS = [
  {
   "id": "pl50",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Waves",
@@ -13614,6 +15889,11 @@ window.QUESTIONS = [
  {
   "id": "pl51",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Materials",
@@ -13660,6 +15940,11 @@ window.QUESTIONS = [
  {
   "id": "pl52",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Particles",
@@ -13705,6 +15990,11 @@ window.QUESTIONS = [
  {
   "id": "pl53",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Waves",
@@ -13750,6 +16040,11 @@ window.QUESTIONS = [
  {
   "id": "pl54",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Electricity",
@@ -13798,6 +16093,11 @@ window.QUESTIONS = [
  {
   "id": "pl55",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fields",
@@ -13845,6 +16145,11 @@ window.QUESTIONS = [
  {
   "id": "pl56",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fields",
@@ -13893,6 +16198,11 @@ window.QUESTIONS = [
  {
   "id": "pl57",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Thermal",
@@ -13942,6 +16252,11 @@ window.QUESTIONS = [
  {
   "id": "pl58",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Nuclear",
@@ -13992,6 +16307,11 @@ window.QUESTIONS = [
  {
   "id": "pl59",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "SHM",
@@ -14038,6 +16358,11 @@ window.QUESTIONS = [
  {
   "id": "pl60",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Fields",
@@ -14089,6 +16414,11 @@ window.QUESTIONS = [
  {
   "id": "pl61",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Capacitors",
@@ -14138,6 +16468,11 @@ window.QUESTIONS = [
  {
   "id": "pl62",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Astro",
@@ -14190,6 +16525,11 @@ window.QUESTIONS = [
  {
   "id": "pl63",
   "subject": "physics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Particles",
@@ -14238,6 +16578,11 @@ window.QUESTIONS = [
  {
   "id": "ms49",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Algebra",
@@ -14256,6 +16601,11 @@ window.QUESTIONS = [
  {
   "id": "ms50",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Algebra",
@@ -14274,6 +16624,11 @@ window.QUESTIONS = [
  {
   "id": "ms51",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Algebra",
@@ -14292,6 +16647,11 @@ window.QUESTIONS = [
  {
   "id": "ms52",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Algebra",
@@ -14312,6 +16672,11 @@ window.QUESTIONS = [
  {
   "id": "ms53",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Algebra",
@@ -14329,6 +16694,11 @@ window.QUESTIONS = [
  {
   "id": "ms54",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Differentiation",
@@ -14347,6 +16717,11 @@ window.QUESTIONS = [
  {
   "id": "ms55",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Integration",
@@ -14372,6 +16747,11 @@ window.QUESTIONS = [
  {
   "id": "ms56",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Trigonometry",
@@ -14390,6 +16770,11 @@ window.QUESTIONS = [
  {
   "id": "ms57",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Statistics",
@@ -14408,6 +16793,11 @@ window.QUESTIONS = [
  {
   "id": "ms58",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Mechanics",
@@ -14427,6 +16817,11 @@ window.QUESTIONS = [
  {
   "id": "ms59",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Algebra",
@@ -14450,6 +16845,11 @@ window.QUESTIONS = [
  {
   "id": "ms60",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Algebra",
@@ -14467,6 +16867,11 @@ window.QUESTIONS = [
  {
   "id": "ms61",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Exponentials",
@@ -14487,6 +16892,11 @@ window.QUESTIONS = [
  {
   "id": "ms62",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Logs",
@@ -14505,6 +16915,11 @@ window.QUESTIONS = [
  {
   "id": "ms63",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Sequences",
@@ -14522,6 +16937,11 @@ window.QUESTIONS = [
  {
   "id": "ms64",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trigonometry",
@@ -14539,6 +16959,11 @@ window.QUESTIONS = [
  {
   "id": "ms65",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Differentiation",
@@ -14566,6 +16991,11 @@ window.QUESTIONS = [
  {
   "id": "ms66",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Integration",
@@ -14592,6 +17022,11 @@ window.QUESTIONS = [
  {
   "id": "ms67",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Statistics",
@@ -14609,6 +17044,11 @@ window.QUESTIONS = [
  {
   "id": "ms68",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Mechanics",
@@ -14626,6 +17066,11 @@ window.QUESTIONS = [
  {
   "id": "ms69",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Differentiation",
@@ -14647,6 +17092,11 @@ window.QUESTIONS = [
  {
   "id": "ms70",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Integration",
@@ -14676,6 +17126,11 @@ window.QUESTIONS = [
  {
   "id": "ms71",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trigonometry",
@@ -14693,6 +17148,11 @@ window.QUESTIONS = [
  {
   "id": "ms72",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trigonometry",
@@ -14712,6 +17172,11 @@ window.QUESTIONS = [
  {
   "id": "ms73",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trigonometry",
@@ -14731,6 +17196,11 @@ window.QUESTIONS = [
  {
   "id": "ms74",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Sequences",
@@ -14748,6 +17218,11 @@ window.QUESTIONS = [
  {
   "id": "ms75",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Statistics",
@@ -14769,6 +17244,11 @@ window.QUESTIONS = [
  {
   "id": "ms76",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Mechanics",
@@ -14791,6 +17271,11 @@ window.QUESTIONS = [
  {
   "id": "ms77",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Vectors",
@@ -14808,6 +17293,11 @@ window.QUESTIONS = [
  {
   "id": "ms78",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Numerical methods",
@@ -14826,6 +17316,11 @@ window.QUESTIONS = [
  {
   "id": "mm42",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Algebra",
@@ -14853,6 +17348,11 @@ window.QUESTIONS = [
  {
   "id": "mm43",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Algebra",
@@ -14880,6 +17380,11 @@ window.QUESTIONS = [
  {
   "id": "mm44",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Coordinate geometry",
@@ -14906,6 +17411,11 @@ window.QUESTIONS = [
  {
   "id": "mm45",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Coordinate geometry",
@@ -14925,6 +17435,11 @@ window.QUESTIONS = [
  {
   "id": "mm46",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Differentiation",
@@ -14949,6 +17464,11 @@ window.QUESTIONS = [
  {
   "id": "mm47",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Integration",
@@ -14976,6 +17496,11 @@ window.QUESTIONS = [
  {
   "id": "mm48",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Statistics",
@@ -15003,6 +17528,11 @@ window.QUESTIONS = [
  {
   "id": "mm49",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Mechanics",
@@ -15020,6 +17550,11 @@ window.QUESTIONS = [
  {
   "id": "mm50",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Logs",
@@ -15045,6 +17580,11 @@ window.QUESTIONS = [
  {
   "id": "mm51",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Proof",
@@ -15073,6 +17613,11 @@ window.QUESTIONS = [
  {
   "id": "mm52",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Differentiation",
@@ -15090,6 +17635,11 @@ window.QUESTIONS = [
  {
   "id": "mm53",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Differentiation",
@@ -15118,6 +17668,11 @@ window.QUESTIONS = [
  {
   "id": "mm54",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Trigonometry",
@@ -15145,6 +17700,11 @@ window.QUESTIONS = [
  {
   "id": "mm55",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Trigonometry",
@@ -15174,6 +17734,11 @@ window.QUESTIONS = [
  {
   "id": "mm56",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Exponentials",
@@ -15200,6 +17765,11 @@ window.QUESTIONS = [
  {
   "id": "mm57",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Sequences",
@@ -15225,6 +17795,11 @@ window.QUESTIONS = [
  {
   "id": "mm58",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Sequences",
@@ -15255,6 +17830,11 @@ window.QUESTIONS = [
  {
   "id": "mm59",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Statistics",
@@ -15285,6 +17865,11 @@ window.QUESTIONS = [
  {
   "id": "mm60",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Statistics",
@@ -15310,6 +17895,11 @@ window.QUESTIONS = [
  {
   "id": "mm61",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Mechanics",
@@ -15334,6 +17924,11 @@ window.QUESTIONS = [
  {
   "id": "mm62",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Integration",
@@ -15368,6 +17963,11 @@ window.QUESTIONS = [
  {
   "id": "mm63",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Differentiation",
@@ -15397,6 +17997,11 @@ window.QUESTIONS = [
  {
   "id": "mm64",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Parametric",
@@ -15414,6 +18019,11 @@ window.QUESTIONS = [
  {
   "id": "mm65",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Numerical methods",
@@ -15448,6 +18058,11 @@ window.QUESTIONS = [
  {
   "id": "mm66",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Numerical methods",
@@ -15484,6 +18099,11 @@ window.QUESTIONS = [
  {
   "id": "mm67",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Vectors",
@@ -15504,6 +18124,11 @@ window.QUESTIONS = [
  {
   "id": "mm68",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Mechanics",
@@ -15530,6 +18155,11 @@ window.QUESTIONS = [
  {
   "id": "mm69",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Mechanics",
@@ -15555,6 +18185,11 @@ window.QUESTIONS = [
  {
   "id": "mm70",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Statistics",
@@ -15580,6 +18215,11 @@ window.QUESTIONS = [
  {
   "id": "mm71",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Functions",
@@ -15609,6 +18249,11 @@ window.QUESTIONS = [
  {
   "id": "ml40",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Algebra",
@@ -15657,6 +18302,11 @@ window.QUESTIONS = [
  {
   "id": "ml41",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Algebra",
@@ -15707,6 +18357,11 @@ window.QUESTIONS = [
  {
   "id": "ml42",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Coordinate geometry",
@@ -15760,6 +18415,11 @@ window.QUESTIONS = [
  {
   "id": "ml43",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Differentiation",
@@ -15808,6 +18468,11 @@ window.QUESTIONS = [
  {
   "id": "ml44",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Integration",
@@ -15855,6 +18520,11 @@ window.QUESTIONS = [
  {
   "id": "ml45",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Statistics",
@@ -15899,6 +18569,11 @@ window.QUESTIONS = [
  {
   "id": "ml46",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Mechanics",
@@ -15947,6 +18622,11 @@ window.QUESTIONS = [
  {
   "id": "ml47",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Trigonometry",
@@ -15997,6 +18677,11 @@ window.QUESTIONS = [
  {
   "id": "ml48",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Trigonometry",
@@ -16047,6 +18732,11 @@ window.QUESTIONS = [
  {
   "id": "ml49",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Logs",
@@ -16092,6 +18782,11 @@ window.QUESTIONS = [
  {
   "id": "ml50",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Differentiation",
@@ -16140,6 +18835,11 @@ window.QUESTIONS = [
  {
   "id": "ml51",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Integration",
@@ -16188,6 +18888,11 @@ window.QUESTIONS = [
  {
   "id": "ml52",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Sequences",
@@ -16236,6 +18941,11 @@ window.QUESTIONS = [
  {
   "id": "ml53",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Statistics",
@@ -16284,6 +18994,11 @@ window.QUESTIONS = [
  {
   "id": "ml54",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Mechanics",
@@ -16330,6 +19045,11 @@ window.QUESTIONS = [
  {
   "id": "ml55",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Proof",
@@ -16380,6 +19100,11 @@ window.QUESTIONS = [
  {
   "id": "ml56",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Integration",
@@ -16428,6 +19153,11 @@ window.QUESTIONS = [
  {
   "id": "ml57",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Partial fractions",
@@ -16478,6 +19208,11 @@ window.QUESTIONS = [
  {
   "id": "ml58",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Differential equations",
@@ -16526,6 +19261,11 @@ window.QUESTIONS = [
  {
   "id": "ml59",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Parametric",
@@ -16569,6 +19309,11 @@ window.QUESTIONS = [
  {
   "id": "ml60",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Statistics",
@@ -16620,6 +19365,11 @@ window.QUESTIONS = [
  {
   "id": "ml61",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Statistics",
@@ -16666,6 +19416,11 @@ window.QUESTIONS = [
  {
   "id": "ml62",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Mechanics",
@@ -16715,6 +19470,11 @@ window.QUESTIONS = [
  {
   "id": "ml63",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Mechanics",
@@ -16762,6 +19522,11 @@ window.QUESTIONS = [
  {
   "id": "ml64",
   "subject": "maths",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Vectors",
@@ -16817,6 +19582,11 @@ window.QUESTIONS = [
  {
   "id": "es47",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Basics",
@@ -16834,6 +19604,11 @@ window.QUESTIONS = [
  {
   "id": "es48",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Basics",
@@ -16871,6 +19646,11 @@ window.QUESTIONS = [
  {
   "id": "es49",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Basics",
@@ -16888,6 +19668,11 @@ window.QUESTIONS = [
  {
   "id": "es50",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Basics",
@@ -16907,6 +19692,11 @@ window.QUESTIONS = [
  {
   "id": "es51",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Demand",
@@ -16925,6 +19715,11 @@ window.QUESTIONS = [
  {
   "id": "es52",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Supply",
@@ -16945,6 +19740,11 @@ window.QUESTIONS = [
  {
   "id": "es53",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Market failure",
@@ -16962,6 +19762,11 @@ window.QUESTIONS = [
  {
   "id": "es54",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Market failure",
@@ -16979,6 +19784,11 @@ window.QUESTIONS = [
  {
   "id": "es55",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Macro",
@@ -16996,6 +19806,11 @@ window.QUESTIONS = [
  {
   "id": "es56",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 1,
   "topic": "Macro",
@@ -17013,6 +19828,11 @@ window.QUESTIONS = [
  {
   "id": "es57",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Elasticity",
@@ -17030,6 +19850,11 @@ window.QUESTIONS = [
  {
   "id": "es58",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Elasticity",
@@ -17048,6 +19873,11 @@ window.QUESTIONS = [
  {
   "id": "es59",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Elasticity",
@@ -17067,6 +19897,11 @@ window.QUESTIONS = [
  {
   "id": "es60",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Costs",
@@ -17084,6 +19919,11 @@ window.QUESTIONS = [
  {
   "id": "es61",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Costs",
@@ -17101,6 +19941,11 @@ window.QUESTIONS = [
  {
   "id": "es62",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Macro",
@@ -17119,6 +19964,11 @@ window.QUESTIONS = [
  {
   "id": "es63",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Macro",
@@ -17136,6 +19986,11 @@ window.QUESTIONS = [
  {
   "id": "es64",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Macro",
@@ -17155,6 +20010,11 @@ window.QUESTIONS = [
  {
   "id": "es65",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Trade",
@@ -17173,6 +20033,11 @@ window.QUESTIONS = [
  {
   "id": "es66",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 2,
   "topic": "Macro",
@@ -17190,6 +20055,11 @@ window.QUESTIONS = [
  {
   "id": "es67",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market structures",
@@ -17207,6 +20077,11 @@ window.QUESTIONS = [
  {
   "id": "es68",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market structures",
@@ -17224,6 +20099,11 @@ window.QUESTIONS = [
  {
   "id": "es69",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market structures",
@@ -17241,6 +20121,11 @@ window.QUESTIONS = [
  {
   "id": "es70",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Market structures",
@@ -17260,6 +20145,11 @@ window.QUESTIONS = [
  {
   "id": "es71",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Labour",
@@ -17278,6 +20168,11 @@ window.QUESTIONS = [
  {
   "id": "es72",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Macro",
@@ -17295,6 +20190,11 @@ window.QUESTIONS = [
  {
   "id": "es73",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Macro",
@@ -17314,6 +20214,11 @@ window.QUESTIONS = [
  {
   "id": "es74",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Development",
@@ -17332,6 +20237,11 @@ window.QUESTIONS = [
  {
   "id": "es75",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Trade",
@@ -17349,6 +20259,11 @@ window.QUESTIONS = [
  {
   "id": "es76",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "short",
   "diff": 3,
   "topic": "Financial",
@@ -17368,6 +20283,11 @@ window.QUESTIONS = [
  {
   "id": "em43",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Basics",
@@ -17399,6 +20319,11 @@ window.QUESTIONS = [
  {
   "id": "em44",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Basics",
@@ -17430,6 +20355,11 @@ window.QUESTIONS = [
  {
   "id": "em45",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Basics",
@@ -17465,6 +20395,11 @@ window.QUESTIONS = [
  {
   "id": "em46",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Demand",
@@ -17493,6 +20428,11 @@ window.QUESTIONS = [
  {
   "id": "em47",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Supply",
@@ -17526,6 +20466,11 @@ window.QUESTIONS = [
  {
   "id": "em48",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Market failure",
@@ -17552,6 +20497,11 @@ window.QUESTIONS = [
  {
   "id": "em49",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Market failure",
@@ -17588,6 +20538,11 @@ window.QUESTIONS = [
  {
   "id": "em50",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Macro",
@@ -17625,6 +20580,11 @@ window.QUESTIONS = [
  {
   "id": "em51",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Macro",
@@ -17651,6 +20611,11 @@ window.QUESTIONS = [
  {
   "id": "em52",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 1,
   "topic": "Business",
@@ -17678,6 +20643,11 @@ window.QUESTIONS = [
  {
   "id": "em53",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Elasticity",
@@ -17701,6 +20671,11 @@ window.QUESTIONS = [
  {
   "id": "em54",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Elasticity",
@@ -17733,6 +20708,11 @@ window.QUESTIONS = [
  {
   "id": "em55",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Elasticity",
@@ -17767,6 +20747,11 @@ window.QUESTIONS = [
  {
   "id": "em56",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Market failure",
@@ -17801,6 +20786,11 @@ window.QUESTIONS = [
  {
   "id": "em57",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Market failure",
@@ -17836,6 +20826,11 @@ window.QUESTIONS = [
  {
   "id": "em58",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Macro",
@@ -17864,6 +20859,11 @@ window.QUESTIONS = [
  {
   "id": "em59",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Macro",
@@ -17899,6 +20899,11 @@ window.QUESTIONS = [
  {
   "id": "em60",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Macro",
@@ -17931,6 +20936,11 @@ window.QUESTIONS = [
  {
   "id": "em61",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Business",
@@ -17959,6 +20969,11 @@ window.QUESTIONS = [
  {
   "id": "em62",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 2,
   "topic": "Costs",
@@ -17982,6 +20997,11 @@ window.QUESTIONS = [
  {
   "id": "em63",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Market structures",
@@ -18020,6 +21040,11 @@ window.QUESTIONS = [
  {
   "id": "em64",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Market structures",
@@ -18047,6 +21072,11 @@ window.QUESTIONS = [
  {
   "id": "em65",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Market structures",
@@ -18084,6 +21114,11 @@ window.QUESTIONS = [
  {
   "id": "em66",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Labour",
@@ -18113,6 +21148,11 @@ window.QUESTIONS = [
  {
   "id": "em67",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Labour",
@@ -18147,6 +21187,11 @@ window.QUESTIONS = [
  {
   "id": "em68",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Macro",
@@ -18179,6 +21224,11 @@ window.QUESTIONS = [
  {
   "id": "em69",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Macro",
@@ -18213,6 +21263,11 @@ window.QUESTIONS = [
  {
   "id": "em70",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Trade",
@@ -18239,6 +21294,11 @@ window.QUESTIONS = [
  {
   "id": "em71",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Financial",
@@ -18266,6 +21326,11 @@ window.QUESTIONS = [
  {
   "id": "em72",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "medium",
   "diff": 3,
   "topic": "Development",
@@ -18298,6 +21363,11 @@ window.QUESTIONS = [
  {
   "id": "el40",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Markets",
@@ -18349,6 +21419,11 @@ window.QUESTIONS = [
  {
   "id": "el41",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Markets",
@@ -18400,6 +21475,11 @@ window.QUESTIONS = [
  {
   "id": "el42",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Market failure",
@@ -18446,6 +21526,11 @@ window.QUESTIONS = [
  {
   "id": "el43",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Macro",
@@ -18493,6 +21578,11 @@ window.QUESTIONS = [
  {
   "id": "el44",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Macro",
@@ -18542,6 +21632,11 @@ window.QUESTIONS = [
  {
   "id": "el45",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 1,
   "topic": "Market failure",
@@ -18588,6 +21683,11 @@ window.QUESTIONS = [
  {
   "id": "el46",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Market structures",
@@ -18638,6 +21738,11 @@ window.QUESTIONS = [
  {
   "id": "el47",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Macro",
@@ -18687,6 +21792,11 @@ window.QUESTIONS = [
  {
   "id": "el48",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Macro",
@@ -18736,6 +21846,11 @@ window.QUESTIONS = [
  {
   "id": "el49",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Labour",
@@ -18787,6 +21902,11 @@ window.QUESTIONS = [
  {
   "id": "el50",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Market failure",
@@ -18836,6 +21956,11 @@ window.QUESTIONS = [
  {
   "id": "el51",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Macro",
@@ -18882,6 +22007,11 @@ window.QUESTIONS = [
  {
   "id": "el52",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Business",
@@ -18931,6 +22061,11 @@ window.QUESTIONS = [
  {
   "id": "el53",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 2,
   "topic": "Trade",
@@ -18977,6 +22112,11 @@ window.QUESTIONS = [
  {
   "id": "el54",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Macro",
@@ -19027,6 +22167,11 @@ window.QUESTIONS = [
  {
   "id": "el55",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Market structures",
@@ -19072,6 +22217,11 @@ window.QUESTIONS = [
  {
   "id": "el56",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Macro",
@@ -19119,6 +22269,11 @@ window.QUESTIONS = [
  {
   "id": "el57",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Development",
@@ -19166,6 +22321,11 @@ window.QUESTIONS = [
  {
   "id": "el58",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Macro",
@@ -19214,6 +22374,11 @@ window.QUESTIONS = [
  {
   "id": "el59",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Financial",
@@ -19262,6 +22427,11 @@ window.QUESTIONS = [
  {
   "id": "el60",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Labour",
@@ -19312,6 +22482,11 @@ window.QUESTIONS = [
  {
   "id": "el61",
   "subject": "economics",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
   "length": "long",
   "diff": 3,
   "topic": "Macro",
@@ -19351,6 +22526,3401 @@ window.QUESTIONS = [
      "supply-side",
      "supply side",
      "lras"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s001",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "What is 15% of 80?",
+  "model": "12",
+  "points": [
+   {
+    "label": "12",
+    "kw": [
+     "#12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s002",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "Write 0.35 as a fraction in its simplest form.",
+  "model": "7/20",
+  "points": [
+   {
+    "label": "7/20",
+    "kw": [
+     "7/20"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s003",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "What is the highest common factor of 24 and 36?",
+  "model": "12",
+  "points": [
+   {
+    "label": "12",
+    "kw": [
+     "#12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s004",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "What is the lowest common multiple of 6 and 8?",
+  "model": "24",
+  "points": [
+   {
+    "label": "24",
+    "kw": [
+     "#24"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s005",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "Round 3.4567 to 2 decimal places.",
+  "model": "3.46",
+  "points": [
+   {
+    "label": "3.46",
+    "kw": [
+     "#3.46"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s006",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "What is 2³ × 2⁴ as a single power of 2?",
+  "model": "2⁷",
+  "points": [
+   {
+    "label": "2⁷",
+    "kw": [
+     "2^7",
+     "=128",
+     "128"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s007",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "Write 6000 in standard form.",
+  "model": "6 × 10³",
+  "points": [
+   {
+    "label": "6 × 10³",
+    "kw": [
+     "#6000"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s008",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "What is the square root of 144?",
+  "model": "12",
+  "points": [
+   {
+    "label": "12",
+    "kw": [
+     "#12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s009",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Number",
+  "q": "Is 51 a prime number?",
+  "model": "No — 51 = 3 × 17",
+  "points": [
+   {
+    "label": "No",
+    "kw": [
+     "=no",
+     "no,",
+     "no.",
+     "not prime",
+     "3 x 17",
+     "3x17",
+     "17"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s010",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Simplify 3a + 5b − a + 2b.",
+  "model": "2a + 7b",
+  "points": [
+   {
+    "label": "2a + 7b",
+    "kw": [
+     "2a+7b",
+     "7b+2a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s011",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Solve 3x − 4 = 11.",
+  "model": "x = 5",
+  "points": [
+   {
+    "label": "5",
+    "kw": [
+     "#5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s012",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Expand 4(2x − 3).",
+  "model": "8x − 12",
+  "points": [
+   {
+    "label": "8x − 12",
+    "kw": [
+     "8x-12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s013",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Factorise 6x + 9.",
+  "model": "3(2x + 3)",
+  "points": [
+   {
+    "label": "3(2x + 3)",
+    "kw": [
+     "3(2x+3)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s014",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "What do the interior angles of a triangle add up to, in degrees?",
+  "model": "180°",
+  "points": [
+   {
+    "label": "180",
+    "kw": [
+     "#180"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s015",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "What do the angles around a point add up to, in degrees?",
+  "model": "360°",
+  "points": [
+   {
+    "label": "360",
+    "kw": [
+     "#360"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s016",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "What is the area, in cm², of a rectangle 7 cm by 4 cm?",
+  "model": "28 cm²",
+  "points": [
+   {
+    "label": "28",
+    "kw": [
+     "#28"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s017",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Statistics",
+  "q": "What is the range of 4, 9, 2, 11, 7?",
+  "model": "9",
+  "points": [
+   {
+    "label": "9",
+    "kw": [
+     "#9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s018",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Number",
+  "q": "What is 3/4 + 1/6?",
+  "model": "11/12",
+  "points": [
+   {
+    "label": "11/12",
+    "kw": [
+     "11/12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s019",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Number",
+  "q": "What is 2/3 ÷ 4/9?",
+  "model": "3/2 (1½)",
+  "points": [
+   {
+    "label": "3/2",
+    "kw": [
+     "3/2",
+     "#1.5",
+     "1 1/2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s020",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Number",
+  "q": "What is 4⁰?",
+  "model": "1",
+  "points": [
+   {
+    "label": "1",
+    "kw": [
+     "=1",
+     "=one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s021",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Number",
+  "q": "What is 25^(−1/2)?",
+  "model": "1/5",
+  "points": [
+   {
+    "label": "1/5",
+    "kw": [
+     "#0.2",
+     "1/5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s022",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Number",
+  "q": "Increase £60 by 15%. What is the new amount in £?",
+  "model": "£69",
+  "points": [
+   {
+    "label": "69",
+    "kw": [
+     "#69"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s023",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Ratio",
+  "q": "Share £40 in the ratio 3:5. What is the larger share in £?",
+  "model": "£25",
+  "points": [
+   {
+    "label": "25",
+    "kw": [
+     "#25"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s024",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "What is the nth term of 5, 8, 11, 14, …?",
+  "model": "3n + 2",
+  "points": [
+   {
+    "label": "3n + 2",
+    "kw": [
+     "3n+2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s025",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "What is the gradient of the line y = −2x + 7?",
+  "model": "−2",
+  "points": [
+   {
+    "label": "−2",
+    "kw": [
+     "#-2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s026",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "Factorise x² + 7x + 12.",
+  "model": "(x + 3)(x + 4)",
+  "points": [
+   {
+    "label": "(x + 3)(x + 4)",
+    "kw": [
+     "(x+3)(x+4)",
+     "(x+4)(x+3)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s027",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "What is the sum of the interior angles of a pentagon, in degrees?",
+  "model": "540°",
+  "points": [
+   {
+    "label": "540",
+    "kw": [
+     "#540"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s028",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "What is the size of each exterior angle of a regular hexagon, in degrees?",
+  "model": "60°",
+  "points": [
+   {
+    "label": "60",
+    "kw": [
+     "#60"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s029",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "A right-angled triangle has shorter sides 6 cm and 8 cm. How long is the hypotenuse, in cm?",
+  "model": "10 cm",
+  "points": [
+   {
+    "label": "10",
+    "kw": [
+     "#10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s030",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Probability",
+  "q": "A fair dice is rolled. What is the probability of rolling a number greater than 4?",
+  "model": "2/6 = 1/3",
+  "points": [
+   {
+    "label": "1/3",
+    "kw": [
+     "1/3",
+     "2/6",
+     "#0.333",
+     "#0.33"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s031",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Statistics",
+  "q": "What is the mean of 3, 7, 8 and 10?",
+  "model": "7",
+  "points": [
+   {
+    "label": "7",
+    "kw": [
+     "#7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s032",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Number",
+  "q": "Write 0.000 52 in standard form.",
+  "model": "5.2 × 10⁻⁴",
+  "points": [
+   {
+    "label": "5.2 × 10⁻⁴",
+    "kw": [
+     "#0.00052"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s033",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Number",
+  "q": "What is the upper bound of 7.4 cm measured to 1 decimal place?",
+  "model": "7.45 cm",
+  "points": [
+   {
+    "label": "7.45",
+    "kw": [
+     "#7.45"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s034",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Number",
+  "q": "Simplify √50.",
+  "model": "5√2",
+  "points": [
+   {
+    "label": "5√2",
+    "kw": [
+     "5√2",
+     "5root2",
+     "5sqrt2",
+     "5 root 2",
+     "5sqrt(2)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s035",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "Solve x² = 49.",
+  "model": "x = 7 or x = −7",
+  "points": [
+   {
+    "label": "±7",
+    "kw": [
+     "±7",
+     "+-7",
+     "-7",
+     "minus 7",
+     "negative 7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s036",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "Make x the subject of y = 3x − 5.",
+  "model": "x = (y + 5)/3",
+  "points": [
+   {
+    "label": "(y + 5)/3",
+    "kw": [
+     "(y+5)/3",
+     "y/3+5/3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s037",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "What are the coordinates of the turning point of y = (x − 3)² + 2?",
+  "model": "(3, 2)",
+  "points": [
+   {
+    "label": "(3, 2)",
+    "kw": [
+     "(3,2)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s038",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "In trigonometry, which ratio equals opposite ÷ hypotenuse?",
+  "model": "Sine",
+  "points": [
+   {
+    "label": "Sine",
+    "kw": [
+     "sin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s039",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "What is the exact value of tan 45°?",
+  "model": "1",
+  "points": [
+   {
+    "label": "1",
+    "kw": [
+     "=1",
+     "=one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s040",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "What is the volume formula for a cylinder?",
+  "model": "V = πr²h",
+  "points": [
+   {
+    "label": "πr²h",
+    "kw": [
+     "πr^2h",
+     "pir^2h",
+     "pi r^2 h",
+     "πr2h",
+     "pir2h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s041",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ratio",
+  "q": "y is directly proportional to x. When x = 4, y = 20. Find y when x = 7.",
+  "model": "35",
+  "points": [
+   {
+    "label": "35",
+    "kw": [
+     "#35"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-s042",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Probability",
+  "q": "P(A) = 0.3 and P(B) = 0.5 for independent events. What is P(A and B)?",
+  "model": "0.15",
+  "points": [
+   {
+    "label": "0.15",
+    "kw": [
+     "#0.15"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m001",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Number",
+  "q": "Explain how to find 35% of a number without a calculator.",
+  "model": "Find 10% by dividing by 10, multiply by 3 to get 30%, then find 5% by halving 10%, and add 30% and 5%.",
+  "points": [
+   {
+    "label": "10% = ÷ 10",
+    "kw": [
+     "10%",
+     "divide by 10",
+     "÷ 10",
+     "/10"
+    ]
+   },
+   {
+    "label": "30% + 5%",
+    "kw": [
+     "30%",
+     "5%"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m002",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Number",
+  "q": "What is the difference between a factor and a multiple?",
+  "model": "A factor divides exactly into a number; a multiple is the number multiplied by an integer (it is in the times table).",
+  "points": [
+   {
+    "label": "Factor divides into the number",
+    "kw": [
+     "divide",
+     "goes into",
+     "go into"
+    ]
+   },
+   {
+    "label": "Multiple is in the times table",
+    "kw": [
+     "times table",
+     "multiplied",
+     "multiply",
+     "times"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m003",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Number",
+  "q": "What is a prime number? Give an example.",
+  "model": "A number with exactly two factors, 1 and itself, e.g. 7.",
+  "points": [
+   {
+    "label": "Exactly two factors",
+    "kw": [
+     "two factors",
+     "2 factors",
+     "only divisible",
+     "1 and itself",
+     "one and itself"
+    ]
+   },
+   {
+    "label": "Example",
+    "kw": [
+     "2",
+     "3",
+     "5",
+     "7",
+     "11",
+     "13"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m004",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "What is the difference between an expression and an equation?",
+  "model": "An expression is a collection of terms with no equals sign; an equation has an equals sign and can be solved.",
+  "points": [
+   {
+    "label": "Expression: no equals sign",
+    "kw": [
+     "no equals",
+     "without an equals",
+     "no ="
+    ]
+   },
+   {
+    "label": "Equation: has equals sign / can be solved",
+    "kw": [
+     "solve",
+     "equals sign"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m005",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "How do you find the gradient of a straight line between two points?",
+  "model": "Gradient = change in y ÷ change in x (rise over run).",
+  "points": [
+   {
+    "label": "Change in y",
+    "kw": [
+     "change in y",
+     "rise",
+     "y2-y1",
+     "difference in y"
+    ]
+   },
+   {
+    "label": "÷ change in x",
+    "kw": [
+     "change in x",
+     "run",
+     "x2-x1",
+     "difference in x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m006",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "State the rule for alternate angles.",
+  "model": "Alternate angles on parallel lines are equal (they form a Z shape).",
+  "points": [
+   {
+    "label": "Equal",
+    "kw": [
+     "equal",
+     "same"
+    ]
+   },
+   {
+    "label": "Parallel lines / Z shape",
+    "kw": [
+     "parallel",
+     "z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m007",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "State the formula for the area of a trapezium.",
+  "model": "Area = ½(a + b)h, where a and b are the parallel sides and h is the perpendicular height.",
+  "points": [
+   {
+    "label": "½(a + b)h",
+    "kw": [
+     "1/2(a+b)h",
+     "(a+b)/2",
+     "0.5(a+b)h",
+     "(a+b)h/2",
+     "½(a+b)h"
+    ]
+   },
+   {
+    "label": "Parallel sides and height",
+    "kw": [
+     "parallel",
+     "height"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m008",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Statistics",
+  "q": "How do you find the median of a set of data?",
+  "model": "Put the values in order and take the middle value; if there are two middle values, find their mean.",
+  "points": [
+   {
+    "label": "Put in order",
+    "kw": [
+     "order"
+    ]
+   },
+   {
+    "label": "Middle value",
+    "kw": [
+     "middle"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m009",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Probability",
+  "q": "Why do the probabilities of all outcomes of an event add up to 1?",
+  "model": "Because one of the outcomes must happen, so together they are certain, and certain has probability 1.",
+  "points": [
+   {
+    "label": "One outcome must happen",
+    "kw": [
+     "must",
+     "one of",
+     "certain"
+    ]
+   },
+   {
+    "label": "Total = 1",
+    "kw": [
+     "1",
+     "one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m010",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "What is the difference between the circumference and area of a circle?",
+  "model": "Circumference is the distance around the circle, C = πd; area is the space inside, A = πr².",
+  "points": [
+   {
+    "label": "Circumference = distance round, πd",
+    "kw": [
+     "πd",
+     "pid",
+     "2πr",
+     "2pir",
+     "around",
+     "round"
+    ]
+   },
+   {
+    "label": "Area = space inside, πr²",
+    "kw": [
+     "πr^2",
+     "pir^2",
+     "πr2",
+     "inside",
+     "space"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m011",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Number",
+  "q": "Explain how to write 2.5 × 10⁻³ as an ordinary number.",
+  "model": "The negative power means divide by 10³ (1000), so move the decimal point 3 places left: 0.0025.",
+  "points": [
+   {
+    "label": "Divide by 1000 / move 3 places left",
+    "kw": [
+     "left",
+     "divide",
+     "1000"
+    ]
+   },
+   {
+    "label": "0.0025",
+    "kw": [
+     "#0.0025"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m012",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Number",
+  "q": "What is a recurring decimal? Give an example.",
+  "model": "A decimal in which a digit or group of digits repeats forever, e.g. 1/3 = 0.333…",
+  "points": [
+   {
+    "label": "Digits repeat forever",
+    "kw": [
+     "repeat",
+     "recur",
+     "forever"
+    ]
+   },
+   {
+    "label": "Example",
+    "kw": [
+     "0.333",
+     "0.3",
+     "1/3",
+     "0.1",
+     "0.6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m013",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Number",
+  "q": "Explain how to find the original price after a 20% reduction gave £64.",
+  "model": "£64 is 80% of the original, so divide by 0.8: the original price was £80.",
+  "points": [
+   {
+    "label": "£64 = 80%",
+    "kw": [
+     "80%",
+     "0.8"
+    ]
+   },
+   {
+    "label": "Original £80",
+    "kw": [
+     "#80"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m014",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ratio",
+  "q": "What does it mean for two quantities to be inversely proportional?",
+  "model": "As one quantity increases, the other decreases at the same rate, so their product is constant (y = k/x).",
+  "points": [
+   {
+    "label": "One goes up, other goes down",
+    "kw": [
+     "decrease",
+     "increase",
+     "goes down"
+    ]
+   },
+   {
+    "label": "Product constant / y = k/x",
+    "kw": [
+     "k/x",
+     "constant",
+     "product"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m015",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "Explain how to solve simultaneous equations by elimination.",
+  "model": "Make the coefficients of one variable equal, add or subtract the equations to eliminate it, solve for the other variable, then substitute back to find the first.",
+  "points": [
+   {
+    "label": "Make coefficients equal",
+    "kw": [
+     "coefficient",
+     "same",
+     "multiply"
+    ]
+   },
+   {
+    "label": "Add or subtract to eliminate",
+    "kw": [
+     "add",
+     "subtract",
+     "eliminat"
+    ]
+   },
+   {
+    "label": "Substitute back",
+    "kw": [
+     "substitut"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m016",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "How can you tell from y = mx + c where a line crosses the y-axis and how steep it is?",
+  "model": "c is the y-intercept (where it crosses the y-axis) and m is the gradient (steepness).",
+  "points": [
+   {
+    "label": "c = y-intercept",
+    "kw": [
+     "c is the",
+     "c =",
+     "intercept"
+    ]
+   },
+   {
+    "label": "m = gradient",
+    "kw": [
+     "m is the",
+     "m =",
+     "gradient"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m017",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "State the quadratic formula.",
+  "model": "x = (−b ± √(b² − 4ac)) / 2a",
+  "points": [
+   {
+    "label": "−b ± √(b² − 4ac)",
+    "kw": [
+     "b^2-4ac",
+     "b2-4ac",
+     "b²-4ac"
+    ]
+   },
+   {
+    "label": "÷ 2a",
+    "kw": [
+     "2a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m018",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "State Pythagoras' theorem.",
+  "model": "In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a² + b² = c².",
+  "points": [
+   {
+    "label": "Right-angled triangle",
+    "kw": [
+     "right"
+    ]
+   },
+   {
+    "label": "a² + b² = c²",
+    "kw": [
+     "a^2+b^2=c^2",
+     "a2+b2=c2",
+     "a²+b²=c²",
+     "square of the hypotenuse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m019",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "What is the difference between congruent and similar shapes?",
+  "model": "Congruent shapes are identical in shape and size; similar shapes have the same shape but different sizes, with sides in the same ratio.",
+  "points": [
+   {
+    "label": "Congruent: same shape and size",
+    "kw": [
+     "same size",
+     "identical"
+    ]
+   },
+   {
+    "label": "Similar: same shape, enlarged / sides in proportion",
+    "kw": [
+     "enlarge",
+     "ratio",
+     "proportion",
+     "different size"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m020",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "Describe the transformation that maps a shape to its image after translation by the vector (3, −2).",
+  "model": "Each point moves 3 units right and 2 units down; the shape stays the same size and orientation.",
+  "points": [
+   {
+    "label": "3 right",
+    "kw": [
+     "3 right",
+     "right 3",
+     "3 units right",
+     "three right"
+    ]
+   },
+   {
+    "label": "2 down",
+    "kw": [
+     "2 down",
+     "down 2",
+     "2 units down",
+     "two down"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m021",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Statistics",
+  "q": "What does a positive correlation on a scatter graph show?",
+  "model": "As one variable increases, the other variable also tends to increase.",
+  "points": [
+   {
+    "label": "Both increase together",
+    "kw": [
+     "increase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m022",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Probability",
+  "q": "What is the difference between theoretical probability and relative frequency?",
+  "model": "Theoretical probability is worked out from equally likely outcomes; relative frequency is an estimate from experiments: number of successes ÷ number of trials.",
+  "points": [
+   {
+    "label": "Theoretical: from equally likely outcomes",
+    "kw": [
+     "equally likely",
+     "theory",
+     "expected"
+    ]
+   },
+   {
+    "label": "Relative frequency: successes ÷ trials",
+    "kw": [
+     "trial",
+     "experiment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m023",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Number",
+  "q": "Explain why 0.999… recurring equals 1.",
+  "model": "Let x = 0.999…; then 10x = 9.999…; subtracting gives 9x = 9, so x = 1.",
+  "points": [
+   {
+    "label": "10x − x",
+    "kw": [
+     "10x"
+    ]
+   },
+   {
+    "label": "9x = 9",
+    "kw": [
+     "9x=9",
+     "9x = 9"
+    ]
+   },
+   {
+    "label": "x = 1",
+    "kw": [
+     "x=1",
+     "x = 1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m024",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Number",
+  "q": "How do you rationalise the denominator of 1/√3?",
+  "model": "Multiply the numerator and denominator by √3 to get √3/3.",
+  "points": [
+   {
+    "label": "Multiply top and bottom by √3",
+    "kw": [
+     "multiply",
+     "√3",
+     "root 3",
+     "sqrt3"
+    ]
+   },
+   {
+    "label": "√3/3",
+    "kw": [
+     "√3/3",
+     "root3/3",
+     "sqrt3/3",
+     "sqrt(3)/3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m025",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "What is a function and what does f⁻¹(x) mean?",
+  "model": "A function is a rule that maps each input to exactly one output; f⁻¹(x) is the inverse function that reverses f.",
+  "points": [
+   {
+    "label": "Rule mapping input to output",
+    "kw": [
+     "input",
+     "output",
+     "rule"
+    ]
+   },
+   {
+    "label": "Inverse reverses f",
+    "kw": [
+     "inverse",
+     "reverse",
+     "undo",
+     "opposite"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m026",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "How do you find the roots of a quadratic from its graph?",
+  "model": "The roots are the x-values where the curve crosses (or touches) the x-axis, where y = 0.",
+  "points": [
+   {
+    "label": "Crosses x-axis",
+    "kw": [
+     "x-axis",
+     "x axis"
+    ]
+   },
+   {
+    "label": "y = 0",
+    "kw": [
+     "y=0",
+     "y = 0",
+     "zero"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m027",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "What does the area under a velocity–time graph represent?",
+  "model": "The distance travelled (displacement).",
+  "points": [
+   {
+    "label": "Distance travelled",
+    "kw": [
+     "distance",
+     "displacement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m028",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "State the circle theorem about the angle at the centre.",
+  "model": "The angle at the centre is twice the angle at the circumference subtended by the same arc.",
+  "points": [
+   {
+    "label": "Angle at centre = 2 × angle at circumference",
+    "kw": [
+     "twice",
+     "double",
+     "2 x",
+     "2×"
+    ]
+   },
+   {
+    "label": "Same arc",
+    "kw": [
+     "arc",
+     "chord",
+     "same"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m029",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "State the circle theorem about a tangent and a radius.",
+  "model": "A tangent meets a radius at 90° at the point of contact.",
+  "points": [
+   {
+    "label": "90° / perpendicular",
+    "kw": [
+     "90",
+     "right angle",
+     "perpendicular"
+    ]
+   },
+   {
+    "label": "At the point of contact",
+    "kw": [
+     "point",
+     "touch",
+     "contact",
+     "meets"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m030",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "State the sine rule.",
+  "model": "a/sin A = b/sin B = c/sin C",
+  "points": [
+   {
+    "label": "a/sin A = b/sin B",
+    "kw": [
+     "a/sina",
+     "a/sin a",
+     "sina/a",
+     "sin a/a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m031",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Statistics",
+  "q": "What does a cumulative frequency graph let you estimate?",
+  "model": "The median, the quartiles and the interquartile range (and how many values lie above or below a value).",
+  "points": [
+   {
+    "label": "Median",
+    "kw": [
+     "median"
+    ]
+   },
+   {
+    "label": "Quartiles / IQR",
+    "kw": [
+     "quartile",
+     "iqr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m032",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Statistics",
+  "q": "How do you read frequency from a histogram with unequal class widths?",
+  "model": "Frequency is the area of the bar: frequency = frequency density × class width.",
+  "points": [
+   {
+    "label": "Area of bar",
+    "kw": [
+     "area"
+    ]
+   },
+   {
+    "label": "Frequency density × class width",
+    "kw": [
+     "frequency density",
+     "class width"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-m033",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Probability",
+  "q": "When do you use a tree diagram and how do you combine the probabilities?",
+  "model": "For two or more events in sequence; multiply along the branches for \"and\", then add the end results for \"or\".",
+  "points": [
+   {
+    "label": "Multiply along branches",
+    "kw": [
+     "multiply"
+    ]
+   },
+   {
+    "label": "Add for alternative outcomes",
+    "kw": [
+     "add"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l001",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Number",
+  "q": "Work out 345 × 27 using a written method, showing your working.",
+  "model": "Use long multiplication: 345 × 7 = 2415 and 345 × 20 = 6900. Add the two partial products together: 2415 + 6900 = 9315. So 345 × 27 = 9315.",
+  "points": [
+   {
+    "label": "345 × 7 = 2415",
+    "kw": [
+     "2415"
+    ]
+   },
+   {
+    "label": "345 × 20 = 6900",
+    "kw": [
+     "6900"
+    ]
+   },
+   {
+    "label": "Add partial products",
+    "kw": [
+     "add",
+     "+"
+    ]
+   },
+   {
+    "label": "9315",
+    "kw": [
+     "#9315"
+    ]
+   },
+   {
+    "label": "Written method shown",
+    "kw": [
+     "long multiplication",
+     "grid",
+     "column",
+     "method",
+     "partial"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l002",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Number",
+  "q": "A coat costs £120. It is reduced by 25% and then a further 10%. Find the final price.",
+  "model": "25% of £120 is £30, so the first price is £120 − £30 = £90. Then 10% of £90 is £9, so the final price is £90 − £9 = £81. Note this is not the same as a 35% reduction.",
+  "points": [
+   {
+    "label": "25% of 120 = 30",
+    "kw": [
+     "#30"
+    ]
+   },
+   {
+    "label": "£90 after first reduction",
+    "kw": [
+     "#90"
+    ]
+   },
+   {
+    "label": "10% of 90 = 9",
+    "kw": [
+     "#9"
+    ]
+   },
+   {
+    "label": "Final price £81",
+    "kw": [
+     "#81"
+    ]
+   },
+   {
+    "label": "Not 35% / multiplier 0.75 × 0.9",
+    "kw": [
+     "35",
+     "0.75",
+     "0.9",
+     "not the same"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l003",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Algebra",
+  "q": "Solve 5x + 3 = 2x + 18, showing each step.",
+  "model": "Subtract 2x from both sides to get 3x + 3 = 18. Subtract 3 from both sides to get 3x = 15. Divide both sides by 3 to get x = 5. Check: 5(5) + 3 = 28 and 2(5) + 18 = 28.",
+  "points": [
+   {
+    "label": "Subtract 2x",
+    "kw": [
+     "subtract 2x",
+     "3x+3=18",
+     "3x + 3 = 18"
+    ]
+   },
+   {
+    "label": "3x = 15",
+    "kw": [
+     "3x=15",
+     "3x = 15"
+    ]
+   },
+   {
+    "label": "Divide by 3",
+    "kw": [
+     "divide"
+    ]
+   },
+   {
+    "label": "x = 5",
+    "kw": [
+     "x=5",
+     "x = 5"
+    ]
+   },
+   {
+    "label": "Check",
+    "kw": [
+     "check",
+     "28"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l004",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "Find the area of a circle of diameter 10 cm, to 1 decimal place.",
+  "model": "The radius is half the diameter, so r = 5 cm. Area = πr² = π × 5² = 25π. This gives 78.539…, which is 78.5 cm² to 1 decimal place.",
+  "points": [
+   {
+    "label": "Radius = 5",
+    "kw": [
+     "r=5",
+     "r = 5",
+     "radius is 5",
+     "radius = 5",
+     "half"
+    ]
+   },
+   {
+    "label": "A = πr²",
+    "kw": [
+     "πr^2",
+     "pir^2",
+     "πr2",
+     "pi r^2"
+    ]
+   },
+   {
+    "label": "25π",
+    "kw": [
+     "25π",
+     "25pi"
+    ]
+   },
+   {
+    "label": "78.5",
+    "kw": [
+     "#78.5"
+    ]
+   },
+   {
+    "label": "Units cm²",
+    "kw": [
+     "cm^2",
+     "cm²",
+     "cm2",
+     "square"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l005",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Statistics",
+  "q": "The table shows 10 students' scores: 4, 6, 6, 7, 8, 8, 8, 9, 10, 10. Find the mean, median, mode and range.",
+  "model": "The total is 76, so the mean is 76 ÷ 10 = 7.6. The median is the mean of the 5th and 6th values, (8 + 8)/2 = 8. The mode is 8 as it appears most often. The range is 10 − 4 = 6.",
+  "points": [
+   {
+    "label": "Total 76",
+    "kw": [
+     "#76"
+    ]
+   },
+   {
+    "label": "Mean 7.6",
+    "kw": [
+     "#7.6"
+    ]
+   },
+   {
+    "label": "Median 8",
+    "kw": [
+     "median is 8",
+     "median = 8",
+     "median 8",
+     "(8+8)/2",
+     "(8 + 8)/2"
+    ]
+   },
+   {
+    "label": "Mode 8",
+    "kw": [
+     "mode is 8",
+     "mode = 8",
+     "mode 8"
+    ]
+   },
+   {
+    "label": "Range 6",
+    "kw": [
+     "range is 6",
+     "range = 6",
+     "range 6",
+     "10-4",
+     "10 − 4",
+     "10 - 4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l006",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Ratio",
+  "q": "A recipe for 4 people uses 300 g of flour and 120 g of sugar. How much of each is needed for 10 people?",
+  "model": "Find the scale factor: 10 ÷ 4 = 2.5. Multiply each amount by 2.5. Flour: 300 × 2.5 = 750 g. Sugar: 120 × 2.5 = 300 g.",
+  "points": [
+   {
+    "label": "Scale factor 2.5",
+    "kw": [
+     "#2.5"
+    ]
+   },
+   {
+    "label": "Multiply each amount",
+    "kw": [
+     "multiply",
+     "x",
+     "×"
+    ]
+   },
+   {
+    "label": "Flour 750 g",
+    "kw": [
+     "#750"
+    ]
+   },
+   {
+    "label": "Sugar 300 g",
+    "kw": [
+     "#300"
+    ]
+   },
+   {
+    "label": "Units grams",
+    "kw": [
+     "g",
+     "gram"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l007",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "Solve the simultaneous equations 3x + 2y = 16 and x − y = 2.",
+  "model": "From the second equation, x = y + 2. Substitute into the first: 3(y + 2) + 2y = 16, so 5y + 6 = 16 and 5y = 10, giving y = 2. Then x = 2 + 2 = 4. Check: 3(4) + 2(2) = 16.",
+  "points": [
+   {
+    "label": "Rearrange / eliminate",
+    "kw": [
+     "x=y+2",
+     "x = y + 2",
+     "eliminat",
+     "substitut"
+    ]
+   },
+   {
+    "label": "5y = 10",
+    "kw": [
+     "5y=10",
+     "5y = 10"
+    ]
+   },
+   {
+    "label": "y = 2",
+    "kw": [
+     "y=2",
+     "y = 2"
+    ]
+   },
+   {
+    "label": "x = 4",
+    "kw": [
+     "x=4",
+     "x = 4",
+     "2+2=4"
+    ]
+   },
+   {
+    "label": "Check",
+    "kw": [
+     "check",
+     "16"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l008",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Algebra",
+  "q": "Solve x² − 2x − 15 = 0 by factorising.",
+  "model": "Find two numbers that multiply to −15 and add to −2: these are −5 and +3. So x² − 2x − 15 = (x − 5)(x + 3) = 0. Either x − 5 = 0 or x + 3 = 0, so x = 5 or x = −3.",
+  "points": [
+   {
+    "label": "Numbers −5 and 3",
+    "kw": [
+     "-5 and 3",
+     "-5 and +3",
+     "3 and -5",
+     "−5"
+    ]
+   },
+   {
+    "label": "(x − 5)(x + 3)",
+    "kw": [
+     "(x-5)(x+3)",
+     "(x+3)(x-5)"
+    ]
+   },
+   {
+    "label": "Set each bracket = 0",
+    "kw": [
+     "=0",
+     "= 0",
+     "either"
+    ]
+   },
+   {
+    "label": "x = 5",
+    "kw": [
+     "x=5",
+     "x = 5"
+    ]
+   },
+   {
+    "label": "x = −3",
+    "kw": [
+     "x=-3",
+     "x = -3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l009",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "A ladder 5 m long leans against a wall with its foot 1.5 m from the wall. How high up the wall does it reach, to 2 d.p.?",
+  "model": "The ladder is the hypotenuse of a right-angled triangle. Using Pythagoras: h² = 5² − 1.5² = 25 − 2.25 = 22.75. So h = √22.75 = 4.77 m to 2 decimal places.",
+  "points": [
+   {
+    "label": "Ladder is hypotenuse / Pythagoras",
+    "kw": [
+     "pythag",
+     "hypotenuse"
+    ]
+   },
+   {
+    "label": "Subtract squares: 25 − 2.25",
+    "kw": [
+     "25-2.25",
+     "25 − 2.25",
+     "25 - 2.25"
+    ]
+   },
+   {
+    "label": "22.75",
+    "kw": [
+     "#22.75"
+    ]
+   },
+   {
+    "label": "Square root",
+    "kw": [
+     "√",
+     "root",
+     "sqrt"
+    ]
+   },
+   {
+    "label": "4.77 m",
+    "kw": [
+     "#4.77"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l010",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "In a right-angled triangle the hypotenuse is 12 cm and one angle is 35°. Find the side opposite 35°, to 1 d.p.",
+  "model": "Label the sides: we know the hypotenuse and want the opposite, so use SOH: sin 35° = opp/12. Rearranging, opp = 12 × sin 35°. This gives 6.88…, so the side is 6.9 cm to 1 decimal place.",
+  "points": [
+   {
+    "label": "Use sine (SOH)",
+    "kw": [
+     "sin",
+     "soh"
+    ]
+   },
+   {
+    "label": "sin 35 = opp/12",
+    "kw": [
+     "opp/12",
+     "o/12",
+     "x/12"
+    ]
+   },
+   {
+    "label": "opp = 12 sin 35",
+    "kw": [
+     "12sin35",
+     "12 sin 35",
+     "12 × sin",
+     "12 x sin"
+    ]
+   },
+   {
+    "label": "6.9 cm",
+    "kw": [
+     "#6.9",
+     "#6.88"
+    ]
+   },
+   {
+    "label": "Units cm",
+    "kw": [
+     "cm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l011",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Probability",
+  "q": "A bag has 4 red and 6 blue counters. Two are taken without replacement. Find the probability both are red.",
+  "model": "There are 10 counters, so P(first red) = 4/10. After removing one red, 3 red remain out of 9, so P(second red) = 3/9. Multiply: 4/10 × 3/9 = 12/90 = 2/15.",
+  "points": [
+   {
+    "label": "First: 4/10",
+    "kw": [
+     "4/10",
+     "2/5"
+    ]
+   },
+   {
+    "label": "Second: 3/9 (without replacement)",
+    "kw": [
+     "3/9",
+     "1/3"
+    ]
+   },
+   {
+    "label": "Multiply",
+    "kw": [
+     "multiply",
+     "x",
+     "×"
+    ]
+   },
+   {
+    "label": "12/90",
+    "kw": [
+     "12/90"
+    ]
+   },
+   {
+    "label": "2/15",
+    "kw": [
+     "2/15"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l012",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Number",
+  "q": "£2000 is invested at 3% compound interest per year. Find its value after 4 years, to the nearest penny.",
+  "model": "The multiplier for a 3% increase is 1.03. After 4 years the value is 2000 × 1.03⁴. 1.03⁴ = 1.12550881, so the value is £2251.02 to the nearest penny.",
+  "points": [
+   {
+    "label": "Multiplier 1.03",
+    "kw": [
+     "1.03"
+    ]
+   },
+   {
+    "label": "Power of 4",
+    "kw": [
+     "^4",
+     "⁴",
+     "4 years",
+     "to the power"
+    ]
+   },
+   {
+    "label": "2000 × 1.03⁴",
+    "kw": [
+     "2000"
+    ]
+   },
+   {
+    "label": "£2251.02",
+    "kw": [
+     "#2251.02"
+    ]
+   },
+   {
+    "label": "Compound, not simple",
+    "kw": [
+     "compound",
+     "not simple",
+     "each year",
+     "multiplier"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l013",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ratio",
+  "q": "A car travels 150 km in 1 hour 15 minutes. Find its average speed in km/h.",
+  "model": "Convert the time to hours: 1 hour 15 minutes = 1.25 hours. Speed = distance ÷ time = 150 ÷ 1.25. This gives an average speed of 120 km/h.",
+  "points": [
+   {
+    "label": "Convert to hours",
+    "kw": [
+     "hour"
+    ]
+   },
+   {
+    "label": "1.25 h",
+    "kw": [
+     "#1.25"
+    ]
+   },
+   {
+    "label": "Speed = distance ÷ time",
+    "kw": [
+     "distance",
+     "÷",
+     "/"
+    ]
+   },
+   {
+    "label": "120 km/h",
+    "kw": [
+     "#120"
+    ]
+   },
+   {
+    "label": "Units km/h",
+    "kw": [
+     "km/h",
+     "kmh",
+     "km per hour"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l014",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "Solve 2x² + 3x − 7 = 0 using the quadratic formula, to 2 d.p.",
+  "model": "Here a = 2, b = 3 and c = −7. The discriminant is b² − 4ac = 9 + 56 = 65. So x = (−3 ± √65)/4. This gives x = 1.27 or x = −2.77 to 2 decimal places.",
+  "points": [
+   {
+    "label": "a = 2, b = 3, c = −7",
+    "kw": [
+     "a=2",
+     "a = 2",
+     "c=-7",
+     "c = -7"
+    ]
+   },
+   {
+    "label": "Discriminant 65",
+    "kw": [
+     "#65"
+    ]
+   },
+   {
+    "label": "(−3 ± √65)/4",
+    "kw": [
+     "/4",
+     "√65",
+     "root65",
+     "sqrt65"
+    ]
+   },
+   {
+    "label": "x = 1.27",
+    "kw": [
+     "#1.27"
+    ]
+   },
+   {
+    "label": "x = −2.77",
+    "kw": [
+     "#-2.77",
+     "#2.77"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l015",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "Complete the square for x² + 8x + 5 and hence state the turning point.",
+  "model": "Halve the coefficient of x: 8 ÷ 2 = 4. So x² + 8x + 5 = (x + 4)² − 16 + 5 = (x + 4)² − 11. The turning point is a minimum at (−4, −11).",
+  "points": [
+   {
+    "label": "Halve 8 → 4",
+    "kw": [
+     "4"
+    ]
+   },
+   {
+    "label": "(x + 4)²",
+    "kw": [
+     "(x+4)^2",
+     "(x+4)2",
+     "(x+4)²"
+    ]
+   },
+   {
+    "label": "− 16 + 5",
+    "kw": [
+     "-16",
+     "16"
+    ]
+   },
+   {
+    "label": "(x + 4)² − 11",
+    "kw": [
+     "-11"
+    ]
+   },
+   {
+    "label": "Turning point (−4, −11)",
+    "kw": [
+     "(-4,-11)",
+     "(-4, -11)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l016",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "Prove that the sum of three consecutive integers is a multiple of 3.",
+  "model": "Let the integers be n, n + 1 and n + 2. Their sum is n + (n + 1) + (n + 2) = 3n + 3. Factorising gives 3(n + 1). Since n + 1 is an integer, the sum is always a multiple of 3.",
+  "points": [
+   {
+    "label": "n, n + 1, n + 2",
+    "kw": [
+     "n+1",
+     "n + 1"
+    ]
+   },
+   {
+    "label": "Sum 3n + 3",
+    "kw": [
+     "3n+3",
+     "3n + 3"
+    ]
+   },
+   {
+    "label": "Factorise 3(n + 1)",
+    "kw": [
+     "3(n+1)",
+     "3(n + 1)"
+    ]
+   },
+   {
+    "label": "n + 1 is an integer",
+    "kw": [
+     "integer"
+    ]
+   },
+   {
+    "label": "Conclusion: multiple of 3",
+    "kw": [
+     "multiple of 3",
+     "divisible by 3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l017",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "Find the volume of a cone with radius 6 cm and height 10 cm, in terms of π.",
+  "model": "The volume of a cone is V = ⅓πr²h. Substituting gives V = ⅓ × π × 6² × 10. This is ⅓ × π × 36 × 10 = 360π/3. So V = 120π cm³.",
+  "points": [
+   {
+    "label": "V = ⅓πr²h",
+    "kw": [
+     "⅓",
+     "1/3πr^2h",
+     "1/3 pi r^2 h",
+     "1/3πr2h",
+     "1/3pir^2h",
+     "πr^2h/3",
+     "third"
+    ]
+   },
+   {
+    "label": "6² = 36",
+    "kw": [
+     "#36"
+    ]
+   },
+   {
+    "label": "× 10",
+    "kw": [
+     "10"
+    ]
+   },
+   {
+    "label": "120π",
+    "kw": [
+     "120π",
+     "120pi",
+     "120 pi"
+    ]
+   },
+   {
+    "label": "Units cm³",
+    "kw": [
+     "cm^3",
+     "cm³",
+     "cm3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l018",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "Use the cosine rule to find side a when b = 7, c = 9 and angle A = 50°, to 1 d.p.",
+  "model": "Use a² = b² + c² − 2bc cos A. Substituting: a² = 49 + 81 − 2 × 7 × 9 × cos 50°. So a² = 130 − 126 cos 50° = 130 − 80.99 = 49.01. Therefore a = √49.01 = 7.0 to 1 d.p.",
+  "points": [
+   {
+    "label": "a² = b² + c² − 2bc cos A",
+    "kw": [
+     "2bccos",
+     "2bc cos",
+     "b^2+c^2"
+    ]
+   },
+   {
+    "label": "49 + 81",
+    "kw": [
+     "130"
+    ]
+   },
+   {
+    "label": "126 cos 50",
+    "kw": [
+     "126",
+     "80.99",
+     "#80.99"
+    ]
+   },
+   {
+    "label": "a² ≈ 49.0",
+    "kw": [
+     "#49.01",
+     "#49.0"
+    ]
+   },
+   {
+    "label": "a ≈ 7.0",
+    "kw": [
+     "#7.0",
+     "#7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l019",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Statistics",
+  "q": "Explain how to estimate the mean from a grouped frequency table.",
+  "model": "Find the midpoint of each class interval. Multiply each midpoint by its frequency. Add these products to get an estimated total. Divide by the total frequency. It is only an estimate because the exact data values are unknown.",
+  "points": [
+   {
+    "label": "Midpoints",
+    "kw": [
+     "midpoint",
+     "middle"
+    ]
+   },
+   {
+    "label": "Multiply by frequency",
+    "kw": [
+     "multiply",
+     "× frequency",
+     "x frequency",
+     "fx"
+    ]
+   },
+   {
+    "label": "Add the products",
+    "kw": [
+     "add",
+     "sum",
+     "total"
+    ]
+   },
+   {
+    "label": "Divide by total frequency",
+    "kw": [
+     "divide",
+     "÷"
+    ]
+   },
+   {
+    "label": "Estimate because exact values unknown",
+    "kw": [
+     "estimate",
+     "exact",
+     "unknown"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l020",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ratio",
+  "q": "Water flows into a tank at 12 litres per minute. The tank is a cuboid 1.2 m by 0.8 m by 0.5 m. How long does it take to fill, in minutes?",
+  "model": "Volume = 1.2 × 0.8 × 0.5 = 0.48 m³. Since 1 m³ = 1000 litres, the tank holds 480 litres. Time = 480 ÷ 12 = 40 minutes.",
+  "points": [
+   {
+    "label": "Volume of cuboid = l × w × h",
+    "kw": [
+     "1.2 x 0.8",
+     "1.2 × 0.8",
+     "length"
+    ]
+   },
+   {
+    "label": "0.48 m³",
+    "kw": [
+     "#0.48"
+    ]
+   },
+   {
+    "label": "1 m³ = 1000 litres",
+    "kw": [
+     "1000"
+    ]
+   },
+   {
+    "label": "480 litres",
+    "kw": [
+     "#480"
+    ]
+   },
+   {
+    "label": "40 minutes",
+    "kw": [
+     "#40"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l021",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "The nth term of a sequence is n² + 3. Is 103 a term of the sequence? Explain.",
+  "model": "Set n² + 3 = 103. Subtract 3 to get n² = 100. So n = 10, which is a positive whole number. Therefore 103 is the 10th term of the sequence.",
+  "points": [
+   {
+    "label": "n² + 3 = 103",
+    "kw": [
+     "n^2+3=103",
+     "n² + 3 = 103",
+     "n2+3=103"
+    ]
+   },
+   {
+    "label": "n² = 100",
+    "kw": [
+     "n^2=100",
+     "n² = 100",
+     "n2=100",
+     "100"
+    ]
+   },
+   {
+    "label": "n = 10",
+    "kw": [
+     "n=10",
+     "n = 10"
+    ]
+   },
+   {
+    "label": "Whole number / positive integer",
+    "kw": [
+     "whole",
+     "integer"
+    ]
+   },
+   {
+    "label": "Yes: 10th term",
+    "kw": [
+     "10th",
+     "tenth",
+     "yes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l022",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Geometry",
+  "q": "A rectangle has length 12 cm and width 5 cm. Find its perimeter, area and the length of its diagonal.",
+  "model": "The perimeter is 2 × (12 + 5) = 34 cm. The area is 12 × 5 = 60 cm². The diagonal forms a right-angled triangle, so by Pythagoras it is √(12² + 5²) = √169 = 13 cm.",
+  "points": [
+   {
+    "label": "Perimeter 34 cm",
+    "kw": [
+     "#34"
+    ]
+   },
+   {
+    "label": "Area 60 cm²",
+    "kw": [
+     "#60"
+    ]
+   },
+   {
+    "label": "Pythagoras for diagonal",
+    "kw": [
+     "pythag",
+     "12^2",
+     "12²"
+    ]
+   },
+   {
+    "label": "√169",
+    "kw": [
+     "169"
+    ]
+   },
+   {
+    "label": "Diagonal 13 cm",
+    "kw": [
+     "#13"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l023",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Number",
+  "q": "Write 84 as a product of its prime factors and use it to find the HCF of 84 and 60.",
+  "model": "84 = 2 × 2 × 3 × 7 = 2² × 3 × 7. 60 = 2² × 3 × 5. The common prime factors are 2² and 3. So the HCF is 4 × 3 = 12.",
+  "points": [
+   {
+    "label": "84 = 2² × 3 × 7",
+    "kw": [
+     "2^2x3x7",
+     "2²×3×7",
+     "2x2x3x7",
+     "2 × 2 × 3 × 7",
+     "2² × 3 × 7",
+     "2^2 x 3 x 7"
+    ]
+   },
+   {
+    "label": "60 = 2² × 3 × 5",
+    "kw": [
+     "2^2x3x5",
+     "2²×3×5",
+     "2x2x3x5",
+     "2 × 2 × 3 × 5",
+     "2² × 3 × 5",
+     "2^2 x 3 x 5"
+    ]
+   },
+   {
+    "label": "Common factors 2² and 3",
+    "kw": [
+     "common"
+    ]
+   },
+   {
+    "label": "4 × 3",
+    "kw": [
+     "4 x 3",
+     "4 × 3",
+     "4x3"
+    ]
+   },
+   {
+    "label": "HCF = 12",
+    "kw": [
+     "#12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l024",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Statistics",
+  "q": "Explain how to draw a pie chart for 60 people: 15 walk, 25 take the bus, 20 drive.",
+  "model": "A full circle is 360°, so each person is 360 ÷ 60 = 6°. Walk: 15 × 6 = 90°. Bus: 25 × 6 = 150°. Drive: 20 × 6 = 120°. Check the angles total 360°, then draw them with a protractor.",
+  "points": [
+   {
+    "label": "360° ÷ 60 = 6° each",
+    "kw": [
+     "#6",
+     "360"
+    ]
+   },
+   {
+    "label": "Walk 90°",
+    "kw": [
+     "#90"
+    ]
+   },
+   {
+    "label": "Bus 150°",
+    "kw": [
+     "#150"
+    ]
+   },
+   {
+    "label": "Drive 120°",
+    "kw": [
+     "#120"
+    ]
+   },
+   {
+    "label": "Check total 360 / protractor",
+    "kw": [
+     "protractor",
+     "total",
+     "check"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l025",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Geometry",
+  "q": "A shape is enlarged by scale factor 3. How do its lengths, area and volume change? Explain.",
+  "model": "Every length is multiplied by the scale factor 3. Area is two-dimensional, so it is multiplied by 3² = 9. Volume is three-dimensional, so it is multiplied by 3³ = 27. Angles stay the same, so the shapes are similar.",
+  "points": [
+   {
+    "label": "Lengths × 3",
+    "kw": [
+     "length"
+    ]
+   },
+   {
+    "label": "Area × 9",
+    "kw": [
+     "#9"
+    ]
+   },
+   {
+    "label": "Volume × 27",
+    "kw": [
+     "#27"
+    ]
+   },
+   {
+    "label": "Squared / cubed reasoning",
+    "kw": [
+     "squared",
+     "cubed",
+     "3^2",
+     "3²",
+     "3^3",
+     "3³"
+    ]
+   },
+   {
+    "label": "Angles unchanged / similar",
+    "kw": [
+     "angle",
+     "similar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l026",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Algebra",
+  "q": "Find the integer values of x for which 3x − 7 < 2x + 1 and x > 4.",
+  "model": "Subtract 2x from both sides: x − 7 < 1. Add 7 to both sides: x < 8. Combined with x > 4, the solution is 4 < x < 8. So the integer values are 5, 6 and 7.",
+  "points": [
+   {
+    "label": "Subtract 2x",
+    "kw": [
+     "x-7<1",
+     "x − 7 < 1",
+     "subtract"
+    ]
+   },
+   {
+    "label": "x < 8",
+    "kw": [
+     "x<8",
+     "x < 8"
+    ]
+   },
+   {
+    "label": "4 < x < 8",
+    "kw": [
+     "4<x<8",
+     "4 < x < 8"
+    ]
+   },
+   {
+    "label": "Integers 5, 6, 7",
+    "kw": [
+     "5, 6",
+     "5,6",
+     "5 6 7",
+     "5, 6 and 7"
+    ]
+   },
+   {
+    "label": "Uses inequality signs correctly",
+    "kw": [
+     "<"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maths-gcse-l027",
+  "subject": "maths",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Geometry",
+  "q": "Two similar cylinders have heights 4 cm and 6 cm. The smaller has volume 80 cm³. Find the volume of the larger.",
+  "model": "The length scale factor is 6 ÷ 4 = 1.5. Volumes scale by the cube of the length scale factor, so the volume scale factor is 1.5³ = 3.375. The larger volume is 80 × 3.375 = 270 cm³.",
+  "points": [
+   {
+    "label": "Length scale factor 1.5",
+    "kw": [
+     "#1.5"
+    ]
+   },
+   {
+    "label": "Volume scales by cube",
+    "kw": [
+     "cube",
+     "^3",
+     "³"
+    ]
+   },
+   {
+    "label": "3.375",
+    "kw": [
+     "#3.375"
+    ]
+   },
+   {
+    "label": "80 × 3.375",
+    "kw": [
+     "80"
+    ]
+   },
+   {
+    "label": "270 cm³",
+    "kw": [
+     "#270"
     ]
    }
   ]

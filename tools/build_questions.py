@@ -7,7 +7,13 @@ QS = []
 def Q(subj, length, diff, topic, q, model, points):
     pre = {'physics':'p','maths':'m','economics':'e'}[subj] + length[0]
     n = sum(1 for x in QS if x['id'].startswith(pre)) + 1
-    QS.append(dict(id=f"{pre}{n:02d}", subject=subj, length=length, diff=diff, topic=topic,
+    QS.append(dict(id=f"{pre}{n:02d}", subject=subj, level='alevel', boards=['aqa','edexcel'], length=length, diff=diff, topic=topic,
+                   q=q, model=model, points=[dict(label=l, kw=k) for l, k in points]))
+def G(subj, level, length, diff, topic, q, model, points, boards=('aqa','edexcel')):
+    """New-style question: any subject, 'gcse' or 'alevel', shared across boards unless boards= is given."""
+    pre = f"{subj}-{level}-{length[0]}"
+    n = sum(1 for x in QS if x['id'].startswith(pre)) + 1
+    QS.append(dict(id=f"{pre}{n:03d}", subject=subj, level=level, boards=list(boards), length=length, diff=diff, topic=topic,
                    q=q, model=model, points=[dict(label=l, kw=k) for l, k in points]))
 P,M,E='physics','maths','economics'
 S,MD,L='short','medium','long'
@@ -419,6 +425,9 @@ Q(E,L,3,'Macro','Analyse the economic effects of an ageing population in the UK.
 
 for _f in ['extra_p.py','extra_pl.py','extra_m.py','extra_ml.py','extra_e.py','extra_el.py']:
     exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),_f),encoding='utf-8').read())
+_bd=os.path.join(os.path.dirname(os.path.abspath(__file__)),'banks')
+for _f in sorted(os.listdir(_bd)) if os.path.isdir(_bd) else []:
+    if _f.endswith('.py'): exec(open(os.path.join(_bd,_f),encoding='utf-8').read())
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.makedirs(os.path.join(root,'data'),exist_ok=True)

@@ -4,10 +4,23 @@
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const SCORES = [5,10,20,50,100];
   const SUBJ = {
-    physics:  {name:'Physics',  game:'Rocket to the Milky Way', label:'MISSION CONTROL', tiers:['Nebula','Main Sequence','Red Giant','Supernova','Black Hole']},
-    maths:    {name:'Maths',    game:'Through the Ages',        label:'THE CHRONICLE',   tiers:['Integer','Rational','Irrational','Transcendental','Imaginary']},
-    economics:{name:'Economics',game:'Treasure Dig',            label:'DIG LOG',         tiers:['Price Taker','Market Maker','Oligopolist','Monopolist','Black Swan']}
+    maths:     {name:'Maths',     icon:'∑', game:'Through the Ages',        label:'THE CHRONICLE',   tiers:['Integer','Rational','Irrational','Transcendental','Imaginary']},
+    physics:   {name:'Physics',   icon:'🚀', game:'Rocket to the Milky Way', label:'MISSION CONTROL', tiers:['Nebula','Main Sequence','Red Giant','Supernova','Black Hole']},
+    chemistry: {name:'Chemistry', icon:'⚗️', game:'Cog Tower', label:'LAB NOTES',     tiers:['Atom','Molecule','Compound','Catalyst','Nobel Laureate']},
+    biology:   {name:'Biology',   icon:'🧬', game:'Cog Tower', label:'FIELD JOURNAL', tiers:['Cell','Tissue','Organ','Organism','Ecosystem']},
+    economics: {name:'Economics', icon:'📈', game:'Treasure Dig', label:'DIG LOG',     tiers:['Price Taker','Market Maker','Oligopolist','Monopolist','Black Swan']},
+    englit:    {name:'English Literature', icon:'📖', game:'Cog Tower', label:'MARGIN NOTES', tiers:['Reader','Critic','Scholar','Laureate','Shakespeare']},
+    englang:   {name:'English Language',   icon:'✒️', game:'Cog Tower', label:'THE DRAFT',    tiers:['Word','Phrase','Sentence','Rhetoric','Wordsmith']},
+    rs:        {name:'Religious Studies',  icon:'🕊️', game:'Cog Tower', label:'THE SCROLL',   tiers:['Seeker','Pilgrim','Scholar','Sage','Enlightened']},
+    sociology: {name:'Sociology', icon:'👥', game:'Cog Tower', label:'FIELD NOTES',   tiers:['Individual','Group','Institution','Society','Durkheim']},
+    history:   {name:'History',   icon:'🏛️', game:'Cog Tower', label:'THE ARCHIVE',   tiers:['Footnote','Chronicle','Era','Empire','Legend']}
   };
+  const LEVELS = {gcse:'GCSE', alevel:'A-level'}, BOARDS = {aqa:'AQA', edexcel:'Edexcel'};
+  const PLANS = {free:{name:'Free',price:'£0',limit:1}, basic:{name:'Basic',price:'£1/month',limit:3}, pro:{name:'Pro',price:'£5/month',limit:Infinity}};
+  const courseKey = c => c.subj+'|'+c.level+'|'+c.board;
+  const courseName = c => SUBJ[c.subj].name+' · '+LEVELS[c.level]+' · '+BOARDS[c.board];
+  const bankFor = c => (window.QUESTIONS||[]).filter(q => q.subject===c.subj && q.level===c.level && q.boards.includes(c.board));
+  const hasBank = (subj, level) => (window.QUESTIONS||[]).some(q => q.subject===subj && (!level || q.level===level));
   // Per-question timers: base by length, more time for harder / numerical questions
   const STEP = {short:5, medium:10, long:15}, RANGE = {short:'20–35 s', medium:'45–65 s', long:'90–120 s'};
   function timeFor(q){ let s = LEN[q.length].secs + (q.diff-1)*STEP[q.length]; if(q.length==='short' && /\d/.test(q.q)) s += 5; return s; }
@@ -22,7 +35,7 @@
 
   const PASS = 20; // a "wrong" answer = under half the mark points (score 5 or 10)
   const today = () => { const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
-  const playedToday = subj => store.get('played_'+subj, '') === today();
+  const playedToday = c => store.get('played_'+courseKey(c), '') === today();
   const untilMidnight = () => { const d=new Date(), m=new Date(d); m.setHours(24,0,0,0); const mins=Math.ceil((m-d)/60000); return mins>=60 ? Math.floor(mins/60)+'h '+(mins%60)+'m' : mins+'m'; };
   const visTotal = t => 10000*(1-Math.exp(-t/6000)); // unlimited score -> 0..10000 progress for the scene
   let S_remaining = 0, S = null, vis = null, timerRAF = 0, statsTimer = 0, introTimers = [];
@@ -34,30 +47,68 @@
   function countUp(el, from, to, ms){ const t0=performance.now(); const f=t=>{ const k=Math.min(1,(t-t0)/ms), e=1-Math.pow(1-k,3); el.textContent=fmt(from+(to-from)*e); if(k<1) requestAnimationFrame(f); }; requestAnimationFrame(f); }
   function confetti(n){ const cols=['#22d3ee','#ff4fa3','#facc15','#4ade80','#b15cff','#fff']; for(let i=0;i<n;i++){ const d=document.createElement('div'); d.className='confetti'; d.style.left=Math.random()*100+'vw'; d.style.background=cols[i%cols.length]; d.style.animationDuration=(1.8+Math.random()*2)+'s'; d.style.animationDelay=(Math.random()*0.6)+'s'; document.body.appendChild(d); setTimeout(()=>d.remove(),4800); } }
 
-  /* ---------- home ---------- */
-  let picked = null;
+  /* ---------- account / plan (stored in this browser; real billing needs a server — see js/config.js) ---------- */
+  const account = () => store.get('account', {plan:'free', courses:[]});
+  const saveAccount = ac => store.set('account', ac);
+  const canPlay = c => account().courses.includes(courseKey(c));
+  function renderPlan(){ const ac=account(), p=PLANS[ac.plan];
+    $('#planBar').innerHTML = '<span class="plan-badge plan-'+ac.plan+'">'+p.name+'</span><span class="plan-use">'+(p.limit===Infinity?'Unlimited subjects':ac.courses.length+' / '+p.limit+' subject'+(p.limit>1?'s':'')+' used')+'</span>'
+      + (ac.courses.length?'<span class="plan-courses">'+ac.courses.map(k=>{ const [s,l,b]=k.split('|'); return esc(courseName({subj:s,level:l,board:b})); }).join(' · ')+'</span>':'')
+      + (ac.plan!=='pro'?'<button class="btn small" id="upgradeBtn">Upgrade</button>':'<button class="link small" id="upgradeBtn">Manage plan</button>');
+    $('#upgradeBtn').onclick = () => openPlans(); }
+  function openPlans(reason){ const ac=account(); $('#planReason').textContent = reason || 'Play more subjects every day.';
+    $('#planCards').innerHTML = Object.entries(PLANS).map(([k,p])=>'<div class="plan-card'+(k===ac.plan?' current':'')+'"><h3>'+p.name+'</h3><div class="price">'+p.price+'</div><p>'+(p.limit===Infinity?'Unlimited subjects':p.limit+' subject'+(p.limit>1?'s':''))+'</p><p class="hint">One run per subject per day · all question lengths</p>'
+      +(k===ac.plan?'<button class="btn ghost" disabled>Current plan</button>':k==='free'?'':'<button class="btn" data-buy="'+k+'">Choose '+p.name+'</button>')+'</div>').join('');
+    $$('[data-buy]').forEach(b => b.onclick = () => buy(b.dataset.buy));
+    $('#plans').classList.add('show'); }
+  function buy(plan){ const link=(window.COGGLE_CONFIG||{}).paymentLinks?.[plan];
+    if(link){ window.open(link, '_blank', 'noopener'); toast('Complete payment in the new tab'); }
+    else toast('Payments are not switched on yet — coming soon!'); }
+  $('#plansClose').onclick = () => $('#plans').classList.remove('show');
+  $('#plans').addEventListener('click', e => { if(e.target.id==='plans') $('#plans').classList.remove('show'); });
+
+  /* ---------- home: subject -> level -> board -> length ---------- */
+  let pick = {};
+  const STEPS = ['stepSubject','stepLevel','stepBoard','stepLength'];
+  function goStep(id){ STEPS.forEach(s => $('#'+s).classList.toggle('hidden', s!==id)); restartAnim($('#'+id));
+    $('#crumbs').innerHTML = [pick.subj&&SUBJ[pick.subj].name, pick.level&&LEVELS[pick.level], pick.board&&BOARDS[pick.board]].filter(Boolean).map(esc).join(' › '); }
+  function renderSubjects(){
+    $('#subjGrid').innerHTML = Object.entries(SUBJ).map(([k,s]) => { const ok=hasBank(k);
+      return '<button class="card subj tile'+(ok?'':' soon')+'" data-subject="'+k+'"><span class="tile-ico">'+s.icon+'</span><h3>'+esc(s.name)+'</h3>'+(ok?'':'<span class="soon-tag">Coming soon</span>')+'</button>'; }).join('');
+    $$('.subj').forEach(b => b.onclick = () => { const k=b.dataset.subject; if(!hasBank(k)){ toast(SUBJ[k].name+' questions are coming soon'); return; }
+      SFX.click(); pick={subj:k}; document.body.dataset.subject=k;
+      $$('.lvl').forEach(l => { const ok=hasBank(k,l.dataset.level); l.classList.toggle('soon',!ok); l.querySelector('.soon-tag').classList.toggle('hidden',ok); });
+      goStep('stepLevel'); }); }
+  $$('.lvl').forEach(b => b.onclick = () => { if(b.classList.contains('soon')){ toast(LEVELS[b.dataset.level]+' '+SUBJ[pick.subj].name+' is coming soon'); return; } SFX.click(); pick.level=b.dataset.level; delete pick.board; goStep('stepBoard'); renderBoards(); });
+  function renderBoards(){ $$('.brd').forEach(b => { const c={...pick, board:b.dataset.board}, n=bankFor(c).length, locked=playedToday(c);
+      b.classList.toggle('locked', locked); b.querySelector('.brd-info').textContent = locked ? '✓ Played today · back in '+untilMidnight() : n+' questions'; }); }
+  $$('.brd').forEach(b => b.onclick = () => { const c={...pick, board:b.dataset.board};
+    if(playedToday(c)){ toast('Already played today — back in '+untilMidnight()); return; }
+    if(!canPlay(c)){ const ac=account(), lim=PLANS[ac.plan].limit;
+      if(ac.courses.length >= lim){ openPlans('Your '+PLANS[ac.plan].name+' plan includes '+lim+' subject'+(lim>1?'s':'')+'. Upgrade to add '+courseName(c)+'.'); return; }
+      if(!confirm('Add '+courseName(c)+' to your plan?'+(lim===1?' On the Free plan this will be your only subject.':' You\'ll have '+(lim-ac.courses.length-1)+' slot(s) left.'))) return;
+      ac.courses.push(courseKey(c)); saveAccount(ac); renderPlan(); }
+    SFX.click(); pick.board=b.dataset.board; renderPBs(); goStep('stepLength'); });
+  $$('.back').forEach(b => b.onclick = () => { const i=STEPS.indexOf(STEPS.find(s=>!$('#'+s).classList.contains('hidden')));
+    if(i===1){ pick={}; document.body.dataset.subject=''; } if(i===2) delete pick.level; if(i===3) delete pick.board; goStep(STEPS[Math.max(0,i-1)]); if(i===3) renderBoards(); });
   function renderBests(){
-    const all=store.get('scores',[]);
-    $('#hsSubjects').innerHTML = Object.keys(SUBJ).map(s=>{ const mine=all.filter(r=>r.subj===s); const b=mine.length?Math.max(...mine.map(r=>r.total)):null; const q=mine.length?Math.max(...mine.map(r=>r.n)):0;
-      return '<div class="hs-sub" data-s="'+s+'"><small>'+SUBJ[s].name+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('');
-    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" data-s="'+r.subj+'">'+SUBJ[r.subj].name+' · '+LEN[r.len].label+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>';
-    $$('.subj').forEach(b=>{ const locked=playedToday(b.dataset.subject); b.classList.toggle('locked',locked); b.querySelector('.lockmsg')?.remove();
-      if(locked) b.insertAdjacentHTML('beforeend','<p class="lockmsg">✓ Played today · back in '+untilMidnight()+'</p>'); }); }
-  function renderPBs(){ const all=store.get('scores',[]); $$('.pb').forEach(p => { const m=all.filter(r=>r.subj===picked&&r.len===p.dataset.pb); p.textContent = m.length ? 'Best: '+fmt(m[0].total) : ''; }); }
-  function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; picked=null; $('#stepSubject').classList.remove('hidden'); $('#stepLength').classList.add('hidden'); renderBests(); show('home'); }
-  $$('.subj').forEach(b => b.addEventListener('click', () => { if(playedToday(b.dataset.subject)){ toast(SUBJ[b.dataset.subject].name+' already played today — back in '+untilMidnight()); return; } SFX.click(); picked=b.dataset.subject; document.body.dataset.subject=picked; renderPBs();
-    $('#stepSubject').classList.add('hidden'); $('#stepLength').classList.remove('hidden'); restartAnim($('#stepLength')); }));
-  $$('.len').forEach(b => b.addEventListener('click', () => { if(playedToday(picked)){ goHome(); return; } SFX.click(); startGame(picked, b.dataset.len); }));
-  $('#backSubj').addEventListener('click', () => { document.body.dataset.subject=''; $('#stepLength').classList.add('hidden'); $('#stepSubject').classList.remove('hidden'); });
+    const all=store.get('scores',[]).filter(r=>r.level), ac=account();
+    const keys=[...new Set(ac.courses.concat(all.map(r=>r.subj+'|'+r.level+'|'+r.board)))].slice(0,6);
+    $('#hsSubjects').innerHTML = keys.length ? keys.map(k=>{ const [s,l,bd]=k.split('|'), mine=all.filter(r=>r.subj===s&&r.level===l&&r.board===bd), b=mine.length?Math.max(...mine.map(r=>r.total)):null, q=mine.length?Math.max(...mine.map(r=>r.n)):0;
+      return '<div class="hs-sub" data-s="'+s+'"><small>'+esc(SUBJ[s].name)+' · '+LEVELS[l]+' · '+BOARDS[bd]+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('') : '';
+    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" data-s="'+r.subj+'">'+esc(courseName(r))+' · '+LEN[r.len].label+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
+  function renderPBs(){ const all=store.get('scores',[]); $$('.pb').forEach(p => { const m=all.filter(r=>r.subj===pick.subj&&r.level===pick.level&&r.board===pick.board&&r.len===p.dataset.pb); p.textContent = m.length ? 'Best: '+fmt(m[0].total) : ''; }); }
+  function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); show('home'); }
+  $$('.len').forEach(b => b.addEventListener('click', () => { const c={subj:pick.subj, level:pick.level, board:pick.board}; if(playedToday(c)||!canPlay(c)){ goHome(); return; } SFX.click(); startGame(c, b.dataset.len); }));
   $$('.time').forEach(p => p.textContent = '⏱ ' + RANGE[p.dataset.t] + ' per question');
-  setInterval(() => { if($('#home').classList.contains('active')) renderBests(); }, 30000);
-  $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions?')) return;
-    Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted').forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
+  setInterval(() => { if($('#home').classList.contains('active')){ renderBests(); if(pick.level) renderBoards(); } }, 30000);
+  $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your plan and subjects are kept.)')) return;
+    Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted' && k !== KEY+'account' && !k.startsWith(KEY+'played_')).forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
 
   /* ---------- question selection: no repeats until the pool is used up ---------- */
-  function pickQuestions(subj, len){
-    const pool = (window.QUESTIONS||[]).filter(q => q.subject===subj && q.length===len);
-    const asked = store.get('asked_'+subj+'_'+len, {});
+  function pickQuestions(c, len){
+    const pool = bankFor(c).filter(q => q.length===len);
+    const asked = store.get('asked_'+c.subj+'_'+c.level+'_'+len, {});
     const shuffle = x => { for(let i=x.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [x[i],x[j]]=[x[j],x[i]]; } return x; };
     // never-asked first, then longest-ago; within each, easy -> hard so difficulty rises through the run
     const fresh = shuffle(pool.filter(q => !(q.id in asked))).sort((x,y) => x.diff - y.diff);
@@ -65,15 +116,15 @@
     S_remaining = fresh.length;
     return fresh.concat(old.sort((x,y) => x.diff - y.diff));
   }
-  function markAsked(q){ const k='asked_'+q.subject+'_'+q.length, asked=store.get(k,{}), tick=store.get('tick',0)+1; store.set('tick',tick); asked[q.id]=tick; store.set(k,asked); }
+  function markAsked(q){ const k='asked_'+q.subject+'_'+q.level+'_'+q.length, asked=store.get(k,{}), tick=store.get('tick',0)+1; store.set('tick',tick); asked[q.id]=tick; store.set(k,asked); }
 
   /* ---------- game ---------- */
-  function startGame(subj, len){
-    stopGame();
-    S = {subj, len, qs: pickQuestions(subj, len), i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
-    store.set('played_'+subj, today()); // the day's attempt is used as soon as a run starts
+  function startGame(c, len){
+    stopGame(); const subj=c.subj;
+    S = {subj, level:c.level, board:c.board, len, qs: pickQuestions(c, len), i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
+    store.set('played_'+courseKey(c), today()); // the day's attempt is used as soon as a run starts
     document.body.dataset.subject = subj;
-    $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
+    $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = LEVELS[c.level]+' · '+BOARDS[c.board]+' · '+SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
     $('#hudScore').textContent = '0'; $('#hudTier').textContent = '—'; $('#hudTier').style.color=''; setStreak();
     $('#ladder').innerHTML = SCORES.map((s,i) => '<div class="rung" style="--rc:'+TC[s]+'"><b>'+s+'</b>'+esc(SUBJ[subj].tiers[i])+'</div>').join('');
     $('#dots').innerHTML = '';
@@ -92,7 +143,7 @@
 
   function nextQ(){
     if(S.over) return finish();
-    S.i++; if(S.i >= S.qs.length){ S.qs = S.qs.concat(pickQuestions(S.subj, S.len)); }
+    S.i++; if(S.i >= S.qs.length){ S.qs = S.qs.concat(pickQuestions(S, S.len)); }
     const q = S.qs[S.i]; S.phase = 'q'; markAsked(q);
     $('#hudQ').textContent = S.i+1;
     $('#dots').insertAdjacentHTML('beforeend','<div class="dot cur"></div>'); const ds=$$('.dot'); if(ds.length>20) ds[0].remove();
@@ -149,16 +200,16 @@
   function finish(){
     S.phase='done'; cancelAnimationFrame(timerRAF);
     const headline = vis ? vis.headline() : ''; stopGame();
-    const tot=S.total, n=S.res.length, all=store.get('scores',[]), best=all.filter(r=>r.subj===S.subj).reduce((m,r)=>Math.max(m,r.total),0), isPB = tot>best && n>0;
-    if(n){ all.push({subj:S.subj,len:S.len,total:tot,n,date:today()}); all.sort((x,y)=>y.total-x.total); store.set('scores',all.slice(0,50)); }
+    const tot=S.total, n=S.res.length, all=store.get('scores',[]), best=all.filter(r=>r.subj===S.subj&&r.level===S.level&&r.board===S.board).reduce((m,r)=>Math.max(m,r.total),0), isPB = tot>best && n>0;
+    if(n){ all.push({subj:S.subj,level:S.level,board:S.board,len:S.len,total:tot,n,date:today()}); all.sort((x,y)=>y.total-x.total); store.set('scores',all.slice(0,50)); }
     const rank = n ? all.findIndex(r=>r.total===tot&&r.date===today()&&r.subj===S.subj)+1 : 0;
-    const hk='hist_'+S.subj+'_'+S.len, hist=store.get(hk,[]).concat([tot]).slice(-12); store.set(hk,hist);
+    const hk='hist_'+S.subj+'_'+S.level+'_'+S.board+'_'+S.len, hist=store.get(hk,[]).concat([tot]).slice(-12); store.set(hk,hist);
     show('results'); SFX.fanfare();
-    $('#rTitle').textContent = SUBJ[S.subj].name+' · '+LEN[S.len].label+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''));
+    $('#rTitle').textContent = courseName(S)+' · '+LEN[S.len].label+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''));
     countUp($('#rTotal'),0,tot,1800);
     const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
-    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+' · next '+SUBJ[S.subj].name+' run in '+untilMidnight();
+    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+' · next run in '+untilMidnight();
     $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=n; $('#kPB').textContent=fmt(Math.max(best,tot));
     // history sparkline
     const W=300,H=70, hn=hist.length; let svg='<line x1="0" y1="'+(H-1)+'" x2="'+W+'" y2="'+(H-1)+'" stroke="rgba(255,255,255,.15)"/>';
@@ -177,7 +228,7 @@
   }
   async function share(){
     if(!S) return; const blocks={5:'⬜',10:'🟩',20:'🟧',50:'🟪',100:'🟨'};
-    const txt='COGGLE · '+SUBJ[S.subj].name+' ('+LEN[S.len].label+') — '+fmt(S.total)+' pts in '+S.res.length+' Qs\n'+S.res.map(r=>blocks[r.score]).join('');
+    const txt='COGGLE · '+courseName(S)+' ('+LEN[S.len].label+') — '+fmt(S.total)+' pts in '+S.res.length+' Qs\n'+S.res.map(r=>blocks[r.score]).join('');
     try{ await navigator.clipboard.writeText(txt); toast('Result copied 📋'); }catch(e){ prompt('Copy your result:', txt); }
   }
 
@@ -198,6 +249,6 @@
   $('#mute').addEventListener('click', toggleMute); $('#mute').textContent = SFX.muted ? '🔇' : '🔊';
 
   HomeBG($('#homeBg'));
-  renderBests();
+  goHome();
   window.__coggle = { get state(){ return S; }, startGame, submit, nextQ }; // test hook
 })();

@@ -333,7 +333,31 @@
       headline(){ return '£'+fmt(value(target))+' of treasure at '+(target*120).toFixed(1)+' m'; }, era(){ return 0; } };
   }
 
-  window.Visuals = { create(subj, cv){ return ({physics:Physics,maths:Maths,economics:Economics})[subj](cv); } };
+
+  /* ============================ GENERIC: Cog Tower (all other subjects) ============================ */
+  function CogTower(cv){
+    const g=cv.getContext('2d'); const acc=getComputedStyle(document.body).getPropertyValue('--acc').trim()||'#9b8cff', acc2=getComputedStyle(document.body).getPropertyValue('--acc2').trim()||'#5eead4';
+    let p=0, target=0, flash=0, cogs=[], sparks=[]; const R0=seeded(7), stars=Array.from({length:120},()=>({x:R0(),y:R0(),r:R0()*1.4+0.3,p:R0()*TAU}));
+    function gear(x,y,r,n,rot,col){ g.save(); g.translate(x,y); g.rotate(rot); g.beginPath(); const N=n*4; for(let i=0;i<=N;i++){ const a=i/N*TAU, k=i%4, rr=(k===1||k===2)?r:r*0.8; i?g.lineTo(Math.cos(a)*rr,Math.sin(a)*rr):g.moveTo(Math.cos(a)*rr,Math.sin(a)*rr); } g.closePath();
+      g.fillStyle=col; g.fill(); g.strokeStyle='rgba(0,0,0,0.35)'; g.lineWidth=2; g.stroke(); circle(g,0,0,r*0.55,'rgba(0,0,0,0.28)'); circle(g,0,0,r*0.2,'rgba(255,255,255,0.75)'); g.restore(); }
+    const stop=loop((dt,t)=>{ const {w,h}=fit(cv); p=ease(p,target,2.2,dt); flash=Math.max(0,flash-dt*1.5);
+      g.fillStyle=vgrad(g,0,h,['#05060f','#0c0f22','#151a33']); g.fillRect(0,0,w,h); glow(g,w*KX(cv)*0.5,h*0.25,Math.max(w,h)*0.5,acc+'22');
+      for(const s of stars){ g.globalAlpha=0.3+0.5*Math.abs(Math.sin(t+s.p)); circle(g,s.x*w,s.y*h*0.85,s.r*(w/900+0.5),'#fff'); } g.globalAlpha=1;
+      const cx=w*KX(cv)*0.5, base=h*0.92, u=Math.min(w,h)/400, n=cogs.length, size=15*u, step=size*2.1, off=Math.max(0,n*step-h*0.75);
+      g.fillStyle='#0a0c18'; g.fillRect(0,base,w,h-base); g.fillStyle=acc+'55'; g.fillRect(0,base,w,2*u);
+      cogs.forEach((c,i)=>{ const y=base-size-i*step+off, x=cx+Math.sin(i*1.3)*size*0.9; if(y<-size*2) return; c.a=ease(c.a,1,5,dt); const r=size*(0.7+0.3*c.a)*(c.s>=100?1.25:c.s>=50?1:0.8);
+        gear(x,y,r,10,t*(i%2?1:-1)*(0.4+c.s/100),i%2?acc:acc2); if(i>0){ g.strokeStyle='rgba(255,255,255,0.15)'; g.lineWidth=2*u; g.beginPath(); g.moveTo(x,y); g.lineTo(cx+Math.sin((i-1)*1.3)*size*0.9,y+step); g.stroke(); } });
+      for(const s of sparks){ s.x+=s.vx*dt; s.y+=s.vy*dt; s.vy+=300*dt; s.l-=dt; g.globalAlpha=Math.max(0,s.l); circle(g,s.x,s.y,2.5*u,s.c); } g.globalAlpha=1; sparks=sparks.filter(s=>s.l>0);
+      flashOverlay(g,w,h,flash,acc); });
+    return { stop,
+      stats(){ return [{l:'Cogs',v:String(cogs.length)},{l:'Tower height',v:(cogs.length*1.7).toFixed(1)+' m'},{l:'Power',v:Math.round(p*100)+'%'}]; },
+      award(s,total){ target=clamp(total/10000,0,1); flash=s>=50?0.7:0.2; const n=s>=20?(s>=100?3:s>=50?2:1):0; for(let k=0;k<n;k++) cogs.push({s,a:0});
+        const {w,h}=fit(cv); for(let i=0;i<20+s/2;i++) sparks.push({x:w*KX(cv)*0.5,y:h*0.5,vx:rand(-260,260),vy:rand(-380,-80),l:1.2,c:Math.random()<0.5?acc:'#fff'});
+        const m=[5,10,25,50,100].find(x=>cogs.length>=x&&cogs.length-n<x); return m?m+' cogs high!':null; },
+      headline(){ return 'a tower of '+cogs.length+' cogs'; }, era(){ return 0; } };
+  }
+
+  window.Visuals = { create(subj, cv){ return (({physics:Physics,maths:Maths,economics:Economics})[subj]||CogTower)(cv); } };
 
   window.HomeBG = function(cv){ const g=cv.getContext('2d'); let gears=[], lw=0, lh=0;
     function gearPath(r,n,depth){ g.beginPath(); const N=n*4; for(let i=0;i<=N;i++){ const a=i/N*TAU, k=i%4, rr=(k===1||k===2)?r+depth:r-depth*0.15; const x=Math.cos(a)*rr, y=Math.sin(a)*rr; i?g.lineTo(x,y):g.moveTo(x,y); } g.closePath(); }

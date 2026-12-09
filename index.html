@@ -18,35 +18,34 @@
   <header class="brand">
     <h1 class="logo" aria-label="COGGLE">C<svg class="cog-o" viewBox="0 0 100 100" aria-hidden="true"><g><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(0 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(45 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(90 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(135 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(180 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(225 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(270 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(315 50 50)"/><circle cx="50" cy="50" r="36"/></g><circle cx="50" cy="50" r="15" class="hole"/></svg>GGLE</h1>
     <p class="tag">One run per subject a day. Keep answering until you <b>miss one</b>.</p>
-    <p class="sub">AQA Physics · AQA Maths · Edexcel Economics A</p>
+    <p class="sub">GCSE &amp; A-level · AQA &amp; Edexcel</p>
   </header>
+
+  <div id="planBar" class="planbar"></div>
 
   <div id="stepSubject" class="step">
     <h2><span class="num">1</span> Choose your subject</h2>
+    <div class="cards tiles" id="subjGrid"></div>
+  </div>
+
+  <div id="stepLevel" class="step hidden">
+    <h2><span class="num">2</span> GCSE or A-level? <button class="link back">← back</button><span class="crumbs" id="crumbs"></span></h2>
     <div class="cards">
-      <button class="card subj" data-subject="physics">
-        <svg viewBox="0 0 100 100" class="icon rocket" aria-hidden="true"><path d="M50 8 C66 22 66 52 62 70 L38 70 C34 52 34 22 50 8Z"/><circle cx="50" cy="38" r="7"/><path d="M38 58 L26 76 L38 72 M62 58 L74 76 L62 72"/><path class="flame" d="M42 74 Q50 98 58 74"/></svg>
-        <h3>Physics</h3><p class="game">Rocket to the Milky Way</p>
-        <p class="desc">Blast off from the launch pad and climb past the Moon, Mars and Saturn to the galaxy.</p>
-        <p class="tiers">Nebula · Main Sequence · Red Giant · Supernova · Black Hole</p>
-      </button>
-      <button class="card subj" data-subject="maths">
-        <svg viewBox="0 0 100 100" class="icon ages" aria-hidden="true"><path d="M30 10 H70 M30 90 H70 M34 10 C34 40 66 40 66 50 C66 60 34 60 34 90 M66 10 C66 40 34 40 34 50 C34 60 66 60 66 90"/><path class="sand" d="M42 84 Q50 70 58 84Z"/></svg>
-        <h3>Maths</h3><p class="game">Through the Ages</p>
-        <p class="desc">Drive civilisation from Iron Age roundhouses to a neon far future.</p>
-        <p class="tiers">Integer · Rational · Irrational · Transcendental · Imaginary</p>
-      </button>
-      <button class="card subj" data-subject="economics">
-        <svg viewBox="0 0 100 100" class="icon chest" aria-hidden="true"><path d="M14 46 H86 V84 H14Z"/><path d="M14 46 Q14 22 50 22 Q86 22 86 46"/><path d="M14 58 H86 M46 52 H54 V64 H46Z"/><circle class="gold" cx="30" cy="40" r="4"/><circle class="gold" cx="70" cy="38" r="4"/></svg>
-        <h3>Economics</h3><p class="game">Treasure Dig</p>
-        <p class="desc">Start in plain dirt and dig down to a mountain of gold and jewels.</p>
-        <p class="tiers">Price Taker · Market Maker · Oligopolist · Monopolist · Black Swan</p>
-      </button>
+      <button class="card lvl" data-level="gcse"><div class="big">🎒</div><h3>GCSE</h3><p class="desc">Years 10–11 · grades 9–1</p><span class="soon-tag hidden">Coming soon</span></button>
+      <button class="card lvl" data-level="alevel"><div class="big">🎓</div><h3>A-level</h3><p class="desc">Years 12–13 · grades A*–E</p><span class="soon-tag hidden">Coming soon</span></button>
+    </div>
+  </div>
+
+  <div id="stepBoard" class="step hidden">
+    <h2><span class="num">3</span> Choose your exam board <button class="link back">← back</button></h2>
+    <div class="cards">
+      <button class="card brd" data-board="aqa"><div class="big">🅰️</div><h3>AQA</h3><p class="desc brd-info"></p></button>
+      <button class="card brd" data-board="edexcel"><div class="big">🅴</div><h3>Edexcel</h3><p class="desc brd-info"></p></button>
     </div>
   </div>
 
   <div id="stepLength" class="step hidden">
-    <h2><span class="num">2</span> Choose question length <button id="backSubj" class="link">← change subject</button></h2>
+    <h2><span class="num">4</span> Choose question length <button class="link back">← back</button></h2>
     <div class="cards">
       <button class="card len" data-len="short"><div class="big">⚡</div><h3>Short</h3><p class="desc">One word or a short answer</p><p class="time" data-t="short"></p><p class="pb" data-pb="short"></p></button>
       <button class="card len" data-len="medium"><div class="big">✍️</div><h3>Medium</h3><p class="desc">A sentence or two</p><p class="time" data-t="medium"></p><p class="pb" data-pb="medium"></p></button>
@@ -146,7 +145,15 @@
   </div>
 </section>
 
+<div id="plans" class="plans" role="dialog" aria-modal="true" aria-label="Plans">
+  <div class="plans-box">
+    <button id="plansClose" class="icon-btn plans-x" aria-label="Close">✕</button>
+    <h2>Choose your plan</h2><p id="planReason" class="hint"></p>
+    <div id="planCards" class="plan-cards"></div>
+  </div>
+</div>
 <div id="toast" class="toast" role="status"></div>
+<script src="js/config.js"></script>
 <script src="js/questions-data.js"></script>
 <script src="js/sfx.js"></script>
 <script src="js/grader.js"></script>
