@@ -295,9 +295,11 @@ body[data-subject=history]{--bg:#120c06;--bg2:#3a2412;--panel:rgba(32,20,10,.9);
 .crumbs{margin-left:auto;letter-spacing:.08em;text-transform:none;color:var(--acc)}
 .planbar{width:min(1100px,100%);display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);font-size:.82rem}
 .plan-badge{font-weight:800;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1)}
-.plan-basic{background:#22d3ee;color:#00131c}.plan-pro{background:linear-gradient(90deg,#fde047,#f472b6);color:#1a0010}
+.plan-plus{background:#22d3ee;color:#00131c}.plan-pro{background:linear-gradient(90deg,#fde047,#f472b6);color:#1a0010}
 .plan-use{color:var(--mut)}.plan-courses{color:var(--txt);opacity:.85}
-.planbar .btn,.planbar .link{margin-left:auto}
+.planbar .plan-actions{margin-left:auto;display:flex;align-items:center;gap:12px}
+.plan-manage{margin:18px 0 0}.plan-manage .link{font-size:inherit}
+button[disabled]{cursor:wait;opacity:.7}
 .btn.small{padding:6px 14px;font-size:.8rem;border-radius:10px}
 .plans{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:20px;background:rgba(3,4,12,.7);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
 .plans.show{opacity:1;pointer-events:auto}
