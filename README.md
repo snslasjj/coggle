@@ -10,13 +10,14 @@ No dependencies, no build step.
 - Edexcel Economics A — Treasure Dig: plain dirt → coins, gems, gold bars, necklaces, crowns → overflowing chest
 
 ## How it plays
-- Short (10 s) · Medium (30 s) · Long (60 s); 10 questions per run, difficulty rising
-- Question and feedback appear inside the scene (Mission Control / The Chronicle / Dig Log)
+- Timers per question: Short 20–35 s · Medium 45–65 s · Long 90–120 s (harder/numerical questions get longer); 10 questions per run, difficulty rising
+- Question and feedback sit on an in-scene prop: a hologram beamed from the rocket, a tablet that changes material each era, a wooden board hung in the dig
+- Each answer pops up its tier title, points and any milestone ("Reached Mars!", "New era: Renaissance!", "Found: Gold bars!")
 - Grading: keyword/mark-point matching → 5/10/20/50/100, ×10 → max 10,000
 - Extras: 3-2-1 intro, streaks, personal bests, session history chart, answer review, copy-result button
 - Keys: Enter submit/next · Shift+Enter new line · M mute · Esc quit
-- No repeats: seen question IDs stored in localStorage until the pool is used up ("Reset progress" on the home screen clears it)
+- No repeats: never-asked questions always come first; only after the whole bank is used do the longest-ago ones return ("Reset progress" clears history)
 
-## Question bank (145 questions)
+## Question bank (384 questions, 39–48 per subject × length)
 Edit tools/build_questions.py, run it (writes data/questions.json + js/questions-data.js), then run
 `node tools/selftest.js` — every model answer must score 100.

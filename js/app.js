@@ -8,8 +8,10 @@
     maths:    {name:'Maths',    game:'Through the Ages',        label:'THE CHRONICLE',   tiers:['Integer','Rational','Irrational','Transcendental','Imaginary']},
     economics:{name:'Economics',game:'Treasure Dig',            label:'DIG LOG',         tiers:['Price Taker','Market Maker','Oligopolist','Monopolist','Black Swan']}
   };
-  // Timers (per earlier user request): Short 10s / Medium 30s / Long 60s
-  const LEN = {short:{label:'Short',secs:10,rows:1,ph:'One word or a short answer…'}, medium:{label:'Medium',secs:30,rows:3,ph:'A sentence or two…'}, long:{label:'Long',secs:60,rows:6,ph:'About 3 sentences or a worked method…'}};
+  // Per-question timers: base by length, more time for harder / numerical questions
+  const STEP = {short:5, medium:10, long:15}, RANGE = {short:'20–35 s', medium:'45–65 s', long:'90–120 s'};
+  function timeFor(q){ let s = LEN[q.length].secs + (q.diff-1)*STEP[q.length]; if(q.length==='short' && /\d/.test(q.q)) s += 5; return s; }
+  const LEN = {short:{label:'Short',secs:20,rows:1,ph:'One word or a short answer…'}, medium:{label:'Medium',secs:45,rows:3,ph:'A sentence or two…'}, long:{label:'Long',secs:90,rows:6,ph:'About 3 sentences or a worked method…'}};
   const TC = {5:'#94a3b8',10:'#4ade80',20:'#fb923c',50:'#e879f9',100:'#fde047'};
   const KEY = 'coggle_';
   const tierOf = (subj, s) => SUBJ[subj].tiers[SCORES.indexOf(s)];
@@ -18,7 +20,7 @@
   const store = { get(k,d){ try{ const v=localStorage.getItem(KEY+k); return v==null?d:JSON.parse(v); }catch(e){ return d; } },
                   set(k,v){ try{ localStorage.setItem(KEY+k,JSON.stringify(v)); }catch(e){} } };
 
-  let S = null, vis = null, timerRAF = 0, statsTimer = 0, introTimers = [];
+  let S_remaining = 0, S = null, vis = null, timerRAF = 0, statsTimer = 0, introTimers = [];
 
   /* ---------- helpers ---------- */
   function show(id){ $$('.screen').forEach(s => s.classList.toggle('active', s.id === id)); document.body.classList.toggle('playing', id !== 'home'); }
@@ -37,18 +39,21 @@
     $('#stepSubject').classList.add('hidden'); $('#stepLength').classList.remove('hidden'); restartAnim($('#stepLength')); }));
   $$('.len').forEach(b => b.addEventListener('click', () => { SFX.click(); startGame(picked, b.dataset.len); }));
   $('#backSubj').addEventListener('click', () => { document.body.dataset.subject=''; $('#stepLength').classList.add('hidden'); $('#stepSubject').classList.remove('hidden'); });
-  $$('.time').forEach(p => p.textContent = '⏱ ' + LEN[p.dataset.t].secs + ' s per question');
+  $$('.time').forEach(p => p.textContent = '⏱ ' + RANGE[p.dataset.t] + ' per question');
   $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions?')) return;
     Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted').forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
 
   /* ---------- question selection: no repeats until the pool is used up ---------- */
   function pickQuestions(subj, len){
     const pool = (window.QUESTIONS||[]).filter(q => q.subject===subj && q.length===len);
-    const k = 'seen_'+subj+'_'+len; let seen = store.get(k, []);
+    const k = 'asked_'+subj+'_'+len; const asked = store.get(k, {}); const tick = store.get('tick', 0) + 1; store.set('tick', tick);
     const shuffle = a => { for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
-    let chosen = shuffle(pool.filter(q => !seen.includes(q.id))).slice(0,10);
-    if(chosen.length < 10){ const extra = shuffle(pool.filter(q => !chosen.includes(q))).slice(0,10-chosen.length); seen = []; chosen = chosen.concat(extra); }
-    store.set(k, [...new Set(seen.concat(chosen.map(q=>q.id)))]);
+    // never-asked first; once every question has been asked, use the ones asked longest ago
+    const fresh = shuffle(pool.filter(q => !(q.id in asked)));
+    const old = shuffle(pool.filter(q => q.id in asked)).sort((a,b) => asked[a.id] - asked[b.id]);
+    const chosen = fresh.concat(old).slice(0,10);
+    chosen.forEach(q => asked[q.id] = tick); store.set(k, asked);
+    S_remaining = Math.max(0, fresh.length - 10);
     return chosen.sort((a,b) => a.diff - b.diff); // gradual difficulty
   }
 
@@ -66,12 +71,12 @@
     requestAnimationFrame(() => { vis = Visuals.create(subj, $('#stage')); updateStats(); statsTimer = setInterval(updateStats, 150); intro(); });
   }
   function intro(){
-    const el=$('#intro'), c=$('#introCount'); $('#introGame').textContent = SUBJ[S.subj].game; el.classList.add('show');
+    const el=$('#intro'), c=$('#introCount'); $('#introGame').textContent = SUBJ[S.subj].game; toast(S_remaining>0 ? S_remaining+' brand-new questions still waiting after this round' : 'You have now seen every question in this bank — oldest ones recycle next'); el.classList.add('show');
     const seq=['3','2','1','GO!']; seq.forEach((n,i) => introTimers.push(setTimeout(() => { c.textContent=n; restartAnim(c); c.classList.add('tick'); n==='GO!'?SFX.submit():SFX.tick(); }, i*650)));
     introTimers.push(setTimeout(() => { el.classList.remove('show'); nextQ(); }, seq.length*650));
   }
   function stopGame(){ cancelAnimationFrame(timerRAF); clearInterval(statsTimer); introTimers.forEach(clearTimeout); introTimers=[]; $('#intro').classList.remove('show'); if(vis){ vis.stop(); vis=null; } }
-  function updateStats(){ if(!vis) return; $('#stats').innerHTML = vis.stats().map(s => '<div class="stat"><small>'+esc(s.l)+'</small><b>'+esc(s.v)+'</b></div>').join(''); }
+  function updateStats(){ if(!vis) return; document.body.dataset.era = vis.era(); $('#stats').innerHTML = vis.stats().map(s => '<div class="stat"><small>'+esc(s.l)+'</small><b>'+esc(s.v)+'</b></div>').join(''); }
   function setStreak(){ const s = S ? S.streak : 0; $('#hudStreak').textContent = s; $('#streakBox').classList.toggle('hot', s >= 3); }
 
   function nextQ(){
@@ -86,7 +91,7 @@
     $('#fbView').classList.add('hidden'); const qv=$('#qView'); qv.classList.remove('hidden'); restartAnim(qv);
     $$('.rung').forEach(r => r.classList.remove('lit','top'));
     setTimeout(() => a.focus({preventScroll:true}), 40);
-    startTimer(LEN[S.len].secs);
+    startTimer(timeFor(q));
   }
   function updateWC(){ const a=$('#answer'), n=a.value.trim()?a.value.trim().split(/\s+/).length:0; $('#wc').textContent = S && S.len!=='short' ? n+' word'+(n===1?'':'s')+' · Enter to submit' : 'Enter to submit'; }
   $('#answer').addEventListener('input', updateWC);
@@ -108,7 +113,7 @@
     if(S.streak===3||S.streak===5||S.streak===8) toast('🔥 '+S.streak+' in a row!');
     S.res.push({q, ans, score:r.score, tier, hits:r.hits, missed:r.missed});
     if(!timedOut) SFX.submit(); setTimeout(()=>SFX.award(r.score),150);
-    vis && vis.award(r.score, S.total);
+    const mile = vis ? vis.award(r.score, S.total) : null;
     const fv=$('#fbView'); fv.style.setProperty('--tc', TC[r.score]);
     $('#fbScore').textContent=r.score; $('#fbTier').textContent=tier; $('#fbPts').textContent='+'+fmt(pts)+' pts · total '+fmt(S.total);
     $('#fbNote').textContent=(timedOut?(ans?'⏱ Time up — auto-submitted. ':'⏱ Time up! '):'')+(r.note||'');
@@ -122,7 +127,7 @@
     $('#hudTier').textContent=tier; $('#hudTier').style.color=TC[r.score];
     const d=$$('.dot')[S.i]; d.classList.remove('cur'); d.style.background=TC[r.score];
     const idx=SCORES.indexOf(r.score); $$('.rung').forEach((el,i)=>{ if(i<=idx) setTimeout(()=>{ el.classList.add('lit'); if(i===idx) el.classList.add('top'); },i*120); });
-    const pop=$('#tierPop'); pop.innerHTML=esc(tier)+'<small>+'+fmt(pts)+'</small>'; pop.style.color=TC[r.score]; pop.classList.remove('show'); void pop.offsetWidth; pop.classList.add('show');
+    const pop=$('#tierPop'); pop.style.setProperty('--tc',TC[r.score]); pop.innerHTML='<div class="pt-badge">'+r.score+'</div><div class="pt-title">'+esc(tier)+'</div><div class="pt-pts">+'+fmt(pts)+' points</div><div class="pt-mile">'+(mile?esc(mile):'')+'</div>'; pop.classList.remove('show'); void pop.offsetWidth; pop.classList.add('show');
     if(r.score===100) confetti(36);
     setTimeout(()=>$('#next').focus({preventScroll:true}),60);
   }

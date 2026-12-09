@@ -33,9 +33,9 @@ body.playing #homeBg{opacity:0}
 #home{display:flex;flex-direction:column;align-items:center;padding:6vh 4vw 3vh}
 .brand{text-align:center;margin-bottom:4vh}
 .logo,.mini-logo{font-weight:900;letter-spacing:.08em;margin:0;line-height:1}
-.logo{font-size:clamp(3.2rem,12vw,8rem);background:linear-gradient(90deg,#22d3ee,#3b82f6 30%,#ff4fa3 55%,#facc15 80%,#22c55e);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 30px rgba(120,120,255,.35))}
-.logo .o,.mini-logo .o{display:inline-block;animation:cog 6s linear infinite}
-.logo .o{background:linear-gradient(90deg,#3b82f6,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{font-size:clamp(3.2rem,12vw,8rem);color:#eef1f8;background:linear-gradient(180deg,#ffffff 10%,#c9cfdc 55%,#8e97aa 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 3px 0 #2a2f3d) drop-shadow(0 10px 30px rgba(0,0,0,.6));display:flex;align-items:center;justify-content:center;gap:.02em}
+.cog-o{width:.86em;height:.86em;display:inline-block;fill:#f5b833;animation:cog 8s linear infinite;filter:drop-shadow(0 0 18px rgba(245,184,51,.45))}.cog-o .hole{fill:#0b0d18}
+.mini-logo{display:flex;align-items:center}.mini-logo .cog-o{fill:var(--acc);filter:none}
 @keyframes cog{to{transform:rotate(360deg)}}
 .tag{font-size:clamp(1rem,2.4vw,1.35rem);margin:.5em 0 .2em}.sub{color:var(--mut);margin:0}
 .step{width:min(1100px,100%);animation:rise .5s cubic-bezier(.2,.8,.2,1)}
@@ -105,7 +105,7 @@ textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,va
 .fbtop{display:flex;align-items:center;gap:14px}
 .medal{flex:none;font-size:2.4rem;font-weight:900;width:86px;height:86px;border-radius:50%;display:grid;place-items:center;color:#111;background:var(--tc);box-shadow:0 0 0 4px rgba(0,0,0,.35),0 0 30px -4px var(--tc);animation:stamp .5s cubic-bezier(.2,1.6,.4,1)}
 @keyframes stamp{from{transform:scale(2) rotate(-12deg);opacity:0}}
-.fbtier{font-size:1.4rem;font-weight:800;color:var(--tc)}.fbpts{color:var(--mut);font-weight:700;font-size:.9rem}
+.fbtier{font-size:1.4rem;font-weight:800;color:var(--tc);text-shadow:0 1px 0 rgba(0,0,0,.7),0 0 8px rgba(0,0,0,.45)}.fbpts{color:var(--mut);font-weight:700;font-size:.9rem}
 .note{color:#fde68a;font-size:.84rem;margin:.6em 0 0}.note:empty{display:none}
 .marks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 .marks h4,.model h4{margin:.2em 0 .4em;font-size:.68rem;text-transform:uppercase;letter-spacing:.14em;color:var(--mut)}
@@ -177,3 +177,50 @@ body.playing #quit{margin-left:48px}
   .kpis{grid-template-columns:repeat(2,1fr)}.rgrid{grid-template-columns:1fr}.marks{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* ===== in-scene props: question box lives ON the image ===== */
+.console{--ctxt:var(--txt);color:var(--txt)}
+.console .view{scrollbar-width:thin}
+.mtag.hit{background:#166534;color:#dcfce7;border:0}.mtag.miss{background:#9f1239;color:#ffe4e6;border:0}
+.model p{background:rgba(127,127,127,.14)}
+/* Physics: holographic screen beamed from the rocket */
+body[data-subject=physics] .console{background:linear-gradient(180deg,rgba(6,40,70,.78),rgba(3,18,40,.86)),repeating-linear-gradient(0deg,rgba(34,211,238,.06) 0 1px,transparent 1px 4px);border:1px solid rgba(34,211,238,.7);border-radius:6px;box-shadow:0 0 40px -6px rgba(34,211,238,.55),inset 0 0 40px rgba(34,211,238,.12);transform:perspective(1200px) rotateY(-7deg);transform-origin:right center;backdrop-filter:blur(5px) saturate(1.3);-webkit-backdrop-filter:blur(5px) saturate(1.3)}
+body[data-subject=physics] .console::before,body[data-subject=physics] .console::after{content:"";position:absolute;width:22px;height:22px;border:3px solid #67e8f9;pointer-events:none}
+body[data-subject=physics] .console::before{top:-2px;left:-2px;border-right:0;border-bottom:0}body[data-subject=physics] .console::after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+body[data-subject=physics] #qText{color:#cffafe;text-shadow:0 0 12px rgba(34,211,238,.6)}
+body[data-subject=physics] textarea{background:rgba(0,20,40,.55);border-color:rgba(34,211,238,.5);color:#e0fdff;font-family:ui-monospace,Menlo,monospace}
+/* Economics: wooden notice board hung on ropes in the dig */
+body[data-subject=economics] .console{top:24%;background:repeating-linear-gradient(0deg,#6b4423 0 38px,#5a381c 38px 40px),linear-gradient(90deg,#7a4e2a,#5e3a1d);border:7px solid #3e2611;border-radius:8px;box-shadow:0 18px 40px -10px rgba(0,0,0,.85),inset 0 0 30px rgba(0,0,0,.45);backdrop-filter:none}
+body[data-subject=economics] .console::before,body[data-subject=economics] .console::after{content:"";position:absolute;top:6px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e5e7eb,#6b7280);z-index:2}
+body[data-subject=economics] .console::before{left:8px}body[data-subject=economics] .console::after{right:8px}
+body[data-subject=economics] .console-head{background:rgba(0,0,0,.25);border-color:rgba(0,0,0,.35)}
+body[data-subject=economics] .console-label{color:#fde68a}
+body[data-subject=economics] #qText{color:#fff7e0;text-shadow:0 2px 0 rgba(0,0,0,.5)}
+body[data-subject=economics] textarea{background:#f6e7c4 linear-gradient(transparent 0 27px,rgba(120,80,40,.18) 27px 28px) 0 8px/100% 28px;color:#2b1a08;border:2px solid #3e2611;font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive}
+body[data-subject=economics] textarea::placeholder{color:#8a6a45}
+body[data-subject=economics] .ladder{border-color:rgba(0,0,0,.35)}
+/* Maths: a tablet that changes material with each era */
+body[data-subject=maths] .console{transition:background .8s,border-color .8s,color .8s,border-radius .8s}
+body[data-subject=maths][data-era="0"] .console{--txt:#f2efe8;--mut:#d6d0c4;background:radial-gradient(circle at 30% 20%,#8d8a84,#5e5b56 70%);border:4px solid #46443f;border-radius:30px 30px 10px 10px;box-shadow:inset 0 0 40px rgba(0,0,0,.5),0 20px 40px -10px rgba(0,0,0,.7)}
+body[data-subject=maths][data-era="0"] #qText{text-shadow:1px 1px 0 #3a3835,-1px -1px 0 #9b978f;letter-spacing:.02em}
+body[data-subject=maths][data-era="1"] .console{--txt:#2a2622;--mut:#6b625a;background:linear-gradient(125deg,#fbfaf6 0%,#ece8de 40%,#f8f6f0 55%,#e3ddd0 100%);border:5px solid #d8d0bf;border-radius:6px}
+body[data-subject=maths][data-era="2"] .console,body[data-subject=maths][data-era="3"] .console{--txt:#3b2a14;--mut:#7a6040;background:radial-gradient(ellipse at center,#f4e4bc 55%,#d9bd85 100%);border:2px solid #b08a4e;border-radius:4px;box-shadow:inset 0 0 50px rgba(120,80,20,.4),0 20px 40px -10px rgba(0,0,0,.7)}
+body[data-subject=maths][data-era="3"] .console{border:6px double #c9a227}
+body[data-subject=maths][data-era="4"] .console{--txt:#2a1608;--mut:#5c3a1c;background:linear-gradient(160deg,#d9a066,#b87333 45%,#8a5226);border:4px solid #5c3a1c;border-radius:10px;box-shadow:inset 0 0 0 6px rgba(255,220,170,.25),0 20px 40px -10px rgba(0,0,0,.7)}
+body[data-subject=maths][data-era="5"] .console{--txt:#f8fafc;--mut:#a5b4cb;background:linear-gradient(180deg,#1e293b,#0f172a);border:10px solid #050608;border-radius:28px;box-shadow:0 0 0 2px #374151,0 24px 50px -12px rgba(0,0,0,.8)}
+body[data-subject=maths][data-era="6"] .console{--txt:#ffe4f3;--mut:#f0abfc;background:rgba(60,10,90,.28);border:1px solid #ff4fa3;border-radius:14px;box-shadow:0 0 40px -4px #ff4fa3,inset 0 0 40px rgba(255,79,163,.18);backdrop-filter:blur(4px)}
+body[data-subject=maths]:is([data-era="1"],[data-era="2"],[data-era="3"],[data-era="4"]) .console textarea{background:rgba(255,255,255,.55);color:#2a1a0a;border-color:rgba(60,40,20,.4)}
+body[data-subject=maths]:is([data-era="1"],[data-era="2"],[data-era="3"],[data-era="4"]) .console-head{background:rgba(0,0,0,.06)}
+body[data-subject=maths]:is([data-era="1"],[data-era="2"],[data-era="3"],[data-era="4"]) .console-label{color:#7c1d4f}
+body[data-subject=maths]:is([data-era="1"],[data-era="2"],[data-era="3"],[data-era="4"]) .chip{color:#7c1d4f;border-color:#7c1d4f}
+body[data-subject=maths]:is([data-era="1"],[data-era="2"],[data-era="3"],[data-era="4"]) .rung{background:rgba(0,0,0,.08)}
+body[data-subject=maths]:is([data-era="1"],[data-era="2"],[data-era="3"],[data-era="4"]) .rung b{color:var(--txt)}
+/* ===== points pop-up with tier title ===== */
+.tierpop{left:34%;top:40%;display:flex;flex-direction:column;align-items:center;gap:4px;text-shadow:none;white-space:normal}
+.pt-badge{width:clamp(70px,9vw,110px);height:clamp(70px,9vw,110px);border-radius:50%;display:grid;place-items:center;font-size:clamp(1.8rem,3.4vw,2.8rem);font-weight:900;color:#111;background:var(--tc);box-shadow:0 0 0 6px rgba(0,0,0,.35),0 0 60px 6px var(--tc)}
+.pt-title{font-size:clamp(2rem,5vw,4rem);font-weight:900;color:var(--tc);letter-spacing:.02em;text-transform:uppercase;text-shadow:0 0 30px var(--tc),0 4px 0 rgba(0,0,0,.6);white-space:nowrap}
+.pt-pts{font-size:clamp(1.1rem,2.2vw,1.6rem);font-weight:800;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.8)}
+.pt-mile{margin-top:4px;font-size:clamp(.9rem,1.6vw,1.15rem);font-weight:700;color:#111;background:#fff;padding:4px 14px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.pt-mile:empty{display:none}
+.tierpop.show{animation:pop 2.6s cubic-bezier(.2,.8,.2,1) forwards}
+@media (max-width:900px){.tierpop{left:50%;top:19vh}body[data-subject=physics] .console{transform:none}body[data-subject=economics] .console{top:auto}}
