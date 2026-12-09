@@ -252,3 +252,25 @@ body[data-subject=maths]:is([data-era="1"],[data-era="2"],[data-era="3"],[data-e
 #home .howto{font-size:.74rem;gap:10px;opacity:.6;transition:opacity .3s}#home .howto:hover{opacity:1}
 #home .howto .pill{min-width:26px;font-size:.66rem;padding:1px 6px}
 #home .howto kbd{font-size:.7em;border-color:rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+
+/* ===== daily lock + high scores ===== */
+#home .card.locked{opacity:.5;filter:saturate(.4);cursor:not-allowed}
+#home .card.locked:hover{transform:none;box-shadow:none;border-color:rgba(255,255,255,.08)}
+.lockmsg{margin:.9em 0 0;font-size:.75rem;font-weight:700;color:var(--good)}
+.hiscores{width:min(1100px,100%);margin-top:4vh;padding:20px 22px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.hiscores h2{margin:0 0 14px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--mut)}
+.hs-subs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.hs-sub{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border-top:2px solid var(--hc)}
+.hs-sub small{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--hc)}
+.hs-sub b{display:block;font-size:1.6rem;font-variant-numeric:tabular-nums;margin:2px 0}
+.hs-sub span{font-size:.72rem;color:var(--mut)}
+[data-s=physics]{--hc:#22d3ee}[data-s=maths]{--hc:#ff4fa3}[data-s=economics]{--hc:#facc15}
+.hs-table{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.hs-table li{display:grid;grid-template-columns:28px 1fr 60px 92px 80px;gap:10px;align-items:center;padding:7px 10px;border-radius:10px;font-size:.84rem;background:rgba(255,255,255,.025)}
+.hs-table li:first-child:not(.hs-empty){background:rgba(253,224,71,.08)}
+.hs-rank{font-weight:800;color:var(--mut);text-align:center}.hs-table li:first-child .hs-rank{color:#fde047}
+.hs-subj{color:var(--hc);font-weight:600}.hs-q,.hs-date{color:var(--mut);font-size:.76rem}
+.hs-table b{text-align:right;font-variant-numeric:tabular-nums}
+.hs-table .hs-empty{display:block;color:var(--mut);text-align:center;background:none}
+@media (max-width:600px){.hs-subs{grid-template-columns:1fr}.hs-table li{grid-template-columns:24px 1fr 70px}.hs-q,.hs-date{display:none}}
+#dots{grid-template-columns:repeat(20,1fr)}

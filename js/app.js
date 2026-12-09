@@ -20,6 +20,11 @@
   const store = { get(k,d){ try{ const v=localStorage.getItem(KEY+k); return v==null?d:JSON.parse(v); }catch(e){ return d; } },
                   set(k,v){ try{ localStorage.setItem(KEY+k,JSON.stringify(v)); }catch(e){} } };
 
+  const PASS = 20; // a "wrong" answer = under half the mark points (score 5 or 10)
+  const today = () => { const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
+  const playedToday = subj => store.get('played_'+subj, '') === today();
+  const untilMidnight = () => { const d=new Date(), m=new Date(d); m.setHours(24,0,0,0); const mins=Math.ceil((m-d)/60000); return mins>=60 ? Math.floor(mins/60)+'h '+(mins%60)+'m' : mins+'m'; };
+  const visTotal = t => 10000*(1-Math.exp(-t/6000)); // unlimited score -> 0..10000 progress for the scene
   let S_remaining = 0, S = null, vis = null, timerRAF = 0, statsTimer = 0, introTimers = [];
 
   /* ---------- helpers ---------- */
@@ -31,47 +36,53 @@
 
   /* ---------- home ---------- */
   let picked = null;
-  function renderBests(){ const parts=[]; for(const s in SUBJ) for(const l in LEN){ const b=store.get('best_'+s+'_'+l,null); if(b!=null) parts.push(SUBJ[s].name+' '+LEN[l].label+' '+fmt(b)); }
-    $('#bests').textContent = parts.length ? '🏆 ' + parts.join(' · ') : ''; }
-  function renderPBs(){ $$('.pb').forEach(p => { const b = picked ? store.get('best_'+picked+'_'+p.dataset.pb, null) : null; p.textContent = b!=null ? 'Best: '+fmt(b) : ''; }); }
+  function renderBests(){
+    const all=store.get('scores',[]);
+    $('#hsSubjects').innerHTML = Object.keys(SUBJ).map(s=>{ const mine=all.filter(r=>r.subj===s); const b=mine.length?Math.max(...mine.map(r=>r.total)):null; const q=mine.length?Math.max(...mine.map(r=>r.n)):0;
+      return '<div class="hs-sub" data-s="'+s+'"><small>'+SUBJ[s].name+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('');
+    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" data-s="'+r.subj+'">'+SUBJ[r.subj].name+' · '+LEN[r.len].label+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>';
+    $$('.subj').forEach(b=>{ const locked=playedToday(b.dataset.subject); b.classList.toggle('locked',locked); b.querySelector('.lockmsg')?.remove();
+      if(locked) b.insertAdjacentHTML('beforeend','<p class="lockmsg">✓ Played today · back in '+untilMidnight()+'</p>'); }); }
+  function renderPBs(){ const all=store.get('scores',[]); $$('.pb').forEach(p => { const m=all.filter(r=>r.subj===picked&&r.len===p.dataset.pb); p.textContent = m.length ? 'Best: '+fmt(m[0].total) : ''; }); }
   function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; picked=null; $('#stepSubject').classList.remove('hidden'); $('#stepLength').classList.add('hidden'); renderBests(); show('home'); }
-  $$('.subj').forEach(b => b.addEventListener('click', () => { SFX.click(); picked=b.dataset.subject; document.body.dataset.subject=picked; renderPBs();
+  $$('.subj').forEach(b => b.addEventListener('click', () => { if(playedToday(b.dataset.subject)){ toast(SUBJ[b.dataset.subject].name+' already played today — back in '+untilMidnight()); return; } SFX.click(); picked=b.dataset.subject; document.body.dataset.subject=picked; renderPBs();
     $('#stepSubject').classList.add('hidden'); $('#stepLength').classList.remove('hidden'); restartAnim($('#stepLength')); }));
-  $$('.len').forEach(b => b.addEventListener('click', () => { SFX.click(); startGame(picked, b.dataset.len); }));
+  $$('.len').forEach(b => b.addEventListener('click', () => { if(playedToday(picked)){ goHome(); return; } SFX.click(); startGame(picked, b.dataset.len); }));
   $('#backSubj').addEventListener('click', () => { document.body.dataset.subject=''; $('#stepLength').classList.add('hidden'); $('#stepSubject').classList.remove('hidden'); });
   $$('.time').forEach(p => p.textContent = '⏱ ' + RANGE[p.dataset.t] + ' per question');
+  setInterval(() => { if($('#home').classList.contains('active')) renderBests(); }, 30000);
   $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions?')) return;
     Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted').forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
 
   /* ---------- question selection: no repeats until the pool is used up ---------- */
   function pickQuestions(subj, len){
     const pool = (window.QUESTIONS||[]).filter(q => q.subject===subj && q.length===len);
-    const k = 'asked_'+subj+'_'+len; const asked = store.get(k, {}); const tick = store.get('tick', 0) + 1; store.set('tick', tick);
-    const shuffle = a => { for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
-    // never-asked first; once every question has been asked, use the ones asked longest ago
-    const fresh = shuffle(pool.filter(q => !(q.id in asked)));
-    const old = shuffle(pool.filter(q => q.id in asked)).sort((a,b) => asked[a.id] - asked[b.id]);
-    const chosen = fresh.concat(old).slice(0,10);
-    chosen.forEach(q => asked[q.id] = tick); store.set(k, asked);
-    S_remaining = Math.max(0, fresh.length - 10);
-    return chosen.sort((a,b) => a.diff - b.diff); // gradual difficulty
+    const asked = store.get('asked_'+subj+'_'+len, {});
+    const shuffle = x => { for(let i=x.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [x[i],x[j]]=[x[j],x[i]]; } return x; };
+    // never-asked first, then longest-ago; within each, easy -> hard so difficulty rises through the run
+    const fresh = shuffle(pool.filter(q => !(q.id in asked))).sort((x,y) => x.diff - y.diff);
+    const old = shuffle(pool.filter(q => q.id in asked)).sort((x,y) => asked[x.id] - asked[y.id]);
+    S_remaining = fresh.length;
+    return fresh.concat(old.sort((x,y) => x.diff - y.diff));
   }
+  function markAsked(q){ const k='asked_'+q.subject+'_'+q.length, asked=store.get(k,{}), tick=store.get('tick',0)+1; store.set('tick',tick); asked[q.id]=tick; store.set(k,asked); }
 
   /* ---------- game ---------- */
   function startGame(subj, len){
     stopGame();
-    S = {subj, len, qs: pickQuestions(subj, len), i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0};
+    S = {subj, len, qs: pickQuestions(subj, len), i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
+    store.set('played_'+subj, today()); // the day's attempt is used as soon as a run starts
     document.body.dataset.subject = subj;
     $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
     $('#hudScore').textContent = '0'; $('#hudTier').textContent = '—'; $('#hudTier').style.color=''; setStreak();
     $('#ladder').innerHTML = SCORES.map((s,i) => '<div class="rung" style="--rc:'+TC[s]+'"><b>'+s+'</b>'+esc(SUBJ[subj].tiers[i])+'</div>').join('');
-    $('#dots').innerHTML = '<div class="dot"></div>'.repeat(10);
+    $('#dots').innerHTML = '';
     $('#qView').classList.add('hidden'); $('#fbView').classList.add('hidden');
     show('game');
     requestAnimationFrame(() => { vis = Visuals.create(subj, $('#stage')); updateStats(); statsTimer = setInterval(updateStats, 150); intro(); });
   }
   function intro(){
-    const el=$('#intro'), c=$('#introCount'); $('#introGame').textContent = SUBJ[S.subj].game; toast(S_remaining>0 ? S_remaining+' brand-new questions still waiting after this round' : 'You have now seen every question in this bank — oldest ones recycle next'); el.classList.add('show');
+    const el=$('#intro'), c=$('#introCount'); $('#introGame').textContent = SUBJ[S.subj].game; toast('Keep going until you miss one — one run per subject per day!'); el.classList.add('show');
     const seq=['3','2','1','GO!']; seq.forEach((n,i) => introTimers.push(setTimeout(() => { c.textContent=n; restartAnim(c); c.classList.add('tick'); n==='GO!'?SFX.submit():SFX.tick(); }, i*650)));
     introTimers.push(setTimeout(() => { el.classList.remove('show'); nextQ(); }, seq.length*650));
   }
@@ -80,11 +91,12 @@
   function setStreak(){ const s = S ? S.streak : 0; $('#hudStreak').textContent = s; $('#streakBox').classList.toggle('hot', s >= 3); }
 
   function nextQ(){
-    S.i++; if(S.i >= S.qs.length) return finish();
-    const q = S.qs[S.i]; S.phase = 'q';
-    $('#hudQ').textContent = (S.i+1)+'/10';
-    $$('.dot').forEach((d,i) => d.classList.toggle('cur', i===S.i));
-    $('#qNum').textContent = 'Question '+(S.i+1)+' of 10';
+    if(S.over) return finish();
+    S.i++; if(S.i >= S.qs.length){ S.qs = S.qs.concat(pickQuestions(S.subj, S.len)); }
+    const q = S.qs[S.i]; S.phase = 'q'; markAsked(q);
+    $('#hudQ').textContent = S.i+1;
+    $('#dots').insertAdjacentHTML('beforeend','<div class="dot cur"></div>'); const ds=$$('.dot'); if(ds.length>20) ds[0].remove();
+    $('#qNum').textContent = 'Question '+(S.i+1);
     $('#qTopic').textContent = q.topic; $('#qDiff').textContent = '★'.repeat(q.diff)+'☆'.repeat(3-q.diff);
     $('#qText').textContent = q.q;
     const a = $('#answer'); a.value=''; a.rows = LEN[S.len].rows; a.placeholder = LEN[S.len].ph; updateWC();
@@ -113,19 +125,20 @@
     if(S.streak===3||S.streak===5||S.streak===8) toast('🔥 '+S.streak+' in a row!');
     S.res.push({q, ans, score:r.score, tier, hits:r.hits, missed:r.missed});
     if(!timedOut) SFX.submit(); setTimeout(()=>SFX.award(r.score),150);
-    const mile = vis ? vis.award(r.score, S.total) : null;
+    S.over = r.score < PASS;
+    const mile = vis ? vis.award(r.score, visTotal(S.total)) : null;
     const fv=$('#fbView'); fv.style.setProperty('--tc', TC[r.score]);
     $('#fbScore').textContent=r.score; $('#fbTier').textContent=tier; $('#fbPts').textContent='+'+fmt(pts)+' pts · total '+fmt(S.total);
-    $('#fbNote').textContent=(timedOut?(ans?'⏱ Time up — auto-submitted. ':'⏱ Time up! '):'')+(r.note||'');
+    $('#fbNote').textContent=(S.over?'❌ Missed it — that ends today\'s run. ':'')+(timedOut?(ans?'⏱ Time up — auto-submitted. ':'⏱ Time up! '):'')+(r.note||'');
     $('#fbHit').innerHTML = r.hits.length ? r.hits.map((h,i)=>'<span class="mtag hit" style="animation-delay:'+(i*70)+'ms">✔ '+esc(h)+'</span>').join('') : '<span class="mtag none">—</span>';
     $('#fbMiss').innerHTML = r.missed.length ? r.missed.map((h,i)=>'<span class="mtag miss" style="animation-delay:'+(i*70)+'ms">✘ '+esc(h)+'</span>').join('') : '<span class="mtag hit">Nothing — flawless!</span>';
     $('#fbModel').textContent=q.model;
     $('#fbYour').textContent = ans ? 'You wrote: "'+(ans.length>120?ans.slice(0,120)+'…':ans)+'"' : 'No answer given.';
-    $('#next').textContent = S.i===9 ? 'See results ★' : 'Next ▶';
+    $('#next').textContent = S.over ? 'See results ★' : 'Next ▶';
     $('#qView').classList.add('hidden'); fv.classList.remove('hidden'); restartAnim(fv);
     countUp($('#hudScore'), S.total-pts, S.total, 900);
     $('#hudTier').textContent=tier; $('#hudTier').style.color=TC[r.score];
-    const d=$$('.dot')[S.i]; d.classList.remove('cur'); d.style.background=TC[r.score];
+    const d=$$('.dot').at(-1); d.classList.remove('cur'); d.style.background=TC[r.score];
     const idx=SCORES.indexOf(r.score); $$('.rung').forEach((el,i)=>{ if(i<=idx) setTimeout(()=>{ el.classList.add('lit'); if(i===idx) el.classList.add('top'); },i*120); });
     const pop=$('#tierPop'); pop.style.setProperty('--tc',TC[r.score]); pop.innerHTML='<div class="pt-badge">'+r.score+'</div><div class="pt-title">'+esc(tier)+'</div><div class="pt-pts">+'+fmt(pts)+' points</div><div class="pt-mile">'+(mile?esc(mile):'')+'</div>'; pop.classList.remove('show'); void pop.offsetWidth; pop.classList.add('show');
     if(r.score===100) confetti(36);
@@ -136,21 +149,22 @@
   function finish(){
     S.phase='done'; cancelAnimationFrame(timerRAF);
     const headline = vis ? vis.headline() : ''; stopGame();
-    const tot=S.total, bk='best_'+S.subj+'_'+S.len, best=store.get(bk,0), isPB = tot>best;
-    if(isPB) store.set(bk,tot);
+    const tot=S.total, n=S.res.length, all=store.get('scores',[]), best=all.filter(r=>r.subj===S.subj).reduce((m,r)=>Math.max(m,r.total),0), isPB = tot>best && n>0;
+    if(n){ all.push({subj:S.subj,len:S.len,total:tot,n,date:today()}); all.sort((x,y)=>y.total-x.total); store.set('scores',all.slice(0,50)); }
+    const rank = n ? all.findIndex(r=>r.total===tot&&r.date===today()&&r.subj===S.subj)+1 : 0;
     const hk='hist_'+S.subj+'_'+S.len, hist=store.get(hk,[]).concat([tot]).slice(-12); store.set(hk,hist);
     show('results'); SFX.fanfare();
-    $('#rTitle').textContent = SUBJ[S.subj].name+' · '+LEN[S.len].label+(isPB?' · New personal best!':'');
+    $('#rTitle').textContent = SUBJ[S.subj].name+' · '+LEN[S.len].label+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''));
     countUp($('#rTotal'),0,tot,1800);
-    const avg=tot/100; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
+    const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
-    $('#rHeadline').textContent=SUBJ[S.subj].game+' — you reached '+headline;
-    $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=S.bestStreak; $('#kPB').textContent=fmt(Math.max(best,tot));
+    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+' · next '+SUBJ[S.subj].name+' run in '+untilMidnight();
+    $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=n; $('#kPB').textContent=fmt(Math.max(best,tot));
     // history sparkline
-    const W=300,H=70, n=hist.length; let svg='<line x1="0" y1="'+(H-1)+'" x2="'+W+'" y2="'+(H-1)+'" stroke="rgba(255,255,255,.15)"/>';
-    const pts=hist.map((v,i)=>[n<2?W/2:i*(W-20)/(n-1)+10, H-8-v/10000*(H-16)]);
-    if(n>1) svg+='<polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round"/>';
-    pts.forEach((p,i)=>svg+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+(i===n-1?5:3)+'" fill="'+(i===n-1?'var(--acc)':'#fff')+'"><title>'+fmt(hist[i])+'</title></circle>');
+    const W=300,H=70, hn=hist.length; let svg='<line x1="0" y1="'+(H-1)+'" x2="'+W+'" y2="'+(H-1)+'" stroke="rgba(255,255,255,.15)"/>';
+    const pts=hist.map((v,i)=>[hn<2?W/2:i*(W-20)/(hn-1)+10, H-8-v/Math.max(1,...hist)*(H-16)]);
+    if(hn>1) svg+='<polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round"/>';
+    pts.forEach((p,i)=>svg+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+(i===hn-1?5:3)+'" fill="'+(i===hn-1?'var(--acc)':'#fff')+'"><title>'+fmt(hist[i])+'</title></circle>');
     $('#hist').innerHTML=svg;
     const topics={}; S.res.forEach(r=>{ (topics[r.q.topic]=topics[r.q.topic]||[]).push(r.score); });
     const avgT=Object.entries(topics).map(([t,a])=>[t,a.reduce((x,y)=>x+y,0)/a.length]);
@@ -163,7 +177,7 @@
   }
   async function share(){
     if(!S) return; const blocks={5:'⬜',10:'🟩',20:'🟧',50:'🟪',100:'🟨'};
-    const txt='COGGLE · '+SUBJ[S.subj].name+' ('+LEN[S.len].label+') — '+fmt(S.total)+'/10,000\n'+S.res.map(r=>blocks[r.score]).join('');
+    const txt='COGGLE · '+SUBJ[S.subj].name+' ('+LEN[S.len].label+') — '+fmt(S.total)+' pts in '+S.res.length+' Qs\n'+S.res.map(r=>blocks[r.score]).join('');
     try{ await navigator.clipboard.writeText(txt); toast('Result copied 📋'); }catch(e){ prompt('Copy your result:', txt); }
   }
 
@@ -173,13 +187,13 @@
   $('#answer').addEventListener('keydown', e => { if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); e.stopPropagation(); submit(false); } });
   document.addEventListener('keydown', e => {
     if(e.key==='Enter' && S && S.phase==='fb' && document.activeElement!==$('#next')){ e.preventDefault(); nextQ(); }
-    if(e.key==='Escape' && S && $('#game').classList.contains('active')){ if(confirm('Quit this session?')) goHome(); }
+    if(e.key==='Escape' && S && $('#game').classList.contains('active')) quit();
     if((e.key==='m'||e.key==='M') && document.activeElement!==$('#answer')) toggleMute();
   });
-  $('#replay').addEventListener('click', () => { SFX.click(); startGame(S.subj, S.len); });
+  $('#replay').addEventListener('click', () => { SFX.click(); goHome(); });
   $('#share').addEventListener('click', share);
-  $('#home2').addEventListener('click', () => { SFX.click(); goHome(); });
-  $('#quit').addEventListener('click', () => { if(confirm('Quit this session?')) goHome(); });
+  function quit(){ if(!confirm('End this run? It still counts as today\'s go.')) return; if(S && S.res.length){ cancelAnimationFrame(timerRAF); finish(); } else goHome(); }
+  $('#quit').addEventListener('click', quit);
   function toggleMute(){ const m=SFX.toggle(); $('#mute').textContent=m?'🔇':'🔊'; }
   $('#mute').addEventListener('click', toggleMute); $('#mute').textContent = SFX.muted ? '🔇' : '🔊';
 

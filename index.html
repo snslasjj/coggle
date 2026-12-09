@@ -17,7 +17,7 @@
 <section id="home" class="screen active" aria-label="Home">
   <header class="brand">
     <h1 class="logo" aria-label="COGGLE">C<svg class="cog-o" viewBox="0 0 100 100" aria-hidden="true"><g><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(0 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(45 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(90 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(135 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(180 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(225 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(270 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(315 50 50)"/><circle cx="50" cy="50" r="36"/></g><circle cx="50" cy="50" r="15" class="hole"/></svg>GGLE</h1>
-    <p class="tag">Ten questions. Five scores. One shot at <b>10,000</b>.</p>
+    <p class="tag">One run per subject a day. Keep answering until you <b>miss one</b>.</p>
     <p class="sub">AQA Physics · AQA Maths · Edexcel Economics A</p>
   </header>
 
@@ -54,8 +54,14 @@
     </div>
   </div>
 
+  <section class="hiscores" aria-label="High scores">
+    <h2>🏆 High scores</h2>
+    <div class="hs-subs" id="hsSubjects"></div>
+    <ol class="hs-table" id="hsTable"></ol>
+  </section>
+
   <footer class="howto">
-    <div class="rules"><span class="pill s5">5</span><span class="pill s10">10</span><span class="pill s20">20</span><span class="pill s50">50</span><span class="pill s100">100</span> per answer · ×10 points · difficulty rises · hit the mark-scheme keywords</div>
+    <div class="rules"><span class="pill s5">5</span><span class="pill s10">10</span><span class="pill s20">20</span><span class="pill s50">50</span><span class="pill s100">100</span> per answer · ×10 points · score under 20 ends the run · difficulty rises</div>
     <div class="keys"><kbd>Enter</kbd> submit / next · <kbd>Shift</kbd>+<kbd>Enter</kbd> new line · <kbd>M</kbd> mute · <kbd>Esc</kbd> quit</div>
     <div id="bests"></div>
     <button id="resetProgress" class="link small">Reset progress</button>
@@ -121,13 +127,13 @@
 <section id="results" class="screen" aria-label="Results">
   <div class="resultsWrap">
     <p class="rtitle" id="rTitle">Session complete</p>
-    <div class="final"><span id="rTotal">0</span><small>/ 10,000</small></div>
+    <div class="final"><span id="rTotal">0</span><small>points</small></div>
     <p id="rRank" class="rank"></p>
     <p id="rHeadline" class="headline"></p>
     <div class="kpis">
-      <div class="kpi"><small>Average</small><b id="kAvg">0</b></div>
+      <div class="kpi"><small>Avg / question</small><b id="kAvg">0</b></div>
       <div class="kpi"><small>Perfect 100s</small><b id="kPerfect">0</b></div>
-      <div class="kpi"><small>Best streak</small><b id="kStreak">0</b></div>
+      <div class="kpi"><small>Questions</small><b id="kStreak">0</b></div>
       <div class="kpi"><small>Personal best</small><b id="kPB">0</b></div>
     </div>
     <div class="panel history"><h3>Your last sessions</h3><svg id="hist" viewBox="0 0 300 70" preserveAspectRatio="none"></svg></div>
@@ -136,7 +142,7 @@
       <div class="panel"><h3>🎯 Revise next</h3><ul id="rWeak"></ul></div>
     </div>
     <div class="panel"><h3>Review your answers</h3><div id="rBreak" class="breakdown"></div></div>
-    <div class="row center"><button id="replay" class="btn">↻ Play again</button><button id="share" class="btn ghost">⧉ Copy result</button><button id="home2" class="btn ghost">⌂ Home</button></div>
+    <div class="row center"><button id="replay" class="btn">🏆 Subjects &amp; high scores</button><button id="share" class="btn ghost">⧉ Copy result</button></div>
   </div>
 </section>
 
