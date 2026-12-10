@@ -357,7 +357,14 @@
       headline(){ return 'a tower of '+cogs.length+' cogs'; }, era(){ return 0; } };
   }
 
-  window.Visuals = { create(subj, cv){ return (({physics:Physics,maths:Maths,economics:Economics})[subj]||CogTower)(cv); } };
+  /* Scene registry: each subject's scene lives in js/scenes/<subject>.js and calls Visuals.register(subject, factory).
+     Subjects without a registered scene fall back to the generic Cog Tower. */
+  const SCENES = {physics:Physics, maths:Maths, economics:Economics};
+  window.Visuals = {
+    kit: {TAU, rand, clamp, lerp, seeded, fit, loop, ease, fmt, mix, vgrad, glow, circle, flashOverlay, KX, panelRect, cloud, bird, COL},
+    register(subj, factory){ SCENES[subj] = factory; },
+    has(subj){ return !!SCENES[subj]; },
+    create(subj, cv){ return (SCENES[subj]||CogTower)(cv); } };
 
   window.HomeBG = function(cv){ const g=cv.getContext('2d'); let gears=[], lw=0, lh=0;
     function gearPath(r,n,depth){ g.beginPath(); const N=n*4; for(let i=0;i<=N;i++){ const a=i/N*TAU, k=i%4, rr=(k===1||k===2)?r+depth:r-depth*0.15; const x=Math.cos(a)*rr, y=Math.sin(a)*rr; i?g.lineTo(x,y):g.moveTo(x,y); } g.closePath(); }
