@@ -34,7 +34,9 @@
   const dayKey = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
   const today = () => dayKey(new Date());
   const daysAgo = n => { const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-n); return d; };
-  const playedToday = c => store.get('played_'+courseKey(c), '') === today();
+  // developer mode (see DEV_HASH below) lifts the one-run-per-subject-per-day limit
+  const devMode = () => store.get('dev', false) === true;
+  const playedToday = c => !devMode() && store.get('played_'+courseKey(c), '') === today();
   const untilMidnight = () => { const d=new Date(), m=new Date(d); m.setHours(24,0,0,0); const mins=Math.ceil((m-d)/60000); return mins>=60 ? Math.floor(mins/60)+'h '+(mins%60)+'m' : mins+'m'; };
   const nextRun = () => 'at 00:00 (in '+untilMidnight()+')'; // runs reset at local midnight each day, not 24h after the last run
   const visTotal = t => 10000*(1-Math.exp(-t/6000)); // unlimited score -> 0..10000 progress for the scene
@@ -61,9 +63,8 @@
   const BILLING_GRACE = 24*3600e3; // if Stripe can't be reached, keep the last verified plan for up to a day
   const billing = () => store.get('billing', {customer:'', plan:'free', checked:0});
   let verifiedPlan = null, billingCheck = null, billingError = false;
-  // developer mode: a secret ?dev= code unlocks Pro in this browser (only its SHA-256 is kept here); ?dev=off clears it
+  // developer mode: a secret ?dev= code unlocks Pro and unlimited daily plays in this browser (only its SHA-256 is kept here); ?dev=off clears it
   const DEV_HASH = 'ae80c184961f8640e6dec0fca5bdef0ddb038ad191ddb4c2e80ba8689c3a7e90';
-  const devMode = () => store.get('dev', false) === true;
   async function checkDevParam(){ const q=new URLSearchParams(location.search); if(!q.has('dev')) return;
     const code=(q.get('dev')||'').trim().replace(/^\[|\]$/g,'').toLowerCase(); q.delete('dev');
     history.replaceState(null, '', location.pathname + (q.toString() ? '?'+q : '') + location.hash);
@@ -331,7 +332,7 @@
     countUp($('#rTotal'),0,tot,1800);
     const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
-    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+' · next run '+nextRun();
+    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+(devMode()?' · dev mode: play again any time':' · next run '+nextRun());
     const dd=daily(), du=S.dayUp; $('#rDaily').innerHTML = dd.current ? '🔥 <b>'+dd.current+'-day streak</b>'+(du ? (du.isBest?' · new best!':du.count>1?' · +1 today':' · started today') : ' · already counted today')+(dd.best>dd.current?' · best '+dd.best:'') : '';
     $('#rDaily').classList.toggle('hidden', !dd.current);
     $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=n; $('#kPB').textContent=fmt(Math.max(best,tot));
