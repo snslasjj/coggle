@@ -43,6 +43,7 @@
   const daysAgo = n => { const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-n); return d; };
   const playedToday = c => store.get('played_'+courseKey(c), '') === today();
   const untilMidnight = () => { const d=new Date(), m=new Date(d); m.setHours(24,0,0,0); const mins=Math.ceil((m-d)/60000); return mins>=60 ? Math.floor(mins/60)+'h '+(mins%60)+'m' : mins+'m'; };
+  const nextRun = () => 'at 00:00 (in '+untilMidnight()+')'; // runs reset at local midnight each day, not 24h after the last run
   const visTotal = t => 10000*(1-Math.exp(-t/6000)); // unlimited score -> 0..10000 progress for the scene
   let S_remaining = 0, S = null, vis = null, timerRAF = 0, statsTimer = 0, introTimers = [];
 
@@ -158,7 +159,7 @@
     const week = [6,5,4,3,2,1,0].map(i => { const day=daysAgo(i), k=dayKey(day), on=d.days.includes(k);
       return '<span class="ds-day'+(on?' on':'')+(i===0?' today':'')+'" title="'+k+(on?' · played':'')+'"><i>'+(on?'🔥':'')+'</i><small>'+DOW[day.getDay()]+'</small></span>'; }).join('');
     const msg = playedT ? 'Done for today ✓ — come back tomorrow to make it '+(n+1)+'.'
-      : n ? 'Answer a question today to keep your '+n+'-day streak · '+untilMidnight()+' left'
+      : n ? 'Answer a question today to keep your '+n+'-day streak · '+untilMidnight()+' left until 00:00'
       : (d.best ? 'Your streak ended — start a new one today!' : 'Answer a question today to start a streak.');
     const el=$('#dailyStreak'); el.classList.toggle('at-risk', !playedT && n>0); el.classList.toggle('done', playedT);
     el.innerHTML = '<div class="ds-count"><span class="ds-flame">🔥</span><b>'+n+'</b><small>day'+(n===1?'':'s')+'<br>streak</small></div>'
@@ -179,9 +180,9 @@
       goStep('stepLevel'); }); }
   $$('.lvl').forEach(b => b.onclick = () => { if(b.classList.contains('soon')){ toast(LEVELS[b.dataset.level]+' '+SUBJ[pick.subj].name+' is coming soon'); return; } SFX.click(); pick.level=b.dataset.level; delete pick.board; goStep('stepBoard'); renderBoards(); });
   function renderBoards(){ $$('.brd').forEach(b => { const c={...pick, board:b.dataset.board}, n=bankFor(c).length, locked=playedToday(c);
-      b.classList.toggle('locked', locked); b.querySelector('.brd-info').textContent = locked ? '✓ Played today · back in '+untilMidnight() : n+' questions'; }); }
+      b.classList.toggle('locked', locked); b.querySelector('.brd-info').textContent = locked ? '✓ Played today · new run '+nextRun() : n+' questions'; }); }
   $$('.brd').forEach(b => b.onclick = async () => { const c={...pick, board:b.dataset.board}; await whenVerified();
-    if(playedToday(c)){ toast('Already played today — back in '+untilMidnight()); return; }
+    if(playedToday(c)){ toast('Already played today — new run '+nextRun()); return; }
     if(!canPlay(c)){ const ac=account(), lim=PLANS[ac.plan].limit;
       if(ac.courses.length >= lim){ openPlans('Your '+PLANS[ac.plan].name+' plan includes '+lim+' subject'+(lim>1?'s':'')+'. Upgrade to add '+courseName(c)+'.'); return; }
       if(!confirm('Add '+courseName(c)+' to your plan?'+(lim===1?' On the Free plan this will be your only subject.':' You\'ll have '+(lim-ac.courses.length-1)+' slot(s) left.'))) return;
@@ -308,7 +309,7 @@
     countUp($('#rTotal'),0,tot,1800);
     const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
-    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+' · next run in '+untilMidnight();
+    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+' · next run '+nextRun();
     const dd=daily(), du=S.dayUp; $('#rDaily').innerHTML = dd.current ? '🔥 <b>'+dd.current+'-day streak</b>'+(du ? (du.isBest?' · new best!':du.count>1?' · +1 today':' · started today') : ' · already counted today')+(dd.best>dd.current?' · best '+dd.best:'') : '';
     $('#rDaily').classList.toggle('hidden', !dd.current);
     $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=n; $('#kPB').textContent=fmt(Math.max(best,tot));
