@@ -3,18 +3,11 @@
   'use strict';
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const SCORES = [5,10,20,50,100];
-  const SUBJ = {
-    maths:     {name:'Maths',     icon:'∑', game:'Through the Ages',        label:'THE CHRONICLE',   tiers:['Integer','Rational','Irrational','Transcendental','Imaginary']},
-    physics:   {name:'Physics',   icon:'🚀', game:'Rocket to the Milky Way', label:'MISSION CONTROL', tiers:['Nebula','Main Sequence','Red Giant','Supernova','Black Hole']},
-    chemistry: {name:'Chemistry', icon:'⚗️', game:'Cog Tower', label:'LAB NOTES',     tiers:['Atom','Molecule','Compound','Catalyst','Nobel Laureate']},
-    biology:   {name:'Biology',   icon:'🧬', game:'Cog Tower', label:'FIELD JOURNAL', tiers:['Cell','Tissue','Organ','Organism','Ecosystem']},
-    economics: {name:'Economics', icon:'📈', game:'Treasure Dig', label:'DIG LOG',     tiers:['Price Taker','Market Maker','Oligopolist','Monopolist','Black Swan']},
-    englit:    {name:'English Literature', icon:'📖', game:'Cog Tower', label:'MARGIN NOTES', tiers:['Reader','Critic','Scholar','Laureate','Shakespeare']},
-    englang:   {name:'English Language',   icon:'✒️', game:'Cog Tower', label:'THE DRAFT',    tiers:['Word','Phrase','Sentence','Rhetoric','Wordsmith']},
-    rs:        {name:'Religious Studies',  icon:'🕊️', game:'Cog Tower', label:'THE SCROLL',   tiers:['Seeker','Pilgrim','Scholar','Sage','Enlightened']},
-    sociology: {name:'Sociology', icon:'👥', game:'Cog Tower', label:'FIELD NOTES',   tiers:['Individual','Group','Institution','Society','Durkheim']},
-    history:   {name:'History',   icon:'🏛️', game:'Cog Tower', label:'THE ARCHIVE',   tiers:['Footnote','Chronicle','Era','Empire','Legend']}
-  };
+  // Subjects in home-page order. Colour, cog abbreviation, game name and tier names come from the subject's visual theme (js/visuals.js).
+  const SUBJ = {};
+  [['maths','Maths'],['physics','Physics'],['economics','Economics'],['englit','English Literature'],['englang','English Language'],
+   ['biology','Biology'],['chemistry','Chemistry'],['rs','Religious Studies'],['sociology','Sociology'],['history','History']]
+    .forEach(([k,name]) => { const t=Visuals.theme(k); SUBJ[k] = {name, color:t.color, abbr:t.abbr, game:t.game, label:name.toUpperCase(), tiers:t.tiers}; });
   const LEVELS = {gcse:'GCSE', alevel:'A-level'}, BOARDS = {aqa:'AQA', edexcel:'Edexcel'};
   const PLANS = {free:{name:'Free',price:'£0',limit:1}, plus:{name:'Plus',price:'£1/month',limit:3}, pro:{name:'Pro',price:'£5/month',limit:Infinity}};
   const courseKey = c => c.subj+'|'+c.level+'|'+c.board;
@@ -48,6 +41,13 @@
   let S_remaining = 0, S = null, vis = null, timerRAF = 0, statsTimer = 0, introTimers = [];
 
   /* ---------- helpers ---------- */
+  // subject theme: the page keeps the shared sky; only the accent colour changes
+  const hexRGB = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
+  function setTheme(k){ const b=document.body; b.dataset.subject = k || '';
+    if(!k || !SUBJ[k]){ ['--acc','--acc2','--ink'].forEach(v => b.style.removeProperty(v)); return; }
+    const c=SUBJ[k].color, [r,g,bl]=hexRGB(c), lum=(0.299*r+0.587*g+0.114*bl)/255;
+    b.style.setProperty('--acc', c); b.style.setProperty('--acc2', 'rgb('+[r,g,bl].map(v=>Math.round(v+(255-v)*0.45)).join(',')+')');
+    b.style.setProperty('--ink', lum>0.55 ? '#1b1030' : '#ffffff'); }
   function show(id){ $$('.screen').forEach(s => s.classList.toggle('active', s.id === id)); document.body.classList.toggle('playing', id !== 'home'); }
   function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('show'),2200); }
   function restartAnim(el){ el.style.animation='none'; void el.offsetWidth; el.style.animation=''; }
@@ -171,11 +171,33 @@
   const STEPS = ['stepSubject','stepLevel','stepBoard'];
   function goStep(id){ STEPS.forEach(s => $('#'+s).classList.toggle('hidden', s!==id)); restartAnim($('#'+id));
     $('#crumbs').innerHTML = [pick.subj&&SUBJ[pick.subj].name, pick.level&&LEVELS[pick.level], pick.board&&BOARDS[pick.board]].filter(Boolean).map(esc).join(' › '); }
+  const ICONS = {
+    maths:'M5 7h5M7.5 4.5v5M14 7h5M5.5 15.5l4 4M9.5 15.5l-4 4M14 16h5M14 19.5h5',
+    physics:'M12 12m-1.6 0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0M3.5 12a8.5 3.4 0 1 0 17 0a8.5 3.4 0 1 0-17 0M7.75 4.64a8.5 3.4 60 1 0 8.5 14.72a8.5 3.4 60 1 0-8.5-14.72M16.25 4.64a8.5 3.4-60 1 0-8.5 14.72a8.5 3.4-60 1 0 8.5-14.72',
+    economics:'M4 4v16h16M7 15l4-4 3 3 6-6M15.5 8H20v4.5',
+    englit:'M12 7c-2.5-1.8-5.5-2.2-8.5-1.5v13c3-.7 6-.3 8.5 1.5c2.5-1.8 5.5-2.2 8.5-1.5v-13c-3-.7-6-.3-8.5 1.5zM12 7v13',
+    englang:'M4.5 5h15a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5V16h-2A1.5 1.5 0 0 1 3 14.5v-8A1.5 1.5 0 0 1 4.5 5zM7.5 9.5h9M7.5 12.5h6',
+    biology:'M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9M9.2 6.5h5.6M9.2 17.5h5.6',
+    chemistry:'M9 3h6M10 3v6.2L5 18a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-8.8V3M7.4 14.5h9.2',
+    rs:'M12 3.5c2.8 3.6 5 6 5 9.5a5 5 0 0 1-10 0c0-3.5 2.2-5.9 5-9.5zM12 13.2c1 1.3 1.9 2.2 1.9 3.3a1.9 1.9 0 0 1-3.8 0c0-1.1.9-2 1.9-3.3z',
+    sociology:'M6 7.5m-2.3 0a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0M18 7.5m-2.3 0a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0M12 18m-2.3 0a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0M8.3 7.5h7.4M7.2 9.5l3.6 6.5M16.8 9.5l-3.6 6.5',
+    history:'M3.5 9L12 4.5 20.5 9zM5.5 9.5v8M10 9.5v8M14 9.5v8M18.5 9.5v8M4 17.5h16M3 20.5h18'
+  };
   function renderSubjects(){
-    $('#subjGrid').innerHTML = Object.entries(SUBJ).map(([k,s]) => { const ok=hasBank(k);
-      return '<button class="card subj tile'+(ok?'':' soon')+'" data-subject="'+k+'"><span class="tile-ico">'+s.icon+'</span><h3>'+esc(s.name)+'</h3>'+(ok?'':'<span class="soon-tag">Coming soon</span>')+'</button>'; }).join('');
+    // every subject is a shaded cog in its own colour (8 teeth, like the COGGLE logo) with a line icon on a fixed centre face
+    const shade = (c, t, to) => '#'+hexRGB(c).map(v => Math.round(v+((to?255:0)-v)*t).toString(16).padStart(2,'0')).join('');
+    const TEETH = [0,45,90,135,180,225,270,315].map(r => '<rect x="41" y="3" width="18" height="20" rx="4.5" transform="rotate('+r+' 50 50)"/>').join('');
+    const BOLTS = [22.5,67.5,112.5,157.5,202.5,247.5,292.5,337.5].map(a => { const r=a*Math.PI/180; return '<circle cx="'+(50+Math.cos(r)*31).toFixed(2)+'" cy="'+(50+Math.sin(r)*31).toFixed(2)+'" r="1.8"/>'; }).join('');
+    $('#subjGrid').innerHTML = Object.entries(SUBJ).map(([k,s]) => { const ok=hasBank(k), c=s.color, hi=shade(c,0.38,1), lo=shade(c,0.38,0), id='cg-'+k;
+      return '<button class="cogbtn subj'+(ok?'':' soon')+'" data-subject="'+k+'" style="--c1:'+c+';--c1hi:'+hi+';--c1lo:'+lo+'" aria-label="'+esc(s.name)+(ok?'':' (coming soon)')+'">'
+        + '<span class="cogwrap"><svg class="cogsvg" viewBox="0 0 100 100" aria-hidden="true">'
+        +   '<defs><radialGradient id="'+id+'" cx="50" cy="50" r="49" gradientUnits="userSpaceOnUse"><stop offset=".5" stop-color="'+hi+'"/><stop offset=".7" stop-color="'+c+'"/><stop offset=".86" stop-color="'+c+'"/><stop offset="1" stop-color="'+lo+'"/></radialGradient></defs>'
+        +   '<g class="turn"><g class="spin" fill="url(#'+id+')">'+TEETH+'<circle cx="50" cy="50" r="37"/><circle cx="50" cy="50" r="31" fill="none" stroke="'+lo+'" stroke-opacity=".45" stroke-width="1.4"/><g fill="'+lo+'" fill-opacity=".55">'+BOLTS+'</g></g></g>'
+        +   '<path class="gloss" d="M24.5 40 A27 27 0 0 1 60 23.6" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.6" stroke-linecap="round"/>'
+        + '</svg><span class="cog-face"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(ICONS[k]||'')+'"/></svg></span></span>'
+        + '<span class="cog-name">'+esc(s.name)+'</span>'+(ok?'':'<span class="soon-tag">Coming soon</span>')+'</button>'; }).join('');
     $$('.subj').forEach(b => b.onclick = () => { const k=b.dataset.subject; if(!hasBank(k)){ toast(SUBJ[k].name+' questions are coming soon'); return; }
-      SFX.click(); pick={subj:k}; document.body.dataset.subject=k;
+      SFX.click(); pick={subj:k}; setTheme(k);
       $$('.lvl').forEach(l => { const ok=hasBank(k,l.dataset.level); l.classList.toggle('soon',!ok); l.querySelector('.soon-tag').classList.toggle('hidden',ok); });
       goStep('stepLevel'); }); }
   $$('.lvl').forEach(b => b.onclick = () => { if(b.classList.contains('soon')){ toast(LEVELS[b.dataset.level]+' '+SUBJ[pick.subj].name+' is coming soon'); return; } SFX.click(); pick.level=b.dataset.level; delete pick.board; goStep('stepBoard'); renderBoards(); });
@@ -189,14 +211,14 @@
       ac.courses.push(courseKey(c)); saveAccount(ac); renderPlan(); }
     SFX.click(); startGame(c); });
   $$('.back').forEach(b => b.onclick = () => { const i=STEPS.indexOf(STEPS.find(s=>!$('#'+s).classList.contains('hidden')));
-    if(i===1){ pick={}; document.body.dataset.subject=''; } if(i===2) delete pick.level; goStep(STEPS[Math.max(0,i-1)]); });
+    if(i===1){ pick={}; setTheme(''); } if(i===2) delete pick.level; goStep(STEPS[Math.max(0,i-1)]); });
   function renderBests(){
     const all=store.get('scores',[]).filter(r=>r.level), ac=account();
     const keys=[...new Set(ac.courses.slice(0,PLANS[ac.plan].limit).concat(all.map(r=>r.subj+'|'+r.level+'|'+r.board)))].slice(0,6);
     $('#hsSubjects').innerHTML = keys.length ? keys.map(k=>{ const [s,l,bd]=k.split('|'), mine=all.filter(r=>r.subj===s&&r.level===l&&r.board===bd), b=mine.length?Math.max(...mine.map(r=>r.total)):null, q=mine.length?Math.max(...mine.map(r=>r.n)):0;
-      return '<div class="hs-sub" data-s="'+s+'"><small>'+esc(SUBJ[s].name)+' · '+LEVELS[l]+' · '+BOARDS[bd]+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('') : '';
-    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" data-s="'+r.subj+'">'+esc(courseName(r)+lenLabel(r))+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
-  function goHome(){ stopGame(); S=null; document.body.dataset.subject=''; pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); renderDaily(); show('home'); }
+      return '<div class="hs-sub" style="--hc:'+SUBJ[s].color+'"><small>'+esc(SUBJ[s].name)+' · '+LEVELS[l]+' · '+BOARDS[bd]+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('') : '';
+    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" style="--hc:'+SUBJ[r.subj].color+'">'+esc(courseName(r)+lenLabel(r))+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
+  function goHome(){ stopGame(); S=null; setTheme(''); pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); renderDaily(); show('home'); }
   setInterval(() => { if($('#home').classList.contains('active')){ renderBests(); renderDaily(); if(pick.level) renderBoards(); } }, 30000);
   $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your subscription, subjects and daily streak are kept.)')) return;
     Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted' && k !== KEY+'account' && k !== KEY+'billing' && k !== KEY+'dev' && k !== KEY+'daily' && !k.startsWith(KEY+'played_')).forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
@@ -219,14 +241,14 @@
     stopGame(); const subj=c.subj;
     S = {subj, level:c.level, board:c.board, len:'short', queues:{}, qs:[], i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
     store.set('played_'+courseKey(c), today()); // the day's attempt is used as soon as a run starts
-    document.body.dataset.subject = subj;
+    setTheme(subj);
     $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = LEVELS[c.level]+' · '+BOARDS[c.board]+' · '+SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
     $('#hudScore').textContent = '0'; $('#hudTier').textContent = '—'; $('#hudTier').style.color=''; setStreak();
     $('#ladder').innerHTML = SCORES.map((s,i) => '<div class="rung" style="--rc:'+TC[s]+'"><b>'+s+'</b>'+esc(SUBJ[subj].tiers[i])+'</div>').join('');
     $('#dots').innerHTML = '';
     $('#qView').classList.add('hidden'); $('#fbView').classList.add('hidden');
     show('game');
-    requestAnimationFrame(() => { vis = Visuals.create(subj, $('#stage')); updateStats(); statsTimer = setInterval(updateStats, 150); intro(); });
+    requestAnimationFrame(() => { vis = Visuals.create(subj, $('#stage')); vis.streak(0); updateStats(); statsTimer = setInterval(updateStats, 150); intro(); });
   }
   function intro(){
     const el=$('#intro'), c=$('#introCount'); $('#introGame').textContent = SUBJ[S.subj].game; toast('Keep going until you miss one — one run per subject per day!'); el.classList.add('show');
@@ -235,7 +257,7 @@
   }
   function stopGame(){ cancelAnimationFrame(timerRAF); clearInterval(statsTimer); introTimers.forEach(clearTimeout); introTimers=[]; $('#intro').classList.remove('show'); if(vis){ vis.stop(); vis=null; } }
   function updateStats(){ if(!vis) return; document.body.dataset.era = vis.era(); $('#stats').innerHTML = vis.stats().map(s => '<div class="stat"><small>'+esc(s.l)+'</small><b>'+esc(s.v)+'</b></div>').join(''); }
-  function setStreak(){ const s = S ? S.streak : 0; $('#hudStreak').textContent = s; $('#streakBox').classList.toggle('hot', s >= 3); }
+  function setStreak(){ const s = S ? S.streak : 0; $('#hudStreak').textContent = s; $('#streakBox').classList.toggle('hot', s >= 3); if(vis) vis.streak(s); }
 
   function nextQ(){
     if(S.over) return finish();

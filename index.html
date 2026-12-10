@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070814">
+<meta name="theme-color" content="#24153f">
 <title>COGGLE — A-level Revision Arena</title>
-<meta name="description" content="COGGLE: a 10-question A-level revision game for AQA Physics, AQA Maths and Edexcel Economics A.">
+<meta name="description" content="COGGLE: a daily GCSE and A-level revision game for ten subjects across AQA and Edexcel.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -17,7 +17,7 @@
 <section id="home" class="screen active" aria-label="Home">
   <header class="brand">
     <h1 class="logo" aria-label="COGGLE">C<svg class="cog-o" viewBox="0 0 100 100" aria-hidden="true"><g><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(0 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(45 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(90 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(135 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(180 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(225 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(270 50 50)"/><rect x="42" y="2" width="16" height="22" rx="3" transform="rotate(315 50 50)"/><circle cx="50" cy="50" r="36"/></g><circle cx="50" cy="50" r="15" class="hole"/></svg>GGLE</h1>
-    <p class="tag">One run per subject a day — resets at 00:00. Keep answering until you <b>miss one</b>.</p>
+    <p class="tag">One run per subject a day. Keep answering until you <b>miss one</b>.</p>
     <p class="sub">GCSE &amp; A-level · AQA &amp; Edexcel</p>
   </header>
 
@@ -26,7 +26,7 @@
 
   <div id="stepSubject" class="step">
     <h2><span class="num">1</span> Choose your subject</h2>
-    <div class="cards tiles" id="subjGrid"></div>
+    <div class="cogs" id="subjGrid" aria-label="Subjects"></div>
   </div>
 
   <div id="stepLevel" class="step hidden">

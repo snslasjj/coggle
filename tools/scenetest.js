@@ -1,6 +1,7 @@
 // node tools/scenetest.js [subject ...]  -> smoke-tests every registered scene against a mock canvas
 // Runs each scene for many frames across the whole 0..10,000 score range, with and without the in-scene console,
-// and checks the scene API: stop(), stats() -> [{l,v}], award(score,total) -> string|null, headline() -> string, era() -> number.
+// and checks the scene API: stop(), stats() -> [{l,v}], award(score,total) -> string|null, headline() -> string, era() -> number, streak(n).
+// Perfect (100) answers trigger each subject's rare effect, so those are exercised too.
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
 let rafQ = [], now = 0, withPanel = false;
@@ -27,20 +28,21 @@ require(path.join(root, 'js', 'visuals.js'));
 const dir = path.join(root, 'js', 'scenes');
 for(const f of fs.existsSync(dir) ? fs.readdirSync(dir).sort() : []) if(f.endsWith('.js')) require(path.join(dir, f));
 const want = process.argv.slice(2);
-const subs = want.length ? want : ['physics','maths','economics', ...(fs.existsSync(dir) ? fs.readdirSync(dir).filter(f=>f.endsWith('.js')).map(f=>f.replace(/\.js$/,'')) : [])];
+const subs = want.length ? want : Visuals.subjects();
 function frames(n){ for(let i=0;i<n;i++){ now += 16.7; const q = rafQ; rafQ = []; q.forEach(f => f(now)); } }
 let fail = 0;
 for(const subj of subs){
   const probs = [];
-  if(!Visuals.has(subj)) { console.log('✗', subj, '— no scene registered (falls back to Cog Tower)'); fail++; continue; }
+  if(!Visuals.has(subj)) { console.log('✗', subj, '— no theme registered'); fail++; continue; }
   for(const [w,h,panel] of [[1280,720,true],[600,420,false],[390,300,false]]){
     errors = []; rafQ = []; withPanel = panel;
     let v; try { v = Visuals.create(subj, mockCanvas(w,h)); } catch(e){ probs.push('create threw: '+e.message); continue; }
-    for(const fn of ['stop','stats','award','headline','era']) if(typeof v[fn] !== 'function') probs.push('missing '+fn+'()');
+    for(const fn of ['stop','stats','award','headline','era','streak']) if(typeof v[fn] !== 'function') probs.push('missing '+fn+'()');
     if(probs.length) break;
     frames(30); let total = 0, miles = [];
     const scores = [5,10,20,50,100];
     for(let i=0;i<160;i++){ const s = scores[(i*7)%5]; total = Math.min(10000, total + s*10*(i<40?1:2));
+      v.streak(s>=50 ? i%12 : 0);
       let m; try { m = v.award(s, total); } catch(e){ probs.push('award threw at '+total+': '+e.message); break; }
       if(m!=null && typeof m!=='string') probs.push('award returned non-string'); if(m) miles.push(m);
       frames(6);
