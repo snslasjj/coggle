@@ -39113,6 +39113,3294 @@ window.QUESTIONS = [
   ]
  },
  {
+  "id": "englang-gcse-s001",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Word classes",
+  "q": "What word class is \"quickly\"?",
+  "model": "Adverb",
+  "points": [
+   {
+    "label": "Adverb",
+    "kw": [
+     "adverb"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s002",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Word classes",
+  "q": "What word class describes a noun, such as \"gloomy\"?",
+  "model": "Adjective",
+  "points": [
+   {
+    "label": "Adjective",
+    "kw": [
+     "adjective"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s003",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Word classes",
+  "q": "What word class is \"and\", \"but\" or \"because\"?",
+  "model": "Conjunction",
+  "points": [
+   {
+    "label": "Conjunction",
+    "kw": [
+     "conjunction",
+     "connective"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s004",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Word classes",
+  "q": "What is a word that names a person, place or thing?",
+  "model": "A noun",
+  "points": [
+   {
+    "label": "Noun",
+    "kw": [
+     "noun"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s005",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Techniques",
+  "q": "What is the technique of giving human qualities to non-human things?",
+  "model": "Personification",
+  "points": [
+   {
+    "label": "Personification",
+    "kw": [
+     "personif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s006",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Techniques",
+  "q": "What is the term for a word that imitates a sound, like \"buzz\"?",
+  "model": "Onomatopoeia",
+  "points": [
+   {
+    "label": "Onomatopoeia",
+    "kw": [
+     "onomatop"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s007",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Techniques",
+  "q": "What is an exaggeration used for effect called?",
+  "model": "Hyperbole",
+  "points": [
+   {
+    "label": "Hyperbole",
+    "kw": [
+     "hyperbole"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s008",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Techniques",
+  "q": "What is the term for a question asked for effect, not expecting an answer?",
+  "model": "A rhetorical question",
+  "points": [
+   {
+    "label": "Rhetorical question",
+    "kw": [
+     "rhetorical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s009",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Techniques",
+  "q": "What is a list of three used for emphasis called?",
+  "model": "The rule of three (triplet / tricolon)",
+  "points": [
+   {
+    "label": "Rule of three",
+    "kw": [
+     "three",
+     "triplet",
+     "tricolon",
+     "triad"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s010",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Punctuation",
+  "q": "Which punctuation mark can join two closely related independent clauses?",
+  "model": "A semicolon",
+  "points": [
+   {
+    "label": "Semicolon",
+    "kw": [
+     "semicolon",
+     "semi-colon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s011",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Punctuation",
+  "q": "Which punctuation mark introduces a list or explanation?",
+  "model": "A colon",
+  "points": [
+   {
+    "label": "Colon",
+    "kw": [
+     "=colon",
+     "a colon",
+     "colon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s012",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Sentences",
+  "q": "What is a sentence with one main clause called?",
+  "model": "A simple sentence",
+  "points": [
+   {
+    "label": "Simple",
+    "kw": [
+     "simple"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s013",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Spelling",
+  "q": "Which is correct: \"their\", \"there\" or \"they're\" in \"___ going home\"?",
+  "model": "They're",
+  "points": [
+   {
+    "label": "They're",
+    "kw": [
+     "they're",
+     "they are"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s014",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Spelling",
+  "q": "Which is correct: \"Its raining\" or \"It's raining\"?",
+  "model": "It's raining",
+  "points": [
+   {
+    "label": "It's",
+    "kw": [
+     "it's",
+     "it is"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s015",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the repetition of vowel sounds in nearby words called?",
+  "model": "Assonance",
+  "points": [
+   {
+    "label": "Assonance",
+    "kw": [
+     "assonance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s016",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the repetition of \"s\" or \"sh\" sounds called?",
+  "model": "Sibilance",
+  "points": [
+   {
+    "label": "Sibilance",
+    "kw": [
+     "sibilan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s017",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the term for placing two contrasting ideas side by side?",
+  "model": "Juxtaposition",
+  "points": [
+   {
+    "label": "Juxtaposition",
+    "kw": [
+     "juxtapos"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s018",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is an extended metaphor?",
+  "model": "A metaphor developed over several lines or the whole text",
+  "points": [
+   {
+    "label": "Developed over several lines",
+    "kw": [
+     "several",
+     "extended",
+     "throughout",
+     "continued",
+     "developed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s019",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the term for addressing the reader directly using \"you\"?",
+  "model": "Direct address",
+  "points": [
+   {
+    "label": "Direct address",
+    "kw": [
+     "direct address",
+     "second person"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s020",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the term for the use of words that appeal to the senses?",
+  "model": "Sensory language (imagery)",
+  "points": [
+   {
+    "label": "Sensory / imagery",
+    "kw": [
+     "sensory",
+     "senses",
+     "imagery"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s021",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Sentences",
+  "q": "What is a sentence with a main clause and a subordinate clause called?",
+  "model": "A complex sentence",
+  "points": [
+   {
+    "label": "Complex",
+    "kw": [
+     "complex"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s022",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Sentences",
+  "q": "What is a sentence with two main clauses joined by a conjunction such as \"and\" called?",
+  "model": "A compound sentence",
+  "points": [
+   {
+    "label": "Compound",
+    "kw": [
+     "compound"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s023",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Structure",
+  "q": "What is a flashback?",
+  "model": "A shift in a narrative to an earlier time",
+  "points": [
+   {
+    "label": "Earlier time / past",
+    "kw": [
+     "earlier",
+     "past",
+     "back in time",
+     "before"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s024",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Structure",
+  "q": "What is the term for a narrative told by a character using \"I\"?",
+  "model": "First-person narrative",
+  "points": [
+   {
+    "label": "First person",
+    "kw": [
+     "first person",
+     "first-person",
+     "1st person"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s025",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "What does the acronym GAP stand for when planning writing?",
+  "model": "Genre (or Form), Audience, Purpose",
+  "points": [
+   {
+    "label": "Audience",
+    "kw": [
+     "audience"
+    ]
+   },
+   {
+    "label": "Purpose",
+    "kw": [
+     "purpose"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s026",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "What is the term for the overall feeling or atmosphere of a text?",
+  "model": "The mood (atmosphere / tone)",
+  "points": [
+   {
+    "label": "Mood / atmosphere",
+    "kw": [
+     "mood",
+     "atmosphere",
+     "tone"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s027",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is a semantic field?",
+  "model": "A group of words related to the same topic or theme",
+  "points": [
+   {
+    "label": "Words linked by topic",
+    "kw": [
+     "same topic",
+     "related",
+     "theme",
+     "group of words",
+     "linked"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s028",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the term for a word or phrase with an implied meaning beyond its literal one?",
+  "model": "Connotation",
+  "points": [
+   {
+    "label": "Connotation",
+    "kw": [
+     "connotation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s029",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the term for a deliberately incomplete sentence used for effect?",
+  "model": "A minor sentence (fragment)",
+  "points": [
+   {
+    "label": "Minor sentence / fragment",
+    "kw": [
+     "minor",
+     "fragment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s030",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is anaphora?",
+  "model": "Repeating a word or phrase at the start of successive clauses or sentences",
+  "points": [
+   {
+    "label": "Repetition at the start of clauses",
+    "kw": [
+     "repeat",
+     "repetition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s031",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Structure",
+  "q": "What is a cyclical structure?",
+  "model": "When a text ends the same way it began",
+  "points": [
+   {
+    "label": "Ends where it began",
+    "kw": [
+     "ends",
+     "began",
+     "begin",
+     "start"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s032",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Structure",
+  "q": "What is the term for the turning point or moment of highest tension in a story?",
+  "model": "The climax",
+  "points": [
+   {
+    "label": "Climax",
+    "kw": [
+     "climax"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s033",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the term for a mild word used in place of a harsh one, e.g. \"passed away\"?",
+  "model": "A euphemism",
+  "points": [
+   {
+    "label": "Euphemism",
+    "kw": [
+     "euphemism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s034",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Punctuation",
+  "q": "What punctuation is used to add extra information that could be removed from a sentence?",
+  "model": "Brackets, dashes or commas (parenthesis)",
+  "points": [
+   {
+    "label": "Parenthesis",
+    "kw": [
+     "parenthes",
+     "bracket",
+     "dash",
+     "comma"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s035",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "What is the term for persuasive techniques that appeal to emotion?",
+  "model": "Pathos (emotive language)",
+  "points": [
+   {
+    "label": "Pathos / emotive",
+    "kw": [
+     "pathos",
+     "emotive",
+     "emotion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s036",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "What is the term for persuasive techniques that appeal to logic and facts?",
+  "model": "Logos",
+  "points": [
+   {
+    "label": "Logos",
+    "kw": [
+     "logos",
+     "logic",
+     "fact"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s037",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the term for a statement that seems to contradict itself but may be true?",
+  "model": "A paradox",
+  "points": [
+   {
+    "label": "Paradox",
+    "kw": [
+     "paradox"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s038",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the term for a narrator who cannot be trusted?",
+  "model": "An unreliable narrator",
+  "points": [
+   {
+    "label": "Unreliable narrator",
+    "kw": [
+     "unreliable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s039",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Structure",
+  "q": "What is the term for hints about what will happen later in a text?",
+  "model": "Foreshadowing",
+  "points": [
+   {
+    "label": "Foreshadowing",
+    "kw": [
+     "foreshadow"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s040",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the term for a comparison saying something is something else, without \"like\" or \"as\"?",
+  "model": "A metaphor",
+  "points": [
+   {
+    "label": "Metaphor",
+    "kw": [
+     "metaphor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m001",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Reading",
+  "q": "What is the difference between explicit and implicit information?",
+  "model": "Explicit information is stated directly in the text; implicit information is suggested or implied and must be inferred.",
+  "points": [
+   {
+    "label": "Explicit: stated directly",
+    "kw": [
+     "stated",
+     "directly",
+     "obvious",
+     "clear"
+    ]
+   },
+   {
+    "label": "Implicit: implied / inferred",
+    "kw": [
+     "impl",
+     "infer",
+     "suggest"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m002",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Reading",
+  "q": "What does the PEE (Point, Evidence, Explain) structure help you do?",
+  "model": "It helps you write analytical paragraphs: make a point, support it with a quotation, then explain the effect of the language on the reader.",
+  "points": [
+   {
+    "label": "Point and evidence / quotation",
+    "kw": [
+     "point",
+     "evidence",
+     "quot"
+    ]
+   },
+   {
+    "label": "Explain effect on reader",
+    "kw": [
+     "effect",
+     "explain",
+     "reader"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m003",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Techniques",
+  "q": "What is the effect of using short sentences in a tense scene?",
+  "model": "They speed up the pace and create tension, shock or drama, focusing attention on key moments.",
+  "points": [
+   {
+    "label": "Faster pace",
+    "kw": [
+     "pace",
+     "speed",
+     "quick"
+    ]
+   },
+   {
+    "label": "Tension / drama / emphasis",
+    "kw": [
+     "tension",
+     "drama",
+     "shock",
+     "emphas",
+     "suspense"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m004",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Techniques",
+  "q": "What is the effect of using a rhetorical question in a speech?",
+  "model": "It engages the audience and makes them think about the issue, leading them towards the speaker's view.",
+  "points": [
+   {
+    "label": "Engages / makes audience think",
+    "kw": [
+     "engage",
+     "think",
+     "involve",
+     "reflect"
+    ]
+   },
+   {
+    "label": "Persuades towards a view",
+    "kw": [
+     "persua",
+     "agree",
+     "view",
+     "opinion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m005",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Writing",
+  "q": "How should you begin a formal letter when you do not know the recipient's name?",
+  "model": "\"Dear Sir or Madam\", ending with \"Yours faithfully\".",
+  "points": [
+   {
+    "label": "Dear Sir or Madam",
+    "kw": [
+     "sir or madam",
+     "sir/madam"
+    ]
+   },
+   {
+    "label": "Yours faithfully",
+    "kw": [
+     "faithfully"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m006",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Writing",
+  "q": "What features make an article suitable for a newspaper?",
+  "model": "A headline, a subheading or strapline, an engaging opening, paragraphs, and quotations or facts.",
+  "points": [
+   {
+    "label": "Headline",
+    "kw": [
+     "headline"
+    ]
+   },
+   {
+    "label": "Subheadings / paragraphs / quotations",
+    "kw": [
+     "subhead",
+     "strapline",
+     "paragraph",
+     "quot",
+     "byline"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m007",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Writing",
+  "q": "Name three persuasive techniques you could use in a speech.",
+  "model": "Rhetorical questions, direct address, statistics, the rule of three, anecdotes, emotive language and repetition.",
+  "points": [
+   {
+    "label": "Technique 1",
+    "kw": [
+     "rhetorical",
+     "direct address",
+     "statistic",
+     "three",
+     "anecdote",
+     "emotive",
+     "repetition",
+     "fact",
+     "imperative"
+    ]
+   },
+   {
+    "label": "Technique 2",
+    "kw": [
+     "rhetorical && statistic",
+     "direct address && emotive",
+     "three && rhetorical",
+     "anecdote && statistic",
+     "emotive && repetition",
+     "emotive && rhetorical",
+     "statistic && emotive",
+     "direct address && rhetorical",
+     "rhetorical && repetition",
+     "fact && emotive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m008",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Structure",
+  "q": "What is the effect of starting a story \"in medias res\"?",
+  "model": "Starting in the middle of the action grabs the reader's attention immediately and creates intrigue about what happened before.",
+  "points": [
+   {
+    "label": "Middle of the action",
+    "kw": [
+     "middle",
+     "action"
+    ]
+   },
+   {
+    "label": "Grabs attention / creates intrigue",
+    "kw": [
+     "attention",
+     "intrigu",
+     "hook",
+     "curio",
+     "engage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m009",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Writing",
+  "q": "What is the difference between formal and informal register?",
+  "model": "Formal register uses standard English, complex vocabulary and no slang, e.g. for a letter to a council; informal register uses casual language, contractions and slang, e.g. for a blog for friends.",
+  "points": [
+   {
+    "label": "Formal: standard English, no slang",
+    "kw": [
+     "standard english",
+     "no slang",
+     "formal"
+    ]
+   },
+   {
+    "label": "Informal: casual, contractions, slang",
+    "kw": [
+     "slang",
+     "contraction",
+     "casual",
+     "chatty"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m010",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Reading",
+  "q": "What should you do when asked to summarise differences between two sources?",
+  "model": "Identify the differences, use evidence from both sources, and make inferences about what each shows, using comparative connectives like \"whereas\".",
+  "points": [
+   {
+    "label": "Evidence from both sources",
+    "kw": [
+     "both",
+     "evidence",
+     "quot"
+    ]
+   },
+   {
+    "label": "Inference / comparison connectives",
+    "kw": [
+     "infer",
+     "whereas",
+     "however",
+     "compar",
+     "similarly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m011",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the effect of a semantic field of war in a description of a storm?",
+  "model": "It presents the storm as violent and aggressive, like a battle, making it seem threatening and powerful.",
+  "points": [
+   {
+    "label": "Storm seems violent / aggressive",
+    "kw": [
+     "violent",
+     "aggress",
+     "attack",
+     "battle",
+     "fight"
+    ]
+   },
+   {
+    "label": "Threatening / powerful / dangerous",
+    "kw": [
+     "threat",
+     "powerful",
+     "danger",
+     "fear"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m012",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "Why might a writer use pathetic fallacy at the start of a story?",
+  "model": "To set the mood and atmosphere, reflecting characters' feelings or foreshadowing events, e.g. a storm hinting at conflict.",
+  "points": [
+   {
+    "label": "Weather sets mood / atmosphere",
+    "kw": [
+     "mood",
+     "atmosphere"
+    ]
+   },
+   {
+    "label": "Reflects feelings / foreshadows",
+    "kw": [
+     "feeling",
+     "emotion",
+     "foreshadow",
+     "hint"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m013",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Structure",
+  "q": "How can a writer shift focus to structure a description?",
+  "model": "They can zoom in from a wide view of a setting to a small detail, or shift between characters, time or place, to guide the reader and build interest.",
+  "points": [
+   {
+    "label": "Zoom in / wide to narrow",
+    "kw": [
+     "zoom",
+     "wide",
+     "close",
+     "narrow",
+     "detail"
+    ]
+   },
+   {
+    "label": "Shift between characters / time / place",
+    "kw": [
+     "shift",
+     "character",
+     "time",
+     "place"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m014",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Structure",
+  "q": "What is the effect of a one-sentence paragraph?",
+  "model": "It makes the information stand out, emphasising a key moment, creating tension or marking a change in direction.",
+  "points": [
+   {
+    "label": "Stands out / emphasis",
+    "kw": [
+     "stand out",
+     "emphas",
+     "highlight",
+     "focus"
+    ]
+   },
+   {
+    "label": "Tension / change / impact",
+    "kw": [
+     "tension",
+     "change",
+     "shift",
+     "impact",
+     "dramatic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m015",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "What is an anecdote and why use it in persuasive writing?",
+  "model": "A short personal story that makes an argument relatable and emotional, helping persuade the reader.",
+  "points": [
+   {
+    "label": "Short personal story",
+    "kw": [
+     "story",
+     "personal",
+     "experience"
+    ]
+   },
+   {
+    "label": "Relatable / emotional / persuasive",
+    "kw": [
+     "relat",
+     "emotion",
+     "persua",
+     "connect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m016",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "Why should you vary sentence openers in descriptive writing?",
+  "model": "To make the writing more interesting and engaging and to show a range of skills, e.g. starting with an adverb, -ing verb or prepositional phrase.",
+  "points": [
+   {
+    "label": "More interesting / engaging",
+    "kw": [
+     "interest",
+     "engag",
+     "variety",
+     "varied"
+    ]
+   },
+   {
+    "label": "Examples: adverb / -ing / preposition",
+    "kw": [
+     "adverb",
+     "-ing",
+     "preposition",
+     "verb",
+     "adjective"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m017",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Reading",
+  "q": "How do you evaluate a writer's view in a reading question?",
+  "model": "Give your opinion on how far you agree, support it with quotations, and analyse the writer's methods and their effect on the reader.",
+  "points": [
+   {
+    "label": "Give your opinion / how far you agree",
+    "kw": [
+     "agree",
+     "opinion",
+     "extent",
+     "how far"
+    ]
+   },
+   {
+    "label": "Use quotations and analyse methods",
+    "kw": [
+     "quot",
+     "method",
+     "technique",
+     "evidence"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m018",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the effect of using the second person \"you\" in a leaflet?",
+  "model": "It addresses the reader directly, making the text feel personal and involving them, which makes the advice more persuasive.",
+  "points": [
+   {
+    "label": "Addresses the reader directly / personal",
+    "kw": [
+     "direct",
+     "personal",
+     "reader"
+    ]
+   },
+   {
+    "label": "More persuasive / involving",
+    "kw": [
+     "persua",
+     "involv",
+     "engag"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m019",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Techniques",
+  "q": "What is the effect of a list in descriptive writing?",
+  "model": "It builds up detail and creates a sense of abundance, chaos or overwhelm, giving the reader a vivid picture.",
+  "points": [
+   {
+    "label": "Builds detail",
+    "kw": [
+     "detail",
+     "build"
+    ]
+   },
+   {
+    "label": "Abundance / chaos / vivid",
+    "kw": [
+     "abundan",
+     "chaos",
+     "overwhelm",
+     "vivid",
+     "busy",
+     "lots"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m020",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "Explain the difference between connotation and denotation.",
+  "model": "Denotation is the literal dictionary meaning of a word; connotation is the extra associations or feelings it suggests, e.g. \"home\" denotes a house but connotes safety and warmth.",
+  "points": [
+   {
+    "label": "Denotation: literal meaning",
+    "kw": [
+     "literal",
+     "dictionary"
+    ]
+   },
+   {
+    "label": "Connotation: associations / feelings",
+    "kw": [
+     "associat",
+     "suggest",
+     "feeling",
+     "implied"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m021",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Structure",
+  "q": "What is the effect of withholding information from the reader?",
+  "model": "It creates suspense and mystery, making the reader ask questions and keep reading to find out more.",
+  "points": [
+   {
+    "label": "Suspense / mystery",
+    "kw": [
+     "suspense",
+     "mystery",
+     "tension",
+     "intrigu"
+    ]
+   },
+   {
+    "label": "Reader wants to read on / asks questions",
+    "kw": [
+     "read on",
+     "keep reading",
+     "question",
+     "find out"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m022",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "Why might a writer use a tricolon of adjectives?",
+  "model": "To build emphasis and rhythm, making a description or argument memorable and powerful.",
+  "points": [
+   {
+    "label": "Emphasis / power",
+    "kw": [
+     "emphas",
+     "power",
+     "impact"
+    ]
+   },
+   {
+    "label": "Rhythm / memorable",
+    "kw": [
+     "rhythm",
+     "memorab"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m023",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Reading",
+  "q": "What makes a comparison answer high-level when comparing writers' perspectives?",
+  "model": "Comparing the writers' viewpoints and attitudes, analysing how their methods convey them, and using well-chosen quotations from both texts throughout.",
+  "points": [
+   {
+    "label": "Compare viewpoints / attitudes",
+    "kw": [
+     "viewpoint",
+     "attitude",
+     "perspective"
+    ]
+   },
+   {
+    "label": "Analyse methods / quotations from both",
+    "kw": [
+     "method",
+     "quot",
+     "both"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m024",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "How can you make the ending of a story effective?",
+  "model": "Link back to the opening (cyclical structure), resolve or deliberately leave a cliffhanger, or end with a powerful short sentence or image.",
+  "points": [
+   {
+    "label": "Cyclical / link to opening",
+    "kw": [
+     "cyclical",
+     "opening",
+     "beginning",
+     "link"
+    ]
+   },
+   {
+    "label": "Cliffhanger / resolution / powerful final sentence",
+    "kw": [
+     "cliffhanger",
+     "resolv",
+     "twist",
+     "short sentence",
+     "image",
+     "powerful"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m025",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "How do you use a counter-argument in persuasive writing?",
+  "model": "Acknowledge the opposing view and then rebut it with evidence, which makes your own argument seem stronger and more balanced.",
+  "points": [
+   {
+    "label": "Acknowledge the opposing view",
+    "kw": [
+     "opposing",
+     "other side",
+     "acknowledg",
+     "counter"
+    ]
+   },
+   {
+    "label": "Rebut / dismiss it to strengthen your argument",
+    "kw": [
+     "rebut",
+     "dismiss",
+     "disprove",
+     "stronger",
+     "refute"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m026",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "Why should you use ambitious vocabulary in creative writing?",
+  "model": "Precise, ambitious vocabulary creates vivid images and specific effects, engages the reader and gains marks for vocabulary.",
+  "points": [
+   {
+    "label": "Vivid / precise images",
+    "kw": [
+     "vivid",
+     "precise",
+     "image",
+     "specific"
+    ]
+   },
+   {
+    "label": "Engages reader / marks",
+    "kw": [
+     "engag",
+     "reader",
+     "mark"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m027",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the effect of using a cliffhanger?",
+  "model": "It leaves the reader in suspense, creating tension and making them want to find out what happens next.",
+  "points": [
+   {
+    "label": "Suspense / tension",
+    "kw": [
+     "suspense",
+     "tension"
+    ]
+   },
+   {
+    "label": "Want to read on",
+    "kw": [
+     "want",
+     "read on",
+     "find out",
+     "next"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m028",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "What are discourse markers and why are they useful?",
+  "model": "Words or phrases such as \"Furthermore\", \"However\" and \"Consequently\" that link ideas and guide the reader through an argument.",
+  "points": [
+   {
+    "label": "Examples (furthermore / however)",
+    "kw": [
+     "furthermore",
+     "however",
+     "consequently",
+     "moreover",
+     "firstly",
+     "therefore"
+    ]
+   },
+   {
+    "label": "Link ideas / guide reader",
+    "kw": [
+     "link",
+     "guide",
+     "connect",
+     "structure",
+     "flow"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m029",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Reading",
+  "q": "Why do writers use statistics in non-fiction texts?",
+  "model": "They make claims seem factual and authoritative, adding credibility and helping persuade the reader.",
+  "points": [
+   {
+    "label": "Factual / authoritative",
+    "kw": [
+     "fact",
+     "authorit",
+     "reliable",
+     "evidence"
+    ]
+   },
+   {
+    "label": "Credibility / persuasion",
+    "kw": [
+     "credib",
+     "persua",
+     "convinc",
+     "trust"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m030",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "What is the difference between a narrative and a description?",
+  "model": "A narrative tells a story with events and a plot; a description focuses on creating a vivid picture of a place, person or moment, with little action.",
+  "points": [
+   {
+    "label": "Narrative tells a story / plot",
+    "kw": [
+     "story",
+     "plot",
+     "events"
+    ]
+   },
+   {
+    "label": "Description: vivid picture, little action",
+    "kw": [
+     "picture",
+     "vivid",
+     "setting",
+     "little action",
+     "detail"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l001",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Reading",
+  "q": "Explain how you would answer a question on how a writer uses language to describe a setting.",
+  "model": "Select short, relevant quotations from the specified lines. Identify the language techniques used, such as metaphors, similes or adjectives, using subject terminology. Analyse the effect of specific words and their connotations. Explain how this creates atmosphere and affects the reader. Write several paragraphs, each focusing on a different technique.",
+  "points": [
+   {
+    "label": "Select quotations",
+    "kw": [
+     "quot"
+    ]
+   },
+   {
+    "label": "Identify techniques / subject terminology",
+    "kw": [
+     "technique",
+     "terminolog",
+     "metaphor",
+     "simile"
+    ]
+   },
+   {
+    "label": "Analyse word-level connotations",
+    "kw": [
+     "connotation",
+     "word"
+    ]
+   },
+   {
+    "label": "Effect on reader / atmosphere",
+    "kw": [
+     "effect",
+     "reader",
+     "atmosphere"
+    ]
+   },
+   {
+    "label": "Several paragraphs",
+    "kw": [
+     "paragraph"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l002",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Writing",
+  "q": "Describe how to plan a piece of persuasive writing such as a speech.",
+  "model": "First identify the audience, purpose and form. Decide your viewpoint and brainstorm points supporting it. Organise them into a logical order of paragraphs, starting with an engaging introduction. Plan persuasive techniques such as rhetorical questions, statistics and anecdotes. Include a counter-argument and finish with a powerful conclusion that calls the audience to act.",
+  "points": [
+   {
+    "label": "Audience / purpose / form",
+    "kw": [
+     "audience",
+     "purpose"
+    ]
+   },
+   {
+    "label": "Decide viewpoint, brainstorm points",
+    "kw": [
+     "viewpoint",
+     "brainstorm",
+     "points",
+     "opinion"
+    ]
+   },
+   {
+    "label": "Logical paragraph order",
+    "kw": [
+     "order",
+     "paragraph",
+     "structure"
+    ]
+   },
+   {
+    "label": "Plan persuasive techniques",
+    "kw": [
+     "rhetorical",
+     "statistic",
+     "anecdote",
+     "technique"
+    ]
+   },
+   {
+    "label": "Counter-argument and strong conclusion",
+    "kw": [
+     "counter",
+     "conclusion",
+     "call to action"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l003",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Writing",
+  "q": "How can you make a piece of descriptive writing about a busy market effective?",
+  "model": "Use the five senses to bring the market to life, such as the smell of spices and the noise of traders. Use figurative language, including similes, metaphors and personification. Vary sentence structures, using short sentences for impact. Structure the description by zooming in from the whole market to small details. Use ambitious vocabulary and accurate punctuation.",
+  "points": [
+   {
+    "label": "Five senses",
+    "kw": [
+     "sense",
+     "smell",
+     "sound",
+     "noise"
+    ]
+   },
+   {
+    "label": "Figurative language",
+    "kw": [
+     "simile",
+     "metaphor",
+     "personif",
+     "figurative"
+    ]
+   },
+   {
+    "label": "Varied sentence structures",
+    "kw": [
+     "sentence"
+    ]
+   },
+   {
+    "label": "Structure: zoom in",
+    "kw": [
+     "zoom",
+     "structure",
+     "detail"
+    ]
+   },
+   {
+    "label": "Ambitious vocabulary / accurate punctuation",
+    "kw": [
+     "vocabular",
+     "punctuation",
+     "accura"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l004",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Reading",
+  "q": "Explain how to analyse the structure of an extract.",
+  "model": "Consider how the extract begins, for example with a description of setting or a dramatic event. Track how the focus shifts, for instance from setting to character or from the outside to inside. Look at how tension builds or changes. Comment on key moments such as a turning point or a one-sentence paragraph. Explain how the ending links back or leaves questions, and the effect on the reader.",
+  "points": [
+   {
+    "label": "How it begins / opening",
+    "kw": [
+     "begin",
+     "opening",
+     "start"
+    ]
+   },
+   {
+    "label": "Shifts in focus",
+    "kw": [
+     "shift",
+     "focus"
+    ]
+   },
+   {
+    "label": "Tension builds / changes",
+    "kw": [
+     "tension",
+     "build"
+    ]
+   },
+   {
+    "label": "Turning point / one-line paragraph",
+    "kw": [
+     "turning point",
+     "key moment",
+     "paragraph"
+    ]
+   },
+   {
+    "label": "Ending and effect on reader",
+    "kw": [
+     "ending",
+     "effect",
+     "reader"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l005",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "How would you structure an argument for a newspaper article on banning homework?",
+  "model": "Start with a headline and an engaging opening, such as a striking statistic or rhetorical question. State your viewpoint clearly. Develop several paragraphs, each with one main point supported by evidence or an anecdote. Address and rebut the counter-argument, for example that homework improves results. End with a conclusion that reinforces your view and links back to the opening.",
+  "points": [
+   {
+    "label": "Headline and hook",
+    "kw": [
+     "headline",
+     "hook",
+     "statistic",
+     "rhetorical"
+    ]
+   },
+   {
+    "label": "Clear viewpoint",
+    "kw": [
+     "viewpoint",
+     "view",
+     "opinion",
+     "clear"
+    ]
+   },
+   {
+    "label": "Paragraphs with evidence / anecdotes",
+    "kw": [
+     "paragraph",
+     "evidence",
+     "anecdote"
+    ]
+   },
+   {
+    "label": "Rebut counter-argument",
+    "kw": [
+     "counter",
+     "rebut"
+    ]
+   },
+   {
+    "label": "Conclusion links back",
+    "kw": [
+     "conclusion",
+     "link"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l006",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Reading",
+  "q": "How do you compare how two writers present their views on the same topic?",
+  "model": "Identify each writer's viewpoint and attitude to the topic. Use comparative connectives, such as \"whereas\" and \"similarly\", throughout. Support each point with quotations from both sources. Analyse the methods each writer uses, such as tone, language and structure. Consider the context of each text, such as when it was written, and explain how this shapes their views.",
+  "points": [
+   {
+    "label": "Identify both viewpoints",
+    "kw": [
+     "viewpoint",
+     "attitude",
+     "view"
+    ]
+   },
+   {
+    "label": "Comparative connectives",
+    "kw": [
+     "whereas",
+     "similarly",
+     "however",
+     "compar"
+    ]
+   },
+   {
+    "label": "Quotations from both",
+    "kw": [
+     "quot",
+     "both"
+    ]
+   },
+   {
+    "label": "Analyse methods / tone",
+    "kw": [
+     "method",
+     "tone",
+     "language"
+    ]
+   },
+   {
+    "label": "Context",
+    "kw": [
+     "context"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l007",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "How can you create tension in a story opening?",
+  "model": "Begin in medias res to throw the reader into the action. Use short sentences and fragments to increase the pace. Use pathetic fallacy, such as a storm, to create a threatening atmosphere. Withhold information to make the reader ask questions. End the section on a cliffhanger so the reader wants to continue.",
+  "points": [
+   {
+    "label": "In medias res",
+    "kw": [
+     "medias res",
+     "action"
+    ]
+   },
+   {
+    "label": "Short sentences / fragments",
+    "kw": [
+     "short sentence",
+     "fragment",
+     "pace"
+    ]
+   },
+   {
+    "label": "Pathetic fallacy / atmosphere",
+    "kw": [
+     "pathetic fallacy",
+     "weather",
+     "atmosphere"
+    ]
+   },
+   {
+    "label": "Withhold information",
+    "kw": [
+     "withhold",
+     "question",
+     "mystery"
+    ]
+   },
+   {
+    "label": "Cliffhanger",
+    "kw": [
+     "cliffhanger"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l008",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Reading",
+  "q": "How would you evaluate a statement such as \"The writer makes the setting feel dangerous\"?",
+  "model": "State clearly how far you agree with the statement. Select relevant quotations that show danger, such as threatening descriptions of the setting. Analyse the methods used, such as violent verbs, personification and dark imagery. Explain how these affect the reader, creating fear or tension. Consider any parts that challenge the statement, giving a balanced and critical judgement.",
+  "points": [
+   {
+    "label": "State how far you agree",
+    "kw": [
+     "agree",
+     "how far",
+     "extent"
+    ]
+   },
+   {
+    "label": "Relevant quotations",
+    "kw": [
+     "quot"
+    ]
+   },
+   {
+    "label": "Analyse methods (verbs, imagery)",
+    "kw": [
+     "verb",
+     "imagery",
+     "personif",
+     "method"
+    ]
+   },
+   {
+    "label": "Effect on reader: fear / tension",
+    "kw": [
+     "effect",
+     "fear",
+     "tension"
+    ]
+   },
+   {
+    "label": "Balanced / challenge the statement",
+    "kw": [
+     "balance",
+     "challenge",
+     "however",
+     "critical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l009",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "How can you achieve top marks for technical accuracy in writing?",
+  "model": "Use a wide range of punctuation accurately, including semicolons, colons and dashes. Spell ambitious vocabulary correctly. Vary sentence structures for effect, including simple, compound and complex sentences. Use Standard English consistently. Leave time to proofread and correct errors.",
+  "points": [
+   {
+    "label": "Range of punctuation (semicolons, colons)",
+    "kw": [
+     "semicolon",
+     "colon",
+     "punctuation"
+    ]
+   },
+   {
+    "label": "Accurate spelling of ambitious words",
+    "kw": [
+     "spell"
+    ]
+   },
+   {
+    "label": "Varied sentences for effect",
+    "kw": [
+     "sentence",
+     "simple",
+     "complex"
+    ]
+   },
+   {
+    "label": "Standard English",
+    "kw": [
+     "standard english"
+    ]
+   },
+   {
+    "label": "Proofread",
+    "kw": [
+     "proofread",
+     "check",
+     "correct"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l010",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Reading",
+  "q": "Explain how a writer of a 19th-century non-fiction text might differ from a modern writer on the same topic.",
+  "model": "19th-century writers often use more formal, complex vocabulary and long, multi-clause sentences. Their views reflect the attitudes of their time, such as on class or gender roles. Modern writers often use a more informal, direct style aimed at a wider audience. The purpose may differ, for example a diary versus a blog. When comparing, link the differences to the context in which each text was written.",
+  "points": [
+   {
+    "label": "Formal, complex vocabulary / long sentences",
+    "kw": [
+     "formal",
+     "complex",
+     "long sentence"
+    ]
+   },
+   {
+    "label": "Attitudes of their time (class, gender)",
+    "kw": [
+     "attitude",
+     "class",
+     "gender",
+     "time",
+     "era"
+    ]
+   },
+   {
+    "label": "Modern: informal / direct",
+    "kw": [
+     "informal",
+     "direct",
+     "modern"
+    ]
+   },
+   {
+    "label": "Different purpose / form",
+    "kw": [
+     "purpose",
+     "form",
+     "diary",
+     "blog"
+    ]
+   },
+   {
+    "label": "Link to context",
+    "kw": [
+     "context"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l011",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "How can you make a narrative character feel realistic?",
+  "model": "Show the character through their actions and dialogue rather than just telling the reader about them. Include their thoughts and feelings, perhaps through first-person narration. Give them a believable motivation and a flaw. Use specific physical details sparingly. Show how they change or respond to events across the story.",
+  "points": [
+   {
+    "label": "Show, don't tell (actions / dialogue)",
+    "kw": [
+     "show",
+     "dialogue",
+     "action"
+    ]
+   },
+   {
+    "label": "Thoughts and feelings",
+    "kw": [
+     "thought",
+     "feeling"
+    ]
+   },
+   {
+    "label": "Motivation / flaw",
+    "kw": [
+     "motivat",
+     "flaw"
+    ]
+   },
+   {
+    "label": "Specific details",
+    "kw": [
+     "detail",
+     "physical"
+    ]
+   },
+   {
+    "label": "Character development / change",
+    "kw": [
+     "change",
+     "develop",
+     "respond"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l012",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Reading",
+  "q": "How do you analyse a writer's use of tone in a non-fiction text?",
+  "model": "Identify the tone, such as sarcastic, angry, humorous or nostalgic. Support it with quotations that create the tone. Analyse the techniques that produce it, such as exaggeration, rhetorical questions or emotive language. Explain how the tone reveals the writer's viewpoint. Consider how it affects the reader's response, such as persuading them or making them laugh.",
+  "points": [
+   {
+    "label": "Identify the tone",
+    "kw": [
+     "sarcas",
+     "angry",
+     "humor",
+     "humour",
+     "nostalg",
+     "tone"
+    ]
+   },
+   {
+    "label": "Quotations",
+    "kw": [
+     "quot"
+    ]
+   },
+   {
+    "label": "Techniques that create it",
+    "kw": [
+     "exaggerat",
+     "rhetorical",
+     "emotive",
+     "technique"
+    ]
+   },
+   {
+    "label": "Reveals viewpoint",
+    "kw": [
+     "viewpoint",
+     "view",
+     "attitude"
+    ]
+   },
+   {
+    "label": "Effect on reader",
+    "kw": [
+     "reader",
+     "effect",
+     "persua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l013",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Writing",
+  "q": "Explain how to write a formal letter to your headteacher about school lunches.",
+  "model": "Put your address and the date in the top right, and the recipient's address below on the left. Begin with \"Dear Mrs Smith\" and end with \"Yours sincerely\" because you know the name. Introduce the purpose of the letter clearly in the first paragraph. Use formal, polite language with no slang, and organise points into paragraphs. Finish by suggesting what action you would like taken.",
+  "points": [
+   {
+    "label": "Addresses and date layout",
+    "kw": [
+     "address",
+     "date"
+    ]
+   },
+   {
+    "label": "Dear [name] / Yours sincerely",
+    "kw": [
+     "sincerely",
+     "dear"
+    ]
+   },
+   {
+    "label": "State purpose clearly",
+    "kw": [
+     "purpose"
+    ]
+   },
+   {
+    "label": "Formal language, no slang, paragraphs",
+    "kw": [
+     "formal",
+     "slang",
+     "paragraph"
+    ]
+   },
+   {
+    "label": "Request action",
+    "kw": [
+     "action",
+     "suggest",
+     "request"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l014",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Reading",
+  "q": "How would you answer a question asking you to list true statements or retrieve information from a source?",
+  "model": "Read the question carefully to find the specified lines and the focus. Retrieve only explicit information from those lines. Use short quotations or paraphrase accurately. Avoid analysis because this question only rewards retrieval. Check each answer against the text before moving on to save time for longer questions.",
+  "points": [
+   {
+    "label": "Read question / specified lines",
+    "kw": [
+     "line",
+     "question",
+     "carefully"
+    ]
+   },
+   {
+    "label": "Explicit information only",
+    "kw": [
+     "explicit"
+    ]
+   },
+   {
+    "label": "Short quotations or paraphrase",
+    "kw": [
+     "quot",
+     "paraphrase"
+    ]
+   },
+   {
+    "label": "No analysis needed",
+    "kw": [
+     "analys"
+    ]
+   },
+   {
+    "label": "Check / time management",
+    "kw": [
+     "check",
+     "time"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l015",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "Explain how to use structural features to make a story more engaging.",
+  "model": "Open with a hook, such as dialogue or a dramatic action, to grab attention. Use a flashback to reveal background information. Vary paragraph length, using one-line paragraphs at key moments. Build tension towards a climax. End with a twist or a cyclical ending that links back to the opening.",
+  "points": [
+   {
+    "label": "Opening hook",
+    "kw": [
+     "hook",
+     "open"
+    ]
+   },
+   {
+    "label": "Flashback",
+    "kw": [
+     "flashback"
+    ]
+   },
+   {
+    "label": "Vary paragraph lengths",
+    "kw": [
+     "paragraph"
+    ]
+   },
+   {
+    "label": "Build to a climax",
+    "kw": [
+     "climax",
+     "tension"
+    ]
+   },
+   {
+    "label": "Twist / cyclical ending",
+    "kw": [
+     "twist",
+     "cyclical",
+     "ending"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l016",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "How can you use the five senses in descriptive writing about a beach?",
+  "model": "Describe sights such as the glittering turquoise sea and gulls wheeling overhead. Include sounds like waves crashing and children laughing. Add smells such as salt and sun cream. Describe touch, like the warm sand between toes. Include taste, such as salty air or an ice cream, to fully immerse the reader.",
+  "points": [
+   {
+    "label": "Sight",
+    "kw": [
+     "sight",
+     "glitter",
+     "see",
+     "turquoise"
+    ]
+   },
+   {
+    "label": "Sound",
+    "kw": [
+     "sound",
+     "crash",
+     "hear",
+     "laugh"
+    ]
+   },
+   {
+    "label": "Smell",
+    "kw": [
+     "smell",
+     "salt",
+     "scent"
+    ]
+   },
+   {
+    "label": "Touch",
+    "kw": [
+     "touch",
+     "warm",
+     "sand",
+     "feel"
+    ]
+   },
+   {
+    "label": "Taste / immerse reader",
+    "kw": [
+     "taste",
+     "immerse",
+     "reader"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l017",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Reading",
+  "q": "What should you include when analysing the effect of a simile in a fiction extract?",
+  "model": "Quote the simile and identify it using the correct term. Explain what two things are being compared. Analyse the connotations of the image. Explain the effect on the reader, such as the mood or feeling created. Link it to the writer's purpose in that part of the text.",
+  "points": [
+   {
+    "label": "Quote and identify the simile",
+    "kw": [
+     "quot",
+     "simile"
+    ]
+   },
+   {
+    "label": "What is being compared",
+    "kw": [
+     "compar"
+    ]
+   },
+   {
+    "label": "Connotations",
+    "kw": [
+     "connotation"
+    ]
+   },
+   {
+    "label": "Effect on reader / mood",
+    "kw": [
+     "effect",
+     "reader",
+     "mood"
+    ]
+   },
+   {
+    "label": "Writer's purpose",
+    "kw": [
+     "purpose",
+     "writer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l018",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "Explain the difference between a speech, an article and a leaflet in terms of features.",
+  "model": "A speech uses direct address, rhetorical questions and repetition, and is designed to be heard. An article has a headline, a strapline and paragraphs, often with quotations. A leaflet has a title, subheadings and bullet points to make information easy to find. All three must suit their audience and purpose. The register may vary from formal to informal depending on the task.",
+  "points": [
+   {
+    "label": "Speech: direct address / rhetorical / heard",
+    "kw": [
+     "speech",
+     "heard",
+     "spoken"
+    ]
+   },
+   {
+    "label": "Article: headline / strapline",
+    "kw": [
+     "article",
+     "headline",
+     "strapline"
+    ]
+   },
+   {
+    "label": "Leaflet: subheadings / bullet points",
+    "kw": [
+     "leaflet",
+     "bullet",
+     "subheading"
+    ]
+   },
+   {
+    "label": "Audience and purpose",
+    "kw": [
+     "audience",
+     "purpose"
+    ]
+   },
+   {
+    "label": "Register",
+    "kw": [
+     "register",
+     "formal",
+     "informal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l019",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Reading",
+  "q": "How do you write about a writer's use of sentence forms in an analysis?",
+  "model": "Identify the sentence form, such as a short simple sentence, a long complex sentence or a fragment. Quote it as evidence. Explain how it affects pace, for example a long sentence slowing the pace or creating breathlessness. Analyse how it creates tension, emphasis or mood. Link the effect to the writer's purpose and the reader's response.",
+  "points": [
+   {
+    "label": "Identify sentence form",
+    "kw": [
+     "simple",
+     "complex",
+     "fragment",
+     "sentence"
+    ]
+   },
+   {
+    "label": "Quote evidence",
+    "kw": [
+     "quot"
+    ]
+   },
+   {
+    "label": "Effect on pace",
+    "kw": [
+     "pace",
+     "slow",
+     "fast"
+    ]
+   },
+   {
+    "label": "Tension / emphasis / mood",
+    "kw": [
+     "tension",
+     "emphas",
+     "mood"
+    ]
+   },
+   {
+    "label": "Writer's purpose / reader",
+    "kw": [
+     "purpose",
+     "reader"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-l020",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Writing",
+  "q": "How can you write an effective opening for a speech to students about climate change?",
+  "model": "Grab attention with a hook, such as a shocking statistic or rhetorical question. Use direct address, like \"Every one of you\", to involve the audience. Establish your viewpoint clearly. Use an informal but respectful register that suits students. Preview what you will argue to guide the audience.",
+  "points": [
+   {
+    "label": "Hook: statistic / rhetorical question",
+    "kw": [
+     "hook",
+     "statistic",
+     "rhetorical"
+    ]
+   },
+   {
+    "label": "Direct address",
+    "kw": [
+     "direct address",
+     "you"
+    ]
+   },
+   {
+    "label": "Clear viewpoint",
+    "kw": [
+     "viewpoint",
+     "view"
+    ]
+   },
+   {
+    "label": "Suitable register for students",
+    "kw": [
+     "register",
+     "students",
+     "audience"
+    ]
+   },
+   {
+    "label": "Preview / signpost argument",
+    "kw": [
+     "preview",
+     "signpost",
+     "outline",
+     "argue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s041",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Word classes",
+  "q": "What word class is \"run\", \"think\" or \"shout\"?",
+  "model": "Verb",
+  "points": [
+   {
+    "label": "Verb",
+    "kw": [
+     "verb"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s042",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Word classes",
+  "q": "What word class replaces a noun, such as \"she\" or \"they\"?",
+  "model": "A pronoun",
+  "points": [
+   {
+    "label": "Pronoun",
+    "kw": [
+     "pronoun"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s043",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Word classes",
+  "q": "What word class shows position or time, such as \"under\" or \"after\"?",
+  "model": "A preposition",
+  "points": [
+   {
+    "label": "Preposition",
+    "kw": [
+     "preposition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s044",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Punctuation",
+  "q": "What punctuation mark shows possession, as in \"the dog's bone\"?",
+  "model": "An apostrophe",
+  "points": [
+   {
+    "label": "Apostrophe",
+    "kw": [
+     "apostrophe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s045",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the term for words with similar meanings, such as \"huge\" and \"enormous\"?",
+  "model": "Synonyms",
+  "points": [
+   {
+    "label": "Synonyms",
+    "kw": [
+     "synonym"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-s046",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the term for a command, such as \"Act now!\"?",
+  "model": "An imperative",
+  "points": [
+   {
+    "label": "Imperative",
+    "kw": [
+     "imperative",
+     "command"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m031",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Spelling",
+  "q": "Explain the difference between \"affect\" and \"effect\".",
+  "model": "\"Affect\" is usually a verb meaning to influence; \"effect\" is usually a noun meaning a result.",
+  "points": [
+   {
+    "label": "Affect = verb (influence)",
+    "kw": [
+     "affect && verb"
+    ]
+   },
+   {
+    "label": "Effect = noun (result)",
+    "kw": [
+     "effect && noun"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m032",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Punctuation",
+  "q": "When should you use a comma splice and why is it wrong?",
+  "model": "A comma splice joins two main clauses with only a comma; it is incorrect, so you should use a full stop, semicolon or conjunction instead.",
+  "points": [
+   {
+    "label": "Two main clauses joined by a comma",
+    "kw": [
+     "two main clauses",
+     "two clauses",
+     "two sentences",
+     "comma"
+    ]
+   },
+   {
+    "label": "Fix: full stop / semicolon / conjunction",
+    "kw": [
+     "full stop",
+     "semicolon",
+     "conjunction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m033",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Techniques",
+  "q": "What is the effect of a writer using a change in tense?",
+  "model": "It can signal a flashback or shift in time, or make events feel more immediate (present tense) or reflective (past tense).",
+  "points": [
+   {
+    "label": "Signals shift in time / flashback",
+    "kw": [
+     "flashback",
+     "time",
+     "shift"
+    ]
+   },
+   {
+    "label": "Immediacy or reflection",
+    "kw": [
+     "immedia",
+     "present",
+     "reflect",
+     "past"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-gcse-m034",
+  "subject": "englang",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Writing",
+  "q": "How can you show rather than tell a character's nervousness?",
+  "model": "Describe physical actions and details, such as trembling hands, a dry mouth or pacing, instead of simply stating that the character is nervous.",
+  "points": [
+   {
+    "label": "Physical actions / details",
+    "kw": [
+     "trembl",
+     "shak",
+     "sweat",
+     "pac",
+     "hand",
+     "fidget",
+     "physical",
+     "dry mouth"
+    ]
+   },
+   {
+    "label": "Instead of stating the emotion",
+    "kw": [
+     "instead",
+     "rather than",
+     "not stat",
+     "not just",
+     "without"
+    ]
+   }
+  ]
+ },
+ {
   "id": "englit-gcse-s001",
   "subject": "englit",
   "level": "gcse",
