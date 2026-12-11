@@ -39,7 +39,7 @@ The home page shows every subject as a cog in its colour, in two rows. `node too
 - Needs the STRIPE_SECRET_KEY environment variable (a secret key, sk_ or rk_ — not the publishable pk_ key) and the Customer Portal enabled in Stripe.
 - Functions live in netlify/functions; run locally with `netlify dev`.
 
-## Question bank (937 questions)
+## Question bank (2347 questions)
 Questions are shared between AQA and Edexcel unless tagged with boards=. New banks go in tools/banks/<subject>.py using G(subject, level, length, ...).
 Edit tools/build_questions.py (or the tools/extra_*.py files it loads), run it (writes data/questions.json + js/questions-data.js), then run
 `node tools/selftest.js` — every model answer must score 100.

@@ -35826,6 +35826,3259 @@ window.QUESTIONS = [
   ]
  },
  {
+  "id": "history-alevel-s001",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "Which battle in 1485 brought Henry VII to the throne?",
+  "model": "The Battle of Bosworth",
+  "points": [
+   {
+    "label": "Bosworth",
+    "kw": [
+     "bosworth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s002",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "What was the name of Henry VIII's first wife?",
+  "model": "Catherine of Aragon",
+  "points": [
+   {
+    "label": "Catherine of Aragon",
+    "kw": [
+     "aragon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s003",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "Which 1534 Act made Henry VIII head of the Church in England?",
+  "model": "The Act of Supremacy",
+  "points": [
+   {
+    "label": "Act of Supremacy",
+    "kw": [
+     "supremacy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s004",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "Which minister organised the dissolution of the monasteries?",
+  "model": "Thomas Cromwell",
+  "points": [
+   {
+    "label": "Thomas Cromwell",
+    "kw": [
+     "cromwell"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s005",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "In what year was serfdom abolished in Russia?",
+  "model": "1861",
+  "points": [
+   {
+    "label": "1861",
+    "kw": [
+     "#1861"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s006",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "Who led the Bolsheviks to power in October 1917?",
+  "model": "Vladimir Lenin",
+  "points": [
+   {
+    "label": "Lenin",
+    "kw": [
+     "lenin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s007",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "What were Stalin's economic plans for rapid industrialisation called?",
+  "model": "The Five-Year Plans",
+  "points": [
+   {
+    "label": "Five-Year Plans",
+    "kw": [
+     "five-year",
+     "five year",
+     "5 year",
+     "5-year"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s008",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Who was the first President of the Weimar Republic?",
+  "model": "Friedrich Ebert",
+  "points": [
+   {
+    "label": "Ebert",
+    "kw": [
+     "ebert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s009",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "What was the Nazi term for the national community?",
+  "model": "Volksgemeinschaft",
+  "points": [
+   {
+    "label": "Volksgemeinschaft",
+    "kw": [
+     "volksgemeinschaft"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s010",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "USA",
+  "q": "In which year did the US Supreme Court rule school segregation unconstitutional in Brown v. Board of Education?",
+  "model": "1954",
+  "points": [
+   {
+    "label": "1954",
+    "kw": [
+     "#1954"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s011",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "USA",
+  "q": "Who led the Montgomery Bus Boycott?",
+  "model": "Martin Luther King Jr",
+  "points": [
+   {
+    "label": "Martin Luther King",
+    "kw": [
+     "king",
+     "mlk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s012",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "What was the name of the Soviet leader who succeeded Stalin and denounced him in 1956?",
+  "model": "Nikita Khrushchev",
+  "points": [
+   {
+    "label": "Khrushchev",
+    "kw": [
+     "khrushchev"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s013",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "Which rebellion of 1536 protested against religious changes in the North?",
+  "model": "The Pilgrimage of Grace",
+  "points": [
+   {
+    "label": "Pilgrimage of Grace",
+    "kw": [
+     "pilgrimage of grace"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s014",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "Who was Henry VIII's Lord Chancellor who failed to secure the annulment?",
+  "model": "Cardinal Thomas Wolsey",
+  "points": [
+   {
+    "label": "Wolsey",
+    "kw": [
+     "wolsey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s015",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "Which 1549 rebellion in Norfolk was led by Robert Kett?",
+  "model": "Kett's Rebellion",
+  "points": [
+   {
+    "label": "Kett's Rebellion",
+    "kw": [
+     "kett"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s016",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "Which Tudor monarch restored Catholicism and married Philip of Spain?",
+  "model": "Mary I",
+  "points": [
+   {
+    "label": "Mary I",
+    "kw": [
+     "mary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s017",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "Which Tsar's minister introduced the \"Great Spurt\" of industrialisation in the 1890s?",
+  "model": "Sergei Witte",
+  "points": [
+   {
+    "label": "Witte",
+    "kw": [
+     "witte"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s018",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "Which minister introduced agrarian reforms after 1906 and was assassinated in 1911?",
+  "model": "Pyotr Stolypin",
+  "points": [
+   {
+    "label": "Stolypin",
+    "kw": [
+     "stolypin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s019",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "What was the name of the 1905 event when troops fired on peaceful protesters in St Petersburg?",
+  "model": "Bloody Sunday",
+  "points": [
+   {
+    "label": "Bloody Sunday",
+    "kw": [
+     "bloody sunday"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s020",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "What was Lenin's 1921 policy allowing some private trade?",
+  "model": "The New Economic Policy (NEP)",
+  "points": [
+   {
+    "label": "NEP",
+    "kw": [
+     "new economic policy",
+     "nep"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s021",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Which 1920 putsch was defeated by a general strike?",
+  "model": "The Kapp Putsch",
+  "points": [
+   {
+    "label": "Kapp Putsch",
+    "kw": [
+     "kapp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s022",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Who was the Nazi Economics Minister responsible for the \"New Plan\" in 1934?",
+  "model": "Hjalmar Schacht",
+  "points": [
+   {
+    "label": "Schacht",
+    "kw": [
+     "schacht"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s023",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Who led the Four-Year Plan from 1936?",
+  "model": "Hermann Göring",
+  "points": [
+   {
+    "label": "Göring",
+    "kw": [
+     "goring",
+     "göring",
+     "goering"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s024",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "USA",
+  "q": "Which 1964 law banned discrimination in public places and employment?",
+  "model": "The Civil Rights Act",
+  "points": [
+   {
+    "label": "Civil Rights Act",
+    "kw": [
+     "civil rights act"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s025",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "USA",
+  "q": "Which 1965 law protected Black Americans' right to vote?",
+  "model": "The Voting Rights Act",
+  "points": [
+   {
+    "label": "Voting Rights Act",
+    "kw": [
+     "voting rights"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s026",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "USA",
+  "q": "Which President introduced the New Deal?",
+  "model": "Franklin D. Roosevelt",
+  "points": [
+   {
+    "label": "Roosevelt",
+    "kw": [
+     "roosevelt",
+     "fdr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s027",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Tudors",
+  "q": "What was the name of the 1559 Act that set out the form of worship in the Elizabethan Church?",
+  "model": "The Act of Uniformity",
+  "points": [
+   {
+    "label": "Act of Uniformity",
+    "kw": [
+     "uniformity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s028",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Tudors",
+  "q": "Which Tudor king's reign saw the Book of Common Prayer introduced in 1549?",
+  "model": "Edward VI",
+  "points": [
+   {
+    "label": "Edward VI",
+    "kw": [
+     "edward"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s029",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Tudors",
+  "q": "Which noble acted as Lord Protector for Edward VI until 1549?",
+  "model": "The Duke of Somerset (Edward Seymour)",
+  "points": [
+   {
+    "label": "Somerset",
+    "kw": [
+     "somerset",
+     "seymour"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s030",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What was the name of Russia's elected parliament created after 1905?",
+  "model": "The Duma",
+  "points": [
+   {
+    "label": "Duma",
+    "kw": [
+     "duma"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s031",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What document of 1905 promised civil rights and a Duma?",
+  "model": "The October Manifesto",
+  "points": [
+   {
+    "label": "October Manifesto",
+    "kw": [
+     "october manifesto"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s032",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What was the name of Stalin's policy of combining peasant farms into large state farms?",
+  "model": "Collectivisation",
+  "points": [
+   {
+    "label": "Collectivisation",
+    "kw": [
+     "collectivis",
+     "collectiviz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s033",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What were rich peasants targeted by Stalin called?",
+  "model": "Kulaks",
+  "points": [
+   {
+    "label": "Kulaks",
+    "kw": [
+     "kulak"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s034",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "Which 1925 treaty saw Germany accept its western borders?",
+  "model": "The Locarno Treaties",
+  "points": [
+   {
+    "label": "Locarno",
+    "kw": [
+     "locarno"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s035",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "Which Chancellor of 1930–32 ruled largely through Article 48 decrees?",
+  "model": "Heinrich Brüning",
+  "points": [
+   {
+    "label": "Brüning",
+    "kw": [
+     "bruning",
+     "brüning",
+     "bruening"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s036",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "What was the name of the 1942 conference that planned the \"Final Solution\"?",
+  "model": "The Wannsee Conference",
+  "points": [
+   {
+    "label": "Wannsee",
+    "kw": [
+     "wannsee"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s037",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "USA",
+  "q": "Which 1896 Supreme Court case established \"separate but equal\"?",
+  "model": "Plessy v. Ferguson",
+  "points": [
+   {
+    "label": "Plessy v. Ferguson",
+    "kw": [
+     "plessy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s038",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "USA",
+  "q": "Which organisation, founded in 1909, used legal challenges against segregation?",
+  "model": "The NAACP",
+  "points": [
+   {
+    "label": "NAACP",
+    "kw": [
+     "naacp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s039",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "USA",
+  "q": "Which Black Power leader, assassinated in 1965, was a prominent member of the Nation of Islam?",
+  "model": "Malcolm X",
+  "points": [
+   {
+    "label": "Malcolm X",
+    "kw": [
+     "malcolm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s040",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "What was the name of the 1972 treaty limiting strategic nuclear weapons?",
+  "model": "SALT I",
+  "points": [
+   {
+    "label": "SALT I",
+    "kw": [
+     "salt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s041",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "Which Soviet leader introduced glasnost and perestroika?",
+  "model": "Mikhail Gorbachev",
+  "points": [
+   {
+    "label": "Gorbachev",
+    "kw": [
+     "gorbachev"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s042",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "What 1979 event damaged détente between the USA and USSR?",
+  "model": "The Soviet invasion of Afghanistan",
+  "points": [
+   {
+    "label": "Afghanistan",
+    "kw": [
+     "afghanistan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m001",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "Why did Henry VIII break with Rome?",
+  "model": "The Pope refused to annul his marriage to Catherine of Aragon, who had not produced a male heir; Henry also wanted Church wealth and power.",
+  "points": [
+   {
+    "label": "Pope refused annulment",
+    "kw": [
+     "annul",
+     "pope",
+     "divorce"
+    ]
+   },
+   {
+    "label": "Need for a male heir / Anne Boleyn / wealth",
+    "kw": [
+     "heir",
+     "son",
+     "anne",
+     "boleyn",
+     "wealth",
+     "money"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m002",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "How did Henry VII secure his throne?",
+  "model": "He married Elizabeth of York to unite the houses of Lancaster and York, defeated pretenders such as Lambert Simnel and Perkin Warbeck, and used bonds and recognisances to control the nobility.",
+  "points": [
+   {
+    "label": "Married Elizabeth of York",
+    "kw": [
+     "elizabeth of york",
+     "marri"
+    ]
+   },
+   {
+    "label": "Defeated pretenders / controlled nobles",
+    "kw": [
+     "simnel",
+     "warbeck",
+     "bond",
+     "recognisance",
+     "nobil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m003",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "Why did the Tsarist regime collapse in February 1917?",
+  "model": "The strain of the First World War caused military defeats, food and fuel shortages and inflation; Nicholas II's absence at the front and Rasputin's influence discredited the monarchy, and the army joined protesters in Petrograd.",
+  "points": [
+   {
+    "label": "War strain / shortages / defeats",
+    "kw": [
+     "war",
+     "shortage",
+     "defeat",
+     "food",
+     "inflation"
+    ]
+   },
+   {
+    "label": "Nicholas / Rasputin discredited; army mutinied",
+    "kw": [
+     "nicholas",
+     "rasputin",
+     "army",
+     "mutin",
+     "soldiers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m004",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "What was War Communism?",
+  "model": "Lenin's economic policy during the Civil War (1918–21): grain requisitioning, nationalisation of industry and banning private trade, which caused famine and the Kronstadt rising.",
+  "points": [
+   {
+    "label": "Grain requisitioning / nationalisation",
+    "kw": [
+     "requisition",
+     "nationalis",
+     "grain"
+    ]
+   },
+   {
+    "label": "Civil War / famine / Kronstadt",
+    "kw": [
+     "civil war",
+     "famine",
+     "kronstadt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m005",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Why was the Weimar Republic seen as weak from the start?",
+  "model": "It was associated with defeat and the Treaty of Versailles (\"November Criminals\"), faced risings from left and right, and its constitution used proportional representation and Article 48.",
+  "points": [
+   {
+    "label": "Linked to defeat / Versailles / November Criminals",
+    "kw": [
+     "versailles",
+     "november criminals",
+     "defeat",
+     "stab"
+    ]
+   },
+   {
+    "label": "Uprisings / PR / Article 48",
+    "kw": [
+     "spartacist",
+     "kapp",
+     "proportional",
+     "48"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m006",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "USA",
+  "q": "What were Jim Crow laws?",
+  "model": "State and local laws, mainly in the South, enforcing racial segregation in schools, transport and public places, and restricting Black Americans' voting rights.",
+  "points": [
+   {
+    "label": "Racial segregation laws in the South",
+    "kw": [
+     "segregat",
+     "south"
+    ]
+   },
+   {
+    "label": "Restricted voting / public places",
+    "kw": [
+     "vot",
+     "school",
+     "transport",
+     "public"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m007",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "USA",
+  "q": "Why was the Montgomery Bus Boycott significant?",
+  "model": "It began after Rosa Parks' arrest in 1955, lasted over a year, brought Martin Luther King to prominence and led to a Supreme Court ruling that bus segregation was unconstitutional.",
+  "points": [
+   {
+    "label": "Rosa Parks",
+    "kw": [
+     "rosa parks",
+     "parks"
+    ]
+   },
+   {
+    "label": "MLK prominence / bus segregation ruled unconstitutional",
+    "kw": [
+     "king",
+     "unconstitutional",
+     "supreme court",
+     "browder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m008",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "What was the Marshall Plan?",
+  "model": "A US programme from 1948 giving around $13 billion in economic aid to rebuild Western Europe and prevent the spread of communism.",
+  "points": [
+   {
+    "label": "US economic aid to Europe",
+    "kw": [
+     "aid",
+     "economic",
+     "money",
+     "billion"
+    ]
+   },
+   {
+    "label": "Rebuild Europe / stop communism",
+    "kw": [
+     "rebuild",
+     "communis",
+     "contain"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m009",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "What was the role of propaganda in Nazi Germany?",
+  "model": "Goebbels' Ministry of Propaganda controlled the press, radio and film, created the Hitler myth and promoted Volksgemeinschaft to win consent.",
+  "points": [
+   {
+    "label": "Goebbels / control of media",
+    "kw": [
+     "goebbels",
+     "radio",
+     "press",
+     "film"
+    ]
+   },
+   {
+    "label": "Hitler myth / consent / Volksgemeinschaft",
+    "kw": [
+     "myth",
+     "consent",
+     "volksgemeinschaft",
+     "loyalty"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m010",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "What was the dissolution of the monasteries?",
+  "model": "Between 1536 and 1540 Henry VIII and Cromwell closed England's monasteries and took their land and wealth for the Crown.",
+  "points": [
+   {
+    "label": "Closed monasteries 1536–40",
+    "kw": [
+     "closed",
+     "dissol",
+     "1536",
+     "1540"
+    ]
+   },
+   {
+    "label": "Took land and wealth for the Crown",
+    "kw": [
+     "wealth",
+     "land",
+     "money",
+     "crown"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m011",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "How did Wolsey dominate government under Henry VIII?",
+  "model": "As Lord Chancellor and papal legate he controlled government and the Church, managed the King's finances and foreign policy, and used the Court of Star Chamber for justice.",
+  "points": [
+   {
+    "label": "Lord Chancellor and papal legate",
+    "kw": [
+     "chancellor",
+     "legate"
+    ]
+   },
+   {
+    "label": "Controlled finances / foreign policy / Star Chamber",
+    "kw": [
+     "finance",
+     "foreign",
+     "star chamber",
+     "justice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m012",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "Why did the Bolsheviks win the Civil War?",
+  "model": "They had central control of key cities and railways, Trotsky's disciplined Red Army, War Communism to supply troops, and the Whites were divided and associated with foreign intervention.",
+  "points": [
+   {
+    "label": "Control of centre / railways",
+    "kw": [
+     "railway",
+     "centre",
+     "cities",
+     "moscow"
+    ]
+   },
+   {
+    "label": "Trotsky's Red Army / War Communism",
+    "kw": [
+     "trotsky",
+     "red army",
+     "war communism"
+    ]
+   },
+   {
+    "label": "Whites divided / foreign intervention",
+    "kw": [
+     "white",
+     "divided",
+     "foreign"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m013",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "How did Stalin become leader after Lenin's death?",
+  "model": "He used his position as General Secretary to appoint supporters, allied first with Kamenev and Zinoviev against Trotsky and then with Bukharin against them, and promoted \"Socialism in One Country\".",
+  "points": [
+   {
+    "label": "General Secretary / appointed supporters",
+    "kw": [
+     "general secretary",
+     "appoint"
+    ]
+   },
+   {
+    "label": "Alliances against Trotsky and others",
+    "kw": [
+     "trotsky",
+     "kamenev",
+     "zinoviev",
+     "bukharin"
+    ]
+   },
+   {
+    "label": "Socialism in One Country",
+    "kw": [
+     "socialism in one country"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m014",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Why did the Nazis gain support between 1929 and 1932?",
+  "model": "The Depression caused mass unemployment, the Nazis offered strong leadership and scapegoats, used effective propaganda and appealed to many groups, including farmers and the middle class.",
+  "points": [
+   {
+    "label": "Depression / unemployment",
+    "kw": [
+     "depression",
+     "unemploy"
+    ]
+   },
+   {
+    "label": "Propaganda / strong leadership",
+    "kw": [
+     "propaganda",
+     "leader",
+     "hitler"
+    ]
+   },
+   {
+    "label": "Broad appeal (middle class / farmers)",
+    "kw": [
+     "middle class",
+     "farmer",
+     "appeal",
+     "protestant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m015",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "USA",
+  "q": "What was the significance of the Little Rock crisis (1957)?",
+  "model": "Governor Faubus used the National Guard to stop nine Black students entering Central High School; Eisenhower sent federal troops, showing the federal government would enforce desegregation.",
+  "points": [
+   {
+    "label": "Little Rock Nine / Faubus blocked them",
+    "kw": [
+     "nine",
+     "faubus",
+     "central high"
+    ]
+   },
+   {
+    "label": "Eisenhower sent federal troops",
+    "kw": [
+     "eisenhower",
+     "troops",
+     "federal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m016",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "USA",
+  "q": "What was the Black Power movement?",
+  "model": "A movement from the mid-1960s emphasising Black pride, self-defence and separatism, associated with Stokely Carmichael, Malcolm X and the Black Panthers.",
+  "points": [
+   {
+    "label": "Black pride / self-defence / separatism",
+    "kw": [
+     "pride",
+     "self-defence",
+     "self-defense",
+     "separat"
+    ]
+   },
+   {
+    "label": "Carmichael / Malcolm X / Black Panthers",
+    "kw": [
+     "carmichael",
+     "malcolm",
+     "panther"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m017",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "What was détente?",
+  "model": "A period of easing tension between the USA and USSR in the late 1960s and 1970s, including SALT I (1972) and the Helsinki Accords (1975).",
+  "points": [
+   {
+    "label": "Easing of tension",
+    "kw": [
+     "easing",
+     "reduc",
+     "relax",
+     "tension"
+    ]
+   },
+   {
+    "label": "SALT / Helsinki",
+    "kw": [
+     "salt",
+     "helsinki"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m018",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "How did the Nazis treat women?",
+  "model": "They promoted traditional roles of Kinder, Küche, Kirche, offered marriage loans and the Mother's Cross, and discouraged women from professional work, though labour shortages later drew women back into work.",
+  "points": [
+   {
+    "label": "Kinder, Küche, Kirche / traditional role",
+    "kw": [
+     "kinder",
+     "kitchen",
+     "traditional"
+    ]
+   },
+   {
+    "label": "Marriage loans / Mother's Cross / labour shortages",
+    "kw": [
+     "loan",
+     "cross",
+     "shortage",
+     "work"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m019",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "What was the significance of the Elizabethan Religious Settlement?",
+  "model": "It established a moderate Protestant Church of England with Elizabeth as Supreme Governor, the 1559 Prayer Book, and compromises to appeal to Catholics.",
+  "points": [
+   {
+    "label": "Moderate Protestant Church / via media",
+    "kw": [
+     "moderate",
+     "protestant",
+     "via media",
+     "middle way"
+    ]
+   },
+   {
+    "label": "Supreme Governor / Uniformity / compromises",
+    "kw": [
+     "supreme governor",
+     "uniformity",
+     "compromise",
+     "prayer book"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m020",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Tudors",
+  "q": "How far did Edward VI's reign see a Protestant Reformation?",
+  "model": "Under Somerset and Northumberland, the Church moved firmly towards Protestantism with the 1549 and 1552 Prayer Books, removal of images and chantries, though change in the parishes was uneven.",
+  "points": [
+   {
+    "label": "Prayer Books 1549 and 1552",
+    "kw": [
+     "prayer book",
+     "1549",
+     "1552"
+    ]
+   },
+   {
+    "label": "Somerset / Northumberland / chantries / images",
+    "kw": [
+     "somerset",
+     "northumberland",
+     "chantr",
+     "image"
+    ]
+   },
+   {
+    "label": "Uneven change in parishes",
+    "kw": [
+     "uneven",
+     "parish",
+     "resist",
+     "limited"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m021",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What was the impact of the Purges in the 1930s?",
+  "model": "Millions were arrested, executed or sent to the Gulag, including Old Bolsheviks in show trials and much of the Red Army leadership, creating terror and weakening the army before WW2.",
+  "points": [
+   {
+    "label": "Arrests / executions / Gulag / show trials",
+    "kw": [
+     "gulag",
+     "show trial",
+     "execut",
+     "arrest"
+    ]
+   },
+   {
+    "label": "Army leadership purged / terror",
+    "kw": [
+     "army",
+     "officer",
+     "tukhachevsky",
+     "terror"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m022",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What was Khrushchev's \"Secret Speech\" of 1956?",
+  "model": "He denounced Stalin's cult of personality and crimes, beginning de-Stalinisation, which encouraged reform but also unrest in Eastern Europe, such as Hungary.",
+  "points": [
+   {
+    "label": "Denounced Stalin / cult of personality",
+    "kw": [
+     "denounce",
+     "cult",
+     "stalin"
+    ]
+   },
+   {
+    "label": "De-Stalinisation / unrest in Hungary",
+    "kw": [
+     "de-stalin",
+     "hungary",
+     "poland",
+     "reform"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m023",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "How did the Nazi regime radicalise its policy towards Jews 1933–45?",
+  "model": "It moved from boycotts and the Nuremberg Laws (1935) to Kristallnacht (1938), ghettoisation and Einsatzgruppen killings after 1939, to the Final Solution planned at Wannsee in 1942.",
+  "points": [
+   {
+    "label": "Boycotts / Nuremberg Laws",
+    "kw": [
+     "boycott",
+     "nuremberg"
+    ]
+   },
+   {
+    "label": "Kristallnacht / ghettos / Einsatzgruppen",
+    "kw": [
+     "kristallnacht",
+     "ghetto",
+     "einsatzgruppen"
+    ]
+   },
+   {
+    "label": "Final Solution / Wannsee",
+    "kw": [
+     "final solution",
+     "wannsee",
+     "extermination"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m024",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "USA",
+  "q": "How important was the role of Martin Luther King in the civil rights movement?",
+  "model": "He led key campaigns like Montgomery, Birmingham and Selma, used nonviolent direct action and the \"I Have a Dream\" speech to win support; however, grassroots activists, the NAACP and federal government were also vital.",
+  "points": [
+   {
+    "label": "Key campaigns / nonviolence / speeches",
+    "kw": [
+     "montgomery",
+     "birmingham",
+     "selma",
+     "nonviolen",
+     "dream"
+    ]
+   },
+   {
+    "label": "Other factors: grassroots / NAACP / federal government",
+    "kw": [
+     "grassroots",
+     "naacp",
+     "sncc",
+     "federal",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m025",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "USA",
+  "q": "What were the aims of Johnson's \"Great Society\"?",
+  "model": "To end poverty and racial injustice through programmes like Medicare, Medicaid, the War on Poverty and civil rights legislation.",
+  "points": [
+   {
+    "label": "End poverty / racial injustice",
+    "kw": [
+     "poverty",
+     "injustice",
+     "racial"
+    ]
+   },
+   {
+    "label": "Medicare / Medicaid / War on Poverty",
+    "kw": [
+     "medicare",
+     "medicaid",
+     "war on poverty"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m026",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "Why did the Cold War end?",
+  "model": "Gorbachev's reforms (glasnost and perestroika), the Soviet economy's weakness, Reagan's pressure and arms build-up, and the collapse of communism in Eastern Europe in 1989 all contributed.",
+  "points": [
+   {
+    "label": "Gorbachev's reforms",
+    "kw": [
+     "gorbachev",
+     "glasnost",
+     "perestroika"
+    ]
+   },
+   {
+    "label": "Economic weakness / Reagan pressure",
+    "kw": [
+     "econom",
+     "reagan",
+     "arms"
+    ]
+   },
+   {
+    "label": "Collapse of Eastern bloc 1989",
+    "kw": [
+     "1989",
+     "eastern europe",
+     "berlin wall"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m027",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "How far did the Nazis achieve an economic recovery by 1939?",
+  "model": "Unemployment fell through public works and rearmament, but the economy faced shortages of raw materials and foreign currency, living standards for workers rose little, and the Four-Year Plan failed to achieve autarky.",
+  "points": [
+   {
+    "label": "Unemployment fell / public works / rearmament",
+    "kw": [
+     "unemploy",
+     "public works",
+     "rearm"
+    ]
+   },
+   {
+    "label": "Shortages / autarky not achieved / living standards",
+    "kw": [
+     "shortage",
+     "autarky",
+     "living standard",
+     "failed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m028",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Tudors",
+  "q": "What caused the mid-Tudor crisis debate?",
+  "model": "Historians debate whether 1547–58 saw a crisis due to child and female monarchs, rebellions in 1549 and 1554, religious upheaval and economic problems; revisionists argue government remained stable.",
+  "points": [
+   {
+    "label": "Problems: monarchs / rebellions / religion / economy",
+    "kw": [
+     "rebellion",
+     "religio",
+     "econom",
+     "child",
+     "female"
+    ]
+   },
+   {
+    "label": "Revisionist view: stability",
+    "kw": [
+     "revision",
+     "stable",
+     "stability",
+     "debate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m029",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What was the significance of the Kronstadt rising (1921)?",
+  "model": "Sailors who had supported the revolution rebelled against Bolshevik rule; Lenin crushed it but it convinced him to replace War Communism with the NEP.",
+  "points": [
+   {
+    "label": "Former supporters (sailors) rebelled",
+    "kw": [
+     "sailor",
+     "rebel",
+     "supporters"
+    ]
+   },
+   {
+    "label": "Crushed, led to NEP",
+    "kw": [
+     "nep",
+     "new economic policy",
+     "crush"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l001",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "Explain the reasons for Henry VIII's break with Rome.",
+  "model": "Henry needed a male heir, but his marriage to Catherine of Aragon produced only a daughter, Mary. He believed the marriage was cursed because Catherine had been his brother's widow, citing Leviticus. Pope Clement VII refused the annulment because he was under the control of Catherine's nephew, Charles V. Henry had fallen in love with Anne Boleyn, who encouraged reformist ideas. Cromwell and Cranmer used Parliament to pass laws such as the Act of Supremacy, which also gave Henry the Church's wealth.",
+  "points": [
+   {
+    "label": "Need for a male heir",
+    "kw": [
+     "heir",
+     "son"
+    ]
+   },
+   {
+    "label": "Leviticus / brother's widow",
+    "kw": [
+     "leviticus",
+     "brother"
+    ]
+   },
+   {
+    "label": "Pope under Charles V's control",
+    "kw": [
+     "charles v",
+     "clement",
+     "pope"
+    ]
+   },
+   {
+    "label": "Anne Boleyn",
+    "kw": [
+     "anne",
+     "boleyn"
+    ]
+   },
+   {
+    "label": "Cromwell / Cranmer / Act of Supremacy / wealth",
+    "kw": [
+     "cromwell",
+     "cranmer",
+     "supremacy",
+     "wealth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l002",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "Explain why the Bolsheviks were able to seize power in October 1917.",
+  "model": "The Provisional Government was weak, sharing power with the Petrograd Soviet in a \"dual power\" arrangement. It continued the unpopular war and delayed land reform. The Kornilov Affair in August 1917 forced it to arm the Bolsheviks. Lenin's slogans, \"Peace, Bread and Land\" and \"All power to the Soviets\", won support. Trotsky organised the Military Revolutionary Committee, which seized key points in Petrograd with little resistance.",
+  "points": [
+   {
+    "label": "Weak Provisional Government / dual power",
+    "kw": [
+     "provisional",
+     "dual power"
+    ]
+   },
+   {
+    "label": "Continued war / delayed land reform",
+    "kw": [
+     "war",
+     "land"
+    ]
+   },
+   {
+    "label": "Kornilov Affair",
+    "kw": [
+     "kornilov"
+    ]
+   },
+   {
+    "label": "Lenin's slogans: Peace, Bread and Land",
+    "kw": [
+     "peace, bread",
+     "bread",
+     "all power"
+    ]
+   },
+   {
+    "label": "Trotsky / Military Revolutionary Committee",
+    "kw": [
+     "trotsky",
+     "military revolutionary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l003",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Explain how Hitler became Chancellor in January 1933.",
+  "model": "The Depression increased support for the Nazis, who became the largest party in the Reichstag in July 1932. However, they did not have a majority, and Hindenburg was reluctant to appoint Hitler. Chancellors Brüning, von Papen and von Schleicher failed to secure stable support. Von Papen persuaded Hindenburg to appoint Hitler, believing he could control him. This \"backstairs intrigue\" made Hitler Chancellor of a coalition government.",
+  "points": [
+   {
+    "label": "Depression boosted support",
+    "kw": [
+     "depression"
+    ]
+   },
+   {
+    "label": "Largest party, July 1932",
+    "kw": [
+     "largest party",
+     "july 1932",
+     "230"
+    ]
+   },
+   {
+    "label": "Failed Chancellors: Brüning, Papen, Schleicher",
+    "kw": [
+     "bruning",
+     "brüning",
+     "papen",
+     "schleicher"
+    ]
+   },
+   {
+    "label": "Von Papen persuaded Hindenburg / control Hitler",
+    "kw": [
+     "papen",
+     "hindenburg",
+     "control"
+    ]
+   },
+   {
+    "label": "Backstairs intrigue / coalition",
+    "kw": [
+     "backstairs",
+     "intrigue",
+     "coalition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l004",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "USA",
+  "q": "Explain the methods used by the civil rights movement in the 1950s and 1960s.",
+  "model": "The NAACP used legal challenges in the courts, winning Brown v. Board of Education in 1954. Activists used boycotts, such as the Montgomery Bus Boycott. Students organised sit-ins at segregated lunch counters, starting in Greensboro in 1960. The Freedom Rides challenged segregated interstate buses. Mass marches, such as the 1963 March on Washington, used media attention to pressure the federal government.",
+  "points": [
+   {
+    "label": "Legal challenges: NAACP / Brown v. Board",
+    "kw": [
+     "naacp",
+     "brown",
+     "legal",
+     "court"
+    ]
+   },
+   {
+    "label": "Boycotts: Montgomery",
+    "kw": [
+     "boycott",
+     "montgomery"
+    ]
+   },
+   {
+    "label": "Sit-ins: Greensboro",
+    "kw": [
+     "sit-in",
+     "greensboro"
+    ]
+   },
+   {
+    "label": "Freedom Rides",
+    "kw": [
+     "freedom ride"
+    ]
+   },
+   {
+    "label": "Marches / March on Washington / media",
+    "kw": [
+     "march",
+     "washington",
+     "media"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l005",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "Explain why tension developed between the USA and USSR in 1945–49.",
+  "model": "The USA and USSR had opposing ideologies of capitalism and communism. At Yalta and Potsdam, they disagreed over Germany and Eastern Europe. Stalin set up communist governments in Eastern Europe, which Churchill called an \"iron curtain\". The USA responded with the Truman Doctrine and Marshall Plan to contain communism. The Berlin Blockade of 1948–49 and the formation of NATO deepened the division.",
+  "points": [
+   {
+    "label": "Opposing ideologies",
+    "kw": [
+     "ideolog",
+     "capitalis",
+     "communis"
+    ]
+   },
+   {
+    "label": "Yalta and Potsdam",
+    "kw": [
+     "yalta",
+     "potsdam"
+    ]
+   },
+   {
+    "label": "Iron curtain / Eastern Europe",
+    "kw": [
+     "iron curtain",
+     "eastern europe"
+    ]
+   },
+   {
+    "label": "Truman Doctrine / Marshall Plan",
+    "kw": [
+     "truman",
+     "marshall"
+    ]
+   },
+   {
+    "label": "Berlin Blockade / NATO",
+    "kw": [
+     "blockade",
+     "nato"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l006",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "Explain the causes of the Pilgrimage of Grace (1536).",
+  "model": "Religious changes, especially the dissolution of the smaller monasteries, angered many in the North, where monasteries provided charity and hospitality. Rebels opposed Thomas Cromwell and other \"evil counsellors\". Economic grievances included taxation and enclosure. Political factors included noble resentment of Cromwell's influence and support for Princess Mary. The rebels, led by Robert Aske, numbered around 30,000.",
+  "points": [
+   {
+    "label": "Dissolution of monasteries / religion",
+    "kw": [
+     "monaster",
+     "religio",
+     "dissol"
+    ]
+   },
+   {
+    "label": "Hostility to Cromwell / evil counsellors",
+    "kw": [
+     "cromwell",
+     "counsellor"
+    ]
+   },
+   {
+    "label": "Economic grievances: tax / enclosure",
+    "kw": [
+     "tax",
+     "enclosure",
+     "econom"
+    ]
+   },
+   {
+    "label": "Political: nobles / support for Mary",
+    "kw": [
+     "noble",
+     "mary",
+     "politic"
+    ]
+   },
+   {
+    "label": "Robert Aske / 30,000",
+    "kw": [
+     "aske",
+     "30,000"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l007",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "Explain the impact of Stalin's Five-Year Plans.",
+  "model": "The Five-Year Plans set ambitious targets for heavy industry such as coal, steel and electricity. Industrial output increased dramatically, and new industrial cities such as Magnitogorsk were built. This prepared the USSR for war with Germany. However, consumer goods were neglected and living standards for workers were poor. Workers faced harsh discipline, and forced labour from the Gulag was used.",
+  "points": [
+   {
+    "label": "Targets for heavy industry",
+    "kw": [
+     "heavy industry",
+     "coal",
+     "steel",
+     "electric"
+    ]
+   },
+   {
+    "label": "Output rose / Magnitogorsk",
+    "kw": [
+     "output",
+     "magnitogorsk",
+     "increase"
+    ]
+   },
+   {
+    "label": "Prepared for war",
+    "kw": [
+     "war"
+    ]
+   },
+   {
+    "label": "Consumer goods neglected / poor living standards",
+    "kw": [
+     "consumer",
+     "living standard",
+     "shortage"
+    ]
+   },
+   {
+    "label": "Harsh discipline / Gulag labour",
+    "kw": [
+     "gulag",
+     "discipline",
+     "forced"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l008",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Explain the role of terror in maintaining Nazi control.",
+  "model": "The SS, led by Himmler, became a powerful organisation running the police state. The Gestapo, the secret police, arrested opponents and relied on denunciations from ordinary Germans. Concentration camps such as Dachau held political prisoners. The courts were brought under Nazi control. Terror created fear and discouraged opposition, though historians such as Gellately argue it relied heavily on public cooperation.",
+  "points": [
+   {
+    "label": "SS / Himmler",
+    "kw": [
+     "ss",
+     "himmler"
+    ]
+   },
+   {
+    "label": "Gestapo / denunciations",
+    "kw": [
+     "gestapo",
+     "denunciat"
+    ]
+   },
+   {
+    "label": "Concentration camps: Dachau",
+    "kw": [
+     "concentration",
+     "dachau",
+     "camp"
+    ]
+   },
+   {
+    "label": "Courts controlled",
+    "kw": [
+     "court",
+     "judge"
+    ]
+   },
+   {
+    "label": "Fear / Gellately: cooperation",
+    "kw": [
+     "fear",
+     "gellately",
+     "cooperat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l009",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "USA",
+  "q": "Explain the significance of the Civil Rights Act of 1964 and Voting Rights Act of 1965.",
+  "model": "The Civil Rights Act banned segregation in public places and discrimination in employment. It gave the federal government power to enforce desegregation by withholding funds. The Voting Rights Act banned literacy tests and allowed federal registrars to register Black voters. As a result, Black voter registration in the South rose dramatically. However, these laws did not end economic inequality or de facto segregation in the North.",
+  "points": [
+   {
+    "label": "Banned segregation in public places / employment discrimination",
+    "kw": [
+     "public places",
+     "employment",
+     "segregat"
+    ]
+   },
+   {
+    "label": "Federal enforcement / withhold funds",
+    "kw": [
+     "federal",
+     "fund"
+    ]
+   },
+   {
+    "label": "Banned literacy tests / federal registrars",
+    "kw": [
+     "literacy test",
+     "registrar"
+    ]
+   },
+   {
+    "label": "Black voter registration rose",
+    "kw": [
+     "registration",
+     "voter"
+    ]
+   },
+   {
+    "label": "Limits: economic inequality / de facto segregation",
+    "kw": [
+     "economic",
+     "de facto",
+     "north",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l010",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "Explain the causes and consequences of the Cuban Missile Crisis.",
+  "model": "After the failed Bay of Pigs invasion in 1961, Castro feared a US invasion and turned to the USSR. Khrushchev placed missiles in Cuba to protect Castro and to balance US missiles in Turkey. Kennedy imposed a naval blockade in October 1962. Khrushchev agreed to remove the missiles in return for a US promise not to invade Cuba and to remove missiles from Turkey. Afterwards, a hotline was set up and the Limited Test Ban Treaty was signed in 1963.",
+  "points": [
+   {
+    "label": "Bay of Pigs / Castro feared invasion",
+    "kw": [
+     "bay of pigs",
+     "castro"
+    ]
+   },
+   {
+    "label": "Khrushchev: protect Cuba / balance Turkey missiles",
+    "kw": [
+     "khrushchev",
+     "turkey"
+    ]
+   },
+   {
+    "label": "Kennedy's naval blockade",
+    "kw": [
+     "blockade",
+     "quarantine"
+    ]
+   },
+   {
+    "label": "Deal: missiles removed / no invasion",
+    "kw": [
+     "remove",
+     "not invade",
+     "deal"
+    ]
+   },
+   {
+    "label": "Hotline / Test Ban Treaty",
+    "kw": [
+     "hotline",
+     "test ban"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l011",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Tudors",
+  "q": "\"Elizabeth I's religious settlement was a success.\" Assess the validity of this view.",
+  "model": "The 1559 settlement created a broad Protestant Church that many accepted, with Elizabeth as Supreme Governor. It avoided the extremes of Edward's and Mary's reigns and brought relative stability. Most parishes conformed by the 1570s, and the Church of England survived. However, Catholic opposition continued, with the 1569 Northern Rebellion and plots linked to Mary, Queen of Scots. Puritans also challenged the settlement, so it was a qualified success.",
+  "points": [
+   {
+    "label": "Broad Protestant Church / Supreme Governor",
+    "kw": [
+     "supreme governor",
+     "protestant",
+     "broad"
+    ]
+   },
+   {
+    "label": "Avoided extremes / stability",
+    "kw": [
+     "extreme",
+     "stabil",
+     "moderate"
+    ]
+   },
+   {
+    "label": "Most parishes conformed",
+    "kw": [
+     "conform",
+     "parish"
+    ]
+   },
+   {
+    "label": "Catholic opposition: 1569 rebellion / plots",
+    "kw": [
+     "catholic",
+     "1569",
+     "plot",
+     "rebellion"
+    ]
+   },
+   {
+    "label": "Puritan challenge / judgement",
+    "kw": [
+     "puritan",
+     "qualified",
+     "judgement",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l012",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "\"Stalin's rule was a continuation of Lenin's.\" Assess the validity of this view.",
+  "model": "Both Lenin and Stalin ruled through a one-party state and used terror, as Lenin created the Cheka and Red Terror. Lenin banned factions in 1921, which Stalin later used against rivals. However, Stalin's terror was far greater, with the Great Purges killing hundreds of thousands. Lenin introduced the NEP, allowing private trade, whereas Stalin imposed collectivisation and the Five-Year Plans. Some historians, such as Pipes, stress continuity, while others, like Cohen, argue Stalinism was a break.",
+  "points": [
+   {
+    "label": "One-party state / terror under both",
+    "kw": [
+     "one-party",
+     "terror",
+     "cheka"
+    ]
+   },
+   {
+    "label": "Ban on factions 1921",
+    "kw": [
+     "faction"
+    ]
+   },
+   {
+    "label": "Stalin's terror far greater / Purges",
+    "kw": [
+     "purge",
+     "greater"
+    ]
+   },
+   {
+    "label": "NEP vs collectivisation / Five-Year Plans",
+    "kw": [
+     "nep",
+     "collectivis",
+     "five-year"
+    ]
+   },
+   {
+    "label": "Historians' debate: Pipes / Cohen / judgement",
+    "kw": [
+     "pipes",
+     "cohen",
+     "historian",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l013",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "\"The Nazi regime was popular with the German people in 1933–39.\" Assess the validity of this view.",
+  "model": "Many Germans benefited from falling unemployment and the restoration of national pride after Versailles. Programmes such as Strength Through Joy offered leisure activities. Propaganda created the Hitler myth, which was widely popular. However, workers lost their trade unions and real wages rose little, and religious groups and youth movements like the Edelweiss Pirates showed opposition. Terror and censorship mean it is hard to measure genuine popularity, so it was based on a mix of consent and coercion.",
+  "points": [
+   {
+    "label": "Falling unemployment / national pride",
+    "kw": [
+     "unemploy",
+     "pride",
+     "versailles"
+    ]
+   },
+   {
+    "label": "Strength Through Joy",
+    "kw": [
+     "strength through joy",
+     "kdf"
+    ]
+   },
+   {
+    "label": "Hitler myth / propaganda",
+    "kw": [
+     "hitler myth",
+     "propaganda"
+    ]
+   },
+   {
+    "label": "Opposition: workers / churches / Edelweiss Pirates",
+    "kw": [
+     "trade union",
+     "church",
+     "edelweiss",
+     "opposition"
+    ]
+   },
+   {
+    "label": "Consent and coercion / hard to measure",
+    "kw": [
+     "consent",
+     "coercion",
+     "terror",
+     "measure"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l014",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "USA",
+  "q": "\"The federal government was the most important factor in the success of the civil rights movement.\" Assess the validity of this view.",
+  "model": "The Supreme Court's Brown v. Board of Education ruling in 1954 was a major turning point. Presidents Eisenhower and Kennedy intervened at Little Rock and in Alabama. President Johnson passed the Civil Rights Act and the Voting Rights Act. However, the federal government often acted only after pressure from activists. Grassroots campaigns, Martin Luther King's leadership and media coverage of violent responses, such as in Birmingham, forced the government to act.",
+  "points": [
+   {
+    "label": "Supreme Court: Brown v. Board",
+    "kw": [
+     "brown",
+     "supreme court"
+    ]
+   },
+   {
+    "label": "Presidential intervention: Eisenhower / Kennedy",
+    "kw": [
+     "eisenhower",
+     "kennedy",
+     "little rock"
+    ]
+   },
+   {
+    "label": "Johnson's legislation",
+    "kw": [
+     "johnson",
+     "civil rights act",
+     "voting rights"
+    ]
+   },
+   {
+    "label": "Government acted under pressure",
+    "kw": [
+     "pressure",
+     "reactive",
+     "however"
+    ]
+   },
+   {
+    "label": "Grassroots / King / media (Birmingham)",
+    "kw": [
+     "grassroots",
+     "king",
+     "media",
+     "birmingham"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l015",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "\"The USSR was mainly responsible for the start of the Cold War.\" Assess the validity of this view.",
+  "model": "Traditional historians, such as Schlesinger, blame Soviet expansion into Eastern Europe and Stalin's broken promises at Yalta. Revisionist historians, such as Williams, argue the USA was responsible, using economic power like the Marshall Plan to expand its influence. Post-revisionists, such as Gaddis, argue both sides contributed through mutual misunderstanding. Stalin's security concerns after invasions from the West help explain Soviet actions. So responsibility was shared, though Soviet actions in Eastern Europe were a key trigger.",
+  "points": [
+   {
+    "label": "Traditional view: Soviet expansion (Schlesinger)",
+    "kw": [
+     "traditional",
+     "schlesinger",
+     "orthodox",
+     "expansion"
+    ]
+   },
+   {
+    "label": "Revisionist: US economic imperialism (Williams)",
+    "kw": [
+     "revisionis",
+     "williams",
+     "marshall"
+    ]
+   },
+   {
+    "label": "Post-revisionist: mutual misunderstanding (Gaddis)",
+    "kw": [
+     "post-revisionis",
+     "gaddis",
+     "mutual"
+    ]
+   },
+   {
+    "label": "Stalin's security concerns",
+    "kw": [
+     "security",
+     "buffer"
+    ]
+   },
+   {
+    "label": "Shared responsibility / judgement",
+    "kw": [
+     "shared",
+     "both",
+     "judgement",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l016",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Tudors",
+  "q": "Explain the problems facing Mary I during her reign.",
+  "model": "Mary faced the problem of restoring Catholicism after Edward's Protestant reforms. Her marriage to Philip II of Spain was unpopular and led to Wyatt's Rebellion in 1554. Around 280 Protestants were burned for heresy, earning her the name \"Bloody Mary\". England lost Calais to France in 1558 during a war fought alongside Spain. She also failed to produce an heir, so her Catholic restoration did not last.",
+  "points": [
+   {
+    "label": "Restoring Catholicism",
+    "kw": [
+     "catholic",
+     "restor"
+    ]
+   },
+   {
+    "label": "Marriage to Philip II / Wyatt's Rebellion",
+    "kw": [
+     "philip",
+     "wyatt"
+    ]
+   },
+   {
+    "label": "Burning of Protestants / Bloody Mary",
+    "kw": [
+     "burn",
+     "heresy",
+     "bloody"
+    ]
+   },
+   {
+    "label": "Loss of Calais",
+    "kw": [
+     "calais"
+    ]
+   },
+   {
+    "label": "No heir",
+    "kw": [
+     "heir"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l017",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Russia",
+  "q": "Explain the reasons for the 1905 Revolution in Russia.",
+  "model": "Rapid industrialisation under Witte created poor living and working conditions in the cities. Peasants faced land hunger and redemption payments. Defeat in the Russo-Japanese War humiliated the regime. Bloody Sunday in January 1905, when troops fired on peaceful protesters led by Father Gapon, destroyed trust in the Tsar. Strikes, peasant uprisings and the Potemkin mutiny followed, forcing the October Manifesto.",
+  "points": [
+   {
+    "label": "Industrialisation: poor urban conditions",
+    "kw": [
+     "industrialis",
+     "working conditions",
+     "witte"
+    ]
+   },
+   {
+    "label": "Peasant grievances: land / redemption payments",
+    "kw": [
+     "peasant",
+     "land",
+     "redemption"
+    ]
+   },
+   {
+    "label": "Russo-Japanese War defeat",
+    "kw": [
+     "japan"
+    ]
+   },
+   {
+    "label": "Bloody Sunday / Gapon",
+    "kw": [
+     "bloody sunday",
+     "gapon"
+    ]
+   },
+   {
+    "label": "Strikes / Potemkin / October Manifesto",
+    "kw": [
+     "strike",
+     "potemkin",
+     "october manifesto"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l018",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Explain the reasons for the recovery of the Weimar Republic 1924–29.",
+  "model": "Stresemann introduced the Rentenmark in 1923, which ended hyperinflation. The Dawes Plan of 1924 rescheduled reparations and brought American loans. The Young Plan of 1929 reduced reparations further. Stresemann improved Germany's international position through the Locarno Treaties and entry into the League of Nations in 1926. Support for extremist parties fell, though the recovery depended on American loans.",
+  "points": [
+   {
+    "label": "Rentenmark ended hyperinflation",
+    "kw": [
+     "rentenmark"
+    ]
+   },
+   {
+    "label": "Dawes Plan / US loans",
+    "kw": [
+     "dawes",
+     "loan"
+    ]
+   },
+   {
+    "label": "Young Plan",
+    "kw": [
+     "young plan"
+    ]
+   },
+   {
+    "label": "Locarno / League of Nations",
+    "kw": [
+     "locarno",
+     "league"
+    ]
+   },
+   {
+    "label": "Fewer extremist votes / reliant on loans",
+    "kw": [
+     "extremis",
+     "depend",
+     "reliant",
+     "fragile"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l019",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "Explain the impact of Gorbachev's reforms on the USSR and Eastern Europe.",
+  "model": "Gorbachev introduced glasnost (openness), which allowed criticism of the government and exposed past crimes. Perestroika (restructuring) aimed to modernise the economy but caused shortages and confusion. He abandoned the Brezhnev Doctrine, replacing it with the \"Sinatra Doctrine\". This allowed Eastern European countries to overthrow communism in 1989, including the fall of the Berlin Wall. These changes contributed to the collapse of the USSR in 1991.",
+  "points": [
+   {
+    "label": "Glasnost: openness / criticism",
+    "kw": [
+     "glasnost",
+     "openness"
+    ]
+   },
+   {
+    "label": "Perestroika: economic restructuring",
+    "kw": [
+     "perestroika",
+     "restructur"
+    ]
+   },
+   {
+    "label": "Abandoned Brezhnev Doctrine / Sinatra Doctrine",
+    "kw": [
+     "brezhnev",
+     "sinatra"
+    ]
+   },
+   {
+    "label": "1989 revolutions / Berlin Wall",
+    "kw": [
+     "1989",
+     "berlin wall"
+    ]
+   },
+   {
+    "label": "Collapse of USSR 1991",
+    "kw": [
+     "1991",
+     "collapse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s043",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Tudors",
+  "q": "Who was Henry VIII's third wife, mother of Edward VI?",
+  "model": "Jane Seymour",
+  "points": [
+   {
+    "label": "Jane Seymour",
+    "kw": [
+     "seymour"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s044",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "Who was the last Tsar of Russia?",
+  "model": "Nicholas II",
+  "points": [
+   {
+    "label": "Nicholas II",
+    "kw": [
+     "nicholas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s045",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "What was the Nazi leisure organisation that organised holidays for workers?",
+  "model": "Strength Through Joy (KdF)",
+  "points": [
+   {
+    "label": "Strength Through Joy",
+    "kw": [
+     "strength through joy",
+     "kdf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s046",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "USA",
+  "q": "What was the 1963 Alabama campaign where police used dogs and fire hoses on protesters?",
+  "model": "The Birmingham campaign",
+  "points": [
+   {
+    "label": "Birmingham",
+    "kw": [
+     "birmingham"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s047",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "What was the secret police created by Lenin in 1917?",
+  "model": "The Cheka",
+  "points": [
+   {
+    "label": "Cheka",
+    "kw": [
+     "cheka"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-s048",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "Which 1944 plot, led by Stauffenberg, attempted to assassinate Hitler?",
+  "model": "The July Bomb Plot",
+  "points": [
+   {
+    "label": "July Plot",
+    "kw": [
+     "july",
+     "stauffenberg",
+     "valkyrie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m030",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Russia",
+  "q": "What was the Provisional Government and why was it weak?",
+  "model": "The government that replaced the Tsar in February 1917; it was weak because it shared power with the Petrograd Soviet (dual power), continued the war and delayed land reform.",
+  "points": [
+   {
+    "label": "Replaced the Tsar, 1917",
+    "kw": [
+     "tsar",
+     "february",
+     "1917",
+     "replaced"
+    ]
+   },
+   {
+    "label": "Dual power / continued war / no land reform",
+    "kw": [
+     "dual power",
+     "soviet",
+     "war",
+     "land"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m031",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "USA",
+  "q": "What was the significance of the 1963 March on Washington?",
+  "model": "Over 200,000 people marched for jobs and freedom; King gave his \"I Have a Dream\" speech, and it built pressure on Congress to pass the Civil Rights Act.",
+  "points": [
+   {
+    "label": "Huge peaceful march / jobs and freedom",
+    "kw": [
+     "200,000",
+     "march",
+     "jobs and freedom",
+     "peaceful"
+    ]
+   },
+   {
+    "label": "\"I Have a Dream\" / pressure for Civil Rights Act",
+    "kw": [
+     "dream",
+     "civil rights act",
+     "congress",
+     "pressure"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-m032",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Tudors",
+  "q": "What was the significance of Thomas Cromwell's administrative reforms?",
+  "model": "Elton argued Cromwell created a \"Tudor revolution in government\", making it more bureaucratic and national, using Parliament and statute law; others dispute how revolutionary it was.",
+  "points": [
+   {
+    "label": "Elton's \"revolution in government\"",
+    "kw": [
+     "elton",
+     "revolution in government"
+    ]
+   },
+   {
+    "label": "Bureaucratic / Parliament / statute; debated",
+    "kw": [
+     "bureaucra",
+     "parliament",
+     "statute",
+     "debate",
+     "disput"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-alevel-l020",
+  "subject": "history",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Russia",
+  "q": "\"Collectivisation was a disaster for the Soviet Union.\" Assess the validity of this view.",
+  "model": "Collectivisation forced peasants into collective farms and led to the \"liquidation of the kulaks as a class\". Peasant resistance, such as slaughtering livestock, and grain requisitioning caused the 1932–33 famine, with millions of deaths, especially in Ukraine (the Holodomor). Agricultural output fell and took years to recover. However, it gave the state control over grain, funding industrialisation and feeding the cities. So it was a human disaster but achieved Stalin's political and economic aims.",
+  "points": [
+   {
+    "label": "Forced collective farms / dekulakisation",
+    "kw": [
+     "collective",
+     "kulak"
+    ]
+   },
+   {
+    "label": "Resistance: slaughtering livestock",
+    "kw": [
+     "livestock",
+     "slaughter",
+     "resist"
+    ]
+   },
+   {
+    "label": "Famine / Holodomor / millions died",
+    "kw": [
+     "famine",
+     "holodomor",
+     "ukraine",
+     "million"
+    ]
+   },
+   {
+    "label": "Output fell",
+    "kw": [
+     "output",
+     "fell",
+     "decline"
+    ]
+   },
+   {
+    "label": "Funded industrialisation / judgement",
+    "kw": [
+     "industrialis",
+     "control",
+     "however",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
   "id": "rs-alevel-s001",
   "subject": "rs",
   "level": "alevel",
