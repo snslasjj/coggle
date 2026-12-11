@@ -330,3 +330,14 @@ button[disabled]{cursor:wait;opacity:.7}
 #home .topic h3{font-size:1rem;margin:0 0 .25em}
 #home .topic .desc{margin:0;font-size:.78rem;color:var(--mut)}
 #home .topic.all{border-color:color-mix(in srgb,var(--acc) 55%,transparent);background:color-mix(in srgb,var(--acc) 14%,rgba(255,255,255,.03))}
+
+/* streak badges */
+.badges{width:min(1100px,100%);margin:0 0 18px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08)}
+.bd-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.bd-head small{letter-spacing:.02em;text-transform:none;font-size:.78rem}.bd-head b{color:var(--txt)}
+.bd-row{display:grid;grid-template-columns:repeat(9,1fr);gap:8px}
+.badge{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);text-align:center;opacity:.45;filter:grayscale(1)}
+.badge.on{opacity:1;filter:none;background:linear-gradient(180deg,rgba(253,224,71,.16),rgba(255,255,255,.03));border-color:rgba(253,224,71,.45);box-shadow:0 0 18px -8px #fde047}
+.bd-ico{font-size:1.6rem;line-height:1.2}.badge b{font-size:.68rem;line-height:1.2}.badge small{font-size:.6rem;color:var(--mut)}
+.rbadge{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;background:rgba(253,224,71,.18);border:1px solid rgba(253,224,71,.5);font-weight:700}
+@media (max-width:800px){.bd-row{grid-template-columns:repeat(5,1fr)}}

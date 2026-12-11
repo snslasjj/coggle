@@ -157,10 +157,20 @@
   const daily = () => { const d=store.get('daily', {last:'', count:0, best:0, days:[]}); d.days=d.days||[];
     // a streak is still alive if the last play was today or yesterday
     d.alive = d.last===today() || d.last===dayKey(daysAgo(1)); d.current = d.alive ? d.count : 0; return d; };
+  /* ---------- streak badges: unlocked once for good when a daily streak reaches each milestone ---------- */
+  const BADGES = [[3,'Spark','🔥'],[5,'Kindling','🪵'],[7,'Week Warrior','📅'],[14,'Fortnight Force','⚡'],[30,'Monthly Master','🌙'],[50,'Half-Century','🏅'],[100,'Centurion','💯'],[200,'Unstoppable','🚀'],[365,'Year of Cogs','👑']];
+  const badges = () => store.get('badges', {});
+  function unlockBadges(streak){ const got=badges(), fresh=[];
+    BADGES.forEach(([n,name,icon]) => { if(streak>=n && !got[n]){ got[n]=today(); fresh.push({n,name,icon}); } });
+    if(fresh.length) store.set('badges', got); return fresh; }
+  function renderBadges(){ const got=badges(), cur=daily().current, next=BADGES.find(([n])=>!got[n]);
+    $('#badges').innerHTML = '<div class="bd-head"><span>🏆 Streak badges</span><small>'+Object.keys(got).length+' / '+BADGES.length+(next?' · next: <b>'+esc(next[1])+'</b> in '+Math.max(1,next[0]-cur)+' day'+(next[0]-cur===1?'':'s'):' · all unlocked!')+'</small></div><div class="bd-row">'
+      + BADGES.map(([n,name,icon]) => '<div class="badge'+(got[n]?' on':'')+'" title="'+esc(name)+' — '+n+'-day streak'+(got[n]?' · unlocked '+got[n]:'')+'"><span class="bd-ico">'+(got[n]?icon:'🔒')+'</span><b>'+esc(name)+'</b><small>'+n+' days</small></div>').join('') + '</div>'; }
+  function celebrateBadges(list, delay){ list.forEach((b,i) => setTimeout(() => { toast(b.icon+' Badge unlocked: '+b.name+' ('+b.n+'-day streak)!'); confetti(70); SFX.fanfare && SFX.fanfare(); }, delay + i*2600)); }
   function recordDay(){ const d=daily(), t=today(); if(d.last===t) return null;
     const count = d.last===dayKey(daysAgo(1)) ? d.count+1 : 1, best=Math.max(d.best||0, count);
     store.set('daily', {last:t, count, best, days:d.days.filter(x=>x!==t).concat([t]).slice(-60)});
-    return {count, best, isBest: count>(d.best||0) && count>1}; }
+    return {count, best, isBest: count>(d.best||0) && count>1, badges: unlockBadges(count)}; }
   const DOW = ['S','M','T','W','T','F','S'];
   function renderDaily(){ const d=daily(), t=today(), playedT=d.last===t, n=d.current;
     const week = [6,5,4,3,2,1,0].map(i => { const day=daysAgo(i), k=dayKey(day), on=d.days.includes(k);
@@ -232,7 +242,7 @@
     $('#hsSubjects').innerHTML = keys.length ? keys.map(k=>{ const [s,l,bd]=k.split('|'), mine=all.filter(r=>r.subj===s&&r.level===l&&r.board===bd), b=mine.length?Math.max(...mine.map(r=>r.total)):null, q=mine.length?Math.max(...mine.map(r=>r.n)):0;
       return '<div class="hs-sub" style="--hc:'+SUBJ[s].color+'"><small>'+esc(SUBJ[s].name)+' · '+LEVELS[l]+' · '+BOARDS[bd]+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('') : '';
     $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" style="--hc:'+SUBJ[r.subj].color+'">'+esc(courseName(r)+topicLabel(r)+lenLabel(r))+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
-  function goHome(){ stopGame(); S=null; setTheme(''); pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); renderDaily(); show('home'); }
+  function goHome(){ stopGame(); S=null; setTheme(''); pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); renderDaily(); renderBadges(); show('home'); }
   setInterval(() => { if($('#home').classList.contains('active')){ renderBests(); renderDaily(); if(pick.level) renderBoards(); } }, 30000);
   $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your subscription, subjects and daily streak are kept.)')) return;
     Object.keys(localStorage).filter(k => k.startsWith(KEY) && k !== KEY+'muted' && k !== KEY+'account' && k !== KEY+'billing' && k !== KEY+'dev' && k !== KEY+'daily' && !k.startsWith(KEY+'played_')).forEach(k => localStorage.removeItem(k)); renderBests(); toast('Progress reset'); });
@@ -310,7 +320,7 @@
     S.total+=pts; S.streak = r.score>=50 ? S.streak+1 : 0; S.bestStreak=Math.max(S.bestStreak,S.streak); setStreak();
     if(S.streak===3||S.streak===5||S.streak===8) toast('🔥 '+S.streak+' in a row!');
     S.res.push({q, ans, score:r.score, tier, hits:r.hits, missed:r.missed});
-    const dayUp = recordDay(); if(dayUp){ S.dayUp = dayUp; setTimeout(() => toast(dayUp.count>1 ? '🔥 '+dayUp.count+'-day streak!' : '🔥 Daily streak started!'), 2400); }
+    const dayUp = recordDay(); if(dayUp){ S.dayUp = dayUp; setTimeout(() => toast(dayUp.count>1 ? '🔥 '+dayUp.count+'-day streak!' : '🔥 Daily streak started!'), 2400); celebrateBadges(dayUp.badges, 4800); }
     if(!timedOut) SFX.submit(); setTimeout(()=>SFX.award(r.score),150);
     S.over = r.score < PASS;
     const mile = vis ? vis.award(r.score, visTotal(S.total)) : null;
@@ -351,6 +361,7 @@
     $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+(devMode()?' · dev mode: play again any time':left>0?' · '+left+' play'+(left===1?'':'s')+' left today — best one counts':' · new plays '+nextRun());
     const ag=$('#again'); ag.classList.toggle('hidden', !(left>0)); ag.textContent='↻ Play again'+(left===Infinity?'':' ('+left+' left)');
     const dd=daily(), du=S.dayUp; $('#rDaily').innerHTML = dd.current ? '🔥 <b>'+dd.current+'-day streak</b>'+(du ? (du.isBest?' · new best!':du.count>1?' · +1 today':' · started today') : ' · already counted today')+(dd.best>dd.current?' · best '+dd.best:'') : '';
+    if(du && du.badges && du.badges.length) $('#rDaily').innerHTML += '<br>'+du.badges.map(b=>'<span class="rbadge">'+b.icon+' '+esc(b.name)+' unlocked!</span>').join(' ');
     $('#rDaily').classList.toggle('hidden', !dd.current);
     $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=n; $('#kPB').textContent=fmt(Math.max(best,tot));
     // history sparkline
@@ -391,6 +402,7 @@
   function toggleMute(){ const m=SFX.toggle(); $('#mute').textContent=m?'🔇':'🔊'; }
   $('#mute').addEventListener('click', toggleMute); $('#mute').textContent = SFX.muted ? '🔇' : '🔊';
 
+  unlockBadges(daily().best||0); // backfill for players whose best streak already passed a milestone
   HomeBG($('#homeBg'));
   goHome();
   checkDevParam();
