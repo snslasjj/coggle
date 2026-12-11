@@ -45947,6 +45947,3248 @@ window.QUESTIONS = [
   ]
  },
  {
+  "id": "history-gcse-s001",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "In what year did Hitler become Chancellor of Germany?",
+  "model": "1933",
+  "points": [
+   {
+    "label": "1933",
+    "kw": [
+     "#1933"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s002",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "What was the name of the German republic set up after the First World War?",
+  "model": "The Weimar Republic",
+  "points": [
+   {
+    "label": "Weimar",
+    "kw": [
+     "weimar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s003",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Which treaty ended the First World War with Germany in 1919?",
+  "model": "The Treaty of Versailles",
+  "points": [
+   {
+    "label": "Versailles",
+    "kw": [
+     "versailles"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s004",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "What was the name of Hitler's failed attempt to seize power in Munich in 1923?",
+  "model": "The Munich Putsch (Beer Hall Putsch)",
+  "points": [
+   {
+    "label": "Munich Putsch",
+    "kw": [
+     "putsch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s005",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "What book did Hitler write in prison?",
+  "model": "Mein Kampf",
+  "points": [
+   {
+    "label": "Mein Kampf",
+    "kw": [
+     "mein kampf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s006",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "What were the Nazi stormtroopers called?",
+  "model": "The SA (Sturmabteilung / Brownshirts)",
+  "points": [
+   {
+    "label": "SA",
+    "kw": [
+     "=sa",
+     "the sa",
+     "brownshirt",
+     "sturmabteilung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s007",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Elizabethan England",
+  "q": "In what year did Elizabeth I become queen?",
+  "model": "1558",
+  "points": [
+   {
+    "label": "1558",
+    "kw": [
+     "#1558"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s008",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Elizabethan England",
+  "q": "Which Scottish queen was executed in 1587?",
+  "model": "Mary, Queen of Scots",
+  "points": [
+   {
+    "label": "Mary, Queen of Scots",
+    "kw": [
+     "mary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s009",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Elizabethan England",
+  "q": "In what year was the Spanish Armada defeated?",
+  "model": "1588",
+  "points": [
+   {
+    "label": "1588",
+    "kw": [
+     "#1588"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s010",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Elizabethan England",
+  "q": "Which explorer was the first Englishman to sail around the world?",
+  "model": "Sir Francis Drake",
+  "points": [
+   {
+    "label": "Drake",
+    "kw": [
+     "drake"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s011",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "Who discovered penicillin in 1928?",
+  "model": "Alexander Fleming",
+  "points": [
+   {
+    "label": "Fleming",
+    "kw": [
+     "fleming"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s012",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "Who developed the smallpox vaccine using cowpox?",
+  "model": "Edward Jenner",
+  "points": [
+   {
+    "label": "Jenner",
+    "kw": [
+     "jenner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s013",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "In what year was the NHS founded?",
+  "model": "1948",
+  "points": [
+   {
+    "label": "1948",
+    "kw": [
+     "#1948"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s014",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "What was the name of the wall built to divide a city in 1961?",
+  "model": "The Berlin Wall",
+  "points": [
+   {
+    "label": "Berlin Wall",
+    "kw": [
+     "berlin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s015",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "Which two superpowers were rivals in the Cold War?",
+  "model": "The USA and the USSR",
+  "points": [
+   {
+    "label": "USA",
+    "kw": [
+     "usa",
+     "america",
+     "united states",
+     "us "
+    ]
+   },
+   {
+    "label": "USSR",
+    "kw": [
+     "ussr",
+     "soviet",
+     "russia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s016",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "What was the name for the period of very high inflation in Germany in 1923?",
+  "model": "Hyperinflation",
+  "points": [
+   {
+    "label": "Hyperinflation",
+    "kw": [
+     "hyperinflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s017",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Which American plan of 1924 reorganised German reparations and provided loans?",
+  "model": "The Dawes Plan",
+  "points": [
+   {
+    "label": "Dawes Plan",
+    "kw": [
+     "dawes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s018",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Who was the German Chancellor and Foreign Minister associated with recovery in the \"Golden Years\"?",
+  "model": "Gustav Stresemann",
+  "points": [
+   {
+    "label": "Stresemann",
+    "kw": [
+     "stresemann"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s019",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "What was the event in 1934 when Hitler purged the SA leadership called?",
+  "model": "The Night of the Long Knives",
+  "points": [
+   {
+    "label": "Night of the Long Knives",
+    "kw": [
+     "long knives"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s020",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "What law of 1933 allowed Hitler to pass laws without the Reichstag?",
+  "model": "The Enabling Act",
+  "points": [
+   {
+    "label": "Enabling Act",
+    "kw": [
+     "enabling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s021",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Who was the Nazi Minister of Propaganda?",
+  "model": "Joseph Goebbels",
+  "points": [
+   {
+    "label": "Goebbels",
+    "kw": [
+     "goebbels"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s022",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "What was the name of Elizabeth's 1559 settlement of religion?",
+  "model": "The Religious Settlement (Elizabethan Settlement)",
+  "points": [
+   {
+    "label": "Religious Settlement",
+    "kw": [
+     "settlement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s023",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Which Catholic plot of 1586 aimed to put Mary, Queen of Scots on the throne?",
+  "model": "The Babington Plot",
+  "points": [
+   {
+    "label": "Babington",
+    "kw": [
+     "babington"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s024",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Who was Elizabeth's chief spymaster?",
+  "model": "Sir Francis Walsingham",
+  "points": [
+   {
+    "label": "Walsingham",
+    "kw": [
+     "walsingham"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s025",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Which theatre is associated with Shakespeare and opened in 1599?",
+  "model": "The Globe Theatre",
+  "points": [
+   {
+    "label": "Globe",
+    "kw": [
+     "globe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s026",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "What medieval theory said illness was caused by an imbalance of bodily fluids?",
+  "model": "The Theory of the Four Humours",
+  "points": [
+   {
+    "label": "Four Humours",
+    "kw": [
+     "humour",
+     "humor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s027",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "Which scientist proved germ theory in 1861?",
+  "model": "Louis Pasteur",
+  "points": [
+   {
+    "label": "Pasteur",
+    "kw": [
+     "pasteur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s028",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "Which surgeon introduced carbolic acid antiseptic in the 1860s?",
+  "model": "Joseph Lister",
+  "points": [
+   {
+    "label": "Lister",
+    "kw": [
+     "lister"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s029",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "Who discovered the circulation of the blood in 1628?",
+  "model": "William Harvey",
+  "points": [
+   {
+    "label": "Harvey",
+    "kw": [
+     "harvey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s030",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "What was the name of the US policy of stopping the spread of communism?",
+  "model": "Containment",
+  "points": [
+   {
+    "label": "Containment",
+    "kw": [
+     "containment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s031",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "What was the 1948–49 Western operation to supply West Berlin by air called?",
+  "model": "The Berlin Airlift",
+  "points": [
+   {
+    "label": "Berlin Airlift",
+    "kw": [
+     "airlift"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s032",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "What were the 1935 laws that removed Jews' citizenship called?",
+  "model": "The Nuremberg Laws",
+  "points": [
+   {
+    "label": "Nuremberg Laws",
+    "kw": [
+     "nuremberg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s033",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "What was the 1938 attack on Jewish shops and synagogues called?",
+  "model": "Kristallnacht (Night of Broken Glass)",
+  "points": [
+   {
+    "label": "Kristallnacht",
+    "kw": [
+     "kristallnacht",
+     "broken glass"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s034",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "What was the name of the Nazi youth organisation for boys?",
+  "model": "The Hitler Youth",
+  "points": [
+   {
+    "label": "Hitler Youth",
+    "kw": [
+     "hitler youth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s035",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "Which Article of the Weimar Constitution allowed the President to rule by decree?",
+  "model": "Article 48",
+  "points": [
+   {
+    "label": "Article 48",
+    "kw": [
+     "48"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s036",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Elizabethan England",
+  "q": "Which 1601 law made local parishes responsible for the poor?",
+  "model": "The Poor Law (Act for the Relief of the Poor)",
+  "points": [
+   {
+    "label": "Poor Law",
+    "kw": [
+     "poor law",
+     "relief of the poor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s037",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Elizabethan England",
+  "q": "Which Earl led a rebellion against Elizabeth in 1601?",
+  "model": "The Earl of Essex",
+  "points": [
+   {
+    "label": "Essex",
+    "kw": [
+     "essex"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s038",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Medicine",
+  "q": "Which surgeon used chloroform as an anaesthetic from 1847?",
+  "model": "James Simpson",
+  "points": [
+   {
+    "label": "Simpson",
+    "kw": [
+     "simpson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s039",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Medicine",
+  "q": "Who linked cholera to a contaminated water pump on Broad Street in 1854?",
+  "model": "John Snow",
+  "points": [
+   {
+    "label": "Snow",
+    "kw": [
+     "snow"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s040",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Medicine",
+  "q": "Which report of 1942 led to the creation of the welfare state?",
+  "model": "The Beveridge Report",
+  "points": [
+   {
+    "label": "Beveridge",
+    "kw": [
+     "beveridge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s041",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "What was the 1962 crisis over Soviet missiles in the Caribbean called?",
+  "model": "The Cuban Missile Crisis",
+  "points": [
+   {
+    "label": "Cuban Missile Crisis",
+    "kw": [
+     "cuba"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s042",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "What was the 1955 military alliance of communist states called?",
+  "model": "The Warsaw Pact",
+  "points": [
+   {
+    "label": "Warsaw Pact",
+    "kw": [
+     "warsaw"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s043",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "Which American plan gave economic aid to rebuild Europe after 1947?",
+  "model": "The Marshall Plan",
+  "points": [
+   {
+    "label": "Marshall Plan",
+    "kw": [
+     "marshall"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m001",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Give two terms of the Treaty of Versailles.",
+  "model": "Germany accepted blame for the war (war guilt clause), paid £6.6 billion in reparations, lost land including Alsace-Lorraine, and its army was limited to 100,000 men.",
+  "points": [
+   {
+    "label": "Term 1",
+    "kw": [
+     "blame",
+     "guilt",
+     "reparation",
+     "6.6",
+     "land",
+     "army",
+     "100,000",
+     "alsace",
+     "rhineland",
+     "colonies"
+    ]
+   },
+   {
+    "label": "Term 2",
+    "kw": [
+     "reparation && army",
+     "reparation && land",
+     "guilt && reparation",
+     "army && land",
+     "guilt && army",
+     "guilt && land",
+     "rhineland && army"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m002",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Why was the Treaty of Versailles unpopular in Germany?",
+  "model": "Germans called it a \"Diktat\" because it was forced on them, they resented the war guilt clause and reparations, and they felt \"stabbed in the back\" by the politicians who signed it.",
+  "points": [
+   {
+    "label": "Diktat / forced",
+    "kw": [
+     "diktat",
+     "forced",
+     "dictated"
+    ]
+   },
+   {
+    "label": "War guilt / reparations / stab in the back",
+    "kw": [
+     "guilt",
+     "reparation",
+     "stab"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m003",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "How did the Nazis use propaganda?",
+  "model": "Goebbels controlled newspapers, radio and films, held mass rallies like Nuremberg and spread messages about Hitler as Germany's saviour and blamed Jews for Germany's problems.",
+  "points": [
+   {
+    "label": "Goebbels / control of media",
+    "kw": [
+     "goebbels",
+     "radio",
+     "newspaper",
+     "film",
+     "media"
+    ]
+   },
+   {
+    "label": "Rallies / cult of Hitler / scapegoating",
+    "kw": [
+     "rally",
+     "rallies",
+     "hitler",
+     "jew",
+     "saviour"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m004",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Elizabethan England",
+  "q": "Why was Mary, Queen of Scots a threat to Elizabeth?",
+  "model": "Mary was a Catholic with a strong claim to the English throne, so Catholics plotted to replace Elizabeth with her.",
+  "points": [
+   {
+    "label": "Catholic",
+    "kw": [
+     "catholic"
+    ]
+   },
+   {
+    "label": "Claim to the throne / plots",
+    "kw": [
+     "claim",
+     "throne",
+     "plot",
+     "heir"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m005",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Elizabethan England",
+  "q": "Why did Elizabeth never marry?",
+  "model": "She wanted to keep her independence and power, avoid foreign influence or religious conflict, and present herself as the \"Virgin Queen\" married to her country.",
+  "points": [
+   {
+    "label": "Keep power / independence",
+    "kw": [
+     "power",
+     "independen",
+     "control"
+    ]
+   },
+   {
+    "label": "Avoid foreign influence / Virgin Queen",
+    "kw": [
+     "foreign",
+     "virgin",
+     "husband",
+     "conflict"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m006",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "What did people in the Middle Ages believe caused disease?",
+  "model": "God sending punishment for sin, the Four Humours being out of balance, miasma (bad air), and the movement of the planets (astrology).",
+  "points": [
+   {
+    "label": "God / punishment for sin",
+    "kw": [
+     "god",
+     "sin",
+     "punish"
+    ]
+   },
+   {
+    "label": "Four Humours / miasma / astrology",
+    "kw": [
+     "humour",
+     "humor",
+     "miasma",
+     "bad air",
+     "astrolog",
+     "planet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m007",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "How did Edward Jenner develop the smallpox vaccine?",
+  "model": "He noticed milkmaids who caught cowpox did not catch smallpox, so in 1796 he infected James Phipps with cowpox and then smallpox, and Phipps did not catch it.",
+  "points": [
+   {
+    "label": "Milkmaids / cowpox",
+    "kw": [
+     "milkmaid",
+     "cowpox"
+    ]
+   },
+   {
+    "label": "James Phipps experiment",
+    "kw": [
+     "phipps",
+     "boy",
+     "infected"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m008",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "What was the Truman Doctrine?",
+  "model": "A US policy from 1947 promising to support countries threatened by communism, beginning containment.",
+  "points": [
+   {
+    "label": "US support for countries threatened by communism",
+    "kw": [
+     "communis",
+     "support",
+     "help"
+    ]
+   },
+   {
+    "label": "Containment / 1947",
+    "kw": [
+     "containment",
+     "1947"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m009",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "Why was the Berlin Wall built?",
+  "model": "To stop the large numbers of East Germans escaping to the West through West Berlin, which was embarrassing for the USSR and damaging to East Germany's economy.",
+  "points": [
+   {
+    "label": "Stop East Germans escaping",
+    "kw": [
+     "escap",
+     "flee",
+     "leav",
+     "defect"
+    ]
+   },
+   {
+    "label": "Embarrassing / brain drain / economy",
+    "kw": [
+     "embarrass",
+     "skilled",
+     "brain drain",
+     "economy",
+     "propaganda"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m010",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "What was the role of the SS?",
+  "model": "The SS, led by Himmler, was Hitler's elite force that ran the police state, the concentration camps and later carried out the Holocaust.",
+  "points": [
+   {
+    "label": "Elite force / Himmler",
+    "kw": [
+     "himmler",
+     "elite",
+     "bodyguard"
+    ]
+   },
+   {
+    "label": "Police state / camps / Holocaust",
+    "kw": [
+     "police",
+     "camp",
+     "holocaust",
+     "terror"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m011",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "How did the Great Depression help the Nazis rise to power?",
+  "model": "It caused mass unemployment (6 million by 1932) and poverty; desperate Germans lost faith in the Weimar government and turned to extreme parties like the Nazis, who promised work and bread.",
+  "points": [
+   {
+    "label": "Mass unemployment",
+    "kw": [
+     "unemploy",
+     "6 million"
+    ]
+   },
+   {
+    "label": "Lost faith in Weimar / turned to extremes",
+    "kw": [
+     "weimar",
+     "faith",
+     "extrem",
+     "desperat"
+    ]
+   },
+   {
+    "label": "Nazis promised work and bread",
+    "kw": [
+     "work and bread",
+     "promise",
+     "jobs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m012",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "How did the Reichstag Fire help Hitler?",
+  "model": "Hitler blamed the communists, used it to persuade President Hindenburg to pass an emergency decree suspending civil rights, and arrested communist leaders before the March 1933 election.",
+  "points": [
+   {
+    "label": "Blamed communists",
+    "kw": [
+     "communist"
+    ]
+   },
+   {
+    "label": "Emergency decree / civil rights suspended / arrests",
+    "kw": [
+     "decree",
+     "civil rights",
+     "arrest",
+     "hindenburg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m013",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "How did the Nazis change the lives of women?",
+  "model": "They encouraged women to focus on \"Kinder, Küche, Kirche\" (children, kitchen, church), rewarded large families with the Mother's Cross and discouraged women from working.",
+  "points": [
+   {
+    "label": "Kinder, Küche, Kirche",
+    "kw": [
+     "kinder",
+     "children, kitchen",
+     "kitchen"
+    ]
+   },
+   {
+    "label": "Mother's Cross / large families / not working",
+    "kw": [
+     "mother",
+     "cross",
+     "large families",
+     "work"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m014",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Why were Puritans a threat to Elizabeth?",
+  "model": "Puritans wanted a purer Protestant church and rejected parts of the Religious Settlement, such as bishops and decorated churches; some were MPs who challenged her authority.",
+  "points": [
+   {
+    "label": "Wanted a purer Protestant church",
+    "kw": [
+     "purer",
+     "protestant",
+     "strict"
+    ]
+   },
+   {
+    "label": "Rejected Settlement / challenged authority",
+    "kw": [
+     "settlement",
+     "bishop",
+     "challeng",
+     "parliament",
+     "mp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m015",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Why did the Spanish Armada fail?",
+  "model": "English fireships broke up the Spanish formation at Calais, English ships were faster with better guns, the Spanish had supply problems, and storms wrecked many ships off Scotland and Ireland.",
+  "points": [
+   {
+    "label": "Fireships at Calais",
+    "kw": [
+     "fireship",
+     "calais"
+    ]
+   },
+   {
+    "label": "English ships / tactics / guns",
+    "kw": [
+     "faster",
+     "gun",
+     "tactic",
+     "ship"
+    ]
+   },
+   {
+    "label": "Weather / storms",
+    "kw": [
+     "storm",
+     "weather",
+     "wind"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m016",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "Why did Fleming's discovery of penicillin not lead to immediate use?",
+  "model": "Fleming could not produce penicillin in large quantities or purify it, and he lacked funding; it took Florey and Chain in the 1940s, with US mass production during WW2.",
+  "points": [
+   {
+    "label": "Couldn't mass-produce / purify",
+    "kw": [
+     "mass produc",
+     "purif",
+     "large quantit",
+     "quantity"
+    ]
+   },
+   {
+    "label": "Florey and Chain / WW2 funding",
+    "kw": [
+     "florey",
+     "chain",
+     "war",
+     "fund"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m017",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "Why were the 1875 Public Health Act important?",
+  "model": "It forced local councils to provide clean water, proper sewers and drainage, and appoint medical officers, improving public health.",
+  "points": [
+   {
+    "label": "Compulsory for councils",
+    "kw": [
+     "compulsory",
+     "forced",
+     "had to",
+     "council"
+    ]
+   },
+   {
+    "label": "Clean water / sewers / medical officers",
+    "kw": [
+     "water",
+     "sewer",
+     "drain",
+     "medical officer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m018",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "What happened in the Hungarian Uprising of 1956?",
+  "model": "Hungarians under Imre Nagy demanded reforms and to leave the Warsaw Pact; Soviet tanks invaded Budapest, crushed the uprising and thousands died.",
+  "points": [
+   {
+    "label": "Nagy / reforms / leave Warsaw Pact",
+    "kw": [
+     "nagy",
+     "reform",
+     "warsaw"
+    ]
+   },
+   {
+    "label": "Soviet tanks crushed it",
+    "kw": [
+     "tank",
+     "crush",
+     "invad",
+     "soviet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m019",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "Why was the Berlin Blockade (1948–49) imposed?",
+  "model": "Stalin cut off land routes to West Berlin to force the West out after they introduced a new currency in their zones and merged them into Bizonia/Trizonia.",
+  "points": [
+   {
+    "label": "Stalin cut off land routes",
+    "kw": [
+     "cut off",
+     "block",
+     "road",
+     "rail"
+    ]
+   },
+   {
+    "label": "New currency / force West out",
+    "kw": [
+     "currency",
+     "deutschmark",
+     "force",
+     "merge",
+     "trizonia",
+     "bizonia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m020",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "How did the Nazis control young people?",
+  "model": "Through the Hitler Youth and League of German Maidens, and by controlling schools, where teachers had to join the Nazi Teachers' League and the curriculum taught racial ideas.",
+  "points": [
+   {
+    "label": "Hitler Youth / League of German Maidens",
+    "kw": [
+     "hitler youth",
+     "maidens",
+     "bdm"
+    ]
+   },
+   {
+    "label": "Control of schools / curriculum",
+    "kw": [
+     "school",
+     "curriculum",
+     "teacher"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m021",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "Why was there opposition to the Nazis from the Churches?",
+  "model": "Some church leaders opposed Nazi control of religion: Pastor Niemöller formed the Confessing Church and was sent to a concentration camp, and Catholic bishops spoke out, e.g. against euthanasia.",
+  "points": [
+   {
+    "label": "Niemöller / Confessing Church",
+    "kw": [
+     "niemoller",
+     "niemöller",
+     "confessing"
+    ]
+   },
+   {
+    "label": "Catholic opposition / Galen / euthanasia",
+    "kw": [
+     "catholic",
+     "galen",
+     "bishop",
+     "euthanasia",
+     "pope"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m022",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "How did Hitler become Führer in 1934?",
+  "model": "After the Night of the Long Knives removed the SA threat, President Hindenburg died in August 1934; Hitler merged the roles of Chancellor and President and the army swore an oath of loyalty to him.",
+  "points": [
+   {
+    "label": "Hindenburg died",
+    "kw": [
+     "hindenburg"
+    ]
+   },
+   {
+    "label": "Merged Chancellor and President / army oath",
+    "kw": [
+     "merge",
+     "combined",
+     "oath",
+     "army"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m023",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Elizabethan England",
+  "q": "What were the causes of poverty in Elizabethan England?",
+  "model": "Population growth, rising prices (inflation), bad harvests, enclosure of land for sheep farming, and the closure of monasteries which had helped the poor.",
+  "points": [
+   {
+    "label": "Population growth / inflation",
+    "kw": [
+     "population",
+     "price",
+     "inflation"
+    ]
+   },
+   {
+    "label": "Bad harvests / enclosure / monasteries",
+    "kw": [
+     "harvest",
+     "enclosure",
+     "sheep",
+     "monaster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m024",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Medicine",
+  "q": "How did the work of Vesalius improve medical knowledge?",
+  "model": "Vesalius dissected human bodies and published accurate anatomy in \"On the Fabric of the Human Body\" (1543), proving some of Galen's ideas wrong.",
+  "points": [
+   {
+    "label": "Human dissection / accurate anatomy",
+    "kw": [
+     "dissect",
+     "anatomy"
+    ]
+   },
+   {
+    "label": "Proved Galen wrong / Fabric of the Human Body",
+    "kw": [
+     "galen",
+     "fabric"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m025",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Medicine",
+  "q": "How did the First World War affect medical developments?",
+  "model": "It led to improvements in blood transfusion and storage, X-ray use, plastic surgery and the treatment of wounds, such as the Thomas splint and the Carrel-Dakin method.",
+  "points": [
+   {
+    "label": "Blood transfusion / storage",
+    "kw": [
+     "blood"
+    ]
+   },
+   {
+    "label": "X-rays / plastic surgery / Thomas splint",
+    "kw": [
+     "x-ray",
+     "plastic",
+     "splint",
+     "carrel",
+     "brain"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m026",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "What was the significance of the Cuban Missile Crisis?",
+  "model": "It brought the world close to nuclear war; afterwards a hotline was set up between Washington and Moscow and the Limited Test Ban Treaty was signed in 1963, beginning détente.",
+  "points": [
+   {
+    "label": "Close to nuclear war",
+    "kw": [
+     "nuclear war",
+     "brink"
+    ]
+   },
+   {
+    "label": "Hotline / Test Ban Treaty / détente",
+    "kw": [
+     "hotline",
+     "test ban",
+     "detente",
+     "détente"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m027",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "What was the Prague Spring and how did the USSR respond?",
+  "model": "In 1968 Alexander Dubček introduced reforms such as freedom of speech in Czechoslovakia; the USSR and Warsaw Pact invaded and the Brezhnev Doctrine said they would intervene to protect communism.",
+  "points": [
+   {
+    "label": "Dubček reforms / freedom",
+    "kw": [
+     "dubcek",
+     "dubček",
+     "reform",
+     "freedom"
+    ]
+   },
+   {
+    "label": "Warsaw Pact invasion / Brezhnev Doctrine",
+    "kw": [
+     "invad",
+     "brezhnev"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m028",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "What were the weaknesses of the Weimar Constitution?",
+  "model": "Proportional representation produced many small parties and weak coalition governments, and Article 48 let the President rule by decree, undermining democracy.",
+  "points": [
+   {
+    "label": "Proportional representation / coalitions",
+    "kw": [
+     "proportional",
+     "coalition"
+    ]
+   },
+   {
+    "label": "Article 48",
+    "kw": [
+     "48",
+     "decree"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m029",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Elizabethan England",
+  "q": "Why was the Elizabethan age called a \"Golden Age\"?",
+  "model": "Because of achievements in theatre (Shakespeare), exploration (Drake, Raleigh), architecture of grand houses and growing national pride after the Armada.",
+  "points": [
+   {
+    "label": "Theatre / Shakespeare",
+    "kw": [
+     "theatre",
+     "shakespeare",
+     "globe"
+    ]
+   },
+   {
+    "label": "Exploration / architecture / national pride",
+    "kw": [
+     "explor",
+     "drake",
+     "raleigh",
+     "house",
+     "pride"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l001",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Explain how Hitler consolidated his power in 1933–34.",
+  "model": "After becoming Chancellor in January 1933, Hitler used the Reichstag Fire to blame the communists and pass an emergency decree. The Enabling Act in March 1933 allowed him to make laws without the Reichstag. He banned trade unions and other political parties, making Germany a one-party state by July 1933. In the Night of the Long Knives in 1934, he removed Röhm and the SA leadership. When Hindenburg died, Hitler became Führer and the army swore loyalty to him.",
+  "points": [
+   {
+    "label": "Reichstag Fire / emergency decree",
+    "kw": [
+     "reichstag fire",
+     "decree"
+    ]
+   },
+   {
+    "label": "Enabling Act",
+    "kw": [
+     "enabling"
+    ]
+   },
+   {
+    "label": "Banned trade unions and parties",
+    "kw": [
+     "trade union",
+     "one-party",
+     "parties"
+    ]
+   },
+   {
+    "label": "Night of the Long Knives / Röhm",
+    "kw": [
+     "long knives",
+     "rohm",
+     "röhm"
+    ]
+   },
+   {
+    "label": "Hindenburg died / Führer / army oath",
+    "kw": [
+     "fuhrer",
+     "führer",
+     "hindenburg",
+     "oath"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l002",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Elizabethan England",
+  "q": "Explain the problems Elizabeth faced when she became queen in 1558.",
+  "model": "Elizabeth faced religious divisions between Catholics and Protestants after Mary I's reign. Some Catholics saw her as illegitimate because Henry VIII's marriage to Anne Boleyn was not recognised by the Pope. England was in debt and had lost Calais to France. Many believed a woman could not rule effectively and that she should marry. Foreign threats from France, Spain and Scotland added to the danger.",
+  "points": [
+   {
+    "label": "Religious divisions",
+    "kw": [
+     "religio",
+     "catholic",
+     "protestant"
+    ]
+   },
+   {
+    "label": "Seen as illegitimate",
+    "kw": [
+     "illegitimate",
+     "legitima",
+     "anne boleyn"
+    ]
+   },
+   {
+    "label": "Debt / loss of Calais",
+    "kw": [
+     "debt",
+     "calais",
+     "money"
+    ]
+   },
+   {
+    "label": "Gender: expected to marry",
+    "kw": [
+     "woman",
+     "marry",
+     "female"
+    ]
+   },
+   {
+    "label": "Foreign threats",
+    "kw": [
+     "france",
+     "spain",
+     "scotland",
+     "foreign"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l003",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "Explain how John Snow helped prove the link between cholera and dirty water.",
+  "model": "In 1854, there was a cholera outbreak in Soho, London. John Snow mapped the deaths and found they were clustered around the Broad Street water pump. He removed the pump handle, and the cases fell. A workhouse and brewery nearby with their own water supply had few cases. This challenged the miasma theory, although the government was slow to act.",
+  "points": [
+   {
+    "label": "1854 cholera outbreak in Soho",
+    "kw": [
+     "1854",
+     "soho",
+     "london"
+    ]
+   },
+   {
+    "label": "Mapped deaths",
+    "kw": [
+     "map"
+    ]
+   },
+   {
+    "label": "Broad Street pump",
+    "kw": [
+     "broad street",
+     "pump"
+    ]
+   },
+   {
+    "label": "Removed the handle, cases fell",
+    "kw": [
+     "handle"
+    ]
+   },
+   {
+    "label": "Challenged miasma",
+    "kw": [
+     "miasma"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l004",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "Explain the causes of the Cold War after 1945.",
+  "model": "The USA and USSR had opposing ideologies: capitalism and democracy versus communism. At the Yalta and Potsdam conferences, they disagreed over the future of Germany and Eastern Europe. Stalin set up communist governments in Eastern Europe, which Churchill called an \"iron curtain\". The USA dropping the atomic bomb increased Soviet mistrust. The Truman Doctrine and Marshall Plan were seen by Stalin as American attempts to control Europe.",
+  "points": [
+   {
+    "label": "Opposing ideologies: capitalism vs communism",
+    "kw": [
+     "capitalis",
+     "communis",
+     "ideolog"
+    ]
+   },
+   {
+    "label": "Yalta and Potsdam disagreements",
+    "kw": [
+     "yalta",
+     "potsdam"
+    ]
+   },
+   {
+    "label": "Iron curtain / Eastern Europe",
+    "kw": [
+     "iron curtain",
+     "eastern europe"
+    ]
+   },
+   {
+    "label": "Atomic bomb mistrust",
+    "kw": [
+     "atomic",
+     "bomb",
+     "nuclear"
+    ]
+   },
+   {
+    "label": "Truman Doctrine and Marshall Plan",
+    "kw": [
+     "truman",
+     "marshall"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l005",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Explain why the Weimar Republic faced challenges in 1919–23.",
+  "model": "The government was blamed for signing the Treaty of Versailles, being called the \"November Criminals\". The Spartacist Uprising in 1919 was a left-wing attempt to seize power. The Kapp Putsch in 1920 was a right-wing attempt. In 1923, French troops occupied the Ruhr after Germany failed to pay reparations. This led to hyperinflation, which made money worthless.",
+  "points": [
+   {
+    "label": "November Criminals / Versailles",
+    "kw": [
+     "november criminals",
+     "versailles"
+    ]
+   },
+   {
+    "label": "Spartacist Uprising",
+    "kw": [
+     "spartacist"
+    ]
+   },
+   {
+    "label": "Kapp Putsch",
+    "kw": [
+     "kapp"
+    ]
+   },
+   {
+    "label": "Occupation of the Ruhr",
+    "kw": [
+     "ruhr"
+    ]
+   },
+   {
+    "label": "Hyperinflation",
+    "kw": [
+     "hyperinflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l006",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Explain why the Nazis persecuted the Jews in the years 1933–39.",
+  "model": "Nazi racial ideology claimed Aryans were the master race and Jews were inferior. Hitler blamed the Jews for Germany's defeat in the First World War and its economic problems, using them as scapegoats. In 1933, Jewish shops were boycotted. The Nuremberg Laws of 1935 took away Jews' citizenship and banned marriage between Jews and Germans. In 1938 Kristallnacht saw synagogues and businesses attacked and thousands of Jews sent to camps.",
+  "points": [
+   {
+    "label": "Racial ideology: Aryan master race",
+    "kw": [
+     "aryan",
+     "master race",
+     "racial"
+    ]
+   },
+   {
+    "label": "Scapegoats for defeat / economy",
+    "kw": [
+     "scapegoat",
+     "blame"
+    ]
+   },
+   {
+    "label": "1933 boycott of shops",
+    "kw": [
+     "boycott"
+    ]
+   },
+   {
+    "label": "Nuremberg Laws 1935",
+    "kw": [
+     "nuremberg"
+    ]
+   },
+   {
+    "label": "Kristallnacht 1938",
+    "kw": [
+     "kristallnacht"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l007",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Explain why Elizabeth executed Mary, Queen of Scots in 1587.",
+  "model": "Mary was a Catholic with a claim to the English throne, so she was a focus for Catholic plots. She was involved in plots like the Ridolfi and Throckmorton plots. In 1586, Walsingham uncovered the Babington Plot, which planned to assassinate Elizabeth. Letters intercepted in beer barrels showed Mary approved the plan. After hesitating, Elizabeth signed her death warrant, and Mary was executed in February 1587.",
+  "points": [
+   {
+    "label": "Catholic claimant / focus for plots",
+    "kw": [
+     "catholic",
+     "claim",
+     "focus"
+    ]
+   },
+   {
+    "label": "Ridolfi / Throckmorton plots",
+    "kw": [
+     "ridolfi",
+     "throckmorton"
+    ]
+   },
+   {
+    "label": "Babington Plot",
+    "kw": [
+     "babington"
+    ]
+   },
+   {
+    "label": "Walsingham / intercepted letters",
+    "kw": [
+     "walsingham",
+     "letter",
+     "beer"
+    ]
+   },
+   {
+    "label": "Death warrant 1587",
+    "kw": [
+     "warrant",
+     "1587",
+     "execut"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l008",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "Explain how surgery improved in the 19th century.",
+  "model": "Before 1846, surgery faced three problems: pain, infection and blood loss. In 1847, James Simpson discovered chloroform, which helped solve the problem of pain. In 1867, Joseph Lister used carbolic acid as an antiseptic to reduce infection. Later, aseptic surgery used sterilised instruments and gowns. These developments meant more complex operations could be carried out, though blood loss remained a problem until transfusions improved.",
+  "points": [
+   {
+    "label": "Three problems: pain, infection, blood loss",
+    "kw": [
+     "pain",
+     "infection",
+     "blood"
+    ]
+   },
+   {
+    "label": "Simpson: chloroform",
+    "kw": [
+     "simpson",
+     "chloroform",
+     "anaesthe"
+    ]
+   },
+   {
+    "label": "Lister: carbolic acid antiseptic",
+    "kw": [
+     "lister",
+     "carbolic",
+     "antiseptic"
+    ]
+   },
+   {
+    "label": "Aseptic surgery",
+    "kw": [
+     "aseptic",
+     "steril"
+    ]
+   },
+   {
+    "label": "More complex operations",
+    "kw": [
+     "complex",
+     "operation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l009",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Cold War",
+  "q": "Explain the consequences of the Berlin Blockade.",
+  "model": "The Berlin Airlift supplied West Berlin for nearly a year, a propaganda victory for the West. Stalin lifted the blockade in May 1949. Germany was formally divided into West Germany (the FRG) and East Germany (the GDR). The Western powers formed NATO in 1949 as a military alliance. This increased tension, and the USSR later formed the Warsaw Pact in 1955.",
+  "points": [
+   {
+    "label": "Airlift a Western propaganda success",
+    "kw": [
+     "airlift",
+     "propaganda"
+    ]
+   },
+   {
+    "label": "Blockade lifted in 1949",
+    "kw": [
+     "lifted",
+     "1949"
+    ]
+   },
+   {
+    "label": "Germany divided: FRG and GDR",
+    "kw": [
+     "frg",
+     "gdr",
+     "east germany",
+     "west germany",
+     "divided"
+    ]
+   },
+   {
+    "label": "NATO formed",
+    "kw": [
+     "nato"
+    ]
+   },
+   {
+    "label": "Warsaw Pact / increased tension",
+    "kw": [
+     "warsaw",
+     "tension"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l010",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "Explain how the Nazis reduced unemployment in the 1930s.",
+  "model": "The National Labour Service (RAD) gave young men jobs in public works. Hitler built autobahns, schools and hospitals, creating jobs. Rearmament created jobs in factories, and conscription into the army from 1935 took men off the unemployment register. Women and Jews were removed from jobs and not counted. This \"invisible unemployment\" meant figures fell from 6 million to under 1 million by 1938.",
+  "points": [
+   {
+    "label": "National Labour Service (RAD)",
+    "kw": [
+     "labour service",
+     "rad"
+    ]
+   },
+   {
+    "label": "Public works: autobahns",
+    "kw": [
+     "autobahn",
+     "public works"
+    ]
+   },
+   {
+    "label": "Rearmament and conscription",
+    "kw": [
+     "rearmament",
+     "conscription",
+     "army"
+    ]
+   },
+   {
+    "label": "Invisible unemployment: women and Jews not counted",
+    "kw": [
+     "invisible",
+     "women",
+     "jew"
+    ]
+   },
+   {
+    "label": "6 million to under 1 million",
+    "kw": [
+     "6 million",
+     "1 million",
+     "million"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l011",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Explain how Elizabeth dealt with the poor.",
+  "model": "There was a distinction between the \"deserving poor\", who could not work, and the \"undeserving poor\", or vagabonds, seen as lazy. Vagabonds could be whipped or branded. The 1563 Statute of Artificers and later acts introduced a compulsory poor rate. The 1601 Poor Law made each parish responsible for its poor. Overseers of the poor collected rates and provided work or help.",
+  "points": [
+   {
+    "label": "Deserving vs undeserving poor",
+    "kw": [
+     "deserving"
+    ]
+   },
+   {
+    "label": "Vagabonds punished",
+    "kw": [
+     "vagabond",
+     "whip",
+     "brand"
+    ]
+   },
+   {
+    "label": "Compulsory poor rate",
+    "kw": [
+     "poor rate",
+     "rate",
+     "tax"
+    ]
+   },
+   {
+    "label": "1601 Poor Law / parish responsibility",
+    "kw": [
+     "1601",
+     "parish"
+    ]
+   },
+   {
+    "label": "Overseers of the poor",
+    "kw": [
+     "overseer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l012",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "How far was the Great Depression the main reason for the Nazis coming to power?",
+  "model": "The Depression caused mass unemployment, reaching 6 million in 1932, which made Germans desperate. Support for the Nazis rose from 2.6% in 1928 to 37% in July 1932. However, Nazi propaganda and Hitler's speaking skills also attracted voters. The weakness of the Weimar Constitution, including Article 48, undermined democracy. Finally, the backstairs intrigue of von Papen and Hindenburg made Hitler Chancellor in January 1933, so the Depression was important but not the only reason.",
+  "points": [
+   {
+    "label": "Depression: mass unemployment",
+    "kw": [
+     "unemploy",
+     "depression"
+    ]
+   },
+   {
+    "label": "Rise in Nazi vote share",
+    "kw": [
+     "37",
+     "vote",
+     "seats"
+    ]
+   },
+   {
+    "label": "Propaganda / Hitler's speaking",
+    "kw": [
+     "propaganda",
+     "speak",
+     "orator"
+    ]
+   },
+   {
+    "label": "Weimar weaknesses / Article 48",
+    "kw": [
+     "48",
+     "weimar",
+     "coalition"
+    ]
+   },
+   {
+    "label": "Backstairs intrigue: von Papen / Hindenburg / judgement",
+    "kw": [
+     "papen",
+     "backstairs",
+     "hindenburg",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l013",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Medicine",
+  "q": "How far was the government the most important factor in improving public health since 1800?",
+  "model": "The government played a key role through the 1875 Public Health Act, which forced councils to provide clean water and sewers. In the 20th century, the Liberal reforms and the NHS in 1948 gave free healthcare. However, science and technology were also important, such as Pasteur's germ theory proving the link between dirt and disease. Individuals like John Snow and campaigners like Chadwick pushed for change. Overall, government action was crucial but depended on scientific evidence and individuals.",
+  "points": [
+   {
+    "label": "1875 Public Health Act",
+    "kw": [
+     "1875",
+     "public health act"
+    ]
+   },
+   {
+    "label": "NHS 1948 / Liberal reforms",
+    "kw": [
+     "nhs",
+     "1948",
+     "liberal"
+    ]
+   },
+   {
+    "label": "Science: germ theory",
+    "kw": [
+     "germ theory",
+     "pasteur",
+     "science"
+    ]
+   },
+   {
+    "label": "Individuals: Snow / Chadwick",
+    "kw": [
+     "snow",
+     "chadwick"
+    ]
+   },
+   {
+    "label": "Balanced judgement",
+    "kw": [
+     "overall",
+     "conclusion",
+     "however",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l014",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "How far was the Cuban Missile Crisis a turning point in the Cold War?",
+  "model": "In 1962 the USSR placed nuclear missiles on Cuba, and Kennedy responded with a naval blockade. The world came close to nuclear war before Khrushchev agreed to remove the missiles in exchange for a US promise not to invade Cuba and to remove missiles from Turkey. Afterwards, a telephone hotline was set up between Washington and Moscow. The Limited Test Ban Treaty was signed in 1963, beginning a period of détente. However, the arms race continued, so it was a turning point in managing tension rather than ending it.",
+  "points": [
+   {
+    "label": "Missiles on Cuba / Kennedy's blockade",
+    "kw": [
+     "missile",
+     "blockade",
+     "quarantine"
+    ]
+   },
+   {
+    "label": "Khrushchev agreed to remove missiles / Turkey",
+    "kw": [
+     "khrushchev",
+     "turkey",
+     "remove"
+    ]
+   },
+   {
+    "label": "Hotline",
+    "kw": [
+     "hotline"
+    ]
+   },
+   {
+    "label": "Test Ban Treaty / détente",
+    "kw": [
+     "test ban",
+     "detente",
+     "détente"
+    ]
+   },
+   {
+    "label": "Arms race continued / judgement",
+    "kw": [
+     "arms race",
+     "however",
+     "continued",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l015",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Elizabethan England",
+  "q": "How far was the threat from Catholics the most serious problem Elizabeth faced?",
+  "model": "Catholics were a major threat because the Pope excommunicated Elizabeth in 1570, encouraging plots. There were several plots, such as Ridolfi and Babington, to replace her with Mary, Queen of Scots. The Revolt of the Northern Earls in 1569 was a Catholic rebellion. However, the Spanish Armada of 1588 was a serious foreign threat. Puritans and poverty were also problems, but the Catholic threat was arguably the most serious until Mary's execution in 1587.",
+  "points": [
+   {
+    "label": "Papal Bull / excommunication 1570",
+    "kw": [
+     "excommunicat",
+     "papal",
+     "1570",
+     "pope"
+    ]
+   },
+   {
+    "label": "Plots: Ridolfi / Babington",
+    "kw": [
+     "ridolfi",
+     "babington",
+     "throckmorton",
+     "plot"
+    ]
+   },
+   {
+    "label": "Revolt of the Northern Earls 1569",
+    "kw": [
+     "northern earls",
+     "1569",
+     "rebellion"
+    ]
+   },
+   {
+    "label": "Spanish Armada as a rival threat",
+    "kw": [
+     "armada",
+     "spain"
+    ]
+   },
+   {
+    "label": "Other problems / judgement",
+    "kw": [
+     "puritan",
+     "poverty",
+     "judgement",
+     "conclusion",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l016",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "How successful were the Nazis in controlling the German people?",
+  "model": "The Nazis controlled Germans through terror, using the Gestapo, SS and concentration camps. Propaganda, run by Goebbels, controlled the media and promoted loyalty to Hitler. The Hitler Youth and schools indoctrinated young people. However, there was opposition, such as the Edelweiss Pirates and the Swing Youth. Church leaders like Niemöller resisted, suggesting control was strong but not complete.",
+  "points": [
+   {
+    "label": "Terror: Gestapo / SS / camps",
+    "kw": [
+     "gestapo",
+     "ss",
+     "camp",
+     "terror"
+    ]
+   },
+   {
+    "label": "Propaganda: Goebbels",
+    "kw": [
+     "propaganda",
+     "goebbels"
+    ]
+   },
+   {
+    "label": "Hitler Youth / schools",
+    "kw": [
+     "hitler youth",
+     "school"
+    ]
+   },
+   {
+    "label": "Opposition: Edelweiss Pirates / Swing Youth",
+    "kw": [
+     "edelweiss",
+     "swing"
+    ]
+   },
+   {
+    "label": "Churches / judgement",
+    "kw": [
+     "niemoller",
+     "niemöller",
+     "church",
+     "judgement",
+     "not complete",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l017",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Medicine",
+  "q": "Explain the significance of the development of penicillin.",
+  "model": "In 1928, Alexander Fleming noticed that mould had killed bacteria on a Petri dish. He could not produce or purify enough to use it. In the late 1930s, Howard Florey and Ernst Chain purified penicillin and tested it on mice and a policeman. During the Second World War, the US government funded mass production to treat wounded soldiers. Penicillin became the first effective antibiotic, saving millions of lives from bacterial infections.",
+  "points": [
+   {
+    "label": "Fleming 1928: mould killed bacteria",
+    "kw": [
+     "fleming",
+     "mould",
+     "mold"
+    ]
+   },
+   {
+    "label": "Could not purify / mass-produce",
+    "kw": [
+     "purif",
+     "produce"
+    ]
+   },
+   {
+    "label": "Florey and Chain",
+    "kw": [
+     "florey",
+     "chain"
+    ]
+   },
+   {
+    "label": "WW2 US mass production",
+    "kw": [
+     "war",
+     "mass production",
+     "mass-produc"
+    ]
+   },
+   {
+    "label": "First antibiotic, saved millions",
+    "kw": [
+     "antibiotic",
+     "million"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l018",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Cold War",
+  "q": "Explain how the USA and USSR competed in the arms race and space race.",
+  "model": "After 1945 both superpowers built up nuclear weapons, with the USSR testing its first atomic bomb in 1949. Both developed hydrogen bombs in the early 1950s. They built intercontinental ballistic missiles (ICBMs) that could reach each other. In 1957 the USSR launched Sputnik, the first satellite, starting the space race. The USA landed the first man on the Moon in 1969.",
+  "points": [
+   {
+    "label": "Nuclear weapons build-up / 1949 Soviet bomb",
+    "kw": [
+     "nuclear",
+     "1949",
+     "atomic"
+    ]
+   },
+   {
+    "label": "Hydrogen bombs",
+    "kw": [
+     "hydrogen"
+    ]
+   },
+   {
+    "label": "ICBMs",
+    "kw": [
+     "icbm",
+     "ballistic",
+     "missile"
+    ]
+   },
+   {
+    "label": "Sputnik 1957",
+    "kw": [
+     "sputnik"
+    ]
+   },
+   {
+    "label": "Moon landing 1969",
+    "kw": [
+     "moon",
+     "1969"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l019",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Germany",
+  "q": "Explain why the Weimar Republic recovered in the period 1924–29.",
+  "model": "Stresemann introduced a new currency, the Rentenmark, ending hyperinflation. The Dawes Plan of 1924 reduced reparation payments and provided American loans. The Young Plan in 1929 reduced reparations further. Abroad, Germany signed the Locarno Treaties and joined the League of Nations in 1926, improving its international status. However, the recovery depended on American loans, which made it fragile.",
+  "points": [
+   {
+    "label": "Rentenmark ended hyperinflation",
+    "kw": [
+     "rentenmark"
+    ]
+   },
+   {
+    "label": "Dawes Plan / American loans",
+    "kw": [
+     "dawes",
+     "loan"
+    ]
+   },
+   {
+    "label": "Young Plan",
+    "kw": [
+     "young plan"
+    ]
+   },
+   {
+    "label": "Locarno / League of Nations",
+    "kw": [
+     "locarno",
+     "league"
+    ]
+   },
+   {
+    "label": "Fragile: dependent on US loans",
+    "kw": [
+     "fragile",
+     "depend",
+     "american"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-l020",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "Explain how the Black Death was treated and explained in the Middle Ages.",
+  "model": "The Black Death arrived in England in 1348 and killed about a third of the population. People believed it was a punishment from God, so they prayed and some became flagellants who whipped themselves. Others blamed miasma, so they carried posies of sweet-smelling herbs. Doctors used treatments based on the Four Humours, such as bleeding. The government ordered streets to be cleaned, but nothing stopped the plague because its real cause was unknown.",
+  "points": [
+   {
+    "label": "1348, killed about a third",
+    "kw": [
+     "1348",
+     "third"
+    ]
+   },
+   {
+    "label": "Punishment from God / prayer / flagellants",
+    "kw": [
+     "god",
+     "pray",
+     "flagellant"
+    ]
+   },
+   {
+    "label": "Miasma / posies",
+    "kw": [
+     "miasma",
+     "posies",
+     "herb"
+    ]
+   },
+   {
+    "label": "Four Humours / bleeding",
+    "kw": [
+     "humour",
+     "humor",
+     "bleed"
+    ]
+   },
+   {
+    "label": "Real cause unknown",
+    "kw": [
+     "unknown",
+     "didn't know",
+     "did not know",
+     "cause"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s044",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Germany",
+  "q": "Who was President of Germany when Hitler became Chancellor?",
+  "model": "Paul von Hindenburg",
+  "points": [
+   {
+    "label": "Hindenburg",
+    "kw": [
+     "hindenburg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s045",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "What was the Nazi secret police called?",
+  "model": "The Gestapo",
+  "points": [
+   {
+    "label": "Gestapo",
+    "kw": [
+     "gestapo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s046",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Who was Elizabeth's chief minister and Secretary of State for most of her reign?",
+  "model": "William Cecil (Lord Burghley)",
+  "points": [
+   {
+    "label": "Cecil",
+    "kw": [
+     "cecil",
+     "burghley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s047",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Elizabethan England",
+  "q": "Which colony did Walter Raleigh attempt to found in North America?",
+  "model": "Roanoke (Virginia)",
+  "points": [
+   {
+    "label": "Roanoke",
+    "kw": [
+     "roanoke",
+     "virginia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-s048",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Medicine",
+  "q": "Which Ancient Greek doctor's ideas, along with Galen's, dominated medieval medicine?",
+  "model": "Hippocrates",
+  "points": [
+   {
+    "label": "Hippocrates",
+    "kw": [
+     "hippocrates"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m030",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Medicine",
+  "q": "Why did Galen's ideas last so long?",
+  "model": "The Church supported them because they fitted Christian ideas, dissection was banned, and doctors were trained using his books, so few people challenged him.",
+  "points": [
+   {
+    "label": "Church support",
+    "kw": [
+     "church"
+    ]
+   },
+   {
+    "label": "Dissection banned / trained from his books",
+    "kw": [
+     "dissect",
+     "book",
+     "train",
+     "taught"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m031",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Germany",
+  "q": "What was the Kapp Putsch of 1920?",
+  "model": "A right-wing attempt by Wolfgang Kapp and the Freikorps to seize power in Berlin; it failed when workers went on a general strike.",
+  "points": [
+   {
+    "label": "Right-wing Freikorps uprising",
+    "kw": [
+     "freikorps",
+     "right-wing",
+     "right wing",
+     "kapp"
+    ]
+   },
+   {
+    "label": "Defeated by a general strike",
+    "kw": [
+     "strike"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m032",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elizabethan England",
+  "q": "Why was the Revolt of the Northern Earls (1569) a threat?",
+  "model": "Catholic nobles in the north rebelled, aiming to restore Catholicism and marry Mary, Queen of Scots to the Duke of Norfolk to replace Elizabeth.",
+  "points": [
+   {
+    "label": "Catholic nobles rebel",
+    "kw": [
+     "catholic",
+     "noble",
+     "earl"
+    ]
+   },
+   {
+    "label": "Restore Catholicism / Mary and Norfolk",
+    "kw": [
+     "mary",
+     "norfolk",
+     "restore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history-gcse-m033",
+  "subject": "history",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Cold War",
+  "q": "What was the significance of the U2 Crisis (1960)?",
+  "model": "An American spy plane was shot down over the USSR; Eisenhower refused to apologise and the Paris Summit collapsed, increasing tension.",
+  "points": [
+   {
+    "label": "US spy plane shot down",
+    "kw": [
+     "spy plane",
+     "shot down",
+     "u2",
+     "gary powers"
+    ]
+   },
+   {
+    "label": "Paris Summit collapsed / tension rose",
+    "kw": [
+     "summit",
+     "paris",
+     "tension"
+    ]
+   }
+  ]
+ },
+ {
   "id": "maths-gcse-s001",
   "subject": "maths",
   "level": "gcse",
