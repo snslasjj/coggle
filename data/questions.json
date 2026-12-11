@@ -29282,6 +29282,3277 @@
   ]
  },
  {
+  "id": "englang-alevel-s001",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the study of the sound system of a language called?",
+  "model": "Phonology",
+  "points": [
+   {
+    "label": "Phonology",
+    "kw": [
+     "phonolog"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s002",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the study of word meaning called?",
+  "model": "Semantics",
+  "points": [
+   {
+    "label": "Semantics",
+    "kw": [
+     "semantic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s003",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the study of sentence structure called?",
+  "model": "Syntax",
+  "points": [
+   {
+    "label": "Syntax",
+    "kw": [
+     "syntax"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s004",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the study of implied meaning in context called?",
+  "model": "Pragmatics",
+  "points": [
+   {
+    "label": "Pragmatics",
+    "kw": [
+     "pragmatic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s005",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the term for the smallest unit of meaning in a word?",
+  "model": "A morpheme",
+  "points": [
+   {
+    "label": "Morpheme",
+    "kw": [
+     "morpheme"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s006",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the term for the smallest unit of sound that distinguishes meaning?",
+  "model": "A phoneme",
+  "points": [
+   {
+    "label": "Phoneme",
+    "kw": [
+     "phoneme"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s007",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the term for vocabulary choice in a text?",
+  "model": "Lexis",
+  "points": [
+   {
+    "label": "Lexis",
+    "kw": [
+     "lexis",
+     "lexical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s008",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Variation",
+  "q": "What is the term for a variety of language used by a particular region or social group, including vocabulary and grammar?",
+  "model": "A dialect",
+  "points": [
+   {
+    "label": "Dialect",
+    "kw": [
+     "dialect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s009",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Variation",
+  "q": "What is the term for the way words are pronounced in a region?",
+  "model": "An accent",
+  "points": [
+   {
+    "label": "Accent",
+    "kw": [
+     "accent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s010",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Variation",
+  "q": "What is the prestige accent of British English called?",
+  "model": "Received Pronunciation (RP)",
+  "points": [
+   {
+    "label": "RP",
+    "kw": [
+     "received pronunciation",
+     "=rp",
+     " rp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s011",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Child language",
+  "q": "What is the term for a child's first single-word utterances (around 12–18 months)?",
+  "model": "The holophrastic stage",
+  "points": [
+   {
+    "label": "Holophrastic",
+    "kw": [
+     "holophras"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s012",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Child language",
+  "q": "What is the term for the stage of two-word utterances such as \"daddy go\"?",
+  "model": "The two-word stage",
+  "points": [
+   {
+    "label": "Two-word stage",
+    "kw": [
+     "two-word",
+     "two word",
+     "2 word",
+     "2-word"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s013",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What is the term for utterances of three or more words missing function words, e.g. \"Mummy go shop\"?",
+  "model": "Telegraphic stage",
+  "points": [
+   {
+    "label": "Telegraphic",
+    "kw": [
+     "telegraphic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s014",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What is the term for a child using a word too broadly, e.g. calling all animals \"dog\"?",
+  "model": "Overextension",
+  "points": [
+   {
+    "label": "Overextension",
+    "kw": [
+     "overextension",
+     "over-extension"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s015",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What is the term for applying a grammar rule too widely, e.g. \"I runned\"?",
+  "model": "Overgeneralisation (virtuous error)",
+  "points": [
+   {
+    "label": "Overgeneralisation",
+    "kw": [
+     "overgeneralis",
+     "overgeneraliz",
+     "virtuous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s016",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "Which theorist proposed the Language Acquisition Device (LAD)?",
+  "model": "Noam Chomsky",
+  "points": [
+   {
+    "label": "Chomsky",
+    "kw": [
+     "chomsky"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s017",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "Which theorist proposed the Language Acquisition Support System (LASS)?",
+  "model": "Jerome Bruner",
+  "points": [
+   {
+    "label": "Bruner",
+    "kw": [
+     "bruner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s018",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "Which behaviourist argued children learn language through imitation and reinforcement?",
+  "model": "B.F. Skinner",
+  "points": [
+   {
+    "label": "Skinner",
+    "kw": [
+     "skinner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s019",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What is the term for the way caregivers simplify speech to children?",
+  "model": "Child-directed speech (CDS)",
+  "points": [
+   {
+    "label": "Child-directed speech",
+    "kw": [
+     "child-directed",
+     "child directed",
+     "cds",
+     "motherese",
+     "caregiver speech"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s020",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Gender",
+  "q": "Which linguist proposed the \"deficit model\" of women's language in 1975?",
+  "model": "Robin Lakoff",
+  "points": [
+   {
+    "label": "Lakoff",
+    "kw": [
+     "lakoff"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s021",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Gender",
+  "q": "Which linguist proposed the \"difference model\" of men's report talk and women's rapport talk?",
+  "model": "Deborah Tannen",
+  "points": [
+   {
+    "label": "Tannen",
+    "kw": [
+     "tannen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s022",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Gender",
+  "q": "Which researchers found men interrupted women far more in mixed-sex conversations (1975)?",
+  "model": "Zimmerman and West",
+  "points": [
+   {
+    "label": "Zimmerman and West",
+    "kw": [
+     "zimmerman",
+     "west"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s023",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Power",
+  "q": "What is the term for a word or phrase that softens a statement, such as \"sort of\"?",
+  "model": "A hedge",
+  "points": [
+   {
+    "label": "Hedge",
+    "kw": [
+     "hedge",
+     "hedging"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s024",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Power",
+  "q": "What is the term for language used by a particular occupation or group?",
+  "model": "Jargon",
+  "points": [
+   {
+    "label": "Jargon",
+    "kw": [
+     "jargon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s025",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Power",
+  "q": "Which linguist developed politeness theory with the concept of \"face\"?",
+  "model": "Brown and Levinson (based on Goffman)",
+  "points": [
+   {
+    "label": "Brown and Levinson",
+    "kw": [
+     "brown",
+     "levinson",
+     "goffman"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s026",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Power",
+  "q": "What is the term for a statement that threatens someone's self-image?",
+  "model": "A face-threatening act",
+  "points": [
+   {
+    "label": "Face-threatening act",
+    "kw": [
+     "face-threatening",
+     "face threatening",
+     "fta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s027",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Power",
+  "q": "Which linguist distinguished between instrumental and influential power?",
+  "model": "Shan Wareing",
+  "points": [
+   {
+    "label": "Wareing",
+    "kw": [
+     "wareing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s028",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Pragmatics",
+  "q": "Which philosopher proposed the cooperative principle and conversational maxims?",
+  "model": "Paul Grice",
+  "points": [
+   {
+    "label": "Grice",
+    "kw": [
+     "grice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s029",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Pragmatics",
+  "q": "Name one of Grice's four maxims.",
+  "model": "Quantity, quality, relation or manner",
+  "points": [
+   {
+    "label": "A maxim",
+    "kw": [
+     "quantity",
+     "quality",
+     "relation",
+     "manner"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s030",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "What is the term for a new word or new meaning entering a language?",
+  "model": "A neologism",
+  "points": [
+   {
+    "label": "Neologism",
+    "kw": [
+     "neologism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s031",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "What is the term for a word's meaning becoming more negative over time?",
+  "model": "Pejoration",
+  "points": [
+   {
+    "label": "Pejoration",
+    "kw": [
+     "pejorat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s032",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "What is the term for a word's meaning becoming more positive over time?",
+  "model": "Amelioration",
+  "points": [
+   {
+    "label": "Amelioration",
+    "kw": [
+     "ameliorat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s033",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "What is the term for a word's meaning becoming more specific over time, e.g. \"meat\"?",
+  "model": "Narrowing",
+  "points": [
+   {
+    "label": "Narrowing",
+    "kw": [
+     "narrow"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s034",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "What is the term for borrowing a word from another language, e.g. \"café\"?",
+  "model": "A loanword (borrowing)",
+  "points": [
+   {
+    "label": "Loanword",
+    "kw": [
+     "loan",
+     "borrow"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s035",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "Which model shows language change spreading like ripples from a central point?",
+  "model": "The wave model",
+  "points": [
+   {
+    "label": "Wave model",
+    "kw": [
+     "wave"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s036",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "Who wrote the influential Dictionary of the English Language in 1755?",
+  "model": "Samuel Johnson",
+  "points": [
+   {
+    "label": "Johnson",
+    "kw": [
+     "johnson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s037",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Variation",
+  "q": "What is the term for adjusting speech towards the way the listener speaks?",
+  "model": "Convergence",
+  "points": [
+   {
+    "label": "Convergence",
+    "kw": [
+     "converg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s038",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Variation",
+  "q": "Which theory, developed by Howard Giles, explains convergence and divergence?",
+  "model": "Communication Accommodation Theory",
+  "points": [
+   {
+    "label": "Accommodation theory",
+    "kw": [
+     "accommodation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s039",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Variation",
+  "q": "What is the term for the language variety unique to an individual?",
+  "model": "An idiolect",
+  "points": [
+   {
+    "label": "Idiolect",
+    "kw": [
+     "idiolect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s040",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Variation",
+  "q": "What is the term for a variety of language spoken by an ethnic group, e.g. Multicultural London English?",
+  "model": "An ethnolect",
+  "points": [
+   {
+    "label": "Ethnolect",
+    "kw": [
+     "ethnolect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s041",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Frameworks",
+  "q": "What is the term for the relationship between words with opposite meanings?",
+  "model": "Antonymy",
+  "points": [
+   {
+    "label": "Antonymy",
+    "kw": [
+     "antonym"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m001",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the difference between open and closed word classes?",
+  "model": "Open classes (nouns, verbs, adjectives, adverbs) readily accept new words; closed classes (pronouns, prepositions, determiners, conjunctions) rarely change.",
+  "points": [
+   {
+    "label": "Open: accept new words (nouns, verbs…)",
+    "kw": [
+     "noun",
+     "new words",
+     "accept"
+    ]
+   },
+   {
+    "label": "Closed: rarely change (pronouns, prepositions…)",
+    "kw": [
+     "pronoun",
+     "preposition",
+     "determiner",
+     "conjunction",
+     "rarely"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m002",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the difference between active and passive voice?",
+  "model": "In the active voice the subject performs the action (\"The dog bit the man\"); in the passive voice the subject receives it (\"The man was bitten by the dog\"), and the agent can be omitted.",
+  "points": [
+   {
+    "label": "Active: subject performs action",
+    "kw": [
+     "subject",
+     "perform",
+     "does"
+    ]
+   },
+   {
+    "label": "Passive: subject receives action / agent omitted",
+    "kw": [
+     "receive",
+     "agent",
+     "by the",
+     "omit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m003",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Child language",
+  "q": "Describe the pre-verbal stages of child language development.",
+  "model": "Babies move from vegetative sounds and cooing (around 6–8 weeks) to babbling (around 6 months), first reduplicated (e.g. \"bababa\") then variegated, before first words.",
+  "points": [
+   {
+    "label": "Cooing",
+    "kw": [
+     "coo"
+    ]
+   },
+   {
+    "label": "Babbling (reduplicated / variegated)",
+    "kw": [
+     "babbl",
+     "reduplicat",
+     "variegat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m004",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Child language",
+  "q": "What is Chomsky's nativist theory?",
+  "model": "Children are born with an innate Language Acquisition Device containing universal grammar, which explains how they learn language quickly despite \"poverty of the stimulus\".",
+  "points": [
+   {
+    "label": "Innate LAD / universal grammar",
+    "kw": [
+     "innate",
+     "lad",
+     "universal grammar",
+     "born"
+    ]
+   },
+   {
+    "label": "Fast learning / poverty of the stimulus",
+    "kw": [
+     "quick",
+     "fast",
+     "poverty of the stimulus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m005",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Gender",
+  "q": "What features did Lakoff claim characterise women's language?",
+  "model": "Hedges, tag questions, super-polite forms, empty adjectives, hypercorrect grammar and intensifiers, which she saw as signs of uncertainty.",
+  "points": [
+   {
+    "label": "Hedges / tag questions",
+    "kw": [
+     "hedge",
+     "tag question"
+    ]
+   },
+   {
+    "label": "Politeness / empty adjectives / intensifiers",
+    "kw": [
+     "polite",
+     "empty adjective",
+     "intensifier",
+     "hypercorrect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m006",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Variation",
+  "q": "What is Standard English?",
+  "model": "The variety of English used in formal writing and education, with standard grammar and vocabulary; it can be spoken in any accent.",
+  "points": [
+   {
+    "label": "Formal writing / education / prestige variety",
+    "kw": [
+     "formal",
+     "education",
+     "prestige",
+     "writing"
+    ]
+   },
+   {
+    "label": "Standard grammar; any accent",
+    "kw": [
+     "grammar",
+     "accent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m007",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Power",
+  "q": "What is the difference between instrumental and influential power?",
+  "model": "Instrumental power is imposed by authority, such as laws or a boss giving orders; influential power is used to persuade or influence, such as advertising or political speeches.",
+  "points": [
+   {
+    "label": "Instrumental: authority / imposed",
+    "kw": [
+     "authority",
+     "impos",
+     "law",
+     "order"
+    ]
+   },
+   {
+    "label": "Influential: persuade",
+    "kw": [
+     "persua",
+     "influenc",
+     "advert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m008",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Change",
+  "q": "Why does language change?",
+  "model": "Because of technology (new words like \"selfie\"), contact with other languages, social attitudes (e.g. political correctness), and the media spreading new usages.",
+  "points": [
+   {
+    "label": "Technology / new inventions",
+    "kw": [
+     "technolog",
+     "internet",
+     "invent"
+    ]
+   },
+   {
+    "label": "Contact / social attitudes / media",
+    "kw": [
+     "contact",
+     "borrow",
+     "attitude",
+     "media",
+     "social"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m009",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Pragmatics",
+  "q": "What is an implicature?",
+  "model": "Meaning that is implied rather than stated directly, which the listener infers from context, e.g. \"It's cold in here\" meaning \"close the window\".",
+  "points": [
+   {
+    "label": "Implied meaning",
+    "kw": [
+     "impl",
+     "not stated",
+     "indirect"
+    ]
+   },
+   {
+    "label": "Inferred from context",
+    "kw": [
+     "infer",
+     "context"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m010",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the difference between a simple, compound and complex sentence?",
+  "model": "A simple sentence has one main clause; a compound sentence joins two main clauses with a coordinating conjunction; a complex sentence has a main clause and at least one subordinate clause.",
+  "points": [
+   {
+    "label": "Simple: one main clause",
+    "kw": [
+     "one main clause",
+     "one clause",
+     "single clause"
+    ]
+   },
+   {
+    "label": "Compound: coordinated main clauses",
+    "kw": [
+     "coordinat",
+     "two main"
+    ]
+   },
+   {
+    "label": "Complex: subordinate clause",
+    "kw": [
+     "subordinat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m011",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What is the difference between Bruner's and Vygotsky's contributions to interactionist theory?",
+  "model": "Bruner emphasised the Language Acquisition Support System, where caregivers scaffold learning through routines; Vygotsky described the Zone of Proximal Development and the role of a More Knowledgeable Other.",
+  "points": [
+   {
+    "label": "Bruner: LASS / scaffolding / routines",
+    "kw": [
+     "lass",
+     "scaffold",
+     "routine"
+    ]
+   },
+   {
+    "label": "Vygotsky: ZPD / MKO",
+    "kw": [
+     "zone of proximal",
+     "zpd",
+     "more knowledgeable",
+     "mko"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m012",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What evidence challenges Skinner's behaviourist theory?",
+  "model": "Children produce forms they have never heard, like \"I goed\" (overgeneralisation), and resist correction, as in Braine's \"other one spoon\" example, so imitation alone cannot explain acquisition.",
+  "points": [
+   {
+    "label": "Overgeneralisation / novel forms",
+    "kw": [
+     "goed",
+     "runned",
+     "overgeneralis",
+     "never heard",
+     "novel"
+    ]
+   },
+   {
+    "label": "Resist correction (Braine / McNeill)",
+    "kw": [
+     "correction",
+     "braine",
+     "mcneill",
+     "fis",
+     "imitation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m013",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What are Halliday's functions of children's language? Name two.",
+  "model": "Instrumental (to get things), regulatory (to control others), interactional (to relate), personal (to express identity), heuristic (to learn), imaginative and representational.",
+  "points": [
+   {
+    "label": "Function 1",
+    "kw": [
+     "instrumental",
+     "regulatory",
+     "interactional",
+     "personal",
+     "heuristic",
+     "imaginative",
+     "representational",
+     "informative"
+    ]
+   },
+   {
+    "label": "Function 2",
+    "kw": [
+     "instrumental && regulatory",
+     "interactional && personal",
+     "heuristic && imaginative",
+     "regulatory && interactional",
+     "instrumental && personal",
+     "heuristic && representational",
+     "instrumental && interactional",
+     "imaginative && representational",
+     "personal && heuristic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m014",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Gender",
+  "q": "What is the \"dominance model\" of language and gender?",
+  "model": "The view that differences in men's and women's language reflect male power in society, e.g. men interrupting women more (Zimmerman and West).",
+  "points": [
+   {
+    "label": "Reflects male power / dominance",
+    "kw": [
+     "power",
+     "dominan",
+     "patriarch"
+    ]
+   },
+   {
+    "label": "Example: interruptions (Zimmerman and West)",
+    "kw": [
+     "interrupt",
+     "zimmerman",
+     "west"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m015",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Gender",
+  "q": "How did Deborah Cameron challenge earlier gender theories?",
+  "model": "In \"The Myth of Mars and Venus\" she argued that differences between men's and women's language are exaggerated and that context, power and role matter more than gender.",
+  "points": [
+   {
+    "label": "Differences exaggerated / myth",
+    "kw": [
+     "myth",
+     "exaggerat",
+     "overstat"
+    ]
+   },
+   {
+    "label": "Context / role / power matter more",
+    "kw": [
+     "context",
+     "role",
+     "power",
+     "situation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m016",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Variation",
+  "q": "What did Trudgill's Norwich study find?",
+  "model": "Women tended to use more prestige forms (overt prestige), while men used more non-standard forms associated with covert prestige.",
+  "points": [
+   {
+    "label": "Women: more standard / overt prestige",
+    "kw": [
+     "overt",
+     "women",
+     "standard"
+    ]
+   },
+   {
+    "label": "Men: non-standard / covert prestige",
+    "kw": [
+     "covert",
+     "men",
+     "non-standard"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m017",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Variation",
+  "q": "What did Labov's study of department stores show?",
+  "model": "Use of post-vocalic /r/ in New York correlated with social class: staff in the more upmarket store (Saks) used it more, showing it was a prestige feature.",
+  "points": [
+   {
+    "label": "Post-vocalic /r/",
+    "kw": [
+     "/r/",
+     "post-vocalic",
+     "r sound",
+     "fourth floor"
+    ]
+   },
+   {
+    "label": "Linked to social class / prestige",
+    "kw": [
+     "class",
+     "prestige",
+     "saks",
+     "upmarket"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m018",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Power",
+  "q": "What is the difference between positive and negative face?",
+  "model": "Positive face is the desire to be liked and approved of; negative face is the desire to be free from imposition and act independently.",
+  "points": [
+   {
+    "label": "Positive face: be liked / approved",
+    "kw": [
+     "liked",
+     "approv",
+     "appreciat"
+    ]
+   },
+   {
+    "label": "Negative face: freedom from imposition",
+    "kw": [
+     "imposition",
+     "imposed",
+     "independen",
+     "free"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m019",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Change",
+  "q": "What is the difference between prescriptivism and descriptivism?",
+  "model": "Prescriptivists believe there are correct and incorrect forms of language that should be preserved; descriptivists describe how language is actually used without judging it.",
+  "points": [
+   {
+    "label": "Prescriptivism: correct rules / preserve",
+    "kw": [
+     "correct",
+     "rule",
+     "preserv"
+    ]
+   },
+   {
+    "label": "Descriptivism: describe actual usage",
+    "kw": [
+     "describe",
+     "actual",
+     "how language is used",
+     "without judg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m020",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Change",
+  "q": "What is Aitchison's \"damp spoon\" metaphor?",
+  "model": "It mocks the prescriptivist view that language change comes from lazy or sloppy usage, like leaving a damp spoon in the sugar bowl.",
+  "points": [
+   {
+    "label": "Prescriptivist view: change is lazy / sloppy",
+    "kw": [
+     "lazy",
+     "sloppy",
+     "prescripti",
+     "decay"
+    ]
+   },
+   {
+    "label": "Aitchison criticises this view",
+    "kw": [
+     "aitchison",
+     "mock",
+     "critic",
+     "damp spoon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m021",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Change",
+  "q": "What is the S-curve model of language change?",
+  "model": "Change starts slowly with a few speakers, then accelerates rapidly as it spreads, then slows down as it reaches the last speakers.",
+  "points": [
+   {
+    "label": "Slow start",
+    "kw": [
+     "slow"
+    ]
+   },
+   {
+    "label": "Rapid middle then slows at end",
+    "kw": [
+     "rapid",
+     "accelerat",
+     "quick"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m022",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Change",
+  "q": "How did the printing press affect the standardisation of English?",
+  "model": "Caxton's printing press (1476) spread the East Midlands/London dialect, fixed spellings in printed texts and made texts widely available, encouraging a standard written form.",
+  "points": [
+   {
+    "label": "Caxton / 1476",
+    "kw": [
+     "caxton",
+     "1476",
+     "printing"
+    ]
+   },
+   {
+    "label": "Fixed spelling / spread one dialect / standard",
+    "kw": [
+     "spelling",
+     "standard",
+     "dialect",
+     "london",
+     "east midlands"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m023",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Pragmatics",
+  "q": "What is the difference between a direct and an indirect speech act?",
+  "model": "A direct speech act matches its grammatical form to its function (\"Close the window\"); an indirect speech act uses a different form to perform a function (\"Could you close the window?\").",
+  "points": [
+   {
+    "label": "Direct: form matches function",
+    "kw": [
+     "direct",
+     "match"
+    ]
+   },
+   {
+    "label": "Indirect: form differs (question as request)",
+    "kw": [
+     "indirect",
+     "question",
+     "request"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m024",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Frameworks",
+  "q": "What is discourse structure?",
+  "model": "How a text is organised as a whole, including openings, closings, topic shifts, cohesion and adjacency pairs in conversation.",
+  "points": [
+   {
+    "label": "Organisation of whole text",
+    "kw": [
+     "organis",
+     "structure",
+     "whole"
+    ]
+   },
+   {
+    "label": "Cohesion / adjacency pairs / topic shifts",
+    "kw": [
+     "cohesion",
+     "adjacency",
+     "topic",
+     "opening",
+     "closing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m025",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Frameworks",
+  "q": "What are adjacency pairs? Give an example.",
+  "model": "Pairs of utterances in conversation where the first creates an expectation of the second, such as question–answer or greeting–greeting.",
+  "points": [
+   {
+    "label": "Expected paired utterances",
+    "kw": [
+     "pair",
+     "expect",
+     "response"
+    ]
+   },
+   {
+    "label": "Example: question–answer / greeting",
+    "kw": [
+     "question",
+     "greeting",
+     "answer",
+     "offer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m026",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Variation",
+  "q": "What is the difference between overt and covert prestige?",
+  "model": "Overt prestige comes from using standard, socially valued forms; covert prestige comes from using non-standard forms that signal group identity and solidarity.",
+  "points": [
+   {
+    "label": "Overt: standard / socially valued",
+    "kw": [
+     "standard",
+     "valued",
+     "status"
+    ]
+   },
+   {
+    "label": "Covert: non-standard / group identity",
+    "kw": [
+     "non-standard",
+     "identity",
+     "solidarity",
+     "group"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m027",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Power",
+  "q": "What is synthetic personalisation?",
+  "model": "Fairclough's term for addressing mass audiences as if they were individuals, e.g. \"you\" in adverts, to create a false sense of personal relationship.",
+  "points": [
+   {
+    "label": "Mass audience addressed as individuals",
+    "kw": [
+     "individual",
+     "personal",
+     "mass"
+    ]
+   },
+   {
+    "label": "Fairclough / \"you\" in adverts",
+    "kw": [
+     "fairclough",
+     "you",
+     "advert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m028",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Child language",
+  "q": "What did Berko's \"wug test\" show?",
+  "model": "Children could apply plural rules to invented words (\"two wugs\"), showing they learn rules rather than just imitating words.",
+  "points": [
+   {
+    "label": "Invented words / plurals",
+    "kw": [
+     "wug",
+     "plural",
+     "invented"
+    ]
+   },
+   {
+    "label": "Learn rules, not imitation",
+    "kw": [
+     "rule",
+     "not imitat",
+     "not just imitat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m029",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Child language",
+  "q": "What is the difference between phonological deletion and substitution in children's speech?",
+  "model": "Deletion is omitting sounds, e.g. \"nana\" for \"banana\"; substitution is replacing a sound with an easier one, e.g. \"tat\" for \"cat\".",
+  "points": [
+   {
+    "label": "Deletion: omitting sounds",
+    "kw": [
+     "omit",
+     "delet",
+     "dropping",
+     "leave out"
+    ]
+   },
+   {
+    "label": "Substitution: replacing sounds",
+    "kw": [
+     "replac",
+     "substitut",
+     "swap"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m030",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Gender",
+  "q": "What is Janet Holmes's view on women's use of tag questions?",
+  "model": "Holmes found that tag questions can be facilitative, inviting others to speak, rather than signalling uncertainty as Lakoff claimed.",
+  "points": [
+   {
+    "label": "Facilitative / supportive function",
+    "kw": [
+     "facilitat",
+     "support",
+     "invit",
+     "encourag"
+    ]
+   },
+   {
+    "label": "Challenges Lakoff's uncertainty view",
+    "kw": [
+     "lakoff",
+     "uncertain",
+     "not weakness"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l001",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Child language",
+  "q": "Outline the main stages of children's spoken language development.",
+  "model": "In the pre-verbal stage, babies coo and then babble, producing repeated syllables like \"bababa\". At about 12 months they reach the holophrastic stage, using single words to express whole ideas. Around 18 months the two-word stage begins, with combinations like \"daddy gone\". From about 24 months, the telegraphic stage uses three or more content words without function words. After this, children's speech becomes more complex, with subordinate clauses and correct inflections.",
+  "points": [
+   {
+    "label": "Pre-verbal: cooing and babbling",
+    "kw": [
+     "coo",
+     "babbl"
+    ]
+   },
+   {
+    "label": "Holophrastic stage (~12 months)",
+    "kw": [
+     "holophras"
+    ]
+   },
+   {
+    "label": "Two-word stage (~18 months)",
+    "kw": [
+     "two-word",
+     "two word"
+    ]
+   },
+   {
+    "label": "Telegraphic stage (~24 months)",
+    "kw": [
+     "telegraphic"
+    ]
+   },
+   {
+    "label": "Post-telegraphic: complex sentences / inflections",
+    "kw": [
+     "complex",
+     "subordinat",
+     "inflection",
+     "post-telegraphic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l002",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Variation",
+  "q": "Explain how accent and dialect can affect how people are judged.",
+  "model": "Accents and dialects carry social meaning, so speakers may be stereotyped based on how they speak. Received Pronunciation is often associated with education and status. Regional accents, such as Birmingham or Scouse, may be judged as less intelligent, as Giles's matched-guise studies showed. However, some regional accents are rated as friendly and trustworthy. Recently, attitudes have become more positive, and regional accents are heard more in the media.",
+  "points": [
+   {
+    "label": "Social meaning / stereotyping",
+    "kw": [
+     "stereotyp",
+     "judge",
+     "social"
+    ]
+   },
+   {
+    "label": "RP linked to education / status",
+    "kw": [
+     "rp",
+     "received pronunciation",
+     "status",
+     "education"
+    ]
+   },
+   {
+    "label": "Regional accents judged negatively / matched-guise",
+    "kw": [
+     "matched",
+     "giles",
+     "birmingham",
+     "scouse",
+     "regional"
+    ]
+   },
+   {
+    "label": "Some rated friendly / trustworthy",
+    "kw": [
+     "friendly",
+     "trust",
+     "warm"
+    ]
+   },
+   {
+    "label": "Changing attitudes / media",
+    "kw": [
+     "media",
+     "attitude",
+     "chang"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l003",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Power",
+  "q": "Explain how power is shown in a conversation between a teacher and a student.",
+  "model": "The teacher usually controls the topic and initiates exchanges. They may use imperatives, such as \"Sit down\", showing instrumental power. Teachers often use the Initiation-Response-Feedback (IRF) structure identified by Sinclair and Coulthard. The teacher may interrupt the student and decide who speaks. The student may use politeness and hedges, showing their lower status.",
+  "points": [
+   {
+    "label": "Teacher controls topic",
+    "kw": [
+     "topic",
+     "control",
+     "initiat"
+    ]
+   },
+   {
+    "label": "Imperatives / instrumental power",
+    "kw": [
+     "imperative",
+     "instrumental",
+     "command"
+    ]
+   },
+   {
+    "label": "IRF structure (Sinclair and Coulthard)",
+    "kw": [
+     "irf",
+     "sinclair",
+     "coulthard",
+     "feedback"
+    ]
+   },
+   {
+    "label": "Interrupts / allocates turns",
+    "kw": [
+     "interrupt",
+     "turn"
+    ]
+   },
+   {
+    "label": "Student politeness / hedges",
+    "kw": [
+     "polite",
+     "hedg",
+     "lower status"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l004",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Change",
+  "q": "Explain how technology has affected the English language.",
+  "model": "Technology creates new words, such as \"selfie\", \"emoji\" and \"googling\". Existing words gain new meanings, such as \"tweet\" and \"cloud\". Abbreviations and initialisms, such as \"LOL\" and \"BRB\", have spread from texting. Online communication blends speech and writing features, creating informal written language. The internet also spreads new words around the world very quickly.",
+  "points": [
+   {
+    "label": "New words (neologisms)",
+    "kw": [
+     "selfie",
+     "emoji",
+     "neologism",
+     "new word"
+    ]
+   },
+   {
+    "label": "New meanings for existing words",
+    "kw": [
+     "tweet",
+     "cloud",
+     "new meaning",
+     "broaden"
+    ]
+   },
+   {
+    "label": "Abbreviations / initialisms",
+    "kw": [
+     "abbreviat",
+     "initialism",
+     "lol",
+     "acronym"
+    ]
+   },
+   {
+    "label": "Blend of speech and writing",
+    "kw": [
+     "speech",
+     "spoken",
+     "informal"
+    ]
+   },
+   {
+    "label": "Spreads quickly worldwide",
+    "kw": [
+     "quickly",
+     "global",
+     "spread",
+     "worldwide"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l005",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "Compare nativist and interactionist theories of child language acquisition.",
+  "model": "Nativists, such as Chomsky, argue children are born with a Language Acquisition Device that contains universal grammar. Evidence includes overgeneralisations like \"I goed\" and the speed of learning. Interactionists, such as Bruner, argue interaction with caregivers is essential, through the Language Acquisition Support System. Cases like Genie, who was isolated and never fully acquired grammar, support the importance of interaction. Many linguists now combine both views, seeing an innate ability that needs interaction to develop.",
+  "points": [
+   {
+    "label": "Chomsky: LAD / universal grammar",
+    "kw": [
+     "chomsky",
+     "lad",
+     "universal grammar"
+    ]
+   },
+   {
+    "label": "Evidence: overgeneralisation / speed",
+    "kw": [
+     "overgeneralis",
+     "goed",
+     "speed",
+     "quick"
+    ]
+   },
+   {
+    "label": "Bruner: LASS / caregivers",
+    "kw": [
+     "bruner",
+     "lass",
+     "caregiver"
+    ]
+   },
+   {
+    "label": "Genie case study / critical period",
+    "kw": [
+     "genie",
+     "critical period"
+    ]
+   },
+   {
+    "label": "Combined view",
+    "kw": [
+     "both",
+     "combin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l006",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Gender",
+  "q": "Explain the deficit, dominance and difference models of language and gender.",
+  "model": "The deficit model, associated with Lakoff, suggested women's language is weaker, using hedges and tag questions. The dominance model, supported by Zimmerman and West, argues that language differences reflect male power, such as men interrupting more. The difference model, associated with Tannen, says men and women have different but equal styles, like report talk and rapport talk. Critics such as Cameron argue these models exaggerate gender differences. Modern research focuses on context and the diversity model.",
+  "points": [
+   {
+    "label": "Deficit: Lakoff",
+    "kw": [
+     "deficit",
+     "lakoff"
+    ]
+   },
+   {
+    "label": "Dominance: Zimmerman and West",
+    "kw": [
+     "dominance",
+     "zimmerman"
+    ]
+   },
+   {
+    "label": "Difference: Tannen / report vs rapport",
+    "kw": [
+     "difference",
+     "tannen",
+     "rapport"
+    ]
+   },
+   {
+    "label": "Cameron critique",
+    "kw": [
+     "cameron",
+     "myth"
+    ]
+   },
+   {
+    "label": "Context / diversity model",
+    "kw": [
+     "context",
+     "diversity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l007",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Change",
+  "q": "Explain how English developed from Old English to Modern English.",
+  "model": "Old English (c.450–1100) was brought by Anglo-Saxon invaders and was highly inflected. After the Norman Conquest of 1066, many French words entered English, especially in law and government. Middle English lost most inflections, relying more on word order. The Great Vowel Shift (c.1400–1700) changed the pronunciation of long vowels. Caxton's printing press and later dictionaries such as Johnson's helped standardise Early Modern English.",
+  "points": [
+   {
+    "label": "Old English from Anglo-Saxons / inflected",
+    "kw": [
+     "old english",
+     "anglo-saxon",
+     "inflect"
+    ]
+   },
+   {
+    "label": "Norman Conquest 1066 / French words",
+    "kw": [
+     "1066",
+     "norman",
+     "french"
+    ]
+   },
+   {
+    "label": "Middle English loses inflections / word order",
+    "kw": [
+     "middle english",
+     "word order"
+    ]
+   },
+   {
+    "label": "Great Vowel Shift",
+    "kw": [
+     "great vowel shift",
+     "vowel"
+    ]
+   },
+   {
+    "label": "Printing press / dictionaries standardise",
+    "kw": [
+     "caxton",
+     "printing",
+     "johnson",
+     "dictionar",
+     "standardis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l008",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Pragmatics",
+  "q": "Explain Grice's cooperative principle and what happens when maxims are flouted.",
+  "model": "Grice argued that conversation is cooperative and follows four maxims: quantity (say enough), quality (be truthful), relation (be relevant) and manner (be clear). When a speaker flouts a maxim deliberately, the listener looks for an implied meaning, called an implicature. For example, saying \"Lovely weather!\" in a storm flouts quality to create sarcasm. Violating a maxim secretly, such as lying, misleads the listener. Flouting is common in humour and politeness.",
+  "points": [
+   {
+    "label": "Cooperative principle",
+    "kw": [
+     "cooperative",
+     "co-operative"
+    ]
+   },
+   {
+    "label": "Four maxims: quantity, quality, relation, manner",
+    "kw": [
+     "quantity",
+     "quality",
+     "relation",
+     "manner"
+    ]
+   },
+   {
+    "label": "Flouting → implicature",
+    "kw": [
+     "flout",
+     "implicature"
+    ]
+   },
+   {
+    "label": "Example: sarcasm",
+    "kw": [
+     "sarcas",
+     "irony",
+     "weather",
+     "example"
+    ]
+   },
+   {
+    "label": "Violating = misleading",
+    "kw": [
+     "violat",
+     "lie",
+     "mislead"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l009",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Frameworks",
+  "q": "Explain how you would analyse the lexis and semantics of an advertisement.",
+  "model": "Identify the semantic fields, such as luxury or health, and how they create a positive image. Look for positive and emotive adjectives, superlatives and intensifiers. Consider connotations of key words and any neologisms or brand names. Note the use of pronouns, such as \"you\", which create synthetic personalisation. Link each feature to the advert's purpose of persuading the audience to buy.",
+  "points": [
+   {
+    "label": "Semantic fields",
+    "kw": [
+     "semantic field"
+    ]
+   },
+   {
+    "label": "Adjectives / superlatives / intensifiers",
+    "kw": [
+     "adjective",
+     "superlative",
+     "intensifier"
+    ]
+   },
+   {
+    "label": "Connotations / neologisms",
+    "kw": [
+     "connotation",
+     "neologism"
+    ]
+   },
+   {
+    "label": "Pronouns / synthetic personalisation",
+    "kw": [
+     "pronoun",
+     "synthetic",
+     "you"
+    ]
+   },
+   {
+    "label": "Link to purpose / audience",
+    "kw": [
+     "purpose",
+     "persua",
+     "audience"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l010",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Child language",
+  "q": "Evaluate the role of child-directed speech in language acquisition.",
+  "model": "Child-directed speech (CDS) involves simplified vocabulary, higher pitch, repetition and expanded responses. Interactionists such as Bruner argue it supports learning by scaffolding language. Studies show that expansions and recasts can help children learn grammar. However, CDS is not universal; in some cultures, such as those studied by Schieffelin, adults rarely address babies directly, yet children still learn language. This suggests CDS helps but is not essential, supporting a nativist element.",
+  "points": [
+   {
+    "label": "Features of CDS",
+    "kw": [
+     "pitch",
+     "repetition",
+     "simplif",
+     "expansion"
+    ]
+   },
+   {
+    "label": "Bruner / scaffolding",
+    "kw": [
+     "bruner",
+     "scaffold"
+    ]
+   },
+   {
+    "label": "Expansions / recasts help grammar",
+    "kw": [
+     "recast",
+     "expansion"
+    ]
+   },
+   {
+    "label": "Not universal: Schieffelin / other cultures",
+    "kw": [
+     "universal",
+     "culture",
+     "schieffelin",
+     "papua",
+     "kaluli"
+    ]
+   },
+   {
+    "label": "Helpful but not essential / nativist element",
+    "kw": [
+     "not essential",
+     "helps",
+     "nativist",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l011",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Variation",
+  "q": "Explain the factors that influence a person's idiolect.",
+  "model": "A person's idiolect is shaped by their region, which affects accent and dialect. Social class and education can affect use of Standard English and prestige forms. Age influences vocabulary, as younger speakers may use more slang. Occupation introduces jargon. Gender, ethnicity and the groups people belong to, such as friendship groups, also shape their language through accommodation.",
+  "points": [
+   {
+    "label": "Region: accent and dialect",
+    "kw": [
+     "region",
+     "accent",
+     "dialect"
+    ]
+   },
+   {
+    "label": "Class and education",
+    "kw": [
+     "class",
+     "education"
+    ]
+   },
+   {
+    "label": "Age and slang",
+    "kw": [
+     "age",
+     "slang"
+    ]
+   },
+   {
+    "label": "Occupation: jargon",
+    "kw": [
+     "occupation",
+     "jargon"
+    ]
+   },
+   {
+    "label": "Gender / ethnicity / groups / accommodation",
+    "kw": [
+     "gender",
+     "ethnic",
+     "group",
+     "accommodat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l012",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Power",
+  "q": "Evaluate the use of language for persuasion in political speeches.",
+  "model": "Politicians use influential power to persuade audiences. They use inclusive pronouns such as \"we\" to create unity. Rhetorical devices include the rule of three, antithesis and rhetorical questions. Emotive lexis and appeals to shared values build pathos. However, audiences may recognise manipulative techniques, and effectiveness depends on the speaker's credibility (ethos) and context.",
+  "points": [
+   {
+    "label": "Influential power",
+    "kw": [
+     "influential"
+    ]
+   },
+   {
+    "label": "Inclusive pronouns (\"we\")",
+    "kw": [
+     "pronoun",
+     "we",
+     "inclusive"
+    ]
+   },
+   {
+    "label": "Rhetorical devices: tricolon / antithesis",
+    "kw": [
+     "three",
+     "tricolon",
+     "antithesis",
+     "rhetorical"
+    ]
+   },
+   {
+    "label": "Emotive language / pathos",
+    "kw": [
+     "emotive",
+     "pathos"
+    ]
+   },
+   {
+    "label": "Evaluation: credibility / ethos / context",
+    "kw": [
+     "ethos",
+     "credib",
+     "context",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l013",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Change",
+  "q": "Evaluate attitudes towards language change.",
+  "model": "Prescriptivists, such as John Humphrys, see language change as decline and criticise new forms like text speak. Descriptivists, such as Jean Aitchison and David Crystal, argue that change is natural and neither good nor bad. Aitchison described three prescriptivist metaphors: the damp spoon, the crumbling castle and the infectious disease. Crystal argued text speak shows creativity rather than decline. Most linguists take a descriptivist view, though concerns about clarity and standard forms remain in education.",
+  "points": [
+   {
+    "label": "Prescriptivists see decline (e.g. Humphrys)",
+    "kw": [
+     "prescripti",
+     "decline",
+     "humphrys"
+    ]
+   },
+   {
+    "label": "Descriptivists see change as natural (Aitchison / Crystal)",
+    "kw": [
+     "descripti",
+     "natural"
+    ]
+   },
+   {
+    "label": "Aitchison's three metaphors",
+    "kw": [
+     "damp spoon",
+     "crumbling castle",
+     "infectious disease"
+    ]
+   },
+   {
+    "label": "Crystal: text speak is creative",
+    "kw": [
+     "crystal",
+     "creativ",
+     "text"
+    ]
+   },
+   {
+    "label": "Balanced judgement / education",
+    "kw": [
+     "education",
+     "however",
+     "judgement",
+     "most linguists"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l014",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Frameworks",
+  "q": "Explain how grammar can create meaning and effect in a text.",
+  "model": "Sentence types, such as declaratives, imperatives and interrogatives, create different functions, like giving commands or asking questions. Sentence structure, such as simple sentences, can create emphasis, while complex sentences add detail. The use of passive voice can hide the agent, for example to avoid blame. Modal verbs such as \"must\" and \"might\" show certainty or obligation. Tense and aspect can create immediacy or reflection.",
+  "points": [
+   {
+    "label": "Sentence functions: declarative / imperative / interrogative",
+    "kw": [
+     "declarative",
+     "imperative",
+     "interrogative"
+    ]
+   },
+   {
+    "label": "Simple vs complex structures",
+    "kw": [
+     "simple",
+     "complex"
+    ]
+   },
+   {
+    "label": "Passive voice hides agent",
+    "kw": [
+     "passive",
+     "agent"
+    ]
+   },
+   {
+    "label": "Modal verbs: certainty / obligation",
+    "kw": [
+     "modal"
+    ]
+   },
+   {
+    "label": "Tense / aspect",
+    "kw": [
+     "tense",
+     "aspect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l015",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Gender",
+  "q": "Explain how language can represent gender in texts.",
+  "model": "Texts can represent gender through lexical asymmetry, such as \"bachelor\" having positive connotations while \"spinster\" is negative. Marked forms like \"female doctor\" suggest the default is male. Semantic derogation means words for women, such as \"mistress\", have become negative. Generic \"he\" or \"man\" can exclude women. However, gender-neutral language, such as \"firefighter\" and singular \"they\", has increased.",
+  "points": [
+   {
+    "label": "Lexical asymmetry (bachelor / spinster)",
+    "kw": [
+     "bachelor",
+     "spinster",
+     "asymmetr"
+    ]
+   },
+   {
+    "label": "Marked forms (female doctor)",
+    "kw": [
+     "marked",
+     "female doctor",
+     "lady"
+    ]
+   },
+   {
+    "label": "Semantic derogation (mistress)",
+    "kw": [
+     "derogat",
+     "mistress",
+     "pejorat"
+    ]
+   },
+   {
+    "label": "Generic \"he\" / \"man\"",
+    "kw": [
+     "generic",
+     "mankind",
+     "he"
+    ]
+   },
+   {
+    "label": "Gender-neutral language now",
+    "kw": [
+     "neutral",
+     "firefighter",
+     "they"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l016",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Variation",
+  "q": "Explain how social networks and community can influence language use, using a named study.",
+  "model": "Lesley Milroy's study of Belfast found that people in dense, multiplex social networks kept more local, non-standard features. People with close ties reinforce shared ways of speaking. Those with looser networks, often through work outside the area, used more standard forms. This shows that group identity and covert prestige can preserve dialects. It suggests social networks can be more important than social class in explaining variation.",
+  "points": [
+   {
+    "label": "Milroy's Belfast study",
+    "kw": [
+     "milroy",
+     "belfast"
+    ]
+   },
+   {
+    "label": "Dense / multiplex networks keep local features",
+    "kw": [
+     "dense",
+     "multiplex",
+     "close"
+    ]
+   },
+   {
+    "label": "Looser networks → more standard forms",
+    "kw": [
+     "loose",
+     "standard"
+    ]
+   },
+   {
+    "label": "Group identity / covert prestige",
+    "kw": [
+     "identity",
+     "covert",
+     "solidarity"
+    ]
+   },
+   {
+    "label": "Networks vs social class",
+    "kw": [
+     "class"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l017",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "Explain the features of spontaneous speech.",
+  "model": "Spontaneous speech is unplanned, so it contains non-fluency features such as fillers (\"um\", \"er\") and pauses. Speakers make false starts and self-corrections. Conversation often includes overlaps and interruptions. Speakers use backchannelling, like \"yeah\" and \"mm\", to show they are listening. Elision and contractions, like \"gonna\", are common, and sentences are often loosely structured.",
+  "points": [
+   {
+    "label": "Fillers and pauses",
+    "kw": [
+     "filler",
+     "pause",
+     "um"
+    ]
+   },
+   {
+    "label": "False starts / self-corrections",
+    "kw": [
+     "false start",
+     "self-correct",
+     "repair"
+    ]
+   },
+   {
+    "label": "Overlaps / interruptions",
+    "kw": [
+     "overlap",
+     "interrupt"
+    ]
+   },
+   {
+    "label": "Backchannelling",
+    "kw": [
+     "backchannel",
+     "back-channel"
+    ]
+   },
+   {
+    "label": "Elision / contractions / loose structure",
+    "kw": [
+     "elision",
+     "contraction",
+     "gonna"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l018",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Child language",
+  "q": "Explain how children develop literacy skills (reading and writing).",
+  "model": "Children learn to read using phonics, linking letters to sounds, and look-and-say methods. Early writing moves from scribbles to letter-like shapes, then to phonetic spellings such as \"wos\" for \"was\". Kroll's stages describe writing moving from preparation through consolidation to integration. Children's spelling errors, such as omission or substitution, are often logical. Reading schemes and interaction with adults support their development.",
+  "points": [
+   {
+    "label": "Phonics / look-and-say",
+    "kw": [
+     "phonics",
+     "look and say",
+     "look-and-say"
+    ]
+   },
+   {
+    "label": "Scribbles to letters to phonetic spelling",
+    "kw": [
+     "scribbl",
+     "phonetic"
+    ]
+   },
+   {
+    "label": "Kroll's stages",
+    "kw": [
+     "kroll",
+     "consolidation",
+     "integration"
+    ]
+   },
+   {
+    "label": "Logical spelling errors",
+    "kw": [
+     "error",
+     "omission",
+     "substitution"
+    ]
+   },
+   {
+    "label": "Reading schemes / adult support",
+    "kw": [
+     "reading scheme",
+     "adult",
+     "parent",
+     "support"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s042",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frameworks",
+  "q": "What is the term for the relationship between words with similar meanings?",
+  "model": "Synonymy",
+  "points": [
+   {
+    "label": "Synonymy",
+    "kw": [
+     "synonym"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s043",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Change",
+  "q": "What is the term for a word's meaning becoming more general over time, e.g. \"holiday\"?",
+  "model": "Broadening",
+  "points": [
+   {
+    "label": "Broadening",
+    "kw": [
+     "broaden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s044",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Child language",
+  "q": "What is the term for a child using a word too narrowly, e.g. \"car\" only for the family car?",
+  "model": "Underextension",
+  "points": [
+   {
+    "label": "Underextension",
+    "kw": [
+     "underextension",
+     "under-extension"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s045",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Change",
+  "q": "What is the term for a word formed by combining parts of two words, such as \"brunch\"?",
+  "model": "A blend",
+  "points": [
+   {
+    "label": "Blend",
+    "kw": [
+     "blend"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-s046",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Variation",
+  "q": "What is the term for switching between two languages or varieties in conversation?",
+  "model": "Code-switching",
+  "points": [
+   {
+    "label": "Code-switching",
+    "kw": [
+     "code-switch",
+     "code switch",
+     "codeswitch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m031",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Variation",
+  "q": "What is Multicultural London English (MLE)?",
+  "model": "A variety of English that has developed among young people in London, influenced by many ethnic groups and languages, with features like \"innit\" and \"man\" as a pronoun.",
+  "points": [
+   {
+    "label": "Young Londoners / multicultural influences",
+    "kw": [
+     "london",
+     "young",
+     "multicultural",
+     "ethnic"
+    ]
+   },
+   {
+    "label": "Features (innit / man / new quotatives)",
+    "kw": [
+     "innit",
+     "man",
+     "this is me",
+     "feature"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m032",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Power",
+  "q": "What is the difference between a declarative, an interrogative and an imperative?",
+  "model": "A declarative makes a statement, an interrogative asks a question, and an imperative gives a command.",
+  "points": [
+   {
+    "label": "Declarative: statement",
+    "kw": [
+     "statement"
+    ]
+   },
+   {
+    "label": "Interrogative: question; imperative: command",
+    "kw": [
+     "question",
+     "command"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m033",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Pragmatics",
+  "q": "What is the difference between deixis and anaphoric reference?",
+  "model": "Deixis refers to words like \"here\", \"now\" or \"that\" whose meaning depends on context; anaphoric reference refers back to something already mentioned, like a pronoun.",
+  "points": [
+   {
+    "label": "Deixis: depends on context",
+    "kw": [
+     "context",
+     "here",
+     "point"
+    ]
+   },
+   {
+    "label": "Anaphoric: refers back",
+    "kw": [
+     "refer back",
+     "refers back",
+     "already",
+     "earlier",
+     "previous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-m034",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Change",
+  "q": "How has political correctness affected language?",
+  "model": "It has encouraged replacing terms seen as offensive or exclusive with neutral alternatives, e.g. \"chairperson\" for \"chairman\" and \"disabled person\" changes, reflecting changing social attitudes.",
+  "points": [
+   {
+    "label": "Replace offensive / exclusive terms",
+    "kw": [
+     "offensive",
+     "exclu",
+     "replace",
+     "avoid"
+    ]
+   },
+   {
+    "label": "Examples / changing attitudes",
+    "kw": [
+     "chairperson",
+     "firefighter",
+     "attitude",
+     "neutral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l019",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Power",
+  "q": "Explain how language is used to show power in the workplace.",
+  "model": "Managers may use imperatives and modal verbs, such as \"You must finish this today\", showing instrumental power. They often control the topic and the length of meetings. Job titles and terms of address, such as using \"Sir\" or first names, show hierarchy. Subordinates may use politeness strategies and hedges to avoid threatening their manager's face. Occupational jargon can also exclude outsiders and show group membership.",
+  "points": [
+   {
+    "label": "Imperatives / modal verbs",
+    "kw": [
+     "imperative",
+     "modal",
+     "must"
+    ]
+   },
+   {
+    "label": "Control of topic / meetings",
+    "kw": [
+     "topic",
+     "control",
+     "meeting"
+    ]
+   },
+   {
+    "label": "Terms of address / hierarchy",
+    "kw": [
+     "address",
+     "title",
+     "hierarch",
+     "sir"
+    ]
+   },
+   {
+    "label": "Politeness / hedges by subordinates",
+    "kw": [
+     "polite",
+     "hedg",
+     "face"
+    ]
+   },
+   {
+    "label": "Jargon / group membership",
+    "kw": [
+     "jargon",
+     "exclu",
+     "member"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englang-alevel-l020",
+  "subject": "englang",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Change",
+  "q": "Explain how English has become a global language and its effects.",
+  "model": "English spread through British colonialism and later the economic and cultural power of the USA. It is now used as a lingua franca in business, science, aviation and the internet. Kachru's circles model describes inner-circle, outer-circle and expanding-circle countries. New varieties, such as Singlish and Indian English, have developed. Some worry this threatens minority languages, while others see \"World Englishes\" as enriching the language.",
+  "points": [
+   {
+    "label": "Spread through colonialism / US power",
+    "kw": [
+     "colonial",
+     "empire",
+     "usa",
+     "america"
+    ]
+   },
+   {
+    "label": "Lingua franca: business / internet",
+    "kw": [
+     "lingua franca",
+     "business",
+     "internet",
+     "science"
+    ]
+   },
+   {
+    "label": "Kachru's circles",
+    "kw": [
+     "kachru",
+     "circle"
+    ]
+   },
+   {
+    "label": "New varieties: Singlish / Indian English",
+    "kw": [
+     "singlish",
+     "indian english",
+     "variet",
+     "world englishes"
+    ]
+   },
+   {
+    "label": "Threat to minority languages vs enrichment",
+    "kw": [
+     "minority",
+     "threat",
+     "enrich"
+    ]
+   }
+  ]
+ },
+ {
   "id": "englit-alevel-s001",
   "subject": "englit",
   "level": "alevel",
