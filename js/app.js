@@ -36,7 +36,12 @@
   const daysAgo = n => { const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()-n); return d; };
   // developer mode (see DEV_HASH below) lifts the one-run-per-subject-per-day limit
   const devMode = () => store.get('dev', false) === true;
-  const playedToday = c => !devMode() && store.get('played_'+courseKey(c), '') === today();
+  // each course gets PLAYS runs per day; the day's high score is the best of them
+  const PLAYS = 3;
+  const playsUsed = c => { const v=store.get('played_'+courseKey(c), null); if(!v) return 0; if(typeof v==='string') return v===today()?1:0; return v.d===today()?v.n:0; };
+  const playsLeft = c => devMode() ? Infinity : Math.max(0, PLAYS - playsUsed(c));
+  const playedToday = c => playsLeft(c) <= 0;
+  const usePlay = c => store.set('played_'+courseKey(c), {d:today(), n:playsUsed(c)+1});
   const untilMidnight = () => { const d=new Date(), m=new Date(d); m.setHours(24,0,0,0); const mins=Math.ceil((m-d)/60000); return mins>=60 ? Math.floor(mins/60)+'h '+(mins%60)+'m' : mins+'m'; };
   const nextRun = () => 'at 00:00 (in '+untilMidnight()+')'; // runs reset at local midnight each day, not 24h after the last run
   const visTotal = t => 10000*(1-Math.exp(-t/6000)); // unlimited score -> 0..10000 progress for the scene
@@ -106,7 +111,7 @@
   let livePrices = null;
   const loadPrices = () => livePrices || (livePrices = api('prices').then(d => { Object.keys(d).forEach(k => { if(d[k] && PLANS[k]) PLANS[k].price = d[k]; }); }).catch(()=>{}));
   function openPlans(reason){ const ac=account(), b=billing(); $('#planReason').textContent = reason || 'Play more subjects every day.';
-    $('#planCards').innerHTML = Object.entries(PLANS).map(([k,p])=>'<div class="plan-card'+(k===ac.plan?' current':'')+'"><h3>'+p.name+'</h3><div class="price" data-price="'+k+'">'+esc(p.price)+'</div><p>'+(p.limit===Infinity?'Unlimited subjects':p.limit+' subject'+(p.limit>1?'s':''))+'</p><p class="hint">One run per subject per day · all question lengths</p>'
+    $('#planCards').innerHTML = Object.entries(PLANS).map(([k,p])=>'<div class="plan-card'+(k===ac.plan?' current':'')+'"><h3>'+p.name+'</h3><div class="price" data-price="'+k+'">'+esc(p.price)+'</div><p>'+(p.limit===Infinity?'Unlimited subjects':p.limit+' subject'+(p.limit>1?'s':''))+'</p><p class="hint">'+PLAYS+' plays per subject per day · best score counts</p>'
       +(k===ac.plan?'<button class="btn ghost" disabled>Current plan</button>'
         : k==='free'?(ac.plan!=='free'?'<button class="btn ghost" data-manage="1">Cancel in portal</button>':'')
         : '<button class="btn" data-buy="'+k+'">'+(ac.plan!=='free'?'Switch to ':'Choose ')+p.name+'</button>')+'</div>').join('');
@@ -203,9 +208,10 @@
       goStep('stepLevel'); }); }
   $$('.lvl').forEach(b => b.onclick = () => { if(b.classList.contains('soon')){ toast(LEVELS[b.dataset.level]+' '+SUBJ[pick.subj].name+' is coming soon'); return; } SFX.click(); pick.level=b.dataset.level; delete pick.board; goStep('stepBoard'); renderBoards(); });
   function renderBoards(){ $$('.brd').forEach(b => { const c={...pick, board:b.dataset.board}, n=bankFor(c).length, locked=playedToday(c);
-      b.classList.toggle('locked', locked); b.querySelector('.brd-info').textContent = locked ? '✓ Played today · new run '+nextRun() : n+' questions'; }); }
+      b.classList.toggle('locked', locked); const left=playsLeft(c); b.querySelector('.brd-info').textContent = !n ? 'Not offered by this board' : locked ? '✓ All '+PLAYS+' plays used · new plays '+nextRun() : n+' questions · '+(left===Infinity?'unlimited plays':left+' of '+PLAYS+' plays left today'); b.classList.toggle('soon', !n); }); }
   $$('.brd').forEach(b => b.onclick = async () => { const c={...pick, board:b.dataset.board}; await whenVerified();
-    if(playedToday(c)){ toast('Already played today — new run '+nextRun()); return; }
+    if(!bankFor(c).length){ toast(SUBJ[c.subj].name+' '+LEVELS[c.level]+' is not offered by '+BOARDS[c.board]); return; }
+    if(playedToday(c)){ toast('All '+PLAYS+' plays used today — new plays '+nextRun()); return; }
     if(!canPlay(c)){ const ac=account(), lim=PLANS[ac.plan].limit;
       if(ac.courses.length >= lim){ openPlans('Your '+PLANS[ac.plan].name+' plan includes '+lim+' subject'+(lim>1?'s':'')+'. Upgrade to add '+courseName(c)+'.'); return; }
       if(!confirm('Add '+courseName(c)+' to your plan?'+(lim===1?' On the Free plan this will be your only subject.':' You\'ll have '+(lim-ac.courses.length-1)+' slot(s) left.'))) return;
@@ -241,7 +247,7 @@
   function startGame(c){
     stopGame(); const subj=c.subj;
     S = {subj, level:c.level, board:c.board, len:'short', queues:{}, qs:[], i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
-    store.set('played_'+courseKey(c), today()); // the day's attempt is used as soon as a run starts
+    usePlay(c); S.play = playsUsed(c); // a play is used as soon as a run starts
     setTheme(subj);
     $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = LEVELS[c.level]+' · '+BOARDS[c.board]+' · '+SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
     $('#hudScore').textContent = '0'; $('#hudTier').textContent = '—'; $('#hudTier').style.color=''; setStreak();
@@ -252,7 +258,7 @@
     requestAnimationFrame(() => { vis = Visuals.create(subj, $('#stage')); vis.streak(0); updateStats(); statsTimer = setInterval(updateStats, 150); intro(); });
   }
   function intro(){
-    const el=$('#intro'), c=$('#introCount'); $('#introGame').textContent = SUBJ[S.subj].game; toast('Keep going until you miss one — one run per subject per day!'); el.classList.add('show');
+    const el=$('#intro'), c=$('#introCount'); $('#introGame').textContent = SUBJ[S.subj].game; toast(devMode()?'Dev mode — unlimited plays':'Play '+S.play+' of '+PLAYS+' today — your best run counts!'); el.classList.add('show');
     const seq=['3','2','1','GO!']; seq.forEach((n,i) => introTimers.push(setTimeout(() => { c.textContent=n; restartAnim(c); c.classList.add('tick'); n==='GO!'?SFX.submit():SFX.tick(); }, i*650)));
     introTimers.push(setTimeout(() => { el.classList.remove('show'); nextQ(); }, seq.length*650));
   }
@@ -303,7 +309,7 @@
     const mile = vis ? vis.award(r.score, visTotal(S.total)) : null;
     const fv=$('#fbView'); fv.style.setProperty('--tc', TC[r.score]);
     $('#fbScore').textContent=r.score; $('#fbTier').textContent=tier; $('#fbPts').textContent='+'+fmt(pts)+' pts · total '+fmt(S.total);
-    $('#fbNote').textContent=(S.over?'❌ Missed it — that ends today\'s run. ':'')+(timedOut?(ans?'⏱ Time up — auto-submitted. ':'⏱ Time up! '):'')+(r.note||'');
+    $('#fbNote').textContent=(S.over?'❌ Missed it — that ends this run. ':'')+(timedOut?(ans?'⏱ Time up — auto-submitted. ':'⏱ Time up! '):'')+(r.note||'');
     $('#fbHit').innerHTML = r.hits.length ? r.hits.map((h,i)=>'<span class="mtag hit" style="animation-delay:'+(i*70)+'ms">✔ '+esc(h)+'</span>').join('') : '<span class="mtag none">—</span>';
     $('#fbMiss').innerHTML = r.missed.length ? r.missed.map((h,i)=>'<span class="mtag miss" style="animation-delay:'+(i*70)+'ms">✘ '+esc(h)+'</span>').join('') : '<span class="mtag hit">Nothing — flawless!</span>';
     $('#fbModel').textContent=q.model;
@@ -324,15 +330,19 @@
     S.phase='done'; cancelAnimationFrame(timerRAF);
     const headline = vis ? vis.headline() : ''; stopGame();
     const tot=S.total, n=S.res.length, all=store.get('scores',[]), best=all.filter(r=>r.subj===S.subj&&r.level===S.level&&r.board===S.board).reduce((m,r)=>Math.max(m,r.total),0), isPB = tot>best && n>0;
-    if(n){ all.push({subj:S.subj,level:S.level,board:S.board,total:tot,n,date:today()}); all.sort((x,y)=>y.total-x.total); store.set('scores',all.slice(0,50)); }
-    const rank = n ? all.findIndex(r=>r.total===tot&&r.date===today()&&r.subj===S.subj)+1 : 0;
+    // one high-score entry per course per day: keep the best of the day's plays
+    const same = r => r.subj===S.subj&&r.level===S.level&&r.board===S.board&&r.date===today();
+    const prevToday = all.find(same), counts = n && (!prevToday || tot > prevToday.total);
+    if(counts){ const kept=all.filter(r=>!same(r)); kept.push({subj:S.subj,level:S.level,board:S.board,total:tot,n,date:today()}); kept.sort((x,y)=>y.total-x.total); all.length=0; all.push(...kept); store.set('scores',all.slice(0,50)); }
+    const rank = counts ? all.findIndex(same)+1 : 0, left = playsLeft(S);
     const hk='hist_'+S.subj+'_'+S.level+'_'+S.board, hist=store.get(hk,[]).concat([tot]).slice(-12); store.set(hk,hist);
     show('results'); SFX.fanfare();
-    $('#rTitle').textContent = courseName(S)+(S.len!=='short'?' · reached '+LEN[S.len].label+' questions':'')+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''));
+    $('#rTitle').textContent = courseName(S)+(S.len!=='short'?' · reached '+LEN[S.len].label+' questions':'')+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''))+(prevToday&&!counts?' · today\'s best is still '+fmt(prevToday.total):'');
     countUp($('#rTotal'),0,tot,1800);
     const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
-    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+(devMode()?' · dev mode: play again any time':' · next run '+nextRun());
+    $('#rHeadline').textContent=n+' question'+(n===1?'':'s')+' answered · '+SUBJ[S.subj].game+' reached '+headline+(devMode()?' · dev mode: play again any time':left>0?' · '+left+' play'+(left===1?'':'s')+' left today — best one counts':' · new plays '+nextRun());
+    const ag=$('#again'); ag.classList.toggle('hidden', !(left>0)); ag.textContent='↻ Play again'+(left===Infinity?'':' ('+left+' left)');
     const dd=daily(), du=S.dayUp; $('#rDaily').innerHTML = dd.current ? '🔥 <b>'+dd.current+'-day streak</b>'+(du ? (du.isBest?' · new best!':du.count>1?' · +1 today':' · started today') : ' · already counted today')+(dd.best>dd.current?' · best '+dd.best:'') : '';
     $('#rDaily').classList.toggle('hidden', !dd.current);
     $('#kAvg').textContent=Math.round(avg); $('#kPerfect').textContent=S.res.filter(r=>r.score===100).length; $('#kStreak').textContent=n; $('#kPB').textContent=fmt(Math.max(best,tot));
@@ -367,8 +377,9 @@
     if((e.key==='m'||e.key==='M') && document.activeElement!==$('#answer')) toggleMute();
   });
   $('#replay').addEventListener('click', () => { SFX.click(); goHome(); });
+  $('#again').addEventListener('click', () => { if(!S) return; const c={subj:S.subj,level:S.level,board:S.board}; if(playedToday(c)||!canPlay(c)){ goHome(); return; } SFX.click(); startGame(c); });
   $('#share').addEventListener('click', share);
-  function quit(){ if(!confirm('End this run? It still counts as today\'s go.')) return; if(S && S.res.length){ cancelAnimationFrame(timerRAF); finish(); } else goHome(); }
+  function quit(){ if(!confirm('End this run? It still uses one of today\'s '+PLAYS+' plays.')) return; if(S && S.res.length){ cancelAnimationFrame(timerRAF); finish(); } else goHome(); }
   $('#quit').addEventListener('click', quit);
   function toggleMute(){ const m=SFX.toggle(); $('#mute').textContent=m?'🔇':'🔊'; }
   $('#mute').addEventListener('click', toggleMute); $('#mute').textContent = SFX.muted ? '🔇' : '🔊';
