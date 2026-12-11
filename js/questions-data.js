@@ -39113,6 +39113,3552 @@ window.QUESTIONS = [
   ]
  },
  {
+  "id": "englit-gcse-s001",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "Who wrote Macbeth?",
+  "model": "William Shakespeare",
+  "points": [
+   {
+    "label": "Shakespeare",
+    "kw": [
+     "shakespeare"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s002",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "How many witches greet Macbeth on the heath?",
+  "model": "Three",
+  "points": [
+   {
+    "label": "Three",
+    "kw": [
+     "three",
+     "#3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s003",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "What title do the witches say Macbeth will gain, besides king?",
+  "model": "Thane of Cawdor",
+  "points": [
+   {
+    "label": "Thane of Cawdor",
+    "kw": [
+     "cawdor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s004",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "Which king does Macbeth murder?",
+  "model": "King Duncan",
+  "points": [
+   {
+    "label": "Duncan",
+    "kw": [
+     "duncan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s005",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "Whose ghost appears at Macbeth's banquet?",
+  "model": "Banquo's",
+  "points": [
+   {
+    "label": "Banquo",
+    "kw": [
+     "banquo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s006",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "Who kills Macbeth at the end of the play?",
+  "model": "Macduff",
+  "points": [
+   {
+    "label": "Macduff",
+    "kw": [
+     "macduff"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s007",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "A Christmas Carol",
+  "q": "Who wrote A Christmas Carol?",
+  "model": "Charles Dickens",
+  "points": [
+   {
+    "label": "Dickens",
+    "kw": [
+     "dickens"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s008",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "A Christmas Carol",
+  "q": "What is the name of Scrooge's dead business partner?",
+  "model": "Jacob Marley",
+  "points": [
+   {
+    "label": "Marley",
+    "kw": [
+     "marley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s009",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "A Christmas Carol",
+  "q": "How many spirits visit Scrooge after Marley's ghost?",
+  "model": "Three",
+  "points": [
+   {
+    "label": "Three",
+    "kw": [
+     "three",
+     "#3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s010",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "A Christmas Carol",
+  "q": "What is the name of Bob Cratchit's disabled son?",
+  "model": "Tiny Tim",
+  "points": [
+   {
+    "label": "Tiny Tim",
+    "kw": [
+     "tiny tim",
+     "tim"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s011",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "An Inspector Calls",
+  "q": "Who wrote An Inspector Calls?",
+  "model": "J.B. Priestley",
+  "points": [
+   {
+    "label": "Priestley",
+    "kw": [
+     "priestley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s012",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "An Inspector Calls",
+  "q": "What is the name of the young woman whose death the Inspector investigates?",
+  "model": "Eva Smith (also called Daisy Renton)",
+  "points": [
+   {
+    "label": "Eva Smith",
+    "kw": [
+     "eva",
+     "daisy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s013",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "An Inspector Calls",
+  "q": "In what year is An Inspector Calls set?",
+  "model": "1912",
+  "points": [
+   {
+    "label": "1912",
+    "kw": [
+     "#1912"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s014",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Jekyll and Hyde",
+  "q": "Who wrote The Strange Case of Dr Jekyll and Mr Hyde?",
+  "model": "Robert Louis Stevenson",
+  "points": [
+   {
+    "label": "Stevenson",
+    "kw": [
+     "stevenson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s015",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Romeo and Juliet",
+  "q": "In which Italian city is Romeo and Juliet set?",
+  "model": "Verona",
+  "points": [
+   {
+    "label": "Verona",
+    "kw": [
+     "verona"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s016",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Terms",
+  "q": "What is the term for a comparison using \"like\" or \"as\"?",
+  "model": "A simile",
+  "points": [
+   {
+    "label": "Simile",
+    "kw": [
+     "simile"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s017",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Terms",
+  "q": "What is the term for a speech by a character alone on stage revealing their thoughts?",
+  "model": "A soliloquy",
+  "points": [
+   {
+    "label": "Soliloquy",
+    "kw": [
+     "soliloquy",
+     "soliloquies"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s018",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "Which character says \"Out, damned spot!\"?",
+  "model": "Lady Macbeth",
+  "points": [
+   {
+    "label": "Lady Macbeth",
+    "kw": [
+     "lady macbeth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s019",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "What is the name of Banquo's son who escapes the murderers?",
+  "model": "Fleance",
+  "points": [
+   {
+    "label": "Fleance",
+    "kw": [
+     "fleance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s020",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "Which king was on the throne when Macbeth was first performed, and had an interest in witchcraft?",
+  "model": "King James I (James VI of Scotland)",
+  "points": [
+   {
+    "label": "James I",
+    "kw": [
+     "james"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s021",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "The witches say Macbeth cannot be harmed by anyone \"of woman born\". What is the twist?",
+  "model": "Macduff was born by Caesarean section (\"from his mother's womb untimely ripped\")",
+  "points": [
+   {
+    "label": "Caesarean / untimely ripped",
+    "kw": [
+     "caesarean",
+     "untimely",
+     "ripped",
+     "c-section"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s022",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "A Christmas Carol",
+  "q": "Which two children hide under the Ghost of Christmas Present's robe?",
+  "model": "Ignorance and Want",
+  "points": [
+   {
+    "label": "Ignorance",
+    "kw": [
+     "ignorance"
+    ]
+   },
+   {
+    "label": "Want",
+    "kw": [
+     "want"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s023",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "A Christmas Carol",
+  "q": "What is Scrooge's nephew called?",
+  "model": "Fred",
+  "points": [
+   {
+    "label": "Fred",
+    "kw": [
+     "fred"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s024",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "A Christmas Carol",
+  "q": "What is the name of Scrooge's first employer, who threw a Christmas party?",
+  "model": "Fezziwig",
+  "points": [
+   {
+    "label": "Fezziwig",
+    "kw": [
+     "fezziwig"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s025",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "A Christmas Carol",
+  "q": "What is the structure of A Christmas Carol divided into instead of chapters?",
+  "model": "Staves",
+  "points": [
+   {
+    "label": "Staves",
+    "kw": [
+     "stave"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s026",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "What is the Inspector's name?",
+  "model": "Inspector Goole",
+  "points": [
+   {
+    "label": "Goole",
+    "kw": [
+     "goole"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s027",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "Which Birling child had an affair with Eva and was the father of her child?",
+  "model": "Eric Birling",
+  "points": [
+   {
+    "label": "Eric",
+    "kw": [
+     "eric"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s028",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "Who is Sheila engaged to at the start of the play?",
+  "model": "Gerald Croft",
+  "points": [
+   {
+    "label": "Gerald",
+    "kw": [
+     "gerald"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s029",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "Which ship does Mr Birling call \"absolutely unsinkable\"?",
+  "model": "The Titanic",
+  "points": [
+   {
+    "label": "Titanic",
+    "kw": [
+     "titanic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s030",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Jekyll and Hyde",
+  "q": "What is the name of the lawyer who investigates Jekyll and Hyde?",
+  "model": "Mr Utterson",
+  "points": [
+   {
+    "label": "Utterson",
+    "kw": [
+     "utterson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s031",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Jekyll and Hyde",
+  "q": "Which MP does Hyde murder?",
+  "model": "Sir Danvers Carew",
+  "points": [
+   {
+    "label": "Carew",
+    "kw": [
+     "carew",
+     "danvers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s032",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Romeo and Juliet",
+  "q": "Who kills Mercutio?",
+  "model": "Tybalt",
+  "points": [
+   {
+    "label": "Tybalt",
+    "kw": [
+     "tybalt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s033",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Terms",
+  "q": "What is iambic pentameter?",
+  "model": "A line of verse with ten syllables in five pairs, each unstressed then stressed",
+  "points": [
+   {
+    "label": "Ten syllables / five iambs",
+    "kw": [
+     "ten",
+     "10",
+     "five",
+     "5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s034",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macbeth",
+  "q": "What does Macbeth call life in his \"Tomorrow, and tomorrow\" speech: \"a tale told by an…\"?",
+  "model": "Idiot",
+  "points": [
+   {
+    "label": "Idiot",
+    "kw": [
+     "idiot"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s035",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macbeth",
+  "q": "Who says \"Fair is foul, and foul is fair\"?",
+  "model": "The witches",
+  "points": [
+   {
+    "label": "Witches",
+    "kw": [
+     "witch",
+     "weird sisters"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s036",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macbeth",
+  "q": "What is the term for the belief that kings are appointed by God?",
+  "model": "The Divine Right of Kings",
+  "points": [
+   {
+    "label": "Divine Right",
+    "kw": [
+     "divine right"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s037",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "A Christmas Carol",
+  "q": "What is the name of the cheerful charity the gentlemen collect for, which Scrooge suggests prisons and workhouses instead of?",
+  "model": "Provision for the poor (the poor and destitute)",
+  "points": [
+   {
+    "label": "Poor / destitute",
+    "kw": [
+     "poor",
+     "destitute"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s038",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "An Inspector Calls",
+  "q": "What does Mrs Birling refuse Eva from her committee?",
+  "model": "Help (charity) from the Brumley Women's Charity Organisation",
+  "points": [
+   {
+    "label": "Charity / help",
+    "kw": [
+     "charity",
+     "help",
+     "money"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s039",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "An Inspector Calls",
+  "q": "What political view does the Inspector represent?",
+  "model": "Socialism (collective responsibility)",
+  "points": [
+   {
+    "label": "Socialism",
+    "kw": [
+     "socialis",
+     "collective"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s040",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Jekyll and Hyde",
+  "q": "In which year was Jekyll and Hyde published?",
+  "model": "1886",
+  "points": [
+   {
+    "label": "1886",
+    "kw": [
+     "#1886"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s041",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Power and Conflict",
+  "q": "Who wrote \"Ozymandias\"?",
+  "model": "Percy Bysshe Shelley",
+  "points": [
+   {
+    "label": "Shelley",
+    "kw": [
+     "shelley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s042",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Power and Conflict",
+  "q": "Who wrote \"London\"?",
+  "model": "William Blake",
+  "points": [
+   {
+    "label": "Blake",
+    "kw": [
+     "blake"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s043",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Power and Conflict",
+  "q": "Which poem by Simon Armitage describes a soldier haunted by killing a looter?",
+  "model": "\"Remains\"",
+  "points": [
+   {
+    "label": "Remains",
+    "kw": [
+     "remains"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s044",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Conflict poetry",
+  "q": "Who wrote \"Exposure\", set in the trenches of WW1?",
+  "model": "Wilfred Owen",
+  "points": [
+   {
+    "label": "Owen",
+    "kw": [
+     "owen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m001",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "What do the witches predict for Banquo?",
+  "model": "That he will be \"lesser than Macbeth, and greater\" and that his descendants will be kings, though he will not be king himself.",
+  "points": [
+   {
+    "label": "His descendants will be kings",
+    "kw": [
+     "descendant",
+     "children",
+     "sons",
+     "heirs",
+     "get kings"
+    ]
+   },
+   {
+    "label": "He will not be king",
+    "kw": [
+     "not be king",
+     "not king",
+     "won't be king",
+     "never"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m002",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "How does Lady Macbeth persuade Macbeth to kill Duncan?",
+  "model": "She questions his manhood, calling him a coward, and tells him she would kill her own baby rather than break such a promise.",
+  "points": [
+   {
+    "label": "Questions his manhood / calls him a coward",
+    "kw": [
+     "man",
+     "coward"
+    ]
+   },
+   {
+    "label": "Baby / promise",
+    "kw": [
+     "baby",
+     "babe",
+     "promise",
+     "sworn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m003",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "A Christmas Carol",
+  "q": "What is Scrooge like at the start of the novella?",
+  "model": "He is mean, cold and miserly, described as \"a squeezing, wrenching, grasping, scraping, clutching, covetous old sinner\", who hates Christmas.",
+  "points": [
+   {
+    "label": "Mean / miserly",
+    "kw": [
+     "mean",
+     "miser",
+     "greedy",
+     "tight",
+     "covetous",
+     "grasping"
+    ]
+   },
+   {
+    "label": "Cold / isolated / hates Christmas",
+    "kw": [
+     "cold",
+     "solitary",
+     "alone",
+     "humbug",
+     "hates christmas",
+     "isolat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m004",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "A Christmas Carol",
+  "q": "What does the Ghost of Christmas Past show Scrooge?",
+  "model": "His lonely childhood at school, his kind employer Fezziwig, and his former fiancée Belle leaving him because he loved money more.",
+  "points": [
+   {
+    "label": "Lonely childhood",
+    "kw": [
+     "child",
+     "school",
+     "lonely"
+    ]
+   },
+   {
+    "label": "Fezziwig / Belle",
+    "kw": [
+     "fezziwig",
+     "belle"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m005",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "An Inspector Calls",
+  "q": "What is Mr Birling's role in Eva Smith's story?",
+  "model": "He sacked her from his factory for leading a strike for higher wages.",
+  "points": [
+   {
+    "label": "Sacked her",
+    "kw": [
+     "sack",
+     "fired",
+     "dismiss"
+    ]
+   },
+   {
+    "label": "For leading a strike for higher wages",
+    "kw": [
+     "strike",
+     "wage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m006",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "An Inspector Calls",
+  "q": "What is Sheila's role in Eva Smith's story?",
+  "model": "Out of jealousy, she had Eva sacked from Milwards department store.",
+  "points": [
+   {
+    "label": "Had her sacked from Milwards",
+    "kw": [
+     "milwards",
+     "sack",
+     "fired"
+    ]
+   },
+   {
+    "label": "Jealousy",
+    "kw": [
+     "jealous"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m007",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Jekyll and Hyde",
+  "q": "How is Hyde described by those who see him?",
+  "model": "He is described as small, deformed and ape-like, giving people a feeling of disgust though they cannot say why.",
+  "points": [
+   {
+    "label": "Small / deformed / ape-like",
+    "kw": [
+     "deform",
+     "small",
+     "ape",
+     "troglodytic"
+    ]
+   },
+   {
+    "label": "Disgust / evil",
+    "kw": [
+     "disgust",
+     "evil",
+     "loath",
+     "hate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m008",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Romeo and Juliet",
+  "q": "Why does Romeo get banished?",
+  "model": "He kills Tybalt in revenge for Tybalt killing Mercutio.",
+  "points": [
+   {
+    "label": "Kills Tybalt",
+    "kw": [
+     "tybalt"
+    ]
+   },
+   {
+    "label": "Revenge for Mercutio",
+    "kw": [
+     "mercutio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m009",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Terms",
+  "q": "What is dramatic irony? Give an example.",
+  "model": "When the audience knows something a character does not, e.g. Duncan trusting Macbeth while the audience knows of his plan to murder him.",
+  "points": [
+   {
+    "label": "Audience knows more than character",
+    "kw": [
+     "audience"
+    ]
+   },
+   {
+    "label": "Example",
+    "kw": [
+     "duncan",
+     "birling",
+     "titanic",
+     "romeo",
+     "juliet",
+     "macbeth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m010",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Terms",
+  "q": "What is pathetic fallacy?",
+  "model": "Giving human emotions to nature or the weather, often to reflect mood, e.g. a storm when Duncan is murdered.",
+  "points": [
+   {
+    "label": "Weather / nature reflects emotions",
+    "kw": [
+     "weather",
+     "nature"
+    ]
+   },
+   {
+    "label": "Mood",
+    "kw": [
+     "mood",
+     "emotion",
+     "feeling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m011",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "What is the significance of Macbeth's \"Is this a dagger which I see before me?\" soliloquy?",
+  "model": "It shows his troubled mind and guilt before the murder; the hallucination suggests the supernatural and his fragile mental state.",
+  "points": [
+   {
+    "label": "Hallucination / supernatural",
+    "kw": [
+     "hallucinat",
+     "vision",
+     "supernatural",
+     "imagin"
+    ]
+   },
+   {
+    "label": "Guilt / troubled mind",
+    "kw": [
+     "guilt",
+     "mind",
+     "conscience",
+     "torn",
+     "doubt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m012",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "How does Lady Macbeth change across the play?",
+  "model": "She starts ambitious and controlling, calling on spirits to \"unsex me here\", but is overwhelmed by guilt, sleepwalks and finally takes her own life.",
+  "points": [
+   {
+    "label": "Starts ambitious / controlling",
+    "kw": [
+     "ambitio",
+     "control",
+     "dominant",
+     "unsex"
+    ]
+   },
+   {
+    "label": "Guilt / sleepwalking / suicide",
+    "kw": [
+     "guilt",
+     "sleepwalk",
+     "suicide",
+     "dies",
+     "kills herself"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m013",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "Why is Duncan's murder seen as so serious by a Jacobean audience?",
+  "model": "It is regicide, breaking the Divine Right of Kings and the natural order (the Great Chain of Being), which brings chaos.",
+  "points": [
+   {
+    "label": "Regicide / Divine Right",
+    "kw": [
+     "regicide",
+     "divine right",
+     "god"
+    ]
+   },
+   {
+    "label": "Disrupts natural order / chaos",
+    "kw": [
+     "natural order",
+     "chain of being",
+     "chaos",
+     "unnatural"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m014",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "A Christmas Carol",
+  "q": "What is the significance of Ignorance and Want?",
+  "model": "They represent society's neglect of the poor; Dickens warns that ignoring poverty and lack of education will lead to \"doom\".",
+  "points": [
+   {
+    "label": "Represent society's neglect of the poor",
+    "kw": [
+     "poor",
+     "poverty",
+     "society",
+     "neglect"
+    ]
+   },
+   {
+    "label": "Warning / doom",
+    "kw": [
+     "doom",
+     "warn",
+     "danger"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m015",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "A Christmas Carol",
+  "q": "How does Scrooge change by the end of the novella?",
+  "model": "He becomes generous, warm and joyful: he raises Bob's salary, gives to charity, becomes a \"second father\" to Tiny Tim and joins Fred for Christmas.",
+  "points": [
+   {
+    "label": "Generous / kind",
+    "kw": [
+     "generous",
+     "kind",
+     "charit",
+     "warm"
+    ]
+   },
+   {
+    "label": "Bob / Tiny Tim / Fred",
+    "kw": [
+     "bob",
+     "tiny tim",
+     "fred",
+     "second father"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m016",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "How does Gerald contribute to Eva's death?",
+  "model": "He had an affair with her (as Daisy Renton) and kept her as his mistress, then ended the relationship, leaving her alone.",
+  "points": [
+   {
+    "label": "Affair / mistress",
+    "kw": [
+     "affair",
+     "mistress",
+     "relationship"
+    ]
+   },
+   {
+    "label": "Ended it / left her",
+    "kw": [
+     "ended",
+     "left",
+     "abandon",
+     "broke"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m017",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "How do Sheila and Eric differ from their parents by the end?",
+  "model": "They accept responsibility and are changed by the Inspector's message, whereas Mr and Mrs Birling refuse to change and only care about their reputation.",
+  "points": [
+   {
+    "label": "Children accept responsibility / change",
+    "kw": [
+     "responsib",
+     "change",
+     "learn"
+    ]
+   },
+   {
+    "label": "Parents don't change / care about reputation",
+    "kw": [
+     "reputation",
+     "parents",
+     "refuse",
+     "scandal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m018",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Jekyll and Hyde",
+  "q": "What does Jekyll's transformation into Hyde represent?",
+  "model": "The duality of human nature: the good and evil sides that exist in everyone, and the repression of desires in respectable Victorian society.",
+  "points": [
+   {
+    "label": "Duality of human nature / good and evil",
+    "kw": [
+     "duality",
+     "dual",
+     "good and evil",
+     "two sides"
+    ]
+   },
+   {
+    "label": "Victorian repression / respectability",
+    "kw": [
+     "victorian",
+     "repress",
+     "respectab",
+     "reputation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m019",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Romeo and Juliet",
+  "q": "What is the purpose of the Prologue in Romeo and Juliet?",
+  "model": "It tells the audience the story will end with the \"star-crossed lovers\" taking their lives, creating dramatic irony and a sense of fate.",
+  "points": [
+   {
+    "label": "Reveals the ending / star-crossed lovers",
+    "kw": [
+     "star-crossed",
+     "star crossed",
+     "die",
+     "death",
+     "end"
+    ]
+   },
+   {
+    "label": "Fate / dramatic irony",
+    "kw": [
+     "fate",
+     "dramatic irony",
+     "destin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m020",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Terms",
+  "q": "What is the difference between a metaphor and personification?",
+  "model": "A metaphor says something is something else; personification gives human qualities to something non-human.",
+  "points": [
+   {
+    "label": "Metaphor: says it IS something else",
+    "kw": [
+     "is something else",
+     "says something is",
+     "directly"
+    ]
+   },
+   {
+    "label": "Personification: human qualities",
+    "kw": [
+     "human"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m021",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macbeth",
+  "q": "How is the theme of appearance versus reality shown in Macbeth?",
+  "model": "Characters hide evil behind innocent appearances, e.g. Lady Macbeth tells Macbeth to \"look like th' innocent flower, but be the serpent under't\", and Duncan says \"there's no art to find the mind's construction in the face\".",
+  "points": [
+   {
+    "label": "Hiding evil behind innocent appearance",
+    "kw": [
+     "hide",
+     "appear",
+     "deceiv",
+     "false",
+     "mask"
+    ]
+   },
+   {
+    "label": "Quotation as evidence",
+    "kw": [
+     "flower",
+     "serpent",
+     "construction in the face",
+     "fair is foul",
+     "false face"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m022",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "A Christmas Carol",
+  "q": "What was Dickens's purpose in writing A Christmas Carol?",
+  "model": "To criticise the treatment of the poor in Victorian society, including the Poor Law and workhouses, and to encourage the wealthy to show charity and social responsibility.",
+  "points": [
+   {
+    "label": "Criticise treatment of the poor",
+    "kw": [
+     "poor",
+     "poverty",
+     "workhouse",
+     "poor law"
+    ]
+   },
+   {
+    "label": "Encourage charity / social responsibility",
+    "kw": [
+     "charit",
+     "responsib",
+     "generos",
+     "change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m023",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "An Inspector Calls",
+  "q": "Why did Priestley set the play in 1912 but write it in 1945?",
+  "model": "So the audience could see Birling was wrong about war and the Titanic; after two world wars, Priestley wanted to persuade audiences to build a fairer, more socialist society.",
+  "points": [
+   {
+    "label": "Dramatic irony about war / Titanic",
+    "kw": [
+     "war",
+     "titanic",
+     "irony",
+     "wrong"
+    ]
+   },
+   {
+    "label": "1945 audience: build a fairer society / socialism",
+    "kw": [
+     "1945",
+     "fairer",
+     "socialis",
+     "welfare",
+     "change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m024",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "An Inspector Calls",
+  "q": "What is the significance of the Inspector's final speech, \"We are members of one body\"?",
+  "model": "It sums up Priestley's message of collective responsibility and warns that if people do not learn, they will be taught \"in fire and blood and anguish\", foreshadowing the world wars.",
+  "points": [
+   {
+    "label": "Collective / social responsibility",
+    "kw": [
+     "responsib",
+     "collective",
+     "one body",
+     "each other"
+    ]
+   },
+   {
+    "label": "Warning: fire and blood and anguish / war",
+    "kw": [
+     "fire",
+     "blood",
+     "anguish",
+     "war"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m025",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Jekyll and Hyde",
+  "q": "How does Stevenson use setting to create mystery?",
+  "model": "Foggy, dark London streets and the neglected door to Jekyll's laboratory reflect secrecy and the hidden evil within respectable society.",
+  "points": [
+   {
+    "label": "Fog / darkness",
+    "kw": [
+     "fog",
+     "dark",
+     "gloom",
+     "night"
+    ]
+   },
+   {
+    "label": "Secrecy / hidden evil / the door",
+    "kw": [
+     "secre",
+     "hidden",
+     "door",
+     "mystery"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m026",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Power and Conflict",
+  "q": "What is the main message of \"Ozymandias\"?",
+  "model": "That human power and pride are temporary: the ruined statue of a tyrant in the desert shows that time and nature destroy even the greatest empires.",
+  "points": [
+   {
+    "label": "Power is temporary",
+    "kw": [
+     "temporary",
+     "fade",
+     "transien",
+     "doesn't last",
+     "does not last"
+    ]
+   },
+   {
+    "label": "Ruined statue / nature and time win",
+    "kw": [
+     "statue",
+     "ruin",
+     "time",
+     "nature",
+     "desert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m027",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Power and Conflict",
+  "q": "How does Blake present London?",
+  "model": "As a place of suffering and oppression, where people have \"mind-forg'd manacles\"; he criticises institutions like the Church and monarchy.",
+  "points": [
+   {
+    "label": "Suffering / oppression",
+    "kw": [
+     "suffer",
+     "oppress",
+     "misery",
+     "poverty",
+     "woe"
+    ]
+   },
+   {
+    "label": "Mind-forged manacles / institutions",
+    "kw": [
+     "manacles",
+     "church",
+     "monarch",
+     "palace",
+     "institution"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m028",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Conflict poetry",
+  "q": "What is the effect of the repeated \"But nothing happens\" in \"Exposure\"?",
+  "model": "It emphasises the boredom, helplessness and futility of the soldiers' waiting, and that the weather is a greater enemy than the opposing army.",
+  "points": [
+   {
+    "label": "Boredom / futility / helplessness",
+    "kw": [
+     "bored",
+     "futil",
+     "helpless",
+     "waiting",
+     "pointless"
+    ]
+   },
+   {
+    "label": "Weather as the enemy",
+    "kw": [
+     "weather",
+     "cold",
+     "nature"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m029",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Romeo and Juliet",
+  "q": "How is the theme of conflict shown in Romeo and Juliet?",
+  "model": "Through the feud between the Montagues and Capulets, the street fights in Act 1 and Act 3, and Romeo's inner conflict between love and loyalty.",
+  "points": [
+   {
+    "label": "Family feud (Montagues and Capulets)",
+    "kw": [
+     "feud",
+     "montague",
+     "capulet"
+    ]
+   },
+   {
+    "label": "Fights / deaths / inner conflict",
+    "kw": [
+     "fight",
+     "brawl",
+     "tybalt",
+     "mercutio",
+     "inner",
+     "loyal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m030",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is a cyclical structure and why might a writer use it?",
+  "model": "When a text ends where it began; it can show nothing has changed or create a sense of inevitability, e.g. the phone call at the end of An Inspector Calls.",
+  "points": [
+   {
+    "label": "Ends where it began",
+    "kw": [
+     "ends where",
+     "begin",
+     "start",
+     "circle",
+     "same point"
+    ]
+   },
+   {
+    "label": "Purpose: nothing changes / inevitability",
+    "kw": [
+     "nothing has changed",
+     "inevitab",
+     "repeat",
+     "lesson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l001",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "How does Shakespeare present Macbeth as a brave soldier at the start of the play?",
+  "model": "At the start, the Captain describes Macbeth as \"brave Macbeth\" who fought heroically for King Duncan. He violently killed the traitor Macdonwald, \"unseam'd him from the nave to the chaps\". Duncan praises him as a \"valiant cousin\" and \"worthy gentleman\" and rewards him with the title Thane of Cawdor. This makes his later fall into tyranny and murder more tragic.",
+  "points": [
+   {
+    "label": "\"Brave Macbeth\"",
+    "kw": [
+     "brave"
+    ]
+   },
+   {
+    "label": "Violent loyalty: kills Macdonwald",
+    "kw": [
+     "macdonwald",
+     "unseam",
+     "nave"
+    ]
+   },
+   {
+    "label": "Duncan praises: valiant / worthy",
+    "kw": [
+     "valiant",
+     "worthy"
+    ]
+   },
+   {
+    "label": "Rewarded with Thane of Cawdor",
+    "kw": [
+     "cawdor"
+    ]
+   },
+   {
+    "label": "Makes his fall more tragic",
+    "kw": [
+     "tragic",
+     "fall",
+     "contrast",
+     "downfall"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l002",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "A Christmas Carol",
+  "q": "How does Dickens present the Cratchit family?",
+  "model": "The Cratchits are poor but loving and happy, making the most of their small Christmas dinner. Bob Cratchit is loyal and kind, even toasting Scrooge as \"the founder of the feast\". Tiny Tim is ill but cheerful and says \"God bless us, every one!\". Dickens uses them to show that the poor deserve sympathy. Their love contrasts with Scrooge's lonely wealth.",
+  "points": [
+   {
+    "label": "Poor but happy / loving",
+    "kw": [
+     "poor",
+     "happy",
+     "loving",
+     "love"
+    ]
+   },
+   {
+    "label": "Bob loyal and kind / toasts Scrooge",
+    "kw": [
+     "bob",
+     "founder of the feast",
+     "toast"
+    ]
+   },
+   {
+    "label": "Tiny Tim: \"God bless us, every one!\"",
+    "kw": [
+     "tiny tim",
+     "god bless"
+    ]
+   },
+   {
+    "label": "Sympathy for the poor",
+    "kw": [
+     "sympath",
+     "deserve",
+     "poor"
+    ]
+   },
+   {
+    "label": "Contrast with Scrooge",
+    "kw": [
+     "contrast",
+     "scrooge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l003",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "An Inspector Calls",
+  "q": "How does Priestley present Mr Birling at the start of the play?",
+  "model": "Mr Birling is presented as a pompous, self-satisfied businessman who cares about profit and status. He is keen on Sheila's engagement to Gerald for business reasons, hoping for \"lower costs and higher prices\". He claims that \"a man has to mind his own business and look after himself\", rejecting collective responsibility. Priestley uses dramatic irony, as Birling says the Titanic is \"unsinkable\" and that there will be no war. This makes the audience distrust his views.",
+  "points": [
+   {
+    "label": "Pompous / self-satisfied businessman",
+    "kw": [
+     "pompous",
+     "arrogant",
+     "businessman",
+     "self-satisfied",
+     "capitalist"
+    ]
+   },
+   {
+    "label": "Profit / status / \"lower costs and higher prices\"",
+    "kw": [
+     "profit",
+     "status",
+     "lower costs",
+     "higher prices"
+    ]
+   },
+   {
+    "label": "\"Look after himself\" — rejects responsibility",
+    "kw": [
+     "look after himself",
+     "himself",
+     "mind his own business"
+    ]
+   },
+   {
+    "label": "Dramatic irony: Titanic / war",
+    "kw": [
+     "titanic",
+     "unsinkable",
+     "war",
+     "dramatic irony"
+    ]
+   },
+   {
+    "label": "Audience distrust his views",
+    "kw": [
+     "distrust",
+     "foolish",
+     "wrong",
+     "audience"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l004",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Jekyll and Hyde",
+  "q": "How does Stevenson create tension in the first chapter, \"Story of the Door\"?",
+  "model": "Enfield tells Utterson about a man who trampled a young girl, creating shock. The man, Hyde, is described as disturbing and hard to describe. He pays the girl's family with a cheque signed by a respectable man, which creates mystery. The neglected, sinister door adds to the gothic atmosphere. Utterson's questions leave the reader wanting answers.",
+  "points": [
+   {
+    "label": "Trampling of the girl",
+    "kw": [
+     "trampl",
+     "girl",
+     "child"
+    ]
+   },
+   {
+    "label": "Hyde hard to describe / disturbing",
+    "kw": [
+     "describe",
+     "disturb",
+     "deform",
+     "hyde"
+    ]
+   },
+   {
+    "label": "Cheque signed by a respectable man → mystery",
+    "kw": [
+     "cheque",
+     "respectable",
+     "jekyll"
+    ]
+   },
+   {
+    "label": "Sinister door / gothic setting",
+    "kw": [
+     "door",
+     "gothic",
+     "sinister",
+     "neglect"
+    ]
+   },
+   {
+    "label": "Unanswered questions",
+    "kw": [
+     "question",
+     "answer",
+     "curious",
+     "mystery"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l005",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Romeo and Juliet",
+  "q": "How does Shakespeare present the relationship between Romeo and Juliet when they first meet?",
+  "model": "They meet at the Capulet party and share a sonnet, showing their love is special and perfect. Romeo uses religious imagery, comparing Juliet to a \"holy shrine\" and himself to a pilgrim. This suggests their love is pure and spiritual. Their instant attraction shows love at first sight. However, the discovery that they are from feuding families creates tension and foreshadows tragedy.",
+  "points": [
+   {
+    "label": "Capulet party",
+    "kw": [
+     "party",
+     "feast",
+     "ball"
+    ]
+   },
+   {
+    "label": "Shared sonnet",
+    "kw": [
+     "sonnet"
+    ]
+   },
+   {
+    "label": "Religious imagery: shrine / pilgrim",
+    "kw": [
+     "shrine",
+     "pilgrim",
+     "holy",
+     "saint"
+    ]
+   },
+   {
+    "label": "Love at first sight / intense",
+    "kw": [
+     "first sight",
+     "instant",
+     "intense"
+    ]
+   },
+   {
+    "label": "Feuding families → tragedy",
+    "kw": [
+     "feud",
+     "enemy",
+     "tragedy",
+     "foreshadow"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l006",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "How does Shakespeare present the theme of ambition in Macbeth?",
+  "model": "Macbeth admits he has only \"vaulting ambition, which o'erleaps itself\" to drive him to murder Duncan. Lady Macbeth's ambition makes her call on evil spirits. Ambition leads Macbeth to commit more murders, including Banquo and Macduff's family, to keep power. It destroys both characters: Lady Macbeth dies and Macbeth is killed. Shakespeare warns a Jacobean audience that unchecked ambition is dangerous.",
+  "points": [
+   {
+    "label": "\"Vaulting ambition\"",
+    "kw": [
+     "vaulting"
+    ]
+   },
+   {
+    "label": "Lady Macbeth's ambition / spirits",
+    "kw": [
+     "lady macbeth",
+     "spirits",
+     "unsex"
+    ]
+   },
+   {
+    "label": "More murders to keep power",
+    "kw": [
+     "banquo",
+     "macduff",
+     "murder"
+    ]
+   },
+   {
+    "label": "Destroys them",
+    "kw": [
+     "dies",
+     "killed",
+     "destroy",
+     "downfall"
+    ]
+   },
+   {
+    "label": "Warning to audience",
+    "kw": [
+     "warn",
+     "jacobean",
+     "dangerous",
+     "audience"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l007",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "How does Shakespeare present guilt in Macbeth?",
+  "model": "Straight after killing Duncan, Macbeth is horrified, saying his hands will never be clean: \"Will all great Neptune's ocean wash this blood clean from my hand?\". He sees Banquo's ghost at the banquet, showing his guilty mind. Lady Macbeth at first dismisses guilt, saying \"a little water clears us of this deed\". Later she sleepwalks, trying to wash imaginary blood off her hands, saying \"Out, damned spot!\". Blood imagery is used throughout to represent guilt.",
+  "points": [
+   {
+    "label": "Macbeth: Neptune's ocean / blood on hands",
+    "kw": [
+     "neptune",
+     "ocean"
+    ]
+   },
+   {
+    "label": "Banquo's ghost",
+    "kw": [
+     "ghost",
+     "banquo"
+    ]
+   },
+   {
+    "label": "\"A little water clears us\"",
+    "kw": [
+     "little water"
+    ]
+   },
+   {
+    "label": "Lady Macbeth sleepwalks: \"Out, damned spot\"",
+    "kw": [
+     "sleepwalk",
+     "damned spot"
+    ]
+   },
+   {
+    "label": "Blood imagery represents guilt",
+    "kw": [
+     "blood"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l008",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "A Christmas Carol",
+  "q": "How does Dickens use the Ghost of Christmas Yet to Come to change Scrooge?",
+  "model": "The ghost is silent, dark and hooded, like the Grim Reaper, which creates fear. It shows Scrooge a dead man whom nobody mourns, and whose belongings are stolen and sold. It shows that Tiny Tim has died. Finally, it shows Scrooge his own neglected grave. Terrified, Scrooge promises to \"honour Christmas in my heart, and try to keep it all the year\", completing his redemption.",
+  "points": [
+   {
+    "label": "Silent / Grim Reaper / fear",
+    "kw": [
+     "silent",
+     "reaper",
+     "hood",
+     "fear",
+     "death"
+    ]
+   },
+   {
+    "label": "Dead man nobody mourns / belongings sold",
+    "kw": [
+     "mourn",
+     "stolen",
+     "sold",
+     "belonging"
+    ]
+   },
+   {
+    "label": "Tiny Tim has died",
+    "kw": [
+     "tiny tim"
+    ]
+   },
+   {
+    "label": "Scrooge's own grave",
+    "kw": [
+     "grave",
+     "tomb"
+    ]
+   },
+   {
+    "label": "Promise / redemption",
+    "kw": [
+     "honour christmas",
+     "promise",
+     "redemption",
+     "change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l009",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "How does Priestley use the Inspector as a dramatic device?",
+  "model": "The Inspector controls the pace of the play by dealing with \"one line of enquiry at a time\". He shows each character the photograph separately, building tension. He acts as Priestley's mouthpiece for socialism and collective responsibility. His mysterious name, Goole, suggests he may be a ghost or supernatural. He reveals each character's guilt, exposing the hypocrisy of the upper classes.",
+  "points": [
+   {
+    "label": "Controls pace: one line of enquiry",
+    "kw": [
+     "one line",
+     "pace",
+     "control"
+    ]
+   },
+   {
+    "label": "Photograph shown separately",
+    "kw": [
+     "photograph"
+    ]
+   },
+   {
+    "label": "Priestley's mouthpiece / socialism",
+    "kw": [
+     "mouthpiece",
+     "socialis",
+     "responsib"
+    ]
+   },
+   {
+    "label": "Mysterious name Goole / ghost",
+    "kw": [
+     "goole",
+     "ghost",
+     "ghoul",
+     "supernatural"
+    ]
+   },
+   {
+    "label": "Exposes guilt / hypocrisy",
+    "kw": [
+     "guilt",
+     "hypocris",
+     "expose"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l010",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Jekyll and Hyde",
+  "q": "How does Stevenson present Victorian respectability in the novel?",
+  "model": "Victorian gentlemen like Utterson and Enfield care greatly about reputation and avoid gossip, saying \"the more it looks like Queer Street, the less I ask\". Jekyll creates Hyde so he can indulge his secret desires without damaging his respectable reputation. Lanyon is so shocked by the truth that he dies. Stevenson suggests that the pressure to appear respectable leads to repression and hypocrisy. Evil hides behind a respectable surface.",
+  "points": [
+   {
+    "label": "Reputation / avoiding gossip",
+    "kw": [
+     "reputation",
+     "gossip",
+     "queer street"
+    ]
+   },
+   {
+    "label": "Jekyll creates Hyde to hide desires",
+    "kw": [
+     "hide",
+     "secret",
+     "desire",
+     "indulge"
+    ]
+   },
+   {
+    "label": "Lanyon's shock and death",
+    "kw": [
+     "lanyon"
+    ]
+   },
+   {
+    "label": "Repression / hypocrisy",
+    "kw": [
+     "repress",
+     "hypocris",
+     "duality"
+    ]
+   },
+   {
+    "label": "Evil behind a respectable surface",
+    "kw": [
+     "surface",
+     "behind",
+     "respectab"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l011",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Romeo and Juliet",
+  "q": "How does Shakespeare present fate in Romeo and Juliet?",
+  "model": "In the Prologue, the lovers are called \"star-crossed\", suggesting their deaths are destined. Romeo has a premonition before the party of \"some consequence yet hanging in the stars\". After killing Tybalt he cries \"O, I am fortune's fool!\". Chance events, such as Friar John's letter not reaching Romeo, lead to the tragedy. This makes the audience feel the tragedy is inevitable.",
+  "points": [
+   {
+    "label": "\"Star-crossed\"",
+    "kw": [
+     "star-crossed",
+     "star crossed"
+    ]
+   },
+   {
+    "label": "Romeo's premonition",
+    "kw": [
+     "premonition",
+     "hanging in the stars",
+     "consequence"
+    ]
+   },
+   {
+    "label": "\"Fortune's fool\"",
+    "kw": [
+     "fortune"
+    ]
+   },
+   {
+    "label": "Chance: letter not delivered",
+    "kw": [
+     "letter",
+     "friar john",
+     "chance"
+    ]
+   },
+   {
+    "label": "Inevitable tragedy",
+    "kw": [
+     "inevitab",
+     "destin",
+     "fate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l012",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Macbeth",
+  "q": "How does Shakespeare use the supernatural in Macbeth?",
+  "model": "The witches open the play with thunder and lightning, creating an evil, chaotic atmosphere. Their prophecies spark Macbeth's ambition, though he chooses to act on them. Lady Macbeth calls on \"spirits\" to fill her with cruelty. Macbeth sees a floating dagger and Banquo's ghost, showing his guilty mind. For a Jacobean audience who believed in witchcraft, including King James I, the supernatural would have been terrifying.",
+  "points": [
+   {
+    "label": "Witches: thunder / evil atmosphere",
+    "kw": [
+     "witch",
+     "thunder",
+     "atmosphere"
+    ]
+   },
+   {
+    "label": "Prophecies spark ambition / free will",
+    "kw": [
+     "prophec",
+     "ambition",
+     "choose",
+     "free will"
+    ]
+   },
+   {
+    "label": "Lady Macbeth calls on spirits",
+    "kw": [
+     "spirits"
+    ]
+   },
+   {
+    "label": "Dagger and ghost",
+    "kw": [
+     "dagger",
+     "ghost"
+    ]
+   },
+   {
+    "label": "Jacobean beliefs / King James",
+    "kw": [
+     "jacobean",
+     "james",
+     "witchcraft"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l013",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "A Christmas Carol",
+  "q": "How does Dickens present the theme of social responsibility?",
+  "model": "Scrooge rejects social responsibility, asking \"Are there no prisons? Are there no workhouses?\". Marley's ghost regrets that \"Mankind was my business\". The Ghost of Christmas Present shows Ignorance and Want, warning about society's neglect of the poor. Fezziwig and Fred show the positive effect of generosity. Dickens wanted his Victorian readers to accept their duty to help the poor.",
+  "points": [
+   {
+    "label": "Scrooge: prisons / workhouses",
+    "kw": [
+     "prisons",
+     "workhouse"
+    ]
+   },
+   {
+    "label": "Marley: \"Mankind was my business\"",
+    "kw": [
+     "mankind"
+    ]
+   },
+   {
+    "label": "Ignorance and Want",
+    "kw": [
+     "ignorance",
+     "want"
+    ]
+   },
+   {
+    "label": "Fezziwig / Fred show generosity",
+    "kw": [
+     "fezziwig",
+     "fred",
+     "generos"
+    ]
+   },
+   {
+    "label": "Victorian readers' duty to the poor",
+    "kw": [
+     "victorian",
+     "reader",
+     "duty",
+     "poor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l014",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "An Inspector Calls",
+  "q": "How does Priestley present the differences between generations?",
+  "model": "The older generation, Mr and Mrs Birling, refuse to accept responsibility and care only about avoiding a public scandal. The younger generation, Sheila and Eric, are deeply affected and accept their guilt. Sheila warns the others, \"You're pretending everything's just as it was before\". Priestley presents the young as more open to change. He hoped younger audiences in 1945 would build a fairer society.",
+  "points": [
+   {
+    "label": "Older generation refuse responsibility",
+    "kw": [
+     "refuse",
+     "older",
+     "parents"
+    ]
+   },
+   {
+    "label": "Care about scandal / reputation",
+    "kw": [
+     "scandal",
+     "reputation"
+    ]
+   },
+   {
+    "label": "Sheila and Eric accept guilt",
+    "kw": [
+     "sheila",
+     "eric",
+     "accept"
+    ]
+   },
+   {
+    "label": "Sheila quotation / warning",
+    "kw": [
+     "pretending",
+     "before"
+    ]
+   },
+   {
+    "label": "Young open to change; 1945 audience",
+    "kw": [
+     "change",
+     "1945",
+     "young",
+     "future"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l015",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "An Inspector Calls",
+  "q": "How does Priestley present the theme of class in An Inspector Calls?",
+  "model": "The Birlings represent the wealthy upper-middle class, who exploit workers like Eva Smith. Mrs Birling is prejudiced, saying \"girls of that class\" have no feelings like hers. Eva represents the working class, who had few rights and were easily exploited. Gerald, from the aristocracy, uses Eva as a mistress. Priestley criticises the class system and argues for equality and social responsibility.",
+  "points": [
+   {
+    "label": "Birlings: wealthy, exploit workers",
+    "kw": [
+     "wealthy",
+     "exploit",
+     "upper"
+    ]
+   },
+   {
+    "label": "Mrs Birling: \"girls of that class\"",
+    "kw": [
+     "that class",
+     "prejudice"
+    ]
+   },
+   {
+    "label": "Eva: working class, powerless",
+    "kw": [
+     "working class",
+     "powerless",
+     "rights"
+    ]
+   },
+   {
+    "label": "Gerald: aristocracy",
+    "kw": [
+     "aristocra",
+     "gerald"
+    ]
+   },
+   {
+    "label": "Criticises class system / equality",
+    "kw": [
+     "equal",
+     "class system",
+     "critici"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l016",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Jekyll and Hyde",
+  "q": "How does Stevenson present the theme of science in Jekyll and Hyde?",
+  "model": "Jekyll uses science to separate the good and evil sides of his nature, which Lanyon calls \"unscientific balderdash\". This reflects Victorian anxieties about scientific progress, such as Darwin's theory of evolution. Hyde is described as \"ape-like\", suggesting humans could regress. Jekyll loses control of the experiment as Hyde takes over. Stevenson warns about the dangers of meddling with nature.",
+  "points": [
+   {
+    "label": "Jekyll separates good and evil scientifically",
+    "kw": [
+     "separate",
+     "experiment",
+     "potion"
+    ]
+   },
+   {
+    "label": "Lanyon: \"unscientific balderdash\"",
+    "kw": [
+     "lanyon",
+     "balderdash"
+    ]
+   },
+   {
+    "label": "Victorian anxiety / Darwin",
+    "kw": [
+     "darwin",
+     "evolution",
+     "anxiet",
+     "victorian"
+    ]
+   },
+   {
+    "label": "Ape-like / regression",
+    "kw": [
+     "ape",
+     "regress",
+     "primitive"
+    ]
+   },
+   {
+    "label": "Loses control / dangers of meddling",
+    "kw": [
+     "control",
+     "danger",
+     "meddl",
+     "warn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l017",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Romeo and Juliet",
+  "q": "How does Shakespeare present the character of Juliet?",
+  "model": "At first Juliet seems obedient and dutiful, telling her mother she will only look at Paris as much as \"your consent gives strength\". After meeting Romeo, she becomes mature and decisive, proposing marriage herself. She defies her father, Lord Capulet, by refusing to marry Paris. She bravely takes the Friar's potion despite her fears. Her suicide shows the strength and tragedy of her love.",
+  "points": [
+   {
+    "label": "Obedient at first",
+    "kw": [
+     "obedient",
+     "dutiful",
+     "consent"
+    ]
+   },
+   {
+    "label": "Mature / decisive after meeting Romeo",
+    "kw": [
+     "mature",
+     "decisive",
+     "propos"
+    ]
+   },
+   {
+    "label": "Defies father / refuses Paris",
+    "kw": [
+     "defi",
+     "capulet",
+     "paris",
+     "refus"
+    ]
+   },
+   {
+    "label": "Takes the potion bravely",
+    "kw": [
+     "potion",
+     "brave",
+     "courage"
+    ]
+   },
+   {
+    "label": "Suicide / tragedy",
+    "kw": [
+     "suicide",
+     "dies",
+     "death",
+     "tragedy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l018",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Power and Conflict",
+  "q": "Compare how power is presented in \"Ozymandias\" and \"My Last Duchess\".",
+  "model": "In \"Ozymandias\", Shelley presents the arrogant power of a tyrant whose statue now lies in ruins, showing that human power is temporary. In \"My Last Duchess\", Browning presents the Duke's controlling power over his wife, whom he seems to have had killed. Both rulers are arrogant and proud. Shelley uses a sonnet with an irregular rhyme scheme, while Browning uses a dramatic monologue to reveal the Duke's character. Both poems criticise the abuse of power.",
+  "points": [
+   {
+    "label": "Ozymandias: tyrant's power is temporary",
+    "kw": [
+     "ozymandias",
+     "temporary",
+     "ruin"
+    ]
+   },
+   {
+    "label": "Duke's controlling power over wife",
+    "kw": [
+     "duke",
+     "duchess",
+     "control"
+    ]
+   },
+   {
+    "label": "Both arrogant / proud",
+    "kw": [
+     "arrogan",
+     "proud",
+     "pride"
+    ]
+   },
+   {
+    "label": "Sonnet vs dramatic monologue",
+    "kw": [
+     "sonnet",
+     "dramatic monologue",
+     "monologue"
+    ]
+   },
+   {
+    "label": "Criticise abuse of power",
+    "kw": [
+     "abuse",
+     "critici"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l019",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Power and Conflict",
+  "q": "How does Ted Hughes present war in \"Bayonet Charge\"?",
+  "model": "Hughes presents war through a soldier suddenly running across a battlefield, starting \"in medias res\" to create confusion. The soldier questions why he is fighting, losing his patriotic beliefs. Similes and violent imagery, such as the yellow hare \"threshing\" in pain, show the horror of war. The soldier becomes dehumanised, acting on instinct. Hughes suggests that patriotic ideals like \"King, honour, human dignity\" mean nothing in battle.",
+  "points": [
+   {
+    "label": "In medias res / confusion",
+    "kw": [
+     "medias res",
+     "sudden",
+     "confusion"
+    ]
+   },
+   {
+    "label": "Questions why he is fighting",
+    "kw": [
+     "question",
+     "why",
+     "purpose"
+    ]
+   },
+   {
+    "label": "Yellow hare / violent imagery",
+    "kw": [
+     "hare",
+     "threshing",
+     "imagery"
+    ]
+   },
+   {
+    "label": "Dehumanised / instinct",
+    "kw": [
+     "dehuman",
+     "instinct",
+     "machine"
+    ]
+   },
+   {
+    "label": "Patriotic ideals meaningless: \"King, honour, human dignity\"",
+    "kw": [
+     "king",
+     "honour",
+     "dignity",
+     "patriot"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s045",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Conflict poetry",
+  "q": "Who wrote \"The Charge of the Light Brigade\"?",
+  "model": "Alfred, Lord Tennyson",
+  "points": [
+   {
+    "label": "Tennyson",
+    "kw": [
+     "tennyson"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s046",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Conflict poetry",
+  "q": "Who wrote \"War Photographer\"?",
+  "model": "Carol Ann Duffy",
+  "points": [
+   {
+    "label": "Duffy",
+    "kw": [
+     "duffy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s047",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Conflict poetry",
+  "q": "Who wrote \"Poppies\"?",
+  "model": "Jane Weir",
+  "points": [
+   {
+    "label": "Weir",
+    "kw": [
+     "weir"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s048",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macbeth",
+  "q": "Which character is the Thane of Fife?",
+  "model": "Macduff",
+  "points": [
+   {
+    "label": "Macduff",
+    "kw": [
+     "macduff"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s049",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "An Inspector Calls",
+  "q": "What is the name of the infirmary where Eva dies after drinking disinfectant?",
+  "model": "The Brumley Infirmary",
+  "points": [
+   {
+    "label": "Infirmary",
+    "kw": [
+     "infirmary",
+     "brumley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s050",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Jekyll and Hyde",
+  "q": "Which servant of Jekyll's helps Utterson break into the laboratory?",
+  "model": "Poole",
+  "points": [
+   {
+    "label": "Poole",
+    "kw": [
+     "poole"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s051",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Terms",
+  "q": "What is the term for the repetition of the same consonant sound at the start of nearby words?",
+  "model": "Alliteration",
+  "points": [
+   {
+    "label": "Alliteration",
+    "kw": [
+     "alliteration"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-s052",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Terms",
+  "q": "What is the term for a recurring idea or image in a text?",
+  "model": "A motif",
+  "points": [
+   {
+    "label": "Motif",
+    "kw": [
+     "motif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m031",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Conflict poetry",
+  "q": "What event does \"The Charge of the Light Brigade\" describe?",
+  "model": "A disastrous cavalry charge in the Crimean War in 1854, caused by a mistaken order, in which many soldiers died.",
+  "points": [
+   {
+    "label": "Crimean War cavalry charge",
+    "kw": [
+     "crimean",
+     "cavalry",
+     "charge",
+     "balaclava"
+    ]
+   },
+   {
+    "label": "Mistaken order / many died",
+    "kw": [
+     "mistake",
+     "blunder",
+     "order",
+     "died",
+     "death"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m032",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Conflict poetry",
+  "q": "What is the message of \"War Photographer\"?",
+  "model": "It contrasts the photographer's horror at the suffering he records with the indifference of newspaper readers at home, whose \"eyeballs prick with tears\" only briefly.",
+  "points": [
+   {
+    "label": "Photographer's trauma / suffering",
+    "kw": [
+     "suffer",
+     "trauma",
+     "horror",
+     "pain"
+    ]
+   },
+   {
+    "label": "Readers' indifference",
+    "kw": [
+     "indiffer",
+     "reader",
+     "don't care",
+     "do not care",
+     "briefly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m033",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Conflict poetry",
+  "q": "What is \"Poppies\" about?",
+  "model": "A mother's grief and fear as her son leaves for war, using domestic imagery and memories of his childhood.",
+  "points": [
+   {
+    "label": "Mother's grief / fear",
+    "kw": [
+     "mother",
+     "grief",
+     "loss",
+     "fear"
+    ]
+   },
+   {
+    "label": "Son leaving for war / childhood memories",
+    "kw": [
+     "son",
+     "war",
+     "childhood",
+     "memor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m034",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Jekyll and Hyde",
+  "q": "What does Lanyon witness that leads to his death?",
+  "model": "He sees Hyde drink the potion and transform into Jekyll, and the shock destroys his health.",
+  "points": [
+   {
+    "label": "Sees Hyde transform into Jekyll",
+    "kw": [
+     "transform",
+     "potion",
+     "change"
+    ]
+   },
+   {
+    "label": "Shock kills him",
+    "kw": [
+     "shock",
+     "die",
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-m035",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "An Inspector Calls",
+  "q": "What is Mrs Birling's role in Eva's death?",
+  "model": "As chair of a women's charity she refused Eva help when she was pregnant and desperate, because Eva used the name \"Mrs Birling\".",
+  "points": [
+   {
+    "label": "Refused help from charity",
+    "kw": [
+     "charit",
+     "refused",
+     "help"
+    ]
+   },
+   {
+    "label": "Eva pregnant / used her name",
+    "kw": [
+     "pregnant",
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l020",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Conflict poetry",
+  "q": "How does Tennyson present the soldiers in \"The Charge of the Light Brigade\"?",
+  "model": "Tennyson presents the soldiers as heroic and obedient, riding \"into the valley of Death\". He admits that \"someone had blunder'd\", but the soldiers do not question orders: \"Theirs not to reason why\". The repetition and dactylic rhythm imitate galloping horses. Violent imagery such as \"jaws of Death\" shows the danger. The poem ends by urging readers to \"Honour the Light Brigade\", glorifying their courage.",
+  "points": [
+   {
+    "label": "Heroic / obedient soldiers",
+    "kw": [
+     "heroic",
+     "obedien",
+     "brave",
+     "courage"
+    ]
+   },
+   {
+    "label": "\"Someone had blunder'd\"",
+    "kw": [
+     "blunder"
+    ]
+   },
+   {
+    "label": "\"Theirs not to reason why\"",
+    "kw": [
+     "reason why"
+    ]
+   },
+   {
+    "label": "Rhythm imitates galloping / repetition",
+    "kw": [
+     "rhythm",
+     "gallop",
+     "repetition",
+     "dactyl"
+    ]
+   },
+   {
+    "label": "\"Honour the Light Brigade\" / glorifies",
+    "kw": [
+     "honour",
+     "glorif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l021",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Macbeth",
+  "q": "How does Shakespeare present Banquo as a contrast to Macbeth?",
+  "model": "Both men hear the witches' prophecies, but Banquo is suspicious, warning that \"instruments of darkness tell us truths\" to trick us. Unlike Macbeth, Banquo does not act on his ambition. He remains loyal to Duncan. Macbeth feels threatened by Banquo's noble nature and has him murdered. Banquo's ghost then haunts Macbeth, showing the guilt that Banquo's goodness exposes.",
+  "points": [
+   {
+    "label": "Both hear prophecies",
+    "kw": [
+     "prophec"
+    ]
+   },
+   {
+    "label": "Banquo suspicious: \"instruments of darkness\"",
+    "kw": [
+     "instruments of darkness",
+     "suspicious",
+     "caution"
+    ]
+   },
+   {
+    "label": "Doesn't act on ambition / loyal",
+    "kw": [
+     "loyal",
+     "does not act",
+     "doesn't act",
+     "resist"
+    ]
+   },
+   {
+    "label": "Macbeth has him murdered",
+    "kw": [
+     "murder",
+     "killed"
+    ]
+   },
+   {
+    "label": "Ghost exposes Macbeth's guilt",
+    "kw": [
+     "ghost",
+     "guilt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-gcse-l022",
+  "subject": "englit",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Jekyll and Hyde",
+  "q": "How does Stevenson present the character of Utterson?",
+  "model": "Utterson is a respectable, rational lawyer who is reserved, \"cold, scanty and embarrassed in discourse\". He is loyal to his friends and determined to protect Jekyll's reputation. He acts as a detective, investigating the mystery of Hyde. His rational approach means he cannot explain the supernatural events. Through him, the reader experiences the mystery gradually.",
+  "points": [
+   {
+    "label": "Respectable, rational lawyer",
+    "kw": [
+     "lawyer",
+     "rational",
+     "respectab"
+    ]
+   },
+   {
+    "label": "Reserved: \"cold, scanty and embarrassed\"",
+    "kw": [
+     "cold",
+     "reserved",
+     "scanty"
+    ]
+   },
+   {
+    "label": "Loyal / protects Jekyll's reputation",
+    "kw": [
+     "loyal",
+     "reputation",
+     "protect"
+    ]
+   },
+   {
+    "label": "Detective role",
+    "kw": [
+     "detective",
+     "investigat"
+    ]
+   },
+   {
+    "label": "Reader discovers mystery through him",
+    "kw": [
+     "reader",
+     "mystery",
+     "narrat"
+    ]
+   }
+  ]
+ },
+ {
   "id": "maths-gcse-s001",
   "subject": "maths",
   "level": "gcse",
