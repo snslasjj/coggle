@@ -52671,5 +52671,3293 @@ window.QUESTIONS = [
     ]
    }
   ]
+ },
+ {
+  "id": "rs-gcse-s001",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "What is the Christian belief that God is three persons in one called?",
+  "model": "The Trinity",
+  "points": [
+   {
+    "label": "Trinity",
+    "kw": [
+     "trinity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s002",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "Name the three persons of the Trinity.",
+  "model": "Father, Son and Holy Spirit",
+  "points": [
+   {
+    "label": "Father",
+    "kw": [
+     "father"
+    ]
+   },
+   {
+    "label": "Son",
+    "kw": [
+     "son"
+    ]
+   },
+   {
+    "label": "Holy Spirit",
+    "kw": [
+     "spirit",
+     "ghost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s003",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "What is the belief that Jesus was God in human form called?",
+  "model": "The Incarnation",
+  "points": [
+   {
+    "label": "Incarnation",
+    "kw": [
+     "incarnation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s004",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "What do Christians call Jesus rising from the dead?",
+  "model": "The Resurrection",
+  "points": [
+   {
+    "label": "Resurrection",
+    "kw": [
+     "resurrection"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s005",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian practices",
+  "q": "What is the Christian festival celebrating the birth of Jesus?",
+  "model": "Christmas",
+  "points": [
+   {
+    "label": "Christmas",
+    "kw": [
+     "christmas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s006",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian practices",
+  "q": "What is the Christian festival celebrating the resurrection of Jesus?",
+  "model": "Easter",
+  "points": [
+   {
+    "label": "Easter",
+    "kw": [
+     "easter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s007",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian practices",
+  "q": "What is the prayer Jesus taught his disciples called?",
+  "model": "The Lord's Prayer",
+  "points": [
+   {
+    "label": "Lord's Prayer",
+    "kw": [
+     "lord's prayer",
+     "our father",
+     "lords prayer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s008",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian practices",
+  "q": "What is the sacrament of initiation using water called?",
+  "model": "Baptism",
+  "points": [
+   {
+    "label": "Baptism",
+    "kw": [
+     "baptism",
+     "christening"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s009",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Islamic beliefs",
+  "q": "What is the Islamic belief in the oneness of God called?",
+  "model": "Tawhid",
+  "points": [
+   {
+    "label": "Tawhid",
+    "kw": [
+     "tawhid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s010",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Islamic beliefs",
+  "q": "What is the holy book of Islam?",
+  "model": "The Qur'an",
+  "points": [
+   {
+    "label": "Qur'an",
+    "kw": [
+     "qur",
+     "koran",
+     "quran"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s011",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Islamic beliefs",
+  "q": "Who is the final prophet in Islam?",
+  "model": "Muhammad",
+  "points": [
+   {
+    "label": "Muhammad",
+    "kw": [
+     "muhammad",
+     "mohammed",
+     "muhammed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s012",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "What is the Islamic pilgrimage to Makkah called?",
+  "model": "Hajj",
+  "points": [
+   {
+    "label": "Hajj",
+    "kw": [
+     "hajj",
+     "haj"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s013",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "What is the month of fasting in Islam?",
+  "model": "Ramadan",
+  "points": [
+   {
+    "label": "Ramadan",
+    "kw": [
+     "ramadan",
+     "ramadhan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s014",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "How many times a day do Muslims pray (salah)?",
+  "model": "Five",
+  "points": [
+   {
+    "label": "Five",
+    "kw": [
+     "five",
+     "#5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s015",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "What is the Muslim place of worship called?",
+  "model": "A mosque (masjid)",
+  "points": [
+   {
+    "label": "Mosque",
+    "kw": [
+     "mosque",
+     "masjid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s016",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Christian beliefs",
+  "q": "What is the Christian name for the event when Jesus returned to heaven?",
+  "model": "The Ascension",
+  "points": [
+   {
+    "label": "Ascension",
+    "kw": [
+     "ascension"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s017",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Christian beliefs",
+  "q": "What is the belief that Jesus's death restored the relationship between God and humanity?",
+  "model": "Atonement",
+  "points": [
+   {
+    "label": "Atonement",
+    "kw": [
+     "atonement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s018",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Christian beliefs",
+  "q": "What is the term for the first sin of Adam and Eve, passed to all humans?",
+  "model": "Original sin",
+  "points": [
+   {
+    "label": "Original sin",
+    "kw": [
+     "original sin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s019",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Christian practices",
+  "q": "What is the sacrament remembering the Last Supper?",
+  "model": "Holy Communion (the Eucharist / Mass)",
+  "points": [
+   {
+    "label": "Eucharist",
+    "kw": [
+     "communion",
+     "eucharist",
+     "mass",
+     "lord's supper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s020",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Christian practices",
+  "q": "What is the name for a journey to a holy place?",
+  "model": "A pilgrimage",
+  "points": [
+   {
+    "label": "Pilgrimage",
+    "kw": [
+     "pilgrim"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s021",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic beliefs",
+  "q": "What is the Islamic belief in predestination called?",
+  "model": "Al-Qadr",
+  "points": [
+   {
+    "label": "Al-Qadr",
+    "kw": [
+     "qadr",
+     "predestin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s022",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic beliefs",
+  "q": "What is the Islamic term for the Day of Judgement?",
+  "model": "Akhirah (Yawm ad-Din)",
+  "points": [
+   {
+    "label": "Akhirah / Day of Judgement",
+    "kw": [
+     "akhirah",
+     "yawm",
+     "day of judgement",
+     "day of judgment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s023",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic beliefs",
+  "q": "What are the two main branches of Islam?",
+  "model": "Sunni and Shi'a",
+  "points": [
+   {
+    "label": "Sunni",
+    "kw": [
+     "sunni"
+    ]
+   },
+   {
+    "label": "Shi'a",
+    "kw": [
+     "shi",
+     "shia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s024",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic practices",
+  "q": "What is the compulsory giving of 2.5% of savings to charity in Islam?",
+  "model": "Zakah",
+  "points": [
+   {
+    "label": "Zakah",
+    "kw": [
+     "zakah",
+     "zakat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s025",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic practices",
+  "q": "What is the declaration of faith in Islam?",
+  "model": "The Shahadah",
+  "points": [
+   {
+    "label": "Shahadah",
+    "kw": [
+     "shahadah",
+     "shahada"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s026",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic practices",
+  "q": "What festival marks the end of Ramadan?",
+  "model": "Id-ul-Fitr (Eid al-Fitr)",
+  "points": [
+   {
+    "label": "Eid al-Fitr",
+    "kw": [
+     "fitr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s027",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic practices",
+  "q": "What is the ritual washing before prayer called?",
+  "model": "Wudu",
+  "points": [
+   {
+    "label": "Wudu",
+    "kw": [
+     "wudu",
+     "wudhu",
+     "ablution"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s028",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the term for ending a life to relieve suffering?",
+  "model": "Euthanasia",
+  "points": [
+   {
+    "label": "Euthanasia",
+    "kw": [
+     "euthanasia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s029",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the belief that all life is holy and created by God?",
+  "model": "Sanctity of life",
+  "points": [
+   {
+    "label": "Sanctity of life",
+    "kw": [
+     "sanctity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s030",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the belief that humans should care for the world on God's behalf?",
+  "model": "Stewardship",
+  "points": [
+   {
+    "label": "Stewardship",
+    "kw": [
+     "steward"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s031",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the term for a war fought according to certain moral conditions?",
+  "model": "A just war",
+  "points": [
+   {
+    "label": "Just war",
+    "kw": [
+     "just war"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s032",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the belief that violence and war are always wrong?",
+  "model": "Pacifism",
+  "points": [
+   {
+    "label": "Pacifism",
+    "kw": [
+     "pacifis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s033",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the theory that the universe began with a huge expansion about 13.8 billion years ago?",
+  "model": "The Big Bang theory",
+  "points": [
+   {
+    "label": "Big Bang",
+    "kw": [
+     "big bang"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s034",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the term for punishment intended to change the offender's behaviour?",
+  "model": "Reformation",
+  "points": [
+   {
+    "label": "Reformation",
+    "kw": [
+     "reform"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s035",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the term for punishment intended to put people off committing crime?",
+  "model": "Deterrence",
+  "points": [
+   {
+    "label": "Deterrence",
+    "kw": [
+     "deter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s036",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Islamic beliefs",
+  "q": "What is the Islamic term for the greater struggle to live a good Muslim life?",
+  "model": "Greater jihad",
+  "points": [
+   {
+    "label": "Greater jihad",
+    "kw": [
+     "greater jihad",
+     "jihad"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s037",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Islamic beliefs",
+  "q": "Which angel revealed the Qur'an to Muhammad?",
+  "model": "Jibril (Gabriel)",
+  "points": [
+   {
+    "label": "Jibril",
+    "kw": [
+     "jibril",
+     "gabriel",
+     "jibreel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s038",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Christian beliefs",
+  "q": "What is the Christian term for God's love, shown in the parable of the Good Samaritan?",
+  "model": "Agape (unconditional love)",
+  "points": [
+   {
+    "label": "Agape",
+    "kw": [
+     "agape",
+     "unconditional"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s039",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the Christian teaching about forgiveness from Jesus: forgive how many times?",
+  "model": "Seventy times seven (always)",
+  "points": [
+   {
+    "label": "Seventy times seven",
+    "kw": [
+     "seventy",
+     "70",
+     "490",
+     "always"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s040",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the term for the deliberate termination of a pregnancy?",
+  "model": "Abortion",
+  "points": [
+   {
+    "label": "Abortion",
+    "kw": [
+     "abortion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m001",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "Give two Christian beliefs about God.",
+  "model": "God is omnipotent (all-powerful), omnibenevolent (all-loving) and just; God is the creator of everything.",
+  "points": [
+   {
+    "label": "Belief 1",
+    "kw": [
+     "omnipotent",
+     "powerful",
+     "loving",
+     "omnibenevolent",
+     "just",
+     "creator",
+     "omniscient"
+    ]
+   },
+   {
+    "label": "Belief 2",
+    "kw": [
+     "omnipotent && loving",
+     "omnipotent && just",
+     "loving && just",
+     "creator && loving",
+     "omnipotent && creator",
+     "omnibenevolent && omnipotent",
+     "omnibenevolent && just"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m002",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "What do Christians believe about life after death?",
+  "model": "They believe in resurrection and judgement by God, after which people go to heaven (eternal life with God) or hell (separation from God).",
+  "points": [
+   {
+    "label": "Judgement",
+    "kw": [
+     "judge"
+    ]
+   },
+   {
+    "label": "Heaven and hell",
+    "kw": [
+     "heaven"
+    ]
+   },
+   {
+    "label": "Resurrection / eternal life",
+    "kw": [
+     "resurrect",
+     "eternal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m003",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Christian practices",
+  "q": "Give two reasons why Christians pray.",
+  "model": "To communicate with God, give thanks, ask for forgiveness or help, and strengthen their relationship with God as Jesus did.",
+  "points": [
+   {
+    "label": "Communicate with God / relationship",
+    "kw": [
+     "communicat",
+     "relationship",
+     "talk",
+     "closer"
+    ]
+   },
+   {
+    "label": "Thanks / forgiveness / help",
+    "kw": [
+     "thank",
+     "forgive",
+     "help",
+     "praise"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m004",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Islamic beliefs",
+  "q": "What are the six articles of faith in Sunni Islam?",
+  "model": "Belief in Allah (Tawhid), angels, holy books, prophets (risalah), the Day of Judgement (akhirah) and predestination (al-Qadr).",
+  "points": [
+   {
+    "label": "Allah / angels / books",
+    "kw": [
+     "angel",
+     "book"
+    ]
+   },
+   {
+    "label": "Prophets / Judgement / predestination",
+    "kw": [
+     "prophet",
+     "judge",
+     "predestin",
+     "qadr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m005",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "Name the Five Pillars of Islam.",
+  "model": "Shahadah (declaration of faith), Salah (prayer), Zakah (charity), Sawm (fasting) and Hajj (pilgrimage).",
+  "points": [
+   {
+    "label": "Shahadah and Salah",
+    "kw": [
+     "shahadah",
+     "salah",
+     "prayer"
+    ]
+   },
+   {
+    "label": "Zakah and Sawm",
+    "kw": [
+     "zakah",
+     "zakat",
+     "sawm",
+     "fast"
+    ]
+   },
+   {
+    "label": "Hajj",
+    "kw": [
+     "hajj",
+     "pilgrimage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m006",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "Why do Muslims fast during Ramadan?",
+  "model": "It is one of the Five Pillars and commanded in the Qur'an; it develops self-discipline, closeness to Allah and empathy with the poor.",
+  "points": [
+   {
+    "label": "Pillar / commanded in Qur'an",
+    "kw": [
+     "pillar",
+     "qur",
+     "command",
+     "duty"
+    ]
+   },
+   {
+    "label": "Self-discipline / empathy with the poor / closer to Allah",
+    "kw": [
+     "discipline",
+     "poor",
+     "hungry",
+     "closer",
+     "empathy",
+     "control"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m007",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Give two religious reasons why some people oppose euthanasia.",
+  "model": "Life is sacred and given by God (sanctity of life), so only God should decide when it ends; the commandment \"Do not kill\"; and suffering may have a purpose.",
+  "points": [
+   {
+    "label": "Sanctity of life / God decides",
+    "kw": [
+     "sanctity",
+     "god decides",
+     "god gives",
+     "only god"
+    ]
+   },
+   {
+    "label": "\"Do not kill\" / suffering has purpose",
+    "kw": [
+     "kill",
+     "murder",
+     "commandment",
+     "suffering"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m008",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "What is the difference between active and passive euthanasia?",
+  "model": "Active euthanasia is deliberately ending life, e.g. by lethal injection; passive euthanasia is withdrawing or withholding treatment so the person dies.",
+  "points": [
+   {
+    "label": "Active: deliberately ending life",
+    "kw": [
+     "deliberat",
+     "lethal",
+     "injection",
+     "taking action"
+    ]
+   },
+   {
+    "label": "Passive: withdrawing treatment",
+    "kw": [
+     "withdraw",
+     "withhold",
+     "switch off",
+     "stopping treatment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m009",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "What does stewardship mean for how Christians treat the environment?",
+  "model": "Christians believe God gave humans responsibility to look after the Earth (Genesis), so they should protect it, recycle and reduce pollution.",
+  "points": [
+   {
+    "label": "Responsibility given by God / Genesis",
+    "kw": [
+     "responsib",
+     "genesis",
+     "god gave",
+     "duty"
+    ]
+   },
+   {
+    "label": "Protect the environment",
+    "kw": [
+     "protect",
+     "care",
+     "recycl",
+     "pollution",
+     "look after"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m010",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Give two aims of punishment.",
+  "model": "Retribution (getting revenge), deterrence (putting people off), reformation (changing the offender) and protection of society.",
+  "points": [
+   {
+    "label": "Aim 1",
+    "kw": [
+     "retribution",
+     "deter",
+     "reform",
+     "protect"
+    ]
+   },
+   {
+    "label": "Aim 2",
+    "kw": [
+     "retribution && deter",
+     "reform && deter",
+     "reform && retribution",
+     "protect && deter",
+     "protect && reform",
+     "protect && retribution"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m011",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Christian beliefs",
+  "q": "What is the significance of the crucifixion for Christians?",
+  "model": "Jesus's death on the cross is seen as a sacrifice that atoned for humanity's sins, making salvation possible and showing God's love.",
+  "points": [
+   {
+    "label": "Sacrifice / atonement for sins",
+    "kw": [
+     "sacrifice",
+     "aton",
+     "sin"
+    ]
+   },
+   {
+    "label": "Salvation / God's love",
+    "kw": [
+     "salvation",
+     "saved",
+     "love"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m012",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Christian beliefs",
+  "q": "What is the problem of evil and suffering?",
+  "model": "If God is omnipotent and omnibenevolent, it is hard to explain why evil and suffering exist; this leads some to question God's existence.",
+  "points": [
+   {
+    "label": "God all-powerful and all-loving",
+    "kw": [
+     "omnipotent",
+     "powerful",
+     "loving",
+     "omnibenevolent"
+    ]
+   },
+   {
+    "label": "Why does evil exist / challenges belief",
+    "kw": [
+     "why",
+     "exist",
+     "question",
+     "challenge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m013",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Christian practices",
+  "q": "What is the difference between liturgical and non-liturgical worship?",
+  "model": "Liturgical worship follows a set structure and prayers, e.g. a Catholic Mass; non-liturgical worship is informal and unstructured, e.g. a Quaker meeting.",
+  "points": [
+   {
+    "label": "Liturgical: set structure / ritual",
+    "kw": [
+     "set",
+     "structure",
+     "ritual",
+     "formal"
+    ]
+   },
+   {
+    "label": "Non-liturgical: informal / spontaneous",
+    "kw": [
+     "informal",
+     "spontaneous",
+     "unstructured",
+     "free"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m014",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Christian practices",
+  "q": "Why do some Christian denominations practise believers' baptism rather than infant baptism?",
+  "model": "They believe a person should make a personal, mature choice to follow Jesus, as in the Bible where adults were baptised.",
+  "points": [
+   {
+    "label": "Personal / mature choice of faith",
+    "kw": [
+     "choice",
+     "choose",
+     "decide",
+     "old enough",
+     "mature"
+    ]
+   },
+   {
+    "label": "Biblical example of adult baptism",
+    "kw": [
+     "adult",
+     "jesus",
+     "bible",
+     "new testament"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m015",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Islamic beliefs",
+  "q": "Why is Muhammad important in Islam?",
+  "model": "He is the final prophet (Seal of the Prophets) who received the Qur'an, and his example (Sunnah) shows Muslims how to live.",
+  "points": [
+   {
+    "label": "Final prophet / received the Qur'an",
+    "kw": [
+     "final",
+     "seal",
+     "last",
+     "qur"
+    ]
+   },
+   {
+    "label": "Example to follow (Sunnah)",
+    "kw": [
+     "sunnah",
+     "example",
+     "hadith"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m016",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Islamic beliefs",
+  "q": "How do Sunni and Shi'a Muslims differ in their beliefs about leadership after Muhammad?",
+  "model": "Sunnis believe Abu Bakr was rightly chosen as caliph; Shi'as believe leadership should have passed to Ali, Muhammad's cousin and son-in-law, and follow the Imams.",
+  "points": [
+   {
+    "label": "Sunni: Abu Bakr / caliph chosen",
+    "kw": [
+     "abu bakr",
+     "caliph"
+    ]
+   },
+   {
+    "label": "Shi'a: Ali / Imams",
+    "kw": [
+     "ali",
+     "imam"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m017",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Islamic practices",
+  "q": "What happens during Hajj?",
+  "model": "Pilgrims wear ihram, circle the Ka'aba seven times (tawaf), walk between Safa and Marwah, stand at Arafat and stone the pillars at Mina.",
+  "points": [
+   {
+    "label": "Ihram / Ka'aba / tawaf",
+    "kw": [
+     "ihram",
+     "ka",
+     "tawaf"
+    ]
+   },
+   {
+    "label": "Safa and Marwah / Arafat / Mina",
+    "kw": [
+     "safa",
+     "marwah",
+     "arafat",
+     "mina",
+     "stoning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m018",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What is the \"just war\" theory?",
+  "model": "A set of conditions for a war to be morally acceptable: it must have a just cause, be declared by a legitimate authority, be a last resort, and use proportional force.",
+  "points": [
+   {
+    "label": "Conditions for a moral war",
+    "kw": [
+     "condition",
+     "criteria",
+     "moral"
+    ]
+   },
+   {
+    "label": "Just cause / authority / last resort / proportionality",
+    "kw": [
+     "just cause",
+     "authority",
+     "last resort",
+     "proportion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m019",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Give two reasons why some Christians accept contraception.",
+  "model": "It allows couples to plan their family responsibly, protects against STIs and is not explicitly forbidden in the Bible; Protestant churches generally allow it.",
+  "points": [
+   {
+    "label": "Family planning / responsibility",
+    "kw": [
+     "plan",
+     "responsib",
+     "family"
+    ]
+   },
+   {
+    "label": "Health (STIs) / Protestant acceptance",
+    "kw": [
+     "sti",
+     "disease",
+     "protestant",
+     "health",
+     "anglican"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m020",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Why might a Christian support the death penalty?",
+  "model": "The Old Testament teaches \"an eye for an eye\" (retribution), and it may deter crime and protect society.",
+  "points": [
+   {
+    "label": "\"An eye for an eye\" / retribution",
+    "kw": [
+     "eye for an eye",
+     "retribution",
+     "old testament"
+    ]
+   },
+   {
+    "label": "Deterrence / protection",
+    "kw": [
+     "deter",
+     "protect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m021",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Christian beliefs",
+  "q": "What is the difference between a literal and a non-literal interpretation of Genesis?",
+  "model": "Literalists believe God created the world in six days exactly as written; non-literalists see Genesis as a symbolic story showing God as creator, compatible with science.",
+  "points": [
+   {
+    "label": "Literal: six days exactly",
+    "kw": [
+     "six days",
+     "literal",
+     "exactly",
+     "word for word"
+    ]
+   },
+   {
+    "label": "Non-literal: symbolic, compatible with science",
+    "kw": [
+     "symbol",
+     "metaphor",
+     "science",
+     "big bang",
+     "evolution"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m022",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Christian practices",
+  "q": "What is the role of the Church in the local community?",
+  "model": "It provides worship, rites of passage like weddings and funerals, food banks, youth groups and support for the vulnerable.",
+  "points": [
+   {
+    "label": "Worship / rites of passage",
+    "kw": [
+     "worship",
+     "wedding",
+     "funeral",
+     "baptism"
+    ]
+   },
+   {
+    "label": "Food banks / youth groups / support",
+    "kw": [
+     "food bank",
+     "youth",
+     "support",
+     "charity",
+     "vulnerable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m023",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Islamic beliefs",
+  "q": "What do Muslims believe about the nature of Allah?",
+  "model": "Allah is one (Tawhid), omnipotent, merciful and just; he is both transcendent (beyond the universe) and immanent (present in it).",
+  "points": [
+   {
+    "label": "One / omnipotent / merciful / just",
+    "kw": [
+     "one",
+     "omnipotent",
+     "merciful",
+     "just",
+     "beneficent"
+    ]
+   },
+   {
+    "label": "Transcendent and immanent",
+    "kw": [
+     "transcendent",
+     "immanent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m024",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Islamic beliefs",
+  "q": "What is the difference between the greater and lesser jihad?",
+  "model": "The greater jihad is the personal struggle to live as a good Muslim; the lesser jihad is the struggle to defend Islam, including holy war under strict rules.",
+  "points": [
+   {
+    "label": "Greater: personal struggle",
+    "kw": [
+     "personal",
+     "inner",
+     "self",
+     "live"
+    ]
+   },
+   {
+    "label": "Lesser: defend Islam / holy war with rules",
+    "kw": [
+     "defend",
+     "war",
+     "holy war",
+     "strict"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m025",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the difference between relative and absolute poverty?",
+  "model": "Absolute poverty is lacking the basic needs for survival, such as food and shelter; relative poverty is being poor compared to others in your society.",
+  "points": [
+   {
+    "label": "Absolute: lacking basic needs",
+    "kw": [
+     "basic",
+     "survival",
+     "food",
+     "shelter"
+    ]
+   },
+   {
+    "label": "Relative: poor compared to others",
+    "kw": [
+     "compared",
+     "relative to",
+     "others",
+     "society"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m026",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What do Muslims believe about the environment?",
+  "model": "Humans are khalifah (stewards) of Allah's creation and will be judged on how they cared for it on the Day of Judgement.",
+  "points": [
+   {
+    "label": "Khalifah / stewardship",
+    "kw": [
+     "khalifah",
+     "khalifa",
+     "steward"
+    ]
+   },
+   {
+    "label": "Judged on how they cared",
+    "kw": [
+     "judge",
+     "account"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m027",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "Why do some Christians believe in the use of violence in self-defence?",
+  "model": "Jesus overturned the money-changers' tables, the just war theory allows fighting to protect the innocent, and Christians have a duty to defend the vulnerable.",
+  "points": [
+   {
+    "label": "Jesus in the Temple / just war",
+    "kw": [
+     "temple",
+     "money",
+     "just war"
+    ]
+   },
+   {
+    "label": "Protect the innocent / vulnerable",
+    "kw": [
+     "protect",
+     "defend",
+     "innocent",
+     "vulnerable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m028",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What are Christian attitudes to divorce?",
+  "model": "Catholics do not accept divorce because marriage is a sacrament for life, but may allow annulment; many Protestants accept divorce and remarriage as a last resort when a marriage has broken down.",
+  "points": [
+   {
+    "label": "Catholic: not accepted / annulment",
+    "kw": [
+     "catholic",
+     "annul",
+     "sacrament"
+    ]
+   },
+   {
+    "label": "Protestant: accepted as last resort",
+    "kw": [
+     "protestant",
+     "last resort",
+     "anglican",
+     "remarr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m029",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "Explain Christian teaching on equality.",
+  "model": "All people are created equal in God's image (Genesis), and St Paul taught \"there is neither Jew nor Gentile… for you are all one in Christ Jesus\", so prejudice and discrimination are wrong.",
+  "points": [
+   {
+    "label": "Created in God's image",
+    "kw": [
+     "image of god",
+     "god's image",
+     "genesis",
+     "created equal"
+    ]
+   },
+   {
+    "label": "\"All one in Christ\" / discrimination wrong",
+    "kw": [
+     "one in christ",
+     "paul",
+     "galatians",
+     "discriminat",
+     "prejudice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m030",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Christian beliefs",
+  "q": "What is salvation and how do Christians believe it is achieved?",
+  "model": "Salvation is being saved from sin and its consequences; Christians believe it comes through faith in Jesus and God's grace, and some also stress good works.",
+  "points": [
+   {
+    "label": "Saved from sin",
+    "kw": [
+     "sin",
+     "saved"
+    ]
+   },
+   {
+    "label": "Through faith / grace / good works",
+    "kw": [
+     "faith",
+     "grace",
+     "works"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l001",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "Explain two Christian beliefs about creation.",
+  "model": "Christians believe God created the universe out of nothing (ex nihilo), as described in Genesis 1. God saw that everything was \"very good\". The Word (Jesus) was involved in creation, as John 1 says \"through him all things were made\". The Holy Spirit was also present, \"hovering over the waters\". Christians believe humans were made in God's image and given stewardship of the world.",
+  "points": [
+   {
+    "label": "God created from nothing",
+    "kw": [
+     "nothing",
+     "ex nihilo"
+    ]
+   },
+   {
+    "label": "Genesis / \"very good\"",
+    "kw": [
+     "genesis",
+     "very good"
+    ]
+   },
+   {
+    "label": "The Word / Jesus involved (John 1)",
+    "kw": [
+     "word",
+     "john",
+     "jesus"
+    ]
+   },
+   {
+    "label": "Holy Spirit present",
+    "kw": [
+     "spirit"
+    ]
+   },
+   {
+    "label": "Humans in God's image / stewardship",
+    "kw": [
+     "image",
+     "steward"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l002",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "Explain the importance of Salah for Muslims.",
+  "model": "Salah is one of the Five Pillars of Islam, so it is a duty for Muslims. Muslims pray five times a day, facing Makkah (the qiblah). They perform wudu first to be spiritually clean. Prayer brings them closer to Allah and reminds them of their faith throughout the day. Praying together, especially at Jummah on Friday, builds the ummah.",
+  "points": [
+   {
+    "label": "One of the Five Pillars / duty",
+    "kw": [
+     "pillar",
+     "duty"
+    ]
+   },
+   {
+    "label": "Five times a day facing Makkah",
+    "kw": [
+     "five times",
+     "makkah",
+     "mecca",
+     "qiblah"
+    ]
+   },
+   {
+    "label": "Wudu",
+    "kw": [
+     "wudu",
+     "wash"
+    ]
+   },
+   {
+    "label": "Closer to Allah / remembrance",
+    "kw": [
+     "closer",
+     "allah",
+     "remind"
+    ]
+   },
+   {
+    "label": "Jummah / ummah",
+    "kw": [
+     "jummah",
+     "jumu",
+     "ummah",
+     "community"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l003",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Christian practices",
+  "q": "Explain how Christians celebrate Easter.",
+  "model": "Easter celebrates the resurrection of Jesus, the most important Christian festival. It is preceded by Lent, a time of fasting and reflection. Holy Week includes Palm Sunday, Maundy Thursday and Good Friday, when Jesus's crucifixion is remembered. On Easter Sunday, churches hold joyful services, and some have sunrise services. Christians may give eggs as a symbol of new life.",
+  "points": [
+   {
+    "label": "Celebrates the resurrection",
+    "kw": [
+     "resurrection"
+    ]
+   },
+   {
+    "label": "Lent",
+    "kw": [
+     "lent"
+    ]
+   },
+   {
+    "label": "Holy Week / Good Friday",
+    "kw": [
+     "good friday",
+     "holy week",
+     "palm sunday",
+     "maundy"
+    ]
+   },
+   {
+    "label": "Joyful services / sunrise",
+    "kw": [
+     "service",
+     "sunrise",
+     "church"
+    ]
+   },
+   {
+    "label": "Eggs as new life",
+    "kw": [
+     "egg",
+     "new life"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l004",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Explain religious attitudes to the use of animals for food and experiments.",
+  "model": "Christians believe God gave humans dominion over animals, so many accept eating meat, but stewardship means they should not cause unnecessary suffering. Some Christians are vegetarian to respect creation. Muslims may eat halal meat, killed in a way intended to minimise suffering. Many religious people accept animal testing for medical research to save human lives. However, they oppose testing for cosmetics, which causes unnecessary suffering.",
+  "points": [
+   {
+    "label": "Dominion over animals",
+    "kw": [
+     "dominion"
+    ]
+   },
+   {
+    "label": "Stewardship / avoid suffering",
+    "kw": [
+     "steward",
+     "suffering",
+     "cruel"
+    ]
+   },
+   {
+    "label": "Vegetarianism",
+    "kw": [
+     "vegetarian"
+    ]
+   },
+   {
+    "label": "Halal meat",
+    "kw": [
+     "halal"
+    ]
+   },
+   {
+    "label": "Medical research acceptable, not cosmetics",
+    "kw": [
+     "medical",
+     "cosmetic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l005",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Islamic beliefs",
+  "q": "Explain Muslim beliefs about life after death (Akhirah).",
+  "model": "Muslims believe that life on Earth is a test and that after death everyone will be judged by Allah on the Day of Judgement. Angels record each person's good and bad deeds. Those who have lived good lives and followed Allah will go to Paradise (Jannah). Those who have rejected Allah and done evil will go to Hell (Jahannam). This belief encourages Muslims to live according to the Qur'an.",
+  "points": [
+   {
+    "label": "Life is a test",
+    "kw": [
+     "test"
+    ]
+   },
+   {
+    "label": "Judged by Allah on the Day of Judgement",
+    "kw": [
+     "judge"
+    ]
+   },
+   {
+    "label": "Angels record deeds",
+    "kw": [
+     "angel",
+     "record",
+     "deed"
+    ]
+   },
+   {
+    "label": "Paradise (Jannah) / Hell (Jahannam)",
+    "kw": [
+     "jannah",
+     "paradise",
+     "jahannam",
+     "hell"
+    ]
+   },
+   {
+    "label": "Motivates good behaviour",
+    "kw": [
+     "encourage",
+     "live",
+     "qur",
+     "behav"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l006",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Christian beliefs",
+  "q": "\"The resurrection is the most important Christian belief.\" Give arguments for this view.",
+  "model": "The resurrection shows that Jesus defeated death and sin, proving he is the Son of God. St Paul said, \"if Christ has not been raised, your faith is futile\". It gives Christians hope of eternal life with God. It is celebrated at Easter, the most important Christian festival. However, others might argue that the Incarnation or the crucifixion is equally important, as without them the resurrection could not happen.",
+  "points": [
+   {
+    "label": "Jesus defeated death and sin / Son of God",
+    "kw": [
+     "defeat",
+     "death",
+     "son of god",
+     "victory"
+    ]
+   },
+   {
+    "label": "St Paul: faith futile without it",
+    "kw": [
+     "paul",
+     "futile",
+     "corinthians"
+    ]
+   },
+   {
+    "label": "Hope of eternal life",
+    "kw": [
+     "eternal",
+     "hope",
+     "afterlife"
+    ]
+   },
+   {
+    "label": "Easter most important festival",
+    "kw": [
+     "easter"
+    ]
+   },
+   {
+    "label": "Counter-view: Incarnation / crucifixion",
+    "kw": [
+     "incarnation",
+     "crucifixion",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l007",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Islamic practices",
+  "q": "Explain the significance of Zakah for Muslims.",
+  "model": "Zakah is the third Pillar of Islam, so it is compulsory for Muslims who can afford it. It means giving 2.5% of savings each year to help the poor and needy. It purifies a Muslim's wealth, reminding them that everything belongs to Allah. It reduces greed and selfishness. It also strengthens the ummah by reducing inequality, and Shi'a Muslims also pay khums.",
+  "points": [
+   {
+    "label": "Third Pillar / compulsory",
+    "kw": [
+     "pillar",
+     "compulsory",
+     "duty"
+    ]
+   },
+   {
+    "label": "2.5% of savings",
+    "kw": [
+     "2.5"
+    ]
+   },
+   {
+    "label": "Purifies wealth / everything belongs to Allah",
+    "kw": [
+     "purif",
+     "belong"
+    ]
+   },
+   {
+    "label": "Reduces greed",
+    "kw": [
+     "greed",
+     "selfish"
+    ]
+   },
+   {
+    "label": "Helps the poor / ummah / khums",
+    "kw": [
+     "poor",
+     "ummah",
+     "khums",
+     "inequal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l008",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Explain Christian and Muslim attitudes towards abortion.",
+  "model": "The Catholic Church teaches that life begins at conception, so abortion is wrong because it breaks the sanctity of life. Some Protestant Christians accept abortion as the lesser of two evils, for example if the mother's life is at risk. Many Muslims believe the soul enters the foetus at 120 days (ensoulment), so abortion may be allowed before then in some cases. Most Muslims allow abortion if the mother's life is in danger. Both religions see the sanctity of life as important.",
+  "points": [
+   {
+    "label": "Catholic: life begins at conception",
+    "kw": [
+     "conception",
+     "catholic"
+    ]
+   },
+   {
+    "label": "Sanctity of life",
+    "kw": [
+     "sanctity"
+    ]
+   },
+   {
+    "label": "Protestant: lesser of two evils / mother at risk",
+    "kw": [
+     "lesser",
+     "protestant",
+     "mother"
+    ]
+   },
+   {
+    "label": "Muslim: ensoulment at 120 days",
+    "kw": [
+     "120",
+     "ensoul"
+    ]
+   },
+   {
+    "label": "Mother's life in danger allowed",
+    "kw": [
+     "danger",
+     "risk",
+     "life is"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l009",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Explain religious attitudes towards nuclear weapons.",
+  "model": "Most religious people oppose nuclear weapons because they cause indiscriminate killing of civilians. They cannot meet the just war condition of proportionality. They cause long-lasting damage to the environment, which goes against stewardship. Some argue that having them acts as a deterrent that keeps the peace. Pacifists, such as Quakers, reject all weapons and campaign for disarmament.",
+  "points": [
+   {
+    "label": "Indiscriminate killing of civilians",
+    "kw": [
+     "indiscriminate",
+     "civilian",
+     "innocent"
+    ]
+   },
+   {
+    "label": "Breaks just war proportionality",
+    "kw": [
+     "proportion",
+     "just war"
+    ]
+   },
+   {
+    "label": "Environmental damage / stewardship",
+    "kw": [
+     "environment",
+     "steward"
+    ]
+   },
+   {
+    "label": "Deterrent argument",
+    "kw": [
+     "deter"
+    ]
+   },
+   {
+    "label": "Pacifists / Quakers / disarmament",
+    "kw": [
+     "pacifis",
+     "quaker",
+     "disarm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l010",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Christian practices",
+  "q": "Explain the importance of the Eucharist (Holy Communion) for Christians.",
+  "model": "The Eucharist remembers the Last Supper, when Jesus shared bread and wine with his disciples. Jesus said \"Do this in remembrance of me\". Catholics believe in transubstantiation, that the bread and wine become the body and blood of Christ. Protestants see it as a symbolic act of remembrance. It unites the Christian community and strengthens their faith.",
+  "points": [
+   {
+    "label": "Remembers the Last Supper",
+    "kw": [
+     "last supper"
+    ]
+   },
+   {
+    "label": "\"Do this in remembrance of me\"",
+    "kw": [
+     "remembrance"
+    ]
+   },
+   {
+    "label": "Catholic: transubstantiation",
+    "kw": [
+     "transubstantiation",
+     "body and blood"
+    ]
+   },
+   {
+    "label": "Protestant: symbolic",
+    "kw": [
+     "symbol",
+     "protestant"
+    ]
+   },
+   {
+    "label": "Unites community / strengthens faith",
+    "kw": [
+     "unit",
+     "community",
+     "faith"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l011",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "\"It is never right to forgive a murderer.\" Evaluate this statement.",
+  "model": "Some people agree, saying murder is so serious that justice and retribution must come first, as in \"an eye for an eye\". Victims' families may find forgiveness impossible. However, Jesus taught that Christians should forgive \"seventy times seven\" times, and forgave those who crucified him. The Qur'an teaches that Allah is merciful and that forgiving is better. Forgiveness does not mean there should be no punishment, so a murderer can be forgiven and still punished.",
+  "points": [
+   {
+    "label": "Agree: justice / retribution",
+    "kw": [
+     "justice",
+     "retribution",
+     "eye for an eye"
+    ]
+   },
+   {
+    "label": "Victims' families find it hard",
+    "kw": [
+     "famil",
+     "victim"
+    ]
+   },
+   {
+    "label": "Jesus: seventy times seven / forgave crucifiers",
+    "kw": [
+     "seventy",
+     "forgave",
+     "father, forgive"
+    ]
+   },
+   {
+    "label": "Islam: Allah is merciful",
+    "kw": [
+     "merciful",
+     "allah",
+     "qur"
+    ]
+   },
+   {
+    "label": "Forgiveness and punishment can coexist / judgement",
+    "kw": [
+     "still",
+     "punish",
+     "both",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l012",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Christian beliefs",
+  "q": "\"The existence of evil proves God does not exist.\" Evaluate this statement.",
+  "model": "The problem of evil argues that an omnipotent, omnibenevolent God would prevent suffering, so evil suggests God does not exist. Natural evils, such as earthquakes, are especially hard to explain. However, Christians argue that God gave humans free will, so moral evil is caused by humans, not God. Suffering may test faith and help people grow, as in the story of Job. Many Christians also believe God will defeat evil in the end, so evil does not disprove God.",
+  "points": [
+   {
+    "label": "Problem of evil argument",
+    "kw": [
+     "omnipotent",
+     "omnibenevolent",
+     "problem of evil"
+    ]
+   },
+   {
+    "label": "Natural evil hard to explain",
+    "kw": [
+     "natural",
+     "earthquake",
+     "disaster"
+    ]
+   },
+   {
+    "label": "Free will explains moral evil",
+    "kw": [
+     "free will"
+    ]
+   },
+   {
+    "label": "Suffering as a test / Job",
+    "kw": [
+     "test",
+     "job",
+     "grow",
+     "character"
+    ]
+   },
+   {
+    "label": "Balanced judgement / God defeats evil",
+    "kw": [
+     "however",
+     "judgement",
+     "conclusion",
+     "defeat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l013",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "Explain different religious views on the relationship between science and religion on the origins of the universe.",
+  "model": "Some Christians are creationists, believing the Genesis account is literally true, so they reject the Big Bang and evolution. Other Christians believe science explains how the universe began, while religion explains why. They see God as the cause of the Big Bang. Muslims often believe the Qur'an is compatible with the Big Bang, quoting that \"the heavens and earth were joined together\". Many argue that the order and design in the universe point to a creator.",
+  "points": [
+   {
+    "label": "Creationists: literal Genesis",
+    "kw": [
+     "creation",
+     "literal",
+     "genesis"
+    ]
+   },
+   {
+    "label": "Science explains how, religion why",
+    "kw": [
+     "how",
+     "why"
+    ]
+   },
+   {
+    "label": "God caused the Big Bang",
+    "kw": [
+     "big bang",
+     "cause"
+    ]
+   },
+   {
+    "label": "Qur'an compatible: \"joined together\"",
+    "kw": [
+     "qur",
+     "joined"
+    ]
+   },
+   {
+    "label": "Design argument",
+    "kw": [
+     "design",
+     "order"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l014",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Islamic beliefs",
+  "q": "Explain the importance of prophethood (Risalah) in Islam.",
+  "model": "Risalah is the belief that Allah communicated with humanity through prophets. Prophets such as Adam, Ibrahim, Musa and Isa brought Allah's message to guide people. Muhammad is the final prophet, the \"Seal of the Prophets\", who received the Qur'an. Prophets are examples of how to live a good life. Without prophets, people would not know Allah's will.",
+  "points": [
+   {
+    "label": "Allah communicates through prophets",
+    "kw": [
+     "communicat",
+     "messenger",
+     "message"
+    ]
+   },
+   {
+    "label": "Examples: Adam, Ibrahim, Musa, Isa",
+    "kw": [
+     "adam",
+     "ibrahim",
+     "musa",
+     "isa"
+    ]
+   },
+   {
+    "label": "Muhammad: Seal of the Prophets / Qur'an",
+    "kw": [
+     "seal",
+     "final",
+     "muhammad"
+    ]
+   },
+   {
+    "label": "Role models",
+    "kw": [
+     "example",
+     "role model",
+     "guide"
+    ]
+   },
+   {
+    "label": "Reveal Allah's will",
+    "kw": [
+     "will",
+     "guidance",
+     "know"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l015",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "\"Religious people should be pacifists.\" Evaluate this statement.",
+  "model": "Some Christians, such as Quakers, believe in pacifism because Jesus taught \"blessed are the peacemakers\" and \"love your enemies\". Violence goes against the sanctity of life. However, the just war theory allows Christians to fight when there is a just cause and war is a last resort. Islam allows the lesser jihad to defend the faith, under strict conditions. A balanced view might be that religious people should always seek peace first but may fight to protect the innocent.",
+  "points": [
+   {
+    "label": "Quakers / pacifism",
+    "kw": [
+     "quaker",
+     "pacifis"
+    ]
+   },
+   {
+    "label": "\"Blessed are the peacemakers\" / \"love your enemies\"",
+    "kw": [
+     "peacemaker",
+     "love your enem"
+    ]
+   },
+   {
+    "label": "Just war theory",
+    "kw": [
+     "just war"
+    ]
+   },
+   {
+    "label": "Lesser jihad",
+    "kw": [
+     "jihad"
+    ]
+   },
+   {
+    "label": "Balanced conclusion",
+    "kw": [
+     "however",
+     "balanced",
+     "conclusion",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l016",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Christian practices",
+  "q": "Explain the role of the Church in reconciliation and the worldwide Church's mission.",
+  "model": "Christians believe they have a duty to spread the Gospel, following the Great Commission to \"go and make disciples of all nations\". The Church works for reconciliation, bringing people back together after conflict, such as the Corrymeela Community in Northern Ireland. Christian charities such as Christian Aid and CAFOD help the poor and campaign for justice. Evangelism shares the faith through missions and the media. These activities reflect Jesus's teaching to love one's neighbour.",
+  "points": [
+   {
+    "label": "Great Commission / spread the Gospel",
+    "kw": [
+     "great commission",
+     "disciples",
+     "gospel"
+    ]
+   },
+   {
+    "label": "Reconciliation / Corrymeela",
+    "kw": [
+     "reconcil",
+     "corrymeela"
+    ]
+   },
+   {
+    "label": "Charities: Christian Aid / CAFOD / Tearfund",
+    "kw": [
+     "christian aid",
+     "cafod",
+     "tearfund",
+     "charit"
+    ]
+   },
+   {
+    "label": "Evangelism / mission",
+    "kw": [
+     "evangel",
+     "mission"
+    ]
+   },
+   {
+    "label": "Love your neighbour",
+    "kw": [
+     "neighbour",
+     "love"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l017",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Explain Christian teachings about marriage.",
+  "model": "Christians believe marriage is a gift from God and a lifelong commitment between two people. Catholics see it as a sacrament. In the wedding ceremony, vows are made before God, promising love and faithfulness. Marriage provides a stable, loving environment for raising children. Jesus taught \"what God has joined together, let no one separate\".",
+  "points": [
+   {
+    "label": "Gift from God / lifelong commitment",
+    "kw": [
+     "gift",
+     "lifelong",
+     "commitment"
+    ]
+   },
+   {
+    "label": "Sacrament (Catholic)",
+    "kw": [
+     "sacrament"
+    ]
+   },
+   {
+    "label": "Vows before God",
+    "kw": [
+     "vow",
+     "promise"
+    ]
+   },
+   {
+    "label": "Raising children",
+    "kw": [
+     "children",
+     "family"
+    ]
+   },
+   {
+    "label": "\"What God has joined together\"",
+    "kw": [
+     "joined together"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l018",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Islamic practices",
+  "q": "Explain how Muslims celebrate Id-ul-Adha.",
+  "model": "Id-ul-Adha remembers the prophet Ibrahim's willingness to sacrifice his son Ishmael when Allah commanded it. It takes place at the end of Hajj. Muslims attend special prayers at the mosque. Families who can afford it sacrifice an animal, such as a sheep. The meat is shared among family, friends and the poor.",
+  "points": [
+   {
+    "label": "Ibrahim's willingness to sacrifice his son",
+    "kw": [
+     "ibrahim",
+     "abraham",
+     "sacrifice"
+    ]
+   },
+   {
+    "label": "End of Hajj",
+    "kw": [
+     "hajj"
+    ]
+   },
+   {
+    "label": "Prayers at the mosque",
+    "kw": [
+     "prayer",
+     "mosque"
+    ]
+   },
+   {
+    "label": "Animal sacrifice",
+    "kw": [
+     "sheep",
+     "animal",
+     "goat"
+    ]
+   },
+   {
+    "label": "Meat shared with the poor",
+    "kw": [
+     "share",
+     "poor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l019",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Islamic beliefs",
+  "q": "Explain the importance of the Qur'an for Muslims.",
+  "model": "Muslims believe the Qur'an is the literal word of Allah, revealed to Muhammad by the angel Jibril. It is the final and most important holy book, unchanged since it was revealed. It is treated with great respect, for example being kept on a high shelf. It is recited in Arabic during Salah. It gives guidance on how to live, alongside the Sunnah.",
+  "points": [
+   {
+    "label": "Literal word of Allah",
+    "kw": [
+     "word of allah",
+     "word of god"
+    ]
+   },
+   {
+    "label": "Revealed to Muhammad by Jibril",
+    "kw": [
+     "jibril",
+     "gabriel",
+     "reveal"
+    ]
+   },
+   {
+    "label": "Final, unchanged",
+    "kw": [
+     "final",
+     "unchanged"
+    ]
+   },
+   {
+    "label": "Treated with respect / recited in Arabic",
+    "kw": [
+     "respect",
+     "arabic",
+     "recit"
+    ]
+   },
+   {
+    "label": "Guidance for life",
+    "kw": [
+     "guid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-l020",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "Explain religious attitudes towards capital punishment.",
+  "model": "Some Christians support the death penalty, using the Old Testament teaching \"life for life\" and seeing it as justice and a deterrent. Others oppose it because Jesus taught forgiveness and the sanctity of life, and there is a risk of executing an innocent person. The Catholic Church now teaches the death penalty is inadmissible. Many Muslims accept capital punishment for certain crimes, such as murder, under Shari'ah law. However, the Qur'an also encourages forgiveness and the victim's family may accept compensation.",
+  "points": [
+   {
+    "label": "Support: \"life for life\" / justice / deterrent",
+    "kw": [
+     "life for life",
+     "eye for an eye",
+     "justice",
+     "deter"
+    ]
+   },
+   {
+    "label": "Oppose: forgiveness / sanctity of life",
+    "kw": [
+     "forgive",
+     "sanctity"
+    ]
+   },
+   {
+    "label": "Risk of executing the innocent",
+    "kw": [
+     "innocent",
+     "mistake"
+    ]
+   },
+   {
+    "label": "Catholic Church: inadmissible",
+    "kw": [
+     "catholic",
+     "inadmissible"
+    ]
+   },
+   {
+    "label": "Islam: Shari'ah allows; family may accept compensation",
+    "kw": [
+     "shari",
+     "compensation",
+     "blood money"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s041",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "What are the first four books of the New Testament called?",
+  "model": "The Gospels",
+  "points": [
+   {
+    "label": "Gospels",
+    "kw": [
+     "gospel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s042",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Christian practices",
+  "q": "What is the 40-day period of fasting before Easter called?",
+  "model": "Lent",
+  "points": [
+   {
+    "label": "Lent",
+    "kw": [
+     "lent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s043",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Islamic practices",
+  "q": "What is the name of the cube-shaped building in Makkah?",
+  "model": "The Ka'aba",
+  "points": [
+   {
+    "label": "Ka'aba",
+    "kw": [
+     "ka'ba",
+     "kaaba",
+     "ka'aba",
+     "kaba"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s044",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Islamic beliefs",
+  "q": "What is the name for the sayings and actions of Muhammad recorded by his companions?",
+  "model": "Hadith",
+  "points": [
+   {
+    "label": "Hadith",
+    "kw": [
+     "hadith"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-s045",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the term for unfair treatment of people based on prejudice?",
+  "model": "Discrimination",
+  "points": [
+   {
+    "label": "Discrimination",
+    "kw": [
+     "discriminat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m031",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Christian beliefs",
+  "q": "What is the Holy Spirit believed to do?",
+  "model": "The Holy Spirit is God's presence in the world today, guiding and strengthening Christians, as at Pentecost.",
+  "points": [
+   {
+    "label": "God's presence in the world",
+    "kw": [
+     "presence",
+     "in the world",
+     "present"
+    ]
+   },
+   {
+    "label": "Guides / strengthens / Pentecost",
+    "kw": [
+     "guid",
+     "strength",
+     "pentecost",
+     "inspire",
+     "comfort"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m032",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Islamic beliefs",
+  "q": "What is the role of angels in Islam?",
+  "model": "Angels are made of light and obey Allah; they deliver his messages (e.g. Jibril), record people's deeds and take souls at death.",
+  "points": [
+   {
+    "label": "Obey Allah / made of light",
+    "kw": [
+     "obey",
+     "light",
+     "servant"
+    ]
+   },
+   {
+    "label": "Deliver messages / record deeds",
+    "kw": [
+     "message",
+     "record",
+     "deed",
+     "jibril"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m033",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What is the difference between prejudice and discrimination?",
+  "model": "Prejudice is an unfair opinion or judgement about someone; discrimination is acting on prejudice by treating people unfairly.",
+  "points": [
+   {
+    "label": "Prejudice: unfair opinion / attitude",
+    "kw": [
+     "opinion",
+     "attitude",
+     "judgement",
+     "judgment",
+     "thought"
+    ]
+   },
+   {
+    "label": "Discrimination: unfair action",
+    "kw": [
+     "action",
+     "acting",
+     "treat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m034",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What do Christians teach about wealth?",
+  "model": "Wealth is not wrong in itself, but \"the love of money is a root of all kinds of evil\"; Christians should use wealth to help others, as in the parable of the rich man.",
+  "points": [
+   {
+    "label": "Love of money is root of evil",
+    "kw": [
+     "love of money",
+     "root"
+    ]
+   },
+   {
+    "label": "Use wealth to help others / charity",
+    "kw": [
+     "help",
+     "charity",
+     "poor",
+     "share",
+     "give"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-gcse-m035",
+  "subject": "rs",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Christian beliefs",
+  "q": "What is the significance of Jesus's Incarnation?",
+  "model": "It shows God became human in Jesus, so God understands human suffering, and Jesus can be a perfect example and saviour.",
+  "points": [
+   {
+    "label": "God became human",
+    "kw": [
+     "became human",
+     "human form",
+     "flesh"
+    ]
+   },
+   {
+    "label": "Understands suffering / example / saviour",
+    "kw": [
+     "suffer",
+     "example",
+     "saviour",
+     "savior",
+     "salvation"
+    ]
+   }
+  ]
  }
 ];
