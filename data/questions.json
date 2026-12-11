@@ -29197,6 +29197,3169 @@
   ]
  },
  {
+  "id": "economics-gcse-s001",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the term for the next best alternative given up when making a choice?",
+  "model": "Opportunity cost",
+  "points": [
+   {
+    "label": "Opportunity cost",
+    "kw": [
+     "opportunity cost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s002",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the basic economic problem?",
+  "model": "Scarcity: unlimited wants but limited resources",
+  "points": [
+   {
+    "label": "Scarcity",
+    "kw": [
+     "scarc",
+     "limited resources",
+     "unlimited wants"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s003",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Name the factor of production that includes all natural resources.",
+  "model": "Land",
+  "points": [
+   {
+    "label": "Land",
+    "kw": [
+     "land"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s004",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the reward for the factor of production labour?",
+  "model": "Wages",
+  "points": [
+   {
+    "label": "Wages",
+    "kw": [
+     "wage",
+     "salar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s005",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Which sector of the economy includes farming, fishing and mining?",
+  "model": "The primary sector",
+  "points": [
+   {
+    "label": "Primary",
+    "kw": [
+     "primary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s006",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Which sector of the economy includes manufacturing and construction?",
+  "model": "The secondary sector",
+  "points": [
+   {
+    "label": "Secondary",
+    "kw": [
+     "secondary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s007",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Which sector of the economy provides services such as banking and retail?",
+  "model": "The tertiary sector",
+  "points": [
+   {
+    "label": "Tertiary",
+    "kw": [
+     "tertiary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s008",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Demand",
+  "q": "What happens to quantity demanded when price rises, ceteris paribus?",
+  "model": "It falls (contraction in demand)",
+  "points": [
+   {
+    "label": "Falls",
+    "kw": [
+     "fall",
+     "decrease",
+     "contract",
+     "less",
+     "goes down",
+     "lower"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s009",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Markets",
+  "q": "What is the price at which demand equals supply called?",
+  "model": "The equilibrium price",
+  "points": [
+   {
+    "label": "Equilibrium",
+    "kw": [
+     "equilibrium"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s010",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Money",
+  "q": "Which institution is the central bank of the UK?",
+  "model": "The Bank of England",
+  "points": [
+   {
+    "label": "Bank of England",
+    "kw": [
+     "bank of england"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s011",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "What does GDP stand for?",
+  "model": "Gross Domestic Product",
+  "points": [
+   {
+    "label": "Gross Domestic Product",
+    "kw": [
+     "gross domestic product"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s012",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "What is the term for a general rise in prices over time?",
+  "model": "Inflation",
+  "points": [
+   {
+    "label": "Inflation",
+    "kw": [
+     "inflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s013",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Government",
+  "q": "What is the name for taxes on income, such as income tax?",
+  "model": "Direct taxes",
+  "points": [
+   {
+    "label": "Direct",
+    "kw": [
+     "direct"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s014",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Government",
+  "q": "VAT is an example of what type of tax?",
+  "model": "An indirect tax",
+  "points": [
+   {
+    "label": "Indirect",
+    "kw": [
+     "indirect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s015",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Trade",
+  "q": "What is the name for goods and services sold to other countries?",
+  "model": "Exports",
+  "points": [
+   {
+    "label": "Exports",
+    "kw": [
+     "export"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s016",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Demand",
+  "q": "What type of good sees demand fall when incomes rise?",
+  "model": "An inferior good",
+  "points": [
+   {
+    "label": "Inferior",
+    "kw": [
+     "inferior"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s017",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Demand",
+  "q": "What are goods used together, such as cars and petrol, called?",
+  "model": "Complements (complementary goods)",
+  "points": [
+   {
+    "label": "Complements",
+    "kw": [
+     "complement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s018",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "If PED is greater than 1 (ignoring the sign), is demand elastic or inelastic?",
+  "model": "Elastic",
+  "points": [
+   {
+    "label": "Elastic",
+    "kw": [
+     "=elastic",
+     "is elastic",
+     "price elastic",
+     "elastic demand",
+     "demand is elastic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s019",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "A 10% rise in price causes a 5% fall in quantity demanded. What is PED?",
+  "model": "−0.5",
+  "points": [
+   {
+    "label": "−0.5",
+    "kw": [
+     "#-0.5",
+     "#0.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s020",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Production",
+  "q": "What is the formula for productivity of labour?",
+  "model": "Output per worker (total output ÷ number of workers)",
+  "points": [
+   {
+    "label": "Output per worker",
+    "kw": [
+     "output per worker",
+     "output ÷",
+     "output/",
+     "per worker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s021",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Production",
+  "q": "What is the term for the cost per unit falling as a firm grows?",
+  "model": "Economies of scale",
+  "points": [
+   {
+    "label": "Economies of scale",
+    "kw": [
+     "economies of scale"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s022",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Costs",
+  "q": "What is total revenue equal to?",
+  "model": "Price × quantity sold",
+  "points": [
+   {
+    "label": "Price × quantity",
+    "kw": [
+     "price x quantity",
+     "price × quantity",
+     "p x q",
+     "pxq",
+     "price times quantity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s023",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Costs",
+  "q": "What is profit equal to?",
+  "model": "Total revenue − total costs",
+  "points": [
+   {
+    "label": "Revenue − costs",
+    "kw": [
+     "revenue - total cost",
+     "revenue - cost",
+     "revenue minus cost",
+     "tr-tc",
+     "tr - tc",
+     "revenue − cost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s024",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Labour",
+  "q": "What is the legal minimum hourly pay for workers aged 21 and over in the UK called?",
+  "model": "The National Living Wage",
+  "points": [
+   {
+    "label": "National Living Wage",
+    "kw": [
+     "living wage",
+     "minimum wage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s025",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the UK government's inflation target (CPI)?",
+  "model": "2%",
+  "points": [
+   {
+    "label": "2%",
+    "kw": [
+     "#2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s026",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the name for a period when GDP falls for two consecutive quarters?",
+  "model": "A recession",
+  "points": [
+   {
+    "label": "Recession",
+    "kw": [
+     "recession"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s027",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Money",
+  "q": "What is the price of borrowing money called?",
+  "model": "The interest rate",
+  "points": [
+   {
+    "label": "Interest rate",
+    "kw": [
+     "interest"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s028",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Trade",
+  "q": "What is a tax on imported goods called?",
+  "model": "A tariff",
+  "points": [
+   {
+    "label": "Tariff",
+    "kw": [
+     "tariff"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s029",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Market failure",
+  "q": "What is a cost to a third party not involved in a transaction called?",
+  "model": "A negative externality",
+  "points": [
+   {
+    "label": "Negative externality",
+    "kw": [
+     "externalit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s030",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Market failure",
+  "q": "What type of good is non-excludable and non-rival, such as street lighting?",
+  "model": "A public good",
+  "points": [
+   {
+    "label": "Public good",
+    "kw": [
+     "public good"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s031",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Market failure",
+  "q": "What is a good that is under-consumed and has benefits to society, such as education?",
+  "model": "A merit good",
+  "points": [
+   {
+    "label": "Merit good",
+    "kw": [
+     "merit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s032",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Markets",
+  "q": "What is a market with only one seller called?",
+  "model": "A monopoly",
+  "points": [
+   {
+    "label": "Monopoly",
+    "kw": [
+     "monopoly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s033",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Markets",
+  "q": "What is a market dominated by a few large firms called?",
+  "model": "An oligopoly",
+  "points": [
+   {
+    "label": "Oligopoly",
+    "kw": [
+     "oligopoly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s034",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Which policy uses changes in interest rates and the money supply?",
+  "model": "Monetary policy",
+  "points": [
+   {
+    "label": "Monetary",
+    "kw": [
+     "monetary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s035",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Which policy uses government spending and taxation?",
+  "model": "Fiscal policy",
+  "points": [
+   {
+    "label": "Fiscal",
+    "kw": [
+     "fiscal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s036",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the term for the gap between the incomes of rich and poor?",
+  "model": "Income inequality",
+  "points": [
+   {
+    "label": "Inequality",
+    "kw": [
+     "inequal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s037",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "What is the record of a country's transactions with the rest of the world called?",
+  "model": "The balance of payments",
+  "points": [
+   {
+    "label": "Balance of payments",
+    "kw": [
+     "balance of payments"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s038",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "If the pound falls in value, do UK exports become cheaper or dearer abroad?",
+  "model": "Cheaper",
+  "points": [
+   {
+    "label": "Cheaper",
+    "kw": [
+     "cheap",
+     "less expensive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s039",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the name for the total amount of money owed by the government?",
+  "model": "The national debt",
+  "points": [
+   {
+    "label": "National debt",
+    "kw": [
+     "national debt",
+     "public debt",
+     "government debt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s040",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Labour",
+  "q": "What is a group of workers that bargains with employers over pay called?",
+  "model": "A trade union",
+  "points": [
+   {
+    "label": "Trade union",
+    "kw": [
+     "union"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m001",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the difference between needs and wants?",
+  "model": "Needs are things essential for survival, such as food and shelter; wants are things we would like but do not need to survive.",
+  "points": [
+   {
+    "label": "Needs: essential for survival",
+    "kw": [
+     "surviv",
+     "essential"
+    ]
+   },
+   {
+    "label": "Wants: desired but not essential",
+    "kw": [
+     "would like",
+     "desire",
+     "not essential",
+     "not need",
+     "luxur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m002",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is specialisation? Give an example.",
+  "model": "When a person, firm or country concentrates on producing a limited range of goods or tasks, e.g. a worker on a car assembly line fitting only wheels.",
+  "points": [
+   {
+    "label": "Concentrate on limited range",
+    "kw": [
+     "concentrat",
+     "focus",
+     "limited",
+     "particular",
+     "one task",
+     "specific"
+    ]
+   },
+   {
+    "label": "Example",
+    "kw": [
+     "worker",
+     "factory",
+     "country",
+     "doctor",
+     "assembly",
+     "farmer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m003",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Demand",
+  "q": "Give three factors that shift the demand curve.",
+  "model": "Changes in income, tastes and fashion, the price of substitutes or complements, advertising, and population.",
+  "points": [
+   {
+    "label": "Income",
+    "kw": [
+     "income"
+    ]
+   },
+   {
+    "label": "Tastes / advertising",
+    "kw": [
+     "taste",
+     "fashion",
+     "advertis",
+     "preference"
+    ]
+   },
+   {
+    "label": "Price of related goods / population",
+    "kw": [
+     "substitut",
+     "complement",
+     "population"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m004",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Supply",
+  "q": "Give three factors that shift the supply curve.",
+  "model": "Changes in costs of production, technology, taxes and subsidies, the number of firms and the weather.",
+  "points": [
+   {
+    "label": "Costs of production",
+    "kw": [
+     "cost"
+    ]
+   },
+   {
+    "label": "Technology",
+    "kw": [
+     "technolog"
+    ]
+   },
+   {
+    "label": "Taxes / subsidies / weather",
+    "kw": [
+     "tax",
+     "subsid",
+     "weather",
+     "number of firms"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m005",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Markets",
+  "q": "What happens to price and quantity if demand increases?",
+  "model": "The demand curve shifts right, so the equilibrium price and quantity both rise.",
+  "points": [
+   {
+    "label": "Demand shifts right",
+    "kw": [
+     "right"
+    ]
+   },
+   {
+    "label": "Price and quantity rise",
+    "kw": [
+     "rise",
+     "increase",
+     "higher"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m006",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Money",
+  "q": "What are the functions of money?",
+  "model": "A medium of exchange, a store of value, a measure of value (unit of account) and a method of deferred payment.",
+  "points": [
+   {
+    "label": "Medium of exchange",
+    "kw": [
+     "medium of exchange",
+     "exchange"
+    ]
+   },
+   {
+    "label": "Store / measure of value",
+    "kw": [
+     "store of value",
+     "measure of value",
+     "unit of account"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m007",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Labour",
+  "q": "Why do doctors earn more than shop assistants?",
+  "model": "Doctors need long training and scarce skills, so labour supply is low, and their productivity/value is high; shop assistant jobs need few skills so labour supply is high.",
+  "points": [
+   {
+    "label": "Skills / training / qualifications",
+    "kw": [
+     "skill",
+     "training",
+     "qualif"
+    ]
+   },
+   {
+    "label": "Supply of labour low / high",
+    "kw": [
+     "supply"
+    ]
+   },
+   {
+    "label": "Demand / value of work",
+    "kw": [
+     "demand",
+     "value",
+     "productiv",
+     "responsib"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m008",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Government",
+  "q": "Why does the government provide public goods such as street lighting?",
+  "model": "Because of the free-rider problem, firms cannot charge people to use them, so the free market would not provide them.",
+  "points": [
+   {
+    "label": "Free-rider problem",
+    "kw": [
+     "free rider",
+     "free-rider"
+    ]
+   },
+   {
+    "label": "Market would not provide / no profit",
+    "kw": [
+     "not provide",
+     "no profit",
+     "profit",
+     "charge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m009",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Trade",
+  "q": "Give two benefits of international trade.",
+  "model": "Consumers get more choice and lower prices, and firms gain access to bigger markets and economies of scale.",
+  "points": [
+   {
+    "label": "More choice / lower prices",
+    "kw": [
+     "choice",
+     "lower price",
+     "cheaper"
+    ]
+   },
+   {
+    "label": "Bigger markets / economies of scale / specialisation",
+    "kw": [
+     "market",
+     "economies of scale",
+     "speciali",
+     "export"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m010",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Macro",
+  "q": "What are the four main macroeconomic objectives of the UK government?",
+  "model": "Economic growth, low unemployment, low and stable inflation, and a balance between exports and imports.",
+  "points": [
+   {
+    "label": "Growth",
+    "kw": [
+     "growth"
+    ]
+   },
+   {
+    "label": "Low unemployment",
+    "kw": [
+     "unemployment",
+     "employment"
+    ]
+   },
+   {
+    "label": "Low inflation",
+    "kw": [
+     "inflation"
+    ]
+   },
+   {
+    "label": "Balance of payments",
+    "kw": [
+     "balance",
+     "exports",
+     "imports"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m011",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "Why is demand for petrol price inelastic?",
+  "model": "Petrol has few close substitutes, it is a necessity for many drivers, and it is a habit, so demand changes little when price changes.",
+  "points": [
+   {
+    "label": "Few substitutes",
+    "kw": [
+     "substitut"
+    ]
+   },
+   {
+    "label": "Necessity / habit",
+    "kw": [
+     "necess",
+     "need",
+     "habit",
+     "addict"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m012",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "How can a firm use price elasticity of demand when setting prices?",
+  "model": "If demand is inelastic, raising price increases revenue; if demand is elastic, cutting price increases revenue.",
+  "points": [
+   {
+    "label": "Inelastic: raise price",
+    "kw": [
+     "inelastic"
+    ]
+   },
+   {
+    "label": "Elastic: cut price",
+    "kw": [
+     "elastic && cut",
+     "elastic && lower",
+     "elastic && reduc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m013",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Production",
+  "q": "What is the difference between fixed and variable costs?",
+  "model": "Fixed costs do not change with output, such as rent; variable costs change with output, such as raw materials.",
+  "points": [
+   {
+    "label": "Fixed: don't change with output (rent)",
+    "kw": [
+     "rent",
+     "do not change",
+     "don't change",
+     "does not change",
+     "stay the same"
+    ]
+   },
+   {
+    "label": "Variable: change with output (materials)",
+    "kw": [
+     "material",
+     "change with output",
+     "vary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m014",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Markets",
+  "q": "What is a competitive market?",
+  "model": "A market with many firms selling similar products, where no single firm can control the price.",
+  "points": [
+   {
+    "label": "Many firms",
+    "kw": [
+     "many"
+    ]
+   },
+   {
+    "label": "Similar products / no control of price",
+    "kw": [
+     "similar",
+     "control",
+     "price taker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m015",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Labour",
+  "q": "What are the effects of a minimum wage?",
+  "model": "It raises the incomes of the lowest paid and may motivate workers, but it raises firms' costs and could lead to some unemployment.",
+  "points": [
+   {
+    "label": "Higher income for low paid",
+    "kw": [
+     "income",
+     "pay",
+     "wage"
+    ]
+   },
+   {
+    "label": "Higher costs / possible unemployment",
+    "kw": [
+     "cost",
+     "unemployment",
+     "fewer jobs",
+     "job loss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m016",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Money",
+  "q": "Why might people save more when interest rates rise?",
+  "model": "Higher interest rates give a better reward for saving, so saving is more attractive than spending.",
+  "points": [
+   {
+    "label": "Higher return / reward on savings",
+    "kw": [
+     "reward",
+     "return",
+     "earn more",
+     "more interest"
+    ]
+   },
+   {
+    "label": "Saving more attractive than spending",
+    "kw": [
+     "attractive",
+     "rather than spend",
+     "spend less"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m017",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "What is the difference between real and nominal GDP?",
+  "model": "Nominal GDP is measured at current prices; real GDP is adjusted for inflation.",
+  "points": [
+   {
+    "label": "Nominal: current prices",
+    "kw": [
+     "current price",
+     "not adjusted"
+    ]
+   },
+   {
+    "label": "Real: adjusted for inflation",
+    "kw": [
+     "adjusted",
+     "inflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m018",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Name two types of unemployment.",
+  "model": "Cyclical (demand-deficient) unemployment, structural unemployment, frictional unemployment and seasonal unemployment.",
+  "points": [
+   {
+    "label": "Type 1",
+    "kw": [
+     "cyclical",
+     "structural",
+     "frictional",
+     "seasonal"
+    ]
+   },
+   {
+    "label": "Type 2",
+    "kw": [
+     "cyclical && structural",
+     "frictional && structural",
+     "seasonal && structural",
+     "cyclical && frictional",
+     "seasonal && frictional",
+     "seasonal && cyclical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m019",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Government",
+  "q": "What is the difference between a progressive and a regressive tax?",
+  "model": "A progressive tax takes a larger percentage of income from higher earners (e.g. income tax); a regressive tax takes a larger percentage from lower earners (e.g. VAT).",
+  "points": [
+   {
+    "label": "Progressive: higher % from rich",
+    "kw": [
+     "higher earner",
+     "higher income",
+     "rich",
+     "more from"
+    ]
+   },
+   {
+    "label": "Regressive: higher % from poor",
+    "kw": [
+     "lower earner",
+     "lower income",
+     "poor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m020",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Trade",
+  "q": "What is free trade?",
+  "model": "International trade with no barriers such as tariffs or quotas between countries.",
+  "points": [
+   {
+    "label": "Trade between countries",
+    "kw": [
+     "countr",
+     "international"
+    ]
+   },
+   {
+    "label": "No barriers (tariffs / quotas)",
+    "kw": [
+     "tariff",
+     "quota",
+     "barrier",
+     "restriction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m021",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Market failure",
+  "q": "How can a tax reduce consumption of a demerit good like cigarettes?",
+  "model": "The tax raises the price, so quantity demanded falls; it also raises revenue that can fund the NHS, though demand is price inelastic so the fall may be small.",
+  "points": [
+   {
+    "label": "Raises price",
+    "kw": [
+     "price"
+    ]
+   },
+   {
+    "label": "Quantity demanded falls",
+    "kw": [
+     "fall",
+     "reduce",
+     "less"
+    ]
+   },
+   {
+    "label": "Inelastic / revenue",
+    "kw": [
+     "inelastic",
+     "revenue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m022",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Markets",
+  "q": "Give two disadvantages of monopoly for consumers.",
+  "model": "Monopolies may charge higher prices, offer less choice and have lower quality or less innovation because there is no competition.",
+  "points": [
+   {
+    "label": "Higher prices",
+    "kw": [
+     "higher price",
+     "high price",
+     "expensive"
+    ]
+   },
+   {
+    "label": "Less choice / quality / innovation",
+    "kw": [
+     "choice",
+     "quality",
+     "innovat",
+     "competition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m023",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Why might high inflation be harmful?",
+  "model": "It reduces purchasing power, especially for savers and people on fixed incomes, causes uncertainty for firms and makes UK exports less competitive.",
+  "points": [
+   {
+    "label": "Reduces purchasing power",
+    "kw": [
+     "purchasing power",
+     "value of money",
+     "buy less"
+    ]
+   },
+   {
+    "label": "Savers / fixed incomes lose",
+    "kw": [
+     "saver",
+     "fixed income",
+     "pension"
+    ]
+   },
+   {
+    "label": "Uncertainty / less competitive exports",
+    "kw": [
+     "uncertain",
+     "export",
+     "competitive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m024",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "How can supply-side policies reduce unemployment?",
+  "model": "By improving education and training so workers gain skills firms need, and by reducing barriers like taxes on employment or improving labour mobility.",
+  "points": [
+   {
+    "label": "Education / training / skills",
+    "kw": [
+     "education",
+     "training",
+     "skill"
+    ]
+   },
+   {
+    "label": "Labour mobility / incentives / tax cuts",
+    "kw": [
+     "mobility",
+     "incentive",
+     "tax"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m025",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the difference between a budget deficit and a budget surplus?",
+  "model": "A deficit is when government spending exceeds tax revenue in a year; a surplus is when tax revenue exceeds spending.",
+  "points": [
+   {
+    "label": "Deficit: spending > revenue",
+    "kw": [
+     "spending && revenue",
+     "spend more",
+     "spending exceeds",
+     "spending is greater"
+    ]
+   },
+   {
+    "label": "Surplus: revenue > spending",
+    "kw": [
+     "surplus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m026",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "What is globalisation?",
+  "model": "The increasing integration and interdependence of the world's economies through trade, investment, migration and technology.",
+  "points": [
+   {
+    "label": "Increasing integration / interdependence",
+    "kw": [
+     "integrat",
+     "interdepend",
+     "connect",
+     "link"
+    ]
+   },
+   {
+    "label": "Through trade, investment, technology",
+    "kw": [
+     "trade",
+     "investment",
+     "technolog",
+     "migration"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m027",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "Why might a government use protectionism?",
+  "model": "To protect domestic jobs and infant industries from cheaper foreign competition, and to reduce imports.",
+  "points": [
+   {
+    "label": "Protect domestic jobs / industries",
+    "kw": [
+     "job",
+     "industr",
+     "domestic"
+    ]
+   },
+   {
+    "label": "From foreign competition / reduce imports",
+    "kw": [
+     "foreign",
+     "import",
+     "competition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m028",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Money",
+  "q": "How do commercial banks make a profit?",
+  "model": "They charge a higher interest rate on loans than they pay on savings, and charge fees for services.",
+  "points": [
+   {
+    "label": "Higher interest on loans than savings",
+    "kw": [
+     "loan",
+     "borrow",
+     "lend"
+    ]
+   },
+   {
+    "label": "Fees / interest difference",
+    "kw": [
+     "fee",
+     "charge",
+     "difference",
+     "margin",
+     "savings"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m029",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the difference between economic growth and economic development?",
+  "model": "Economic growth is an increase in real GDP; economic development is a broader improvement in living standards, such as health and education.",
+  "points": [
+   {
+    "label": "Growth: increase in GDP / output",
+    "kw": [
+     "gdp",
+     "output"
+    ]
+   },
+   {
+    "label": "Development: living standards, health, education",
+    "kw": [
+     "living standard",
+     "health",
+     "education",
+     "quality of life",
+     "welfare"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m030",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Labour",
+  "q": "Why might the demand for labour fall?",
+  "model": "Lower demand for the products workers make, replacing workers with machines (automation), or higher wage costs.",
+  "points": [
+   {
+    "label": "Lower demand for products (derived demand)",
+    "kw": [
+     "demand for the product",
+     "derived",
+     "fewer sales",
+     "lower demand"
+    ]
+   },
+   {
+    "label": "Automation / technology / higher wages",
+    "kw": [
+     "machine",
+     "automat",
+     "technolog",
+     "wage",
+     "cost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l001",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Markets",
+  "q": "Explain what will happen to the market for umbrellas during a very wet summer.",
+  "model": "A wet summer increases the demand for umbrellas because more people need them. The demand curve shifts to the right. At the original price there is now excess demand (a shortage). Sellers respond by raising the price. The new equilibrium has a higher price and a higher quantity sold.",
+  "points": [
+   {
+    "label": "Demand increases",
+    "kw": [
+     "increases the demand",
+     "demand increase",
+     "increase in demand",
+     "demand rises",
+     "higher demand",
+     "more demand"
+    ]
+   },
+   {
+    "label": "Demand curve shifts right",
+    "kw": [
+     "right"
+    ]
+   },
+   {
+    "label": "Excess demand / shortage",
+    "kw": [
+     "excess",
+     "shortage"
+    ]
+   },
+   {
+    "label": "Price rises",
+    "kw": [
+     "price rise",
+     "higher price",
+     "price increase",
+     "raise the price",
+     "raising the price"
+    ]
+   },
+   {
+    "label": "New equilibrium: higher price and quantity",
+    "kw": [
+     "equilibrium"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l002",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Explain the three basic economic questions that every economy must answer.",
+  "model": "Because resources are scarce, every economy must decide what to produce, how to produce it and for whom to produce it. \"What\" means which goods and services to make. \"How\" means which methods and factors of production to use, such as labour or machines. \"For whom\" means how the output is distributed among people. In a market economy these are answered by the price mechanism.",
+  "points": [
+   {
+    "label": "Scarcity forces choices",
+    "kw": [
+     "scarc"
+    ]
+   },
+   {
+    "label": "What to produce",
+    "kw": [
+     "what to produce"
+    ]
+   },
+   {
+    "label": "How to produce",
+    "kw": [
+     "how to produce"
+    ]
+   },
+   {
+    "label": "For whom to produce",
+    "kw": [
+     "for whom"
+    ]
+   },
+   {
+    "label": "Answered by price mechanism / government",
+    "kw": [
+     "price mechanism",
+     "market",
+     "government"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l003",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Production",
+  "q": "Explain why a firm might benefit from the division of labour.",
+  "model": "Division of labour means splitting production into separate tasks, with each worker doing one task. Workers become more skilled and faster at their task through repetition. Less time is wasted switching between tasks. This increases productivity and output. As a result, average costs fall. However, workers may become bored and demotivated.",
+  "points": [
+   {
+    "label": "Splitting production into tasks",
+    "kw": [
+     "task",
+     "split"
+    ]
+   },
+   {
+    "label": "Workers become more skilled / faster",
+    "kw": [
+     "skill",
+     "faster",
+     "repetition"
+    ]
+   },
+   {
+    "label": "Less time wasted switching",
+    "kw": [
+     "time",
+     "switch"
+    ]
+   },
+   {
+    "label": "Higher productivity, lower costs",
+    "kw": [
+     "productiv",
+     "cost"
+    ]
+   },
+   {
+    "label": "Evaluation: boredom",
+    "kw": [
+     "bored",
+     "demotiv",
+     "repetitive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l004",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Money",
+  "q": "Explain why people save and borrow.",
+  "model": "People save to buy expensive items in the future, for emergencies, and for retirement, and higher interest rates make saving more attractive. People borrow to buy expensive goods such as houses (with a mortgage) and cars now rather than waiting. Firms borrow to invest in new machinery. Lower interest rates make borrowing cheaper.",
+  "points": [
+   {
+    "label": "Save for future purchases / emergencies / retirement",
+    "kw": [
+     "future",
+     "emergenc",
+     "retire",
+     "pension"
+    ]
+   },
+   {
+    "label": "Interest rewards saving",
+    "kw": [
+     "interest"
+    ]
+   },
+   {
+    "label": "Borrow for houses / cars / now",
+    "kw": [
+     "house",
+     "mortgage",
+     "car"
+    ]
+   },
+   {
+    "label": "Firms borrow to invest",
+    "kw": [
+     "firm",
+     "invest",
+     "business"
+    ]
+   },
+   {
+    "label": "Lower interest makes borrowing cheaper",
+    "kw": [
+     "cheaper",
+     "lower"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l005",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Labour",
+  "q": "Explain the factors that determine the wage rate in a labour market.",
+  "model": "The wage is set where the demand for labour equals the supply of labour. Demand for labour is a derived demand, depending on demand for the product. Supply depends on the skills and qualifications needed and how pleasant the job is. If skills are scarce, supply is low and wages are high. Trade unions and the minimum wage can also raise wages.",
+  "points": [
+   {
+    "label": "Demand and supply of labour",
+    "kw": [
+     "demand && supply"
+    ]
+   },
+   {
+    "label": "Derived demand",
+    "kw": [
+     "derived",
+     "demand for the product"
+    ]
+   },
+   {
+    "label": "Skills / qualifications",
+    "kw": [
+     "skill",
+     "qualif",
+     "training"
+    ]
+   },
+   {
+    "label": "Scarce skills → high wages",
+    "kw": [
+     "scarce",
+     "high wage",
+     "higher wage"
+    ]
+   },
+   {
+    "label": "Unions / minimum wage",
+    "kw": [
+     "union",
+     "minimum wage",
+     "living wage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l006",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Elasticity",
+  "q": "Explain why a government might tax goods with price-inelastic demand.",
+  "model": "When demand is price inelastic, a tax raises the price but quantity demanded falls only a little. This means the government collects a lot of tax revenue. Goods such as petrol, alcohol and cigarettes have few substitutes. The tax revenue can fund public services such as the NHS. However, taxes like this are regressive, hitting poorer households hardest.",
+  "points": [
+   {
+    "label": "Small fall in quantity",
+    "kw": [
+     "little",
+     "small",
+     "only slightly"
+    ]
+   },
+   {
+    "label": "High tax revenue",
+    "kw": [
+     "revenue"
+    ]
+   },
+   {
+    "label": "Few substitutes / examples",
+    "kw": [
+     "substitut",
+     "petrol",
+     "alcohol",
+     "cigarette",
+     "tobacco"
+    ]
+   },
+   {
+    "label": "Funds public services",
+    "kw": [
+     "nhs",
+     "public services",
+     "fund"
+    ]
+   },
+   {
+    "label": "Regressive",
+    "kw": [
+     "regressive",
+     "poor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l007",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Markets",
+  "q": "Evaluate the benefits and costs of competition for consumers.",
+  "model": "Competition gives consumers lower prices because firms compete for customers. It increases choice and encourages better quality and innovation. Firms are pushed to be more efficient and keep costs down. However, small competing firms may not gain economies of scale, so costs could be higher. Competition may also lead to wasteful spending on advertising.",
+  "points": [
+   {
+    "label": "Lower prices",
+    "kw": [
+     "lower price",
+     "cheaper"
+    ]
+   },
+   {
+    "label": "More choice",
+    "kw": [
+     "choice"
+    ]
+   },
+   {
+    "label": "Quality / innovation",
+    "kw": [
+     "quality",
+     "innovat"
+    ]
+   },
+   {
+    "label": "Efficiency",
+    "kw": [
+     "efficien"
+    ]
+   },
+   {
+    "label": "Evaluation: no economies of scale / advertising",
+    "kw": [
+     "economies of scale",
+     "advertis",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l008",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Explain how a fall in interest rates can increase economic growth.",
+  "model": "A fall in interest rates makes borrowing cheaper for consumers and firms. Consumers borrow and spend more, and saving becomes less attractive. Mortgage repayments fall, increasing disposable income. Firms invest more in new capital because loans are cheaper. This increases total spending (aggregate demand), so output and economic growth rise.",
+  "points": [
+   {
+    "label": "Borrowing cheaper",
+    "kw": [
+     "borrow",
+     "cheaper"
+    ]
+   },
+   {
+    "label": "Saving less attractive / spending up",
+    "kw": [
+     "saving",
+     "spend"
+    ]
+   },
+   {
+    "label": "Mortgage payments fall / disposable income",
+    "kw": [
+     "mortgage",
+     "disposable"
+    ]
+   },
+   {
+    "label": "Firms invest more",
+    "kw": [
+     "invest"
+    ]
+   },
+   {
+    "label": "Higher demand → growth",
+    "kw": [
+     "aggregate demand",
+     "total spending",
+     "growth",
+     "output"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l009",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Explain the causes of unemployment.",
+  "model": "Cyclical unemployment happens in a recession when demand for goods falls, so firms need fewer workers. Structural unemployment happens when industries decline and workers lack the skills for new jobs. Frictional unemployment is short-term, when people are between jobs. Seasonal unemployment occurs when jobs are only available at certain times of year, such as in tourism. Technological unemployment happens when machines replace workers.",
+  "points": [
+   {
+    "label": "Cyclical: lack of demand / recession",
+    "kw": [
+     "cyclical",
+     "recession",
+     "demand"
+    ]
+   },
+   {
+    "label": "Structural: declining industries / skills",
+    "kw": [
+     "structural",
+     "declin",
+     "skill"
+    ]
+   },
+   {
+    "label": "Frictional: between jobs",
+    "kw": [
+     "frictional",
+     "between jobs"
+    ]
+   },
+   {
+    "label": "Seasonal",
+    "kw": [
+     "seasonal"
+    ]
+   },
+   {
+    "label": "Technological",
+    "kw": [
+     "technolog",
+     "machine",
+     "automat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l010",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Government",
+  "q": "Explain how the government redistributes income.",
+  "model": "The government uses progressive taxes, such as income tax, which take a larger proportion of income from higher earners. It pays welfare benefits, such as Universal Credit and pensions, to people on low incomes. It provides free public services like the NHS and education. It also sets a national minimum wage. This reduces the gap between rich and poor.",
+  "points": [
+   {
+    "label": "Progressive taxes",
+    "kw": [
+     "progressive",
+     "income tax"
+    ]
+   },
+   {
+    "label": "Welfare benefits / pensions",
+    "kw": [
+     "benefit",
+     "universal credit",
+     "pension",
+     "welfare"
+    ]
+   },
+   {
+    "label": "Free public services (NHS, education)",
+    "kw": [
+     "nhs",
+     "education",
+     "public service"
+    ]
+   },
+   {
+    "label": "Minimum wage",
+    "kw": [
+     "minimum wage",
+     "living wage"
+    ]
+   },
+   {
+    "label": "Reduces inequality",
+    "kw": [
+     "gap",
+     "inequal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l011",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Trade",
+  "q": "Explain the effects of a fall in the value of the pound on the UK economy.",
+  "model": "A weaker pound makes UK exports cheaper for foreign buyers, so exports rise. Imports become more expensive, so UK consumers buy fewer imports. This can improve the balance of payments on the current account. Higher demand for UK goods can boost growth and jobs. However, dearer imports, such as raw materials and fuel, can cause inflation.",
+  "points": [
+   {
+    "label": "Exports cheaper",
+    "kw": [
+     "exports cheaper",
+     "cheaper exports",
+     "exports become cheaper",
+     "exports are cheaper"
+    ]
+   },
+   {
+    "label": "Imports dearer",
+    "kw": [
+     "imports more expensive",
+     "dearer",
+     "expensive"
+    ]
+   },
+   {
+    "label": "Balance of payments improves",
+    "kw": [
+     "balance of payments",
+     "current account"
+    ]
+   },
+   {
+    "label": "Growth / jobs",
+    "kw": [
+     "growth",
+     "job",
+     "employment"
+    ]
+   },
+   {
+    "label": "Inflation risk",
+    "kw": [
+     "inflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l012",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Market failure",
+  "q": "Explain how the government can reduce the negative externalities from cars.",
+  "model": "Cars create negative externalities such as pollution and congestion, which harm third parties. The government can tax petrol or charge congestion fees, raising the cost of driving. It can set regulations, such as emission standards and low-emission zones. It can subsidise public transport to provide an alternative. However, these policies may be unpopular and hit poorer drivers hardest.",
+  "points": [
+   {
+    "label": "Pollution / congestion harm third parties",
+    "kw": [
+     "pollution",
+     "congestion",
+     "third part"
+    ]
+   },
+   {
+    "label": "Taxes / congestion charges",
+    "kw": [
+     "tax",
+     "congestion charg",
+     "charge"
+    ]
+   },
+   {
+    "label": "Regulation / emission standards",
+    "kw": [
+     "regulat",
+     "emission",
+     "ban",
+     "zone"
+    ]
+   },
+   {
+    "label": "Subsidise public transport",
+    "kw": [
+     "subsid",
+     "public transport"
+    ]
+   },
+   {
+    "label": "Evaluation: unpopular / regressive",
+    "kw": [
+     "unpopular",
+     "poor",
+     "regressive",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l013",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Markets",
+  "q": "Explain why the government regulates monopolies.",
+  "model": "A monopoly has a large share of the market, so it can set high prices. Consumers have little choice and may face poor quality. A lack of competition means less incentive to be efficient or innovate. The Competition and Markets Authority can investigate and block mergers. Regulators can cap prices in industries like water and energy.",
+  "points": [
+   {
+    "label": "Market power / high prices",
+    "kw": [
+     "high price",
+     "higher price",
+     "price"
+    ]
+   },
+   {
+    "label": "Little choice / poor quality",
+    "kw": [
+     "choice",
+     "quality"
+    ]
+   },
+   {
+    "label": "Less efficiency / innovation",
+    "kw": [
+     "efficien",
+     "innovat"
+    ]
+   },
+   {
+    "label": "CMA blocks mergers",
+    "kw": [
+     "cma",
+     "competition and markets",
+     "merger"
+    ]
+   },
+   {
+    "label": "Regulators cap prices",
+    "kw": [
+     "cap",
+     "regulat",
+     "ofwat",
+     "ofgem"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l014",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Evaluate whether economic growth is always beneficial.",
+  "model": "Economic growth increases incomes and living standards and creates jobs, reducing unemployment. It increases tax revenue that can pay for public services. However, growth can cause environmental damage, such as pollution and climate change. It may increase inequality if the benefits go mainly to the rich. Rapid growth can also lead to inflation.",
+  "points": [
+   {
+    "label": "Higher incomes / living standards",
+    "kw": [
+     "income",
+     "living standard"
+    ]
+   },
+   {
+    "label": "More jobs",
+    "kw": [
+     "job",
+     "unemployment",
+     "employment"
+    ]
+   },
+   {
+    "label": "More tax revenue",
+    "kw": [
+     "tax revenue",
+     "public service"
+    ]
+   },
+   {
+    "label": "Environmental damage",
+    "kw": [
+     "environment",
+     "pollution",
+     "climate"
+    ]
+   },
+   {
+    "label": "Inequality / inflation",
+    "kw": [
+     "inequal",
+     "inflation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l015",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "Explain how fiscal policy can be used to reduce inflation.",
+  "model": "The government can reduce its spending, which lowers aggregate demand. It can raise taxes, such as income tax, which reduces disposable income. Consumers then spend less, reducing demand-pull pressure on prices. Firms face less demand, so they are less able to raise prices. However, this may slow growth and increase unemployment.",
+  "points": [
+   {
+    "label": "Cut government spending",
+    "kw": [
+     "spending",
+     "cut"
+    ]
+   },
+   {
+    "label": "Raise taxes",
+    "kw": [
+     "tax"
+    ]
+   },
+   {
+    "label": "Less disposable income / spending",
+    "kw": [
+     "disposable",
+     "spend less"
+    ]
+   },
+   {
+    "label": "Lower aggregate demand / demand-pull",
+    "kw": [
+     "aggregate demand",
+     "demand-pull",
+     "demand pull",
+     "demand"
+    ]
+   },
+   {
+    "label": "Evaluation: slower growth / unemployment",
+    "kw": [
+     "growth",
+     "unemployment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l016",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "Evaluate the impact of globalisation on the UK.",
+  "model": "Globalisation gives UK consumers access to cheaper goods and more choice. UK firms can sell to larger markets and gain economies of scale. Multinational companies invest in the UK, creating jobs. However, some UK industries, such as manufacturing, have lost jobs to countries with lower labour costs. Globalisation also increases the risk of economic shocks spreading between countries.",
+  "points": [
+   {
+    "label": "Cheaper goods / more choice",
+    "kw": [
+     "cheaper",
+     "choice"
+    ]
+   },
+   {
+    "label": "Bigger markets / economies of scale",
+    "kw": [
+     "market",
+     "economies of scale",
+     "export"
+    ]
+   },
+   {
+    "label": "Inward investment / jobs",
+    "kw": [
+     "investment",
+     "multinational",
+     "job"
+    ]
+   },
+   {
+    "label": "Job losses in manufacturing / lower labour costs",
+    "kw": [
+     "manufactur",
+     "lost",
+     "labour costs",
+     "job loss"
+    ]
+   },
+   {
+    "label": "Shocks spread / interdependence",
+    "kw": [
+     "shock",
+     "spread",
+     "interdepend",
+     "risk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l017",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Government",
+  "q": "Explain why the government might give a subsidy to producers of solar panels.",
+  "model": "Solar panels create positive externalities by reducing carbon emissions. A subsidy lowers firms' costs of production. This shifts the supply curve to the right. The price of solar panels falls and the quantity sold increases. This moves the market closer to the socially optimal level, although it has an opportunity cost for government spending.",
+  "points": [
+   {
+    "label": "Positive externalities / less pollution",
+    "kw": [
+     "externalit",
+     "carbon",
+     "pollution",
+     "environment"
+    ]
+   },
+   {
+    "label": "Lowers costs of production",
+    "kw": [
+     "cost"
+    ]
+   },
+   {
+    "label": "Supply shifts right",
+    "kw": [
+     "right"
+    ]
+   },
+   {
+    "label": "Price falls, quantity rises",
+    "kw": [
+     "price fall",
+     "lower price",
+     "cheaper",
+     "quantity"
+    ]
+   },
+   {
+    "label": "Opportunity cost for government",
+    "kw": [
+     "opportunity cost",
+     "taxpayer",
+     "government spending"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l018",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Money",
+  "q": "Explain the role of the Bank of England in the UK economy.",
+  "model": "The Bank of England is the UK's central bank. Its Monetary Policy Committee sets Bank Rate to keep inflation at the 2% target. It can use quantitative easing to increase the money supply. It acts as lender of last resort to commercial banks in a crisis. It also regulates banks to keep the financial system stable and issues banknotes.",
+  "points": [
+   {
+    "label": "Central bank",
+    "kw": [
+     "central bank"
+    ]
+   },
+   {
+    "label": "Sets interest rate / MPC",
+    "kw": [
+     "interest",
+     "bank rate",
+     "mpc",
+     "monetary policy committee"
+    ]
+   },
+   {
+    "label": "2% inflation target",
+    "kw": [
+     "2%",
+     "inflation"
+    ]
+   },
+   {
+    "label": "Lender of last resort",
+    "kw": [
+     "last resort"
+    ]
+   },
+   {
+    "label": "Regulates banks / financial stability / notes",
+    "kw": [
+     "regulat",
+     "stab",
+     "note"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l019",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Labour",
+  "q": "Explain the role of trade unions in the labour market.",
+  "model": "Trade unions represent workers in negotiations with employers through collective bargaining. They try to secure higher wages and better working conditions. They also protect workers' rights, such as against unfair dismissal. Unions can take industrial action, such as strikes, to put pressure on employers. However, higher wages may lead firms to employ fewer workers.",
+  "points": [
+   {
+    "label": "Represent workers / collective bargaining",
+    "kw": [
+     "collective",
+     "represent",
+     "negotiat"
+    ]
+   },
+   {
+    "label": "Higher wages",
+    "kw": [
+     "wage",
+     "pay"
+    ]
+   },
+   {
+    "label": "Better conditions / rights",
+    "kw": [
+     "condition",
+     "rights",
+     "dismissal"
+    ]
+   },
+   {
+    "label": "Strikes / industrial action",
+    "kw": [
+     "strike",
+     "industrial action"
+    ]
+   },
+   {
+    "label": "Evaluation: fewer jobs",
+    "kw": [
+     "fewer",
+     "unemployment",
+     "job"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-l020",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Government",
+  "q": "Explain why the government spends money on education and healthcare.",
+  "model": "Education and healthcare are merit goods that would be under-consumed in a free market. They create positive externalities, such as a more productive and healthier workforce. Providing them free makes sure everyone can access them, not just people who can afford to pay. This reduces inequality. It also increases the economy's productive potential and long-term growth.",
+  "points": [
+   {
+    "label": "Merit goods, under-consumed",
+    "kw": [
+     "merit",
+     "under"
+    ]
+   },
+   {
+    "label": "Positive externalities",
+    "kw": [
+     "externalit",
+     "benefit to society",
+     "third part"
+    ]
+   },
+   {
+    "label": "Productive / healthy workforce",
+    "kw": [
+     "productiv",
+     "workforce",
+     "healthy"
+    ]
+   },
+   {
+    "label": "Access for all / reduces inequality",
+    "kw": [
+     "everyone",
+     "afford",
+     "inequal",
+     "access"
+    ]
+   },
+   {
+    "label": "Long-term growth",
+    "kw": [
+     "growth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s041",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the term for the reward to the factor of production capital?",
+  "model": "Interest",
+  "points": [
+   {
+    "label": "Interest",
+    "kw": [
+     "interest"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s042",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Markets",
+  "q": "What is the term for the amount of a good producers are willing and able to sell at each price?",
+  "model": "Supply",
+  "points": [
+   {
+    "label": "Supply",
+    "kw": [
+     "supply"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s043",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Macro",
+  "q": "Which index measures changes in the prices of a typical basket of goods for UK inflation?",
+  "model": "The Consumer Prices Index (CPI)",
+  "points": [
+   {
+    "label": "CPI",
+    "kw": [
+     "cpi",
+     "consumer price"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s044",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Trade",
+  "q": "What is a limit on the quantity of a good that can be imported called?",
+  "model": "A quota",
+  "points": [
+   {
+    "label": "Quota",
+    "kw": [
+     "quota"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-s045",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the measure of unemployment based on people claiming benefits called?",
+  "model": "The claimant count",
+  "points": [
+   {
+    "label": "Claimant count",
+    "kw": [
+     "claimant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m031",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Markets",
+  "q": "What is the difference between a market and a market economy?",
+  "model": "A market is anywhere buyers and sellers come together to trade; a market economy is one where resources are allocated mainly by the price mechanism rather than the government.",
+  "points": [
+   {
+    "label": "Market: buyers and sellers trade",
+    "kw": [
+     "buyers && sellers"
+    ]
+   },
+   {
+    "label": "Market economy: price mechanism / private sector",
+    "kw": [
+     "price mechanism",
+     "private",
+     "not the government",
+     "free market"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m032",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Production",
+  "q": "What is the difference between production and productivity?",
+  "model": "Production is the total output of goods and services; productivity is output per worker (or per input) in a given time.",
+  "points": [
+   {
+    "label": "Production: total output",
+    "kw": [
+     "total output",
+     "total amount"
+    ]
+   },
+   {
+    "label": "Productivity: output per worker",
+    "kw": [
+     "per worker",
+     "per input",
+     "per hour"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m033",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Government",
+  "q": "Why might a government set a maximum price on a good?",
+  "model": "To make an essential good, such as rent or food, more affordable for poorer consumers; it is set below the equilibrium price.",
+  "points": [
+   {
+    "label": "Make it affordable",
+    "kw": [
+     "afford",
+     "cheaper",
+     "poor"
+    ]
+   },
+   {
+    "label": "Set below equilibrium",
+    "kw": [
+     "below"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m034",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Money",
+  "q": "What is the difference between saving and investment?",
+  "model": "Saving is income not spent on consumption; investment is spending by firms on capital goods such as machinery.",
+  "points": [
+   {
+    "label": "Saving: income not spent",
+    "kw": [
+     "not spent",
+     "unspent",
+     "put aside",
+     "keep"
+    ]
+   },
+   {
+    "label": "Investment: spending on capital goods",
+    "kw": [
+     "capital",
+     "machine",
+     "equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economics-gcse-m035",
+  "subject": "economics",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Macro",
+  "q": "What is the difference between demand-pull and cost-push inflation?",
+  "model": "Demand-pull inflation is caused by excess demand in the economy; cost-push inflation is caused by rising costs of production, such as wages or raw materials.",
+  "points": [
+   {
+    "label": "Demand-pull: excess demand",
+    "kw": [
+     "excess demand",
+     "too much demand",
+     "demand"
+    ]
+   },
+   {
+    "label": "Cost-push: rising costs",
+    "kw": [
+     "cost"
+    ]
+   }
+  ]
+ },
+ {
   "id": "maths-gcse-s001",
   "subject": "maths",
   "level": "gcse",
@@ -32587,6 +35750,3337 @@
     "label": "270 cm³",
     "kw": [
      "#270"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s001",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "What is the unit of energy?",
+  "model": "Joule (J)",
+  "points": [
+   {
+    "label": "Joule",
+    "kw": [
+     "joule",
+     "=j"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s002",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "What type of energy store does a moving object have?",
+  "model": "Kinetic energy",
+  "points": [
+   {
+    "label": "Kinetic",
+    "kw": [
+     "kinetic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s003",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "What type of energy store does a stretched spring have?",
+  "model": "Elastic potential energy",
+  "points": [
+   {
+    "label": "Elastic potential",
+    "kw": [
+     "elastic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s004",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "Name a renewable energy resource.",
+  "model": "Wind, solar, hydroelectric, tidal, wave, geothermal or biofuel",
+  "points": [
+   {
+    "label": "Renewable resource",
+    "kw": [
+     "wind",
+     "solar",
+     "hydro",
+     "tidal",
+     "wave",
+     "geothermal",
+     "biofuel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s005",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What is the unit of current?",
+  "model": "Ampere (A)",
+  "points": [
+   {
+    "label": "Ampere",
+    "kw": [
+     "amp",
+     "=a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s006",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What is the unit of resistance?",
+  "model": "Ohm (Ω)",
+  "points": [
+   {
+    "label": "Ohm",
+    "kw": [
+     "ohm",
+     "ω"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s007",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "Which meter measures potential difference?",
+  "model": "A voltmeter",
+  "points": [
+   {
+    "label": "Voltmeter",
+    "kw": [
+     "voltmeter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s008",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What is the frequency of UK mains electricity, in Hz?",
+  "model": "50 Hz",
+  "points": [
+   {
+    "label": "50",
+    "kw": [
+     "#50"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s009",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What colour is the earth wire in a UK plug?",
+  "model": "Green and yellow (stripes)",
+  "points": [
+   {
+    "label": "Green and yellow",
+    "kw": [
+     "green"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s010",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Matter",
+  "q": "What is the formula for density?",
+  "model": "Density = mass ÷ volume",
+  "points": [
+   {
+    "label": "mass ÷ volume",
+    "kw": [
+     "mass/volume",
+     "mass ÷ volume",
+     "m/v",
+     "mass divided by volume",
+     "mass over volume"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s011",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Forces",
+  "q": "What is the unit of force?",
+  "model": "Newton (N)",
+  "points": [
+   {
+    "label": "Newton",
+    "kw": [
+     "newton",
+     "=n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s012",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Forces",
+  "q": "What is the force that opposes motion between two surfaces in contact?",
+  "model": "Friction",
+  "points": [
+   {
+    "label": "Friction",
+    "kw": [
+     "friction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s013",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "What type of wave is light: transverse or longitudinal?",
+  "model": "Transverse",
+  "points": [
+   {
+    "label": "Transverse",
+    "kw": [
+     "transverse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s014",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "Which electromagnetic waves have the longest wavelength?",
+  "model": "Radio waves",
+  "points": [
+   {
+    "label": "Radio",
+    "kw": [
+     "radio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s015",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Magnetism",
+  "q": "What is the region around a magnet where it exerts a force called?",
+  "model": "A magnetic field",
+  "points": [
+   {
+    "label": "Magnetic field",
+    "kw": [
+     "field"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s016",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Space",
+  "q": "What is the name of the galaxy our Solar System is in?",
+  "model": "The Milky Way",
+  "points": [
+   {
+    "label": "Milky Way",
+    "kw": [
+     "milky way"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s017",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic",
+  "q": "What type of radiation is a helium nucleus?",
+  "model": "Alpha radiation",
+  "points": [
+   {
+    "label": "Alpha",
+    "kw": [
+     "alpha"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s018",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Energy",
+  "q": "What is the formula for kinetic energy?",
+  "model": "Eₖ = ½mv²",
+  "points": [
+   {
+    "label": "½mv²",
+    "kw": [
+     "1/2mv^2",
+     "0.5mv^2",
+     "½mv²",
+     "1/2 mv^2",
+     "mv^2/2",
+     "½mv^2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s019",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Energy",
+  "q": "What is the gravitational potential energy, in J, of a 2 kg mass raised 5 m (g = 9.8 N/kg)?",
+  "model": "98 J",
+  "points": [
+   {
+    "label": "98",
+    "kw": [
+     "#98"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s020",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Energy",
+  "q": "A device transfers 200 J of useful energy from 500 J input. What is its efficiency as a percentage?",
+  "model": "40%",
+  "points": [
+   {
+    "label": "40%",
+    "kw": [
+     "#40",
+     "#0.4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s021",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "What is the resistance, in Ω, if 6 V drives 2 A through a resistor?",
+  "model": "3 Ω",
+  "points": [
+   {
+    "label": "3",
+    "kw": [
+     "#3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s022",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "What is the formula linking charge, current and time?",
+  "model": "Q = It",
+  "points": [
+   {
+    "label": "Q = It",
+    "kw": [
+     "q=it",
+     "q = it",
+     "charge = current x time",
+     "current × time",
+     "current x time"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s023",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "In a series circuit, how is the total resistance found?",
+  "model": "Add the individual resistances (R = R₁ + R₂)",
+  "points": [
+   {
+    "label": "Add them",
+    "kw": [
+     "add",
+     "sum",
+     "r1+r2",
+     "r1 + r2",
+     "r₁ + r₂"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s024",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Matter",
+  "q": "What is the energy needed to change the state of 1 kg of a substance without changing its temperature called?",
+  "model": "Specific latent heat",
+  "points": [
+   {
+    "label": "Specific latent heat",
+    "kw": [
+     "latent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s025",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Forces",
+  "q": "What is the formula for weight?",
+  "model": "W = mg (weight = mass × gravitational field strength)",
+  "points": [
+   {
+    "label": "W = mg",
+    "kw": [
+     "w=mg",
+     "w = mg",
+     "mass x g",
+     "mass × g",
+     "mass times"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s026",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Forces",
+  "q": "What is the acceleration, in m/s², of a car going from 0 to 20 m/s in 4 s?",
+  "model": "5 m/s²",
+  "points": [
+   {
+    "label": "5",
+    "kw": [
+     "#5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s027",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Forces",
+  "q": "What is the resultant force on an object moving at constant velocity?",
+  "model": "Zero",
+  "points": [
+   {
+    "label": "Zero",
+    "kw": [
+     "zero",
+     "=0",
+     "no resultant",
+     "balanced"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s028",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "What is the wave equation?",
+  "model": "v = fλ (wave speed = frequency × wavelength)",
+  "points": [
+   {
+    "label": "v = fλ",
+    "kw": [
+     "v=fλ",
+     "v = fλ",
+     "frequency x wavelength",
+     "frequency × wavelength",
+     "v=f lambda",
+     "fλ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s029",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "Which electromagnetic waves are used to see inside the body to check for broken bones?",
+  "model": "X-rays",
+  "points": [
+   {
+    "label": "X-rays",
+    "kw": [
+     "x-ray",
+     "x ray",
+     "xray"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s030",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Atomic",
+  "q": "What is the time taken for half the radioactive nuclei in a sample to decay called?",
+  "model": "Half-life",
+  "points": [
+   {
+    "label": "Half-life",
+    "kw": [
+     "half-life",
+     "half life",
+     "halflife"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s031",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Magnetism",
+  "q": "Which metal is commonly used as the core of an electromagnet?",
+  "model": "Iron",
+  "points": [
+   {
+    "label": "Iron",
+    "kw": [
+     "iron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s032",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "What is the formula for momentum?",
+  "model": "p = mv (momentum = mass × velocity)",
+  "points": [
+   {
+    "label": "p = mv",
+    "kw": [
+     "p=mv",
+     "p = mv",
+     "mass x velocity",
+     "mass × velocity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s033",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "What is the stopping distance equal to?",
+  "model": "Thinking distance + braking distance",
+  "points": [
+   {
+    "label": "Thinking + braking",
+    "kw": [
+     "thinking && braking"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s034",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "State the formula linking force, spring constant and extension.",
+  "model": "F = ke",
+  "points": [
+   {
+    "label": "F = ke",
+    "kw": [
+     "f=ke",
+     "f = ke",
+     "kx",
+     "f=kx"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s035",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Atomic",
+  "q": "What is the name for the splitting of a large nucleus into two smaller nuclei?",
+  "model": "Nuclear fission",
+  "points": [
+   {
+    "label": "Fission",
+    "kw": [
+     "fission"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s036",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Atomic",
+  "q": "What is the name for joining two light nuclei to form a heavier one?",
+  "model": "Nuclear fusion",
+  "points": [
+   {
+    "label": "Fusion",
+    "kw": [
+     "fusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s037",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Magnetism",
+  "q": "What is the rule used to find the direction of the force on a current-carrying wire in a magnetic field?",
+  "model": "Fleming's left-hand rule",
+  "points": [
+   {
+    "label": "Fleming's left-hand rule",
+    "kw": [
+     "left-hand",
+     "left hand"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s038",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Space",
+  "q": "What is the name for the stage of a large star's life when it explodes?",
+  "model": "A supernova",
+  "points": [
+   {
+    "label": "Supernova",
+    "kw": [
+     "supernova"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s039",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Space",
+  "q": "What does red-shift of light from distant galaxies suggest?",
+  "model": "The universe is expanding (galaxies are moving away)",
+  "points": [
+   {
+    "label": "Universe expanding",
+    "kw": [
+     "expanding",
+     "moving away",
+     "big bang"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s040",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Waves",
+  "q": "What happens to the speed of light when it enters glass from air?",
+  "model": "It slows down",
+  "points": [
+   {
+    "label": "Slows down",
+    "kw": [
+     "slow",
+     "decrease",
+     "reduce"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-s041",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Matter",
+  "q": "What is the formula for specific heat capacity energy change?",
+  "model": "ΔE = mcΔθ",
+  "points": [
+   {
+    "label": "mcΔθ",
+    "kw": [
+     "mcδθ",
+     "mcθ",
+     "mc delta",
+     "mcδt",
+     "mcθ",
+     "mc∆θ",
+     "mc∆t",
+     "mcdeltat",
+     "mcdeltatheta",
+     "mct"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m001",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "State the principle of conservation of energy.",
+  "model": "Energy cannot be created or destroyed, only transferred usefully, stored or dissipated.",
+  "points": [
+   {
+    "label": "Not created or destroyed",
+    "kw": [
+     "created",
+     "destroyed"
+    ]
+   },
+   {
+    "label": "Only transferred / stored / dissipated",
+    "kw": [
+     "transfer",
+     "stored",
+     "dissipat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m002",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "Give one advantage and one disadvantage of wind turbines.",
+  "model": "Advantage: renewable and no carbon dioxide emissions while running. Disadvantage: unreliable as they depend on the wind, and they can be noisy or spoil the view.",
+  "points": [
+   {
+    "label": "Advantage: renewable / no CO₂",
+    "kw": [
+     "renewable",
+     "carbon",
+     "no pollution",
+     "won't run out",
+     "will not run out",
+     "co2"
+    ]
+   },
+   {
+    "label": "Disadvantage: unreliable / noisy / visual",
+    "kw": [
+     "unreliable",
+     "not always windy",
+     "wind",
+     "noisy",
+     "noise",
+     "view",
+     "ugly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m003",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "How can the rate of heat loss from a house be reduced?",
+  "model": "Use thicker walls made of materials with low thermal conductivity, and insulation such as loft insulation, cavity wall insulation and double glazing.",
+  "points": [
+   {
+    "label": "Insulation (loft / cavity / double glazing)",
+    "kw": [
+     "insulat",
+     "double glazing",
+     "cavity",
+     "loft"
+    ]
+   },
+   {
+    "label": "Low thermal conductivity / thicker walls",
+    "kw": [
+     "conductivity",
+     "thick"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m004",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What is the difference between alternating and direct current?",
+  "model": "Alternating current constantly changes direction; direct current flows in one direction only.",
+  "points": [
+   {
+    "label": "AC changes direction",
+    "kw": [
+     "change",
+     "alternat",
+     "reverse"
+    ]
+   },
+   {
+    "label": "DC one direction",
+    "kw": [
+     "one direction",
+     "same direction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m005",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What is the function of the fuse in a plug?",
+  "model": "It melts and breaks the circuit if the current gets too large, protecting the appliance and preventing fire.",
+  "points": [
+   {
+    "label": "Melts / breaks circuit",
+    "kw": [
+     "melt",
+     "break",
+     "blow"
+    ]
+   },
+   {
+    "label": "If current too high",
+    "kw": [
+     "current",
+     "too high",
+     "too large",
+     "surge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m006",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Matter",
+  "q": "Describe the arrangement and movement of particles in a solid, a liquid and a gas.",
+  "model": "In a solid, particles are close together in a regular pattern and vibrate; in a liquid they are close but random and move around each other; in a gas they are far apart and move quickly in all directions.",
+  "points": [
+   {
+    "label": "Solid: regular, vibrate",
+    "kw": [
+     "vibrat",
+     "regular"
+    ]
+   },
+   {
+    "label": "Liquid: close, move past each other",
+    "kw": [
+     "liquid"
+    ]
+   },
+   {
+    "label": "Gas: far apart, move quickly",
+    "kw": [
+     "far apart",
+     "spread",
+     "random"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m007",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Forces",
+  "q": "What is the difference between a scalar and a vector quantity?",
+  "model": "A scalar has magnitude only (e.g. speed); a vector has both magnitude and direction (e.g. velocity).",
+  "points": [
+   {
+    "label": "Scalar: magnitude only",
+    "kw": [
+     "magnitude only",
+     "only magnitude",
+     "size only",
+     "just size"
+    ]
+   },
+   {
+    "label": "Vector: magnitude and direction",
+    "kw": [
+     "direction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m008",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Forces",
+  "q": "State Newton's first law.",
+  "model": "An object remains at rest, or keeps moving at a constant velocity, unless acted on by a resultant force.",
+  "points": [
+   {
+    "label": "At rest or constant velocity",
+    "kw": [
+     "rest",
+     "constant velocity",
+     "same speed",
+     "constant speed"
+    ]
+   },
+   {
+    "label": "Unless resultant force acts",
+    "kw": [
+     "resultant",
+     "unbalanced",
+     "external force"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m009",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "What is the difference between transverse and longitudinal waves?",
+  "model": "In transverse waves the oscillations are perpendicular to the direction of energy transfer; in longitudinal waves they are parallel.",
+  "points": [
+   {
+    "label": "Transverse: perpendicular",
+    "kw": [
+     "perpendicular",
+     "right angle",
+     "90"
+    ]
+   },
+   {
+    "label": "Longitudinal: parallel",
+    "kw": [
+     "parallel",
+     "same direction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m010",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Atomic",
+  "q": "What is an isotope?",
+  "model": "Atoms of the same element with the same number of protons but a different number of neutrons.",
+  "points": [
+   {
+    "label": "Same number of protons",
+    "kw": [
+     "same number of protons",
+     "same proton",
+     "same atomic number",
+     "same element"
+    ]
+   },
+   {
+    "label": "Different number of neutrons",
+    "kw": [
+     "neutrons",
+     "different mass number"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m011",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Energy",
+  "q": "Explain why a lubricant reduces unwanted energy transfer.",
+  "model": "Lubricants such as oil reduce friction between moving parts, so less energy is wasted as heat (thermal energy) to the surroundings.",
+  "points": [
+   {
+    "label": "Reduces friction",
+    "kw": [
+     "friction"
+    ]
+   },
+   {
+    "label": "Less energy wasted as heat",
+    "kw": [
+     "heat",
+     "thermal",
+     "wasted",
+     "dissipat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m012",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "How does the resistance of a thermistor change as temperature increases?",
+  "model": "The resistance of a (NTC) thermistor decreases as the temperature increases.",
+  "points": [
+   {
+    "label": "Decreases",
+    "kw": [
+     "decrease",
+     "falls",
+     "lower",
+     "goes down",
+     "less"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m013",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "How does the resistance of an LDR change with light intensity?",
+  "model": "The resistance of an LDR decreases as light intensity increases.",
+  "points": [
+   {
+    "label": "Decreases as light increases",
+    "kw": [
+     "decrease",
+     "falls",
+     "lower",
+     "goes down",
+     "less"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m014",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "What is the National Grid and why does it use high voltages?",
+  "model": "A system of cables and transformers linking power stations to consumers; high voltage means lower current, so less energy is lost as heat in the cables.",
+  "points": [
+   {
+    "label": "Cables and transformers",
+    "kw": [
+     "cable",
+     "transformer"
+    ]
+   },
+   {
+    "label": "Lower current",
+    "kw": [
+     "current"
+    ]
+   },
+   {
+    "label": "Less energy lost as heat",
+    "kw": [
+     "heat",
+     "loss",
+     "lost",
+     "wasted"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m015",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Matter",
+  "q": "Explain why gas pressure increases when temperature increases at constant volume.",
+  "model": "The particles move faster, so they collide with the container walls more often and with more force, increasing the pressure.",
+  "points": [
+   {
+    "label": "Particles move faster",
+    "kw": [
+     "faster",
+     "more kinetic",
+     "more energy"
+    ]
+   },
+   {
+    "label": "More frequent / harder collisions with walls",
+    "kw": [
+     "collide",
+     "collision",
+     "hit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m016",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Forces",
+  "q": "What is terminal velocity?",
+  "model": "The maximum constant velocity reached when the resistive force (drag) equals the weight (driving force), so the resultant force is zero.",
+  "points": [
+   {
+    "label": "Drag equals weight",
+    "kw": [
+     "equal",
+     "balance"
+    ]
+   },
+   {
+    "label": "Zero resultant / constant velocity",
+    "kw": [
+     "zero",
+     "constant",
+     "no acceleration"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m017",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Forces",
+  "q": "State Newton's third law.",
+  "model": "When two objects interact, they exert equal and opposite forces on each other.",
+  "points": [
+   {
+    "label": "Equal",
+    "kw": [
+     "equal"
+    ]
+   },
+   {
+    "label": "Opposite",
+    "kw": [
+     "opposite"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m018",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "What is refraction?",
+  "model": "The change in direction of a wave as it crosses a boundary between materials, because its speed changes.",
+  "points": [
+   {
+    "label": "Change of direction at a boundary",
+    "kw": [
+     "direction",
+     "bend",
+     "boundary"
+    ]
+   },
+   {
+    "label": "Because speed changes",
+    "kw": [
+     "speed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m019",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "Give two dangers of ultraviolet radiation.",
+  "model": "It can cause skin to age prematurely and increase the risk of skin cancer; it can also damage the eyes.",
+  "points": [
+   {
+    "label": "Skin cancer / ageing",
+    "kw": [
+     "cancer",
+     "ageing",
+     "aging",
+     "burn"
+    ]
+   },
+   {
+    "label": "Eye damage",
+    "kw": [
+     "eye",
+     "skin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m020",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Atomic",
+  "q": "What is the difference between irradiation and contamination?",
+  "model": "Irradiation is exposure to radiation from an outside source; contamination is when radioactive atoms get onto or into an object.",
+  "points": [
+   {
+    "label": "Irradiation: exposure from outside",
+    "kw": [
+     "expos",
+     "outside",
+     "near"
+    ]
+   },
+   {
+    "label": "Contamination: radioactive atoms on/in it",
+    "kw": [
+     "on or in",
+     "into",
+     "onto",
+     "inside",
+     "on the object",
+     "atoms"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m021",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "Explain why a car seatbelt reduces injury in a crash.",
+  "model": "The seatbelt stretches, increasing the time taken for the person to stop; this reduces the rate of change of momentum, so the force on the person is smaller.",
+  "points": [
+   {
+    "label": "Increases stopping time",
+    "kw": [
+     "time"
+    ]
+   },
+   {
+    "label": "Rate of change of momentum reduced",
+    "kw": [
+     "momentum",
+     "rate"
+    ]
+   },
+   {
+    "label": "Smaller force",
+    "kw": [
+     "smaller force",
+     "less force",
+     "reduces the force",
+     "force"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m022",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "What factors affect thinking distance?",
+  "model": "Speed and reaction time, which is increased by tiredness, drugs, alcohol and distractions.",
+  "points": [
+   {
+    "label": "Speed",
+    "kw": [
+     "speed"
+    ]
+   },
+   {
+    "label": "Reaction time: tiredness, drugs, alcohol, distractions",
+    "kw": [
+     "tired",
+     "alcohol",
+     "drug",
+     "distract",
+     "reaction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m023",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "What factors affect braking distance?",
+  "model": "Speed, the condition of the brakes and tyres, the road surface and weather (e.g. wet or icy), and the mass of the vehicle.",
+  "points": [
+   {
+    "label": "Speed",
+    "kw": [
+     "speed"
+    ]
+   },
+   {
+    "label": "Brakes / tyres",
+    "kw": [
+     "brake",
+     "tyre",
+     "tire"
+    ]
+   },
+   {
+    "label": "Road / weather conditions",
+    "kw": [
+     "road",
+     "wet",
+     "ice",
+     "icy",
+     "weather"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m024",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Magnetism",
+  "q": "What is the motor effect?",
+  "model": "When a current-carrying wire is placed in a magnetic field, it experiences a force (F = BIl).",
+  "points": [
+   {
+    "label": "Current-carrying wire in a field",
+    "kw": [
+     "current",
+     "wire"
+    ]
+   },
+   {
+    "label": "Experiences a force",
+    "kw": [
+     "force"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m025",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Magnetism",
+  "q": "How does a transformer change voltage?",
+  "model": "An alternating current in the primary coil creates a changing magnetic field in the iron core, inducing a potential difference in the secondary coil; more turns on the secondary gives a higher voltage.",
+  "points": [
+   {
+    "label": "AC in primary coil",
+    "kw": [
+     "alternating",
+     "primary"
+    ]
+   },
+   {
+    "label": "Changing magnetic field in iron core",
+    "kw": [
+     "magnetic field",
+     "core"
+    ]
+   },
+   {
+    "label": "Induces pd in secondary / turns ratio",
+    "kw": [
+     "induc",
+     "secondary",
+     "turns"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m026",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Atomic",
+  "q": "Why is nuclear fusion difficult to achieve on Earth?",
+  "model": "Nuclei are positively charged so they repel; very high temperatures and pressures are needed for them to get close enough to fuse.",
+  "points": [
+   {
+    "label": "Nuclei repel (positive)",
+    "kw": [
+     "repel",
+     "positive",
+     "repulsion"
+    ]
+   },
+   {
+    "label": "High temperature and pressure needed",
+    "kw": [
+     "temperature",
+     "pressure"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m027",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Space",
+  "q": "Describe the life cycle of a star the size of the Sun.",
+  "model": "Nebula → protostar → main sequence star → red giant → white dwarf (→ black dwarf).",
+  "points": [
+   {
+    "label": "Nebula and protostar",
+    "kw": [
+     "nebula",
+     "protostar"
+    ]
+   },
+   {
+    "label": "Main sequence",
+    "kw": [
+     "main sequence"
+    ]
+   },
+   {
+    "label": "Red giant → white dwarf",
+    "kw": [
+     "red giant",
+     "white dwarf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m028",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Space",
+  "q": "What keeps a satellite in orbit and why is it accelerating?",
+  "model": "Gravity provides the centripetal force; its velocity constantly changes direction, so it is accelerating even at constant speed.",
+  "points": [
+   {
+    "label": "Gravity / centripetal force",
+    "kw": [
+     "gravit",
+     "centripetal"
+    ]
+   },
+   {
+    "label": "Direction changes → accelerating",
+    "kw": [
+     "direction",
+     "velocity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m029",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Waves",
+  "q": "Why does a black surface heat up faster in sunlight than a white one?",
+  "model": "Black surfaces are better absorbers of infrared radiation, while white surfaces reflect more of it.",
+  "points": [
+   {
+    "label": "Black absorbs more infrared",
+    "kw": [
+     "absorb"
+    ]
+   },
+   {
+    "label": "White reflects",
+    "kw": [
+     "reflect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m030",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Waves",
+  "q": "How is ultrasound used in medicine?",
+  "model": "Ultrasound waves are partially reflected at boundaries between tissues; the time for echoes to return is used to build an image, e.g. of a fetus.",
+  "points": [
+   {
+    "label": "Reflected at tissue boundaries",
+    "kw": [
+     "reflect",
+     "boundar",
+     "echo"
+    ]
+   },
+   {
+    "label": "Image (e.g. prenatal scan)",
+    "kw": [
+     "image",
+     "scan",
+     "fetus",
+     "foetus",
+     "baby"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l001",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "Describe how to investigate the specific heat capacity of a metal block.",
+  "model": "Measure the mass of the metal block using a balance. Place an electric heater and a thermometer in holes in the block and wrap it in insulation. Record the starting temperature, then switch on the heater and use a joulemeter (or V × I × t) to measure the energy supplied. Record the temperature rise after a set time. Calculate c = ΔE ÷ (m × Δθ).",
+  "points": [
+   {
+    "label": "Measure mass",
+    "kw": [
+     "mass"
+    ]
+   },
+   {
+    "label": "Heater and thermometer in block",
+    "kw": [
+     "heater",
+     "thermometer"
+    ]
+   },
+   {
+    "label": "Insulate to reduce heat loss",
+    "kw": [
+     "insulat"
+    ]
+   },
+   {
+    "label": "Measure energy (joulemeter / VIt)",
+    "kw": [
+     "joulemeter",
+     "energy",
+     "vit",
+     "v x i x t",
+     "power"
+    ]
+   },
+   {
+    "label": "c = ΔE / (mΔθ)",
+    "kw": [
+     "mδθ",
+     "m x δθ",
+     "m × δθ",
+     "temperature rise",
+     "temperature change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l002",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "Describe how to investigate how the length of a wire affects its resistance.",
+  "model": "Connect a length of wire to a circuit with an ammeter in series and a voltmeter in parallel across the wire. Attach a crocodile clip at different lengths along a metre ruler. For each length, record the current and potential difference. Calculate resistance using R = V ÷ I. Plot resistance against length; it should be a straight line through the origin, showing they are directly proportional.",
+  "points": [
+   {
+    "label": "Ammeter in series",
+    "kw": [
+     "ammeter"
+    ]
+   },
+   {
+    "label": "Voltmeter in parallel",
+    "kw": [
+     "voltmeter"
+    ]
+   },
+   {
+    "label": "Vary length with crocodile clip / ruler",
+    "kw": [
+     "crocodile",
+     "ruler",
+     "length"
+    ]
+   },
+   {
+    "label": "R = V ÷ I",
+    "kw": [
+     "r=v/i",
+     "v/i",
+     "v ÷ i",
+     "r = v / i"
+    ]
+   },
+   {
+    "label": "Directly proportional",
+    "kw": [
+     "proportional",
+     "straight line"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l003",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Forces",
+  "q": "Describe how to investigate the extension of a spring with force.",
+  "model": "Clamp a spring above a metre ruler and measure its original length. Add masses one at a time, increasing the force (weight). Measure the new length each time and calculate the extension. Plot force against extension. The graph is a straight line through the origin up to the limit of proportionality, and the gradient gives the spring constant.",
+  "points": [
+   {
+    "label": "Measure original length",
+    "kw": [
+     "original length",
+     "starting length",
+     "unstretched"
+    ]
+   },
+   {
+    "label": "Add masses / weights",
+    "kw": [
+     "mass",
+     "weight"
+    ]
+   },
+   {
+    "label": "Calculate extension",
+    "kw": [
+     "extension"
+    ]
+   },
+   {
+    "label": "Plot force against extension",
+    "kw": [
+     "graph",
+     "plot"
+    ]
+   },
+   {
+    "label": "Limit of proportionality / spring constant",
+    "kw": [
+     "limit of proportionality",
+     "spring constant",
+     "gradient"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l004",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Waves",
+  "q": "Describe how to measure the speed of water waves in a ripple tank.",
+  "model": "Set up a ripple tank with a signal generator to make waves. Use a lamp above the tank to project the waves onto a screen. Measure the wavelength by measuring across several waves and dividing by the number of waves. Count how many waves pass a point in 10 seconds to find the frequency. Calculate speed using v = f × λ.",
+  "points": [
+   {
+    "label": "Ripple tank / signal generator",
+    "kw": [
+     "ripple tank",
+     "signal generator"
+    ]
+   },
+   {
+    "label": "Lamp to project waves / strobe",
+    "kw": [
+     "lamp",
+     "light",
+     "screen",
+     "strobe"
+    ]
+   },
+   {
+    "label": "Measure wavelength across several waves",
+    "kw": [
+     "wavelength",
+     "several",
+     "10 waves",
+     "ten waves"
+    ]
+   },
+   {
+    "label": "Count waves per second for frequency",
+    "kw": [
+     "frequency",
+     "count"
+    ]
+   },
+   {
+    "label": "v = fλ",
+    "kw": [
+     "v=fλ",
+     "v = f",
+     "fλ",
+     "f × λ",
+     "f x λ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l005",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Atomic",
+  "q": "Compare alpha, beta and gamma radiation.",
+  "model": "Alpha particles are helium nuclei; they are the most ionising but least penetrating, stopped by paper. Beta particles are fast-moving electrons emitted from the nucleus; they are moderately ionising and stopped by a few mm of aluminium. Gamma rays are electromagnetic waves; they are the least ionising but most penetrating, reduced by thick lead or concrete. Alpha has a range of a few cm in air.",
+  "points": [
+   {
+    "label": "Alpha: helium nucleus, stopped by paper",
+    "kw": [
+     "helium",
+     "paper"
+    ]
+   },
+   {
+    "label": "Alpha most ionising",
+    "kw": [
+     "most ionising",
+     "most ionizing",
+     "highly ionising"
+    ]
+   },
+   {
+    "label": "Beta: electron, stopped by aluminium",
+    "kw": [
+     "electron",
+     "aluminium",
+     "aluminum"
+    ]
+   },
+   {
+    "label": "Gamma: EM wave, most penetrating",
+    "kw": [
+     "electromagnetic",
+     "penetrat"
+    ]
+   },
+   {
+    "label": "Gamma stopped by lead / concrete",
+    "kw": [
+     "lead",
+     "concrete"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l006",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Energy",
+  "q": "Compare the use of fossil fuels and nuclear power for generating electricity.",
+  "model": "Fossil fuels are reliable and relatively cheap to extract, and power stations can be switched on quickly. However, they release carbon dioxide, contributing to global warming, and they are non-renewable. Nuclear power is reliable and produces no carbon dioxide while running. However, it produces radioactive waste that is hard to dispose of, and decommissioning is expensive.",
+  "points": [
+   {
+    "label": "Fossil: reliable / quick to start",
+    "kw": [
+     "reliable",
+     "quick"
+    ]
+   },
+   {
+    "label": "Fossil: CO₂ / global warming",
+    "kw": [
+     "carbon dioxide",
+     "global warming",
+     "co2",
+     "climate"
+    ]
+   },
+   {
+    "label": "Non-renewable",
+    "kw": [
+     "non-renewable",
+     "run out",
+     "finite"
+    ]
+   },
+   {
+    "label": "Nuclear: no CO₂",
+    "kw": [
+     "no carbon",
+     "no co2",
+     "no greenhouse"
+    ]
+   },
+   {
+    "label": "Nuclear: radioactive waste / cost",
+    "kw": [
+     "waste",
+     "decommission",
+     "expensive",
+     "accident"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l007",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Forces",
+  "q": "A 1200 kg car accelerates from 10 m/s to 25 m/s in 6 s. Find its acceleration and the resultant force.",
+  "model": "Acceleration = change in velocity ÷ time. The change in velocity is 25 − 10 = 15 m/s, so a = 15 ÷ 6 = 2.5 m/s². Using Newton's second law, F = ma. So F = 1200 × 2.5 = 3000 N.",
+  "points": [
+   {
+    "label": "a = Δv ÷ t",
+    "kw": [
+     "change in velocity",
+     "δv",
+     "∆v"
+    ]
+   },
+   {
+    "label": "Δv = 15",
+    "kw": [
+     "#15"
+    ]
+   },
+   {
+    "label": "a = 2.5 m/s²",
+    "kw": [
+     "#2.5"
+    ]
+   },
+   {
+    "label": "F = ma",
+    "kw": [
+     "f=ma",
+     "f = ma"
+    ]
+   },
+   {
+    "label": "F = 3000 N",
+    "kw": [
+     "#3000"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l008",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "Explain how the three wires in a UK plug keep a person safe.",
+  "model": "The live wire (brown) carries the alternating potential difference of 230 V from the supply. The neutral wire (blue) completes the circuit at about 0 V. The earth wire (green and yellow) connects the metal case to the ground. If a fault makes the case live, a large current flows through the earth wire. This melts the fuse and breaks the circuit, so the person is not electrocuted.",
+  "points": [
+   {
+    "label": "Live wire brown, 230 V",
+    "kw": [
+     "live",
+     "brown",
+     "230"
+    ]
+   },
+   {
+    "label": "Neutral blue, 0 V",
+    "kw": [
+     "neutral",
+     "blue"
+    ]
+   },
+   {
+    "label": "Earth green/yellow to metal case",
+    "kw": [
+     "earth",
+     "case"
+    ]
+   },
+   {
+    "label": "Large current flows to earth",
+    "kw": [
+     "large current",
+     "current"
+    ]
+   },
+   {
+    "label": "Fuse melts / breaks circuit",
+    "kw": [
+     "fuse",
+     "melt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l009",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Matter",
+  "q": "Explain what happens to the particles and temperature when ice is heated until it becomes steam.",
+  "model": "As the ice is heated, its particles vibrate faster and the temperature rises. At 0 °C the ice melts; energy breaks the bonds between particles, so the temperature stays constant. The water then heats up as particles move faster. At 100 °C it boils; energy is used to overcome the forces between particles, so the temperature stays constant again. This energy is the latent heat.",
+  "points": [
+   {
+    "label": "Particles gain kinetic energy, temperature rises",
+    "kw": [
+     "vibrat",
+     "faster",
+     "kinetic"
+    ]
+   },
+   {
+    "label": "Melts at 0 °C, temperature constant",
+    "kw": [
+     "0",
+     "melt"
+    ]
+   },
+   {
+    "label": "Energy breaks bonds / overcomes forces",
+    "kw": [
+     "bond",
+     "forces"
+    ]
+   },
+   {
+    "label": "Boils at 100 °C, constant temperature",
+    "kw": [
+     "100",
+     "boil"
+    ]
+   },
+   {
+    "label": "Latent heat",
+    "kw": [
+     "latent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l010",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "Explain how and why light refracts when it enters a glass block at an angle.",
+  "model": "When light passes from air into glass it slows down because glass is optically denser. If it enters at an angle, one side of the wavefront slows down first. This causes the wave to change direction and bend towards the normal. The frequency stays the same, but the wavelength decreases. If the light enters along the normal, it slows down but does not change direction.",
+  "points": [
+   {
+    "label": "Slows down in glass",
+    "kw": [
+     "slow"
+    ]
+   },
+   {
+    "label": "Denser medium",
+    "kw": [
+     "dense"
+    ]
+   },
+   {
+    "label": "Bends towards the normal",
+    "kw": [
+     "towards the normal",
+     "toward the normal"
+    ]
+   },
+   {
+    "label": "Wavelength decreases, frequency same",
+    "kw": [
+     "wavelength",
+     "frequency"
+    ]
+   },
+   {
+    "label": "Along the normal: no change of direction",
+    "kw": [
+     "along the normal",
+     "no change",
+     "does not change direction",
+     "doesn't change direction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l011",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Magnetism",
+  "q": "Describe how to make an electromagnet stronger and how to show its field.",
+  "model": "An electromagnet is a coil of wire (a solenoid) with a current flowing through it. Its strength can be increased by increasing the current. Increasing the number of turns on the coil also makes it stronger. Adding an iron core concentrates the magnetic field. The field can be shown using iron filings or plotting compasses.",
+  "points": [
+   {
+    "label": "Coil of wire with current",
+    "kw": [
+     "coil",
+     "solenoid"
+    ]
+   },
+   {
+    "label": "Increase current",
+    "kw": [
+     "current"
+    ]
+   },
+   {
+    "label": "More turns",
+    "kw": [
+     "turns"
+    ]
+   },
+   {
+    "label": "Iron core",
+    "kw": [
+     "iron core",
+     "core"
+    ]
+   },
+   {
+    "label": "Plotting compasses / iron filings",
+    "kw": [
+     "compass",
+     "filings"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l012",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Space",
+  "q": "Describe the evidence for the Big Bang theory.",
+  "model": "Light from distant galaxies is red-shifted, meaning the wavelength is stretched. More distant galaxies show greater red-shift, so they are moving away faster. This shows the universe is expanding, suggesting it began from a very small, hot, dense region. Cosmic microwave background radiation is also detected from all directions, which is left over from the early universe.",
+  "points": [
+   {
+    "label": "Red-shift",
+    "kw": [
+     "red-shift",
+     "red shift",
+     "redshift"
+    ]
+   },
+   {
+    "label": "Further galaxies moving faster",
+    "kw": [
+     "further",
+     "distant",
+     "faster"
+    ]
+   },
+   {
+    "label": "Universe expanding",
+    "kw": [
+     "expand"
+    ]
+   },
+   {
+    "label": "Started small, hot and dense",
+    "kw": [
+     "hot",
+     "dense",
+     "small"
+    ]
+   },
+   {
+    "label": "CMB radiation",
+    "kw": [
+     "cosmic microwave",
+     "cmb",
+     "background radiation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l013",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Forces",
+  "q": "Describe the forces on a skydiver from jumping until terminal velocity.",
+  "model": "When the skydiver jumps, the only force is weight, so they accelerate downwards at 9.8 m/s². As speed increases, air resistance increases. The resultant force decreases, so acceleration decreases. Eventually air resistance equals weight, so the resultant force is zero. The skydiver then falls at a constant speed called terminal velocity.",
+  "points": [
+   {
+    "label": "Weight accelerates them",
+    "kw": [
+     "weight"
+    ]
+   },
+   {
+    "label": "Air resistance increases with speed",
+    "kw": [
+     "air resistance",
+     "drag"
+    ]
+   },
+   {
+    "label": "Resultant force decreases",
+    "kw": [
+     "decrease"
+    ]
+   },
+   {
+    "label": "Air resistance = weight",
+    "kw": [
+     "equal",
+     "balance"
+    ]
+   },
+   {
+    "label": "Terminal velocity, constant speed",
+    "kw": [
+     "terminal",
+     "constant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l014",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "A 60 kg student runs up stairs 4 m high in 5 s. Find the energy transferred and their power (g = 9.8 N/kg).",
+  "model": "The energy transferred is the gain in gravitational potential energy: E = mgh. So E = 60 × 9.8 × 4 = 2352 J. Power is the rate of energy transfer: P = E ÷ t. So P = 2352 ÷ 5 = 470.4 W.",
+  "points": [
+   {
+    "label": "E = mgh",
+    "kw": [
+     "mgh"
+    ]
+   },
+   {
+    "label": "2352 J",
+    "kw": [
+     "#2352"
+    ]
+   },
+   {
+    "label": "P = E ÷ t",
+    "kw": [
+     "e/t",
+     "e ÷ t",
+     "p = e",
+     "energy ÷ time",
+     "energy / time"
+    ]
+   },
+   {
+    "label": "470 W",
+    "kw": [
+     "#470.4",
+     "#470"
+    ]
+   },
+   {
+    "label": "Units J and W",
+    "kw": [
+     "w",
+     "watt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l015",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Electricity",
+  "q": "Two 4 Ω resistors are connected in parallel to a 6 V battery. Find the total resistance and total current.",
+  "model": "For resistors in parallel, the total resistance is less than the smallest individual resistance. Using 1/R = 1/R₁ + 1/R₂ = 1/4 + 1/4 = 1/2, so R = 2 Ω. The total current is found using I = V ÷ R. So I = 6 ÷ 2 = 3 A. Each branch carries 1.5 A.",
+  "points": [
+   {
+    "label": "Parallel: less than smallest",
+    "kw": [
+     "less than"
+    ]
+   },
+   {
+    "label": "1/R = 1/4 + 1/4",
+    "kw": [
+     "1/4",
+     "1/r"
+    ]
+   },
+   {
+    "label": "R = 2 Ω",
+    "kw": [
+     "r=2",
+     "r = 2",
+     "2 ω",
+     "2ω",
+     "2 ohm"
+    ]
+   },
+   {
+    "label": "I = V ÷ R",
+    "kw": [
+     "v/r",
+     "v ÷ r",
+     "i = v",
+     "i=v"
+    ]
+   },
+   {
+    "label": "I = 3 A",
+    "kw": [
+     "#3",
+     "3 a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l016",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "Use momentum to explain what happens when a gun fires a bullet.",
+  "model": "Before firing, the gun and bullet are stationary, so the total momentum is zero. Momentum is conserved in the explosion. The bullet gains forward momentum, so the gun must gain an equal amount of momentum in the opposite direction. The gun recoils backwards. Because the gun has a much larger mass, its recoil velocity is much smaller than the bullet's velocity.",
+  "points": [
+   {
+    "label": "Total momentum zero before",
+    "kw": [
+     "zero"
+    ]
+   },
+   {
+    "label": "Momentum conserved",
+    "kw": [
+     "conserv"
+    ]
+   },
+   {
+    "label": "Equal and opposite momentum",
+    "kw": [
+     "equal",
+     "opposite"
+    ]
+   },
+   {
+    "label": "Gun recoils",
+    "kw": [
+     "recoil",
+     "backward"
+    ]
+   },
+   {
+    "label": "Larger mass → smaller velocity",
+    "kw": [
+     "larger mass",
+     "heavier",
+     "smaller velocity",
+     "slower"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l017",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Atomic",
+  "q": "Explain how nuclear fission in a reactor produces a chain reaction and how it is controlled.",
+  "model": "A slow neutron is absorbed by a uranium-235 nucleus, making it unstable. The nucleus splits into two smaller nuclei, releasing energy, gamma rays and two or three more neutrons. These neutrons can go on to cause further fissions, creating a chain reaction. A moderator slows the neutrons down so they can be absorbed. Control rods absorb excess neutrons to control the rate of fission.",
+  "points": [
+   {
+    "label": "Neutron absorbed by U-235",
+    "kw": [
+     "neutron",
+     "uranium"
+    ]
+   },
+   {
+    "label": "Splits into smaller nuclei, releasing energy",
+    "kw": [
+     "split",
+     "energy"
+    ]
+   },
+   {
+    "label": "2 or 3 more neutrons released",
+    "kw": [
+     "two or three",
+     "2 or 3",
+     "more neutrons"
+    ]
+   },
+   {
+    "label": "Chain reaction",
+    "kw": [
+     "chain"
+    ]
+   },
+   {
+    "label": "Control rods absorb neutrons / moderator",
+    "kw": [
+     "control rod",
+     "moderator"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l018",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Magnetism",
+  "q": "Explain how a simple dc motor works.",
+  "model": "A coil of wire carrying a current is placed between the poles of a magnet. Each side of the coil experiences a force due to the motor effect. The forces act in opposite directions on each side, so the coil rotates. A split-ring commutator reverses the direction of the current every half turn. This keeps the coil rotating in the same direction.",
+  "points": [
+   {
+    "label": "Current-carrying coil in magnetic field",
+    "kw": [
+     "coil",
+     "magnet"
+    ]
+   },
+   {
+    "label": "Motor effect / force on each side",
+    "kw": [
+     "motor effect",
+     "force"
+    ]
+   },
+   {
+    "label": "Opposite directions → rotation",
+    "kw": [
+     "opposite",
+     "rotat",
+     "turn"
+    ]
+   },
+   {
+    "label": "Split-ring commutator",
+    "kw": [
+     "commutator",
+     "split ring",
+     "split-ring"
+    ]
+   },
+   {
+    "label": "Reverses current every half turn",
+    "kw": [
+     "reverse",
+     "half turn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l019",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Magnetism",
+  "q": "Explain how a generator (dynamo) produces a potential difference.",
+  "model": "A coil of wire rotates in a magnetic field, or a magnet rotates in a coil. The wire cuts through magnetic field lines. This induces a potential difference across the ends of the wire by the generator effect. If the coil is part of a complete circuit, a current flows. Rotating faster, using a stronger magnet or more turns increases the induced potential difference.",
+  "points": [
+   {
+    "label": "Coil rotates in magnetic field",
+    "kw": [
+     "rotat",
+     "spin"
+    ]
+   },
+   {
+    "label": "Cuts field lines / changing field",
+    "kw": [
+     "cut",
+     "field line",
+     "changing"
+    ]
+   },
+   {
+    "label": "Induces a potential difference",
+    "kw": [
+     "induc"
+    ]
+   },
+   {
+    "label": "Current if complete circuit",
+    "kw": [
+     "current",
+     "circuit"
+    ]
+   },
+   {
+    "label": "Faster / stronger magnet / more turns",
+    "kw": [
+     "faster",
+     "stronger",
+     "more turns"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l020",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Waves",
+  "q": "Explain the uses and dangers of different parts of the electromagnetic spectrum.",
+  "model": "Radio waves are used for broadcasting and communication, and microwaves for satellites and cooking. Infrared is used in heaters and thermal cameras, and visible light in fibre optics. Ultraviolet, X-rays and gamma rays are ionising radiation. Ultraviolet can cause skin cancer. X-rays and gamma rays can damage cells and cause mutations, though they are used in medical imaging and treating cancer.",
+  "points": [
+   {
+    "label": "Radio / microwaves: communication, cooking",
+    "kw": [
+     "radio",
+     "microwave"
+    ]
+   },
+   {
+    "label": "Infrared / visible uses",
+    "kw": [
+     "infrared",
+     "visible"
+    ]
+   },
+   {
+    "label": "UV, X-ray, gamma are ionising",
+    "kw": [
+     "ionising",
+     "ionizing"
+    ]
+   },
+   {
+    "label": "UV → skin cancer",
+    "kw": [
+     "skin cancer",
+     "cancer"
+    ]
+   },
+   {
+    "label": "X-ray / gamma: cell damage, mutation; medical uses",
+    "kw": [
+     "mutation",
+     "damage",
+     "medical",
+     "imaging"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l021",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Space",
+  "q": "Explain how stars much larger than the Sun end their lives.",
+  "model": "After the main sequence, a massive star expands to become a red supergiant. Fusion produces heavier elements up to iron in its core. When fusion stops, the core collapses and the star explodes as a supernova. The explosion spreads heavy elements through the universe. The remaining core forms a neutron star or, if massive enough, a black hole.",
+  "points": [
+   {
+    "label": "Red supergiant",
+    "kw": [
+     "supergiant",
+     "super giant"
+    ]
+   },
+   {
+    "label": "Fusion makes heavier elements (to iron)",
+    "kw": [
+     "iron",
+     "heavier element"
+    ]
+   },
+   {
+    "label": "Supernova",
+    "kw": [
+     "supernova"
+    ]
+   },
+   {
+    "label": "Elements spread through space",
+    "kw": [
+     "spread",
+     "distribute",
+     "universe"
+    ]
+   },
+   {
+    "label": "Neutron star or black hole",
+    "kw": [
+     "neutron star",
+     "black hole"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l022",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Matter",
+  "q": "Describe how to measure the density of an irregular object.",
+  "model": "Measure the mass of the object using a balance. Fill a eureka can with water up to the spout. Lower the object into the water and collect the displaced water in a measuring cylinder. The volume of displaced water equals the volume of the object. Calculate density using density = mass ÷ volume.",
+  "points": [
+   {
+    "label": "Mass with a balance",
+    "kw": [
+     "balance",
+     "mass"
+    ]
+   },
+   {
+    "label": "Eureka (displacement) can",
+    "kw": [
+     "eureka",
+     "displacement"
+    ]
+   },
+   {
+    "label": "Collect displaced water",
+    "kw": [
+     "displaced",
+     "overflow"
+    ]
+   },
+   {
+    "label": "Volume of water = volume of object",
+    "kw": [
+     "volume"
+    ]
+   },
+   {
+    "label": "Density = mass ÷ volume",
+    "kw": [
+     "mass/volume",
+     "mass ÷ volume",
+     "m/v",
+     "mass divided by volume"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-l023",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Electricity",
+  "q": "Explain how the current–potential difference graph differs for a resistor, a filament lamp and a diode.",
+  "model": "For a fixed resistor at constant temperature, the graph is a straight line through the origin, so current is directly proportional to potential difference. For a filament lamp, the graph curves because the filament heats up as current increases. This makes its resistance increase. A diode only lets current flow in one direction. In the reverse direction its resistance is very high, so no current flows.",
+  "points": [
+   {
+    "label": "Resistor: straight line, proportional",
+    "kw": [
+     "straight line",
+     "proportional"
+    ]
+   },
+   {
+    "label": "Lamp: curve",
+    "kw": [
+     "curve"
+    ]
+   },
+   {
+    "label": "Lamp heats → resistance increases",
+    "kw": [
+     "heat",
+     "temperature",
+     "resistance increase"
+    ]
+   },
+   {
+    "label": "Diode: one direction only",
+    "kw": [
+     "one direction"
+    ]
+   },
+   {
+    "label": "Very high resistance in reverse",
+    "kw": [
+     "reverse",
+     "high resistance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m031",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Electricity",
+  "q": "What is the difference between a series and a parallel circuit?",
+  "model": "In a series circuit components are connected in one loop so the current is the same everywhere; in a parallel circuit there are separate branches and the potential difference across each branch is the same.",
+  "points": [
+   {
+    "label": "Series: one loop, same current",
+    "kw": [
+     "one loop",
+     "single loop",
+     "same current",
+     "current is the same"
+    ]
+   },
+   {
+    "label": "Parallel: branches, same pd",
+    "kw": [
+     "branch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m032",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Forces",
+  "q": "What is the difference between mass and weight?",
+  "model": "Mass is the amount of matter in an object, measured in kg, and does not change; weight is the force due to gravity on it, measured in newtons.",
+  "points": [
+   {
+    "label": "Mass: amount of matter, kg",
+    "kw": [
+     "matter",
+     "kg",
+     "kilogram"
+    ]
+   },
+   {
+    "label": "Weight: force of gravity, newtons",
+    "kw": [
+     "gravity",
+     "newton",
+     "force"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m033",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Waves",
+  "q": "What is the difference between reflection and absorption of waves?",
+  "model": "In reflection the wave bounces off a surface; in absorption the wave's energy is transferred to the material it hits.",
+  "points": [
+   {
+    "label": "Reflection: bounces off",
+    "kw": [
+     "bounce"
+    ]
+   },
+   {
+    "label": "Absorption: energy taken in by material",
+    "kw": [
+     "energy",
+     "taken in",
+     "absorbed by"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m034",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Atomic",
+  "q": "Describe the nuclear model of the atom.",
+  "model": "A tiny, dense, positively charged nucleus containing protons and neutrons, with most of the mass, surrounded by electrons at different energy levels.",
+  "points": [
+   {
+    "label": "Small dense positive nucleus",
+    "kw": [
+     "nucleus"
+    ]
+   },
+   {
+    "label": "Protons and neutrons in nucleus",
+    "kw": [
+     "proton && neutron"
+    ]
+   },
+   {
+    "label": "Electrons around it",
+    "kw": [
+     "electron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m035",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Atomic",
+  "q": "How can radioactive tracers be used in medicine, and why use a short half-life?",
+  "model": "A gamma-emitting tracer is injected or swallowed and detected outside the body to show how organs work; a short half-life means the patient is exposed to radiation for less time.",
+  "points": [
+   {
+    "label": "Gamma emitter detected outside body",
+    "kw": [
+     "gamma",
+     "detect",
+     "outside"
+    ]
+   },
+   {
+    "label": "Short half-life reduces exposure / dose",
+    "kw": [
+     "exposure",
+     "dose",
+     "less time",
+     "short"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "physics-gcse-m036",
+  "subject": "physics",
+  "level": "gcse",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Forces",
+  "q": "What is meant by the moment of a force and how is it calculated?",
+  "model": "The turning effect of a force; moment = force × perpendicular distance from the pivot.",
+  "points": [
+   {
+    "label": "Turning effect",
+    "kw": [
+     "turning"
+    ]
+   },
+   {
+    "label": "Force × perpendicular distance",
+    "kw": [
+     "distance"
     ]
    }
   ]
