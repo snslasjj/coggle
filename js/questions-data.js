@@ -39024,6 +39024,3138 @@ window.QUESTIONS = [
   ]
  },
  {
+  "id": "sociology-alevel-s001",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Education",
+  "q": "Which functionalist said education creates social solidarity and teaches specialist skills?",
+  "model": "Émile Durkheim",
+  "points": [
+   {
+    "label": "Durkheim",
+    "kw": [
+     "durkheim"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s002",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Education",
+  "q": "Which Marxists developed the correspondence principle?",
+  "model": "Bowles and Gintis",
+  "points": [
+   {
+    "label": "Bowles and Gintis",
+    "kw": [
+     "bowles",
+     "gintis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s003",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Education",
+  "q": "What is the term for the policy of introducing competition and parental choice into education?",
+  "model": "Marketisation",
+  "points": [
+   {
+    "label": "Marketisation",
+    "kw": [
+     "marketis",
+     "marketiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s004",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Education",
+  "q": "Which 1988 Act introduced the National Curriculum and league tables?",
+  "model": "The Education Reform Act",
+  "points": [
+   {
+    "label": "Education Reform Act",
+    "kw": [
+     "education reform act",
+     "education reform"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s005",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Families",
+  "q": "Who argued the nuclear family fits the needs of industrial society?",
+  "model": "Talcott Parsons",
+  "points": [
+   {
+    "label": "Parsons",
+    "kw": [
+     "parsons"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s006",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What term describes the trend of fewer people following religious marriage and more choosing their own relationships?",
+  "model": "Individualisation",
+  "points": [
+   {
+    "label": "Individualisation",
+    "kw": [
+     "individualis",
+     "individualiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s007",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "What term describes the view that sociology should use scientific, quantitative methods?",
+  "model": "Positivism",
+  "points": [
+   {
+    "label": "Positivism",
+    "kw": [
+     "positivis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s008",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "What term describes the view that sociology should understand meanings using qualitative methods?",
+  "model": "Interpretivism",
+  "points": [
+   {
+    "label": "Interpretivism",
+    "kw": [
+     "interpretiv"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s009",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Crime",
+  "q": "What is the name of Durkheim's term for a state of normlessness?",
+  "model": "Anomie",
+  "points": [
+   {
+    "label": "Anomie",
+    "kw": [
+     "anomie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s010",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Theory",
+  "q": "Which sociologist developed the concept of the \"iron cage\" of bureaucracy?",
+  "model": "Max Weber",
+  "points": [
+   {
+    "label": "Weber",
+    "kw": [
+     "weber"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s011",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Beliefs",
+  "q": "What is the term for the decline in the social significance of religion?",
+  "model": "Secularisation",
+  "points": [
+   {
+    "label": "Secularisation",
+    "kw": [
+     "secularis",
+     "seculariz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s012",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Which sociologist studied the \"A-to-C economy\" and educational triage?",
+  "model": "Gillborn and Youdell",
+  "points": [
+   {
+    "label": "Gillborn and Youdell",
+    "kw": [
+     "gillborn",
+     "youdell"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s013",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Which sociologist distinguished the restricted and elaborated speech codes?",
+  "model": "Basil Bernstein",
+  "points": [
+   {
+    "label": "Bernstein",
+    "kw": [
+     "bernstein"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s014",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Which sociologist studied how working-class \"lads\" got working-class jobs?",
+  "model": "Paul Willis",
+  "points": [
+   {
+    "label": "Willis",
+    "kw": [
+     "willis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s015",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Which sociologist described middle-class parents as \"skilled choosers\"?",
+  "model": "Stephen Ball (with Gewirtz)",
+  "points": [
+   {
+    "label": "Gewirtz / Ball",
+    "kw": [
+     "gewirtz",
+     "ball"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s016",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "Which sociologist found women did more housework and called it the \"dual burden\"?",
+  "model": "Ann Oakley (early study) / Duncombe and Marsden (triple shift)",
+  "points": [
+   {
+    "label": "Oakley / Duncombe and Marsden",
+    "kw": [
+     "oakley",
+     "duncombe",
+     "marsden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s017",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What did Philippe Ariès argue about childhood?",
+  "model": "That childhood is a social construction that emerged in the modern era",
+  "points": [
+   {
+    "label": "Social construction / modern invention",
+    "kw": [
+     "social construct",
+     "modern",
+     "invent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s018",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What term did Neil Postman use for the disappearance of childhood?",
+  "model": "The disappearance of childhood (due to TV)",
+  "points": [
+   {
+    "label": "Disappearance",
+    "kw": [
+     "disappear"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s019",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "Which theorist developed the concept of \"focal concerns\" of working-class subculture?",
+  "model": "Walter Miller",
+  "points": [
+   {
+    "label": "Miller",
+    "kw": [
+     "miller"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s020",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "Which sociologist proposed status frustration as a cause of delinquency?",
+  "model": "Albert Cohen",
+  "points": [
+   {
+    "label": "Cohen",
+    "kw": [
+     "cohen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s021",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "Which realists argued crime is caused by relative deprivation, subculture and marginalisation?",
+  "model": "Left realists (Lea and Young)",
+  "points": [
+   {
+    "label": "Left realists",
+    "kw": [
+     "left realis",
+     "lea",
+     "young"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s022",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "Which right realist proposed the \"broken windows\" theory?",
+  "model": "Wilson and Kelling",
+  "points": [
+   {
+    "label": "Wilson and Kelling",
+    "kw": [
+     "wilson",
+     "kelling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s023",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "What is the term for a person who introduces a researcher to a group in observation?",
+  "model": "A gatekeeper",
+  "points": [
+   {
+    "label": "Gatekeeper",
+    "kw": [
+     "gatekeeper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s024",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Theory",
+  "q": "Which theorist is associated with structuration theory?",
+  "model": "Anthony Giddens",
+  "points": [
+   {
+    "label": "Giddens",
+    "kw": [
+     "giddens"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s025",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Which sociologist developed the concept of \"primary and secondary deviance\"?",
+  "model": "Edwin Lemert",
+  "points": [
+   {
+    "label": "Lemert",
+    "kw": [
+     "lemert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s026",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Which sociologist wrote \"Outsiders\" and the concept of the \"master status\"?",
+  "model": "Howard Becker",
+  "points": [
+   {
+    "label": "Becker",
+    "kw": [
+     "becker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s027",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What term did Sutherland use for crime by people of high status in their occupation?",
+  "model": "White-collar crime",
+  "points": [
+   {
+    "label": "White-collar",
+    "kw": [
+     "white-collar",
+     "white collar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s028",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Which concept describes the policing of risks in late modernity, associated with Beck?",
+  "model": "The risk society",
+  "points": [
+   {
+    "label": "Risk society",
+    "kw": [
+     "risk society",
+     "risk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s029",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Which feminist explanation says women commit less crime because of greater social control (Heidensohn)?",
+  "model": "Control theory / patriarchal control",
+  "points": [
+   {
+    "label": "Control theory",
+    "kw": [
+     "control"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s030",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What term describes crimes against the environment studied by Beck and South?",
+  "model": "Green crime",
+  "points": [
+   {
+    "label": "Green crime",
+    "kw": [
+     "green crime",
+     "green"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s031",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What term describes crimes committed by states, such as genocide?",
+  "model": "State crime",
+  "points": [
+   {
+    "label": "State crime",
+    "kw": [
+     "state crime"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s032",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "Who argued religion acts as \"the opium of the people\"?",
+  "model": "Karl Marx",
+  "points": [
+   {
+    "label": "Marx",
+    "kw": [
+     "marx"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s033",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "Which sociologist linked the Protestant ethic to the rise of capitalism?",
+  "model": "Max Weber",
+  "points": [
+   {
+    "label": "Weber",
+    "kw": [
+     "weber"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s034",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "Which sociologist described \"believing without belonging\"?",
+  "model": "Grace Davie",
+  "points": [
+   {
+    "label": "Davie",
+    "kw": [
+     "davie"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s035",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "What is the term for a large religious organisation closely tied to the state, such as the Church of England?",
+  "model": "A church",
+  "points": [
+   {
+    "label": "Church",
+    "kw": [
+     "church"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s036",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "What term did Wallis use for new religious movements that accept the world, reject it or accommodate to it?",
+  "model": "World-affirming, world-rejecting and world-accommodating",
+  "points": [
+   {
+    "label": "World-affirming / rejecting / accommodating",
+    "kw": [
+     "world-affirming",
+     "world-rejecting",
+     "world-accommodating",
+     "world affirming",
+     "world rejecting"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s037",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "What theory, associated with Lyotard, rejects grand narratives?",
+  "model": "Postmodernism",
+  "points": [
+   {
+    "label": "Postmodernism",
+    "kw": [
+     "postmodern"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s038",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "Which interactionist concept describes how individuals interpret situations and act on them?",
+  "model": "The definition of the situation (symbolic interactionism)",
+  "points": [
+   {
+    "label": "Symbolic interactionism",
+    "kw": [
+     "interaction",
+     "definition of the situation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s039",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What is the term for checking findings using more than one method?",
+  "model": "Methodological pluralism / triangulation",
+  "points": [
+   {
+    "label": "Triangulation",
+    "kw": [
+     "triangulat",
+     "pluralism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s040",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Education",
+  "q": "Which sociologist studied \"pupil subcultures\" in Hightown Grammar?",
+  "model": "Colin Lacey (also Hargreaves)",
+  "points": [
+   {
+    "label": "Lacey",
+    "kw": [
+     "lacey",
+     "hargreaves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s041",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Families",
+  "q": "What term did Rapoport and Rapoport use to describe five types of family diversity?",
+  "model": "Organisational, cultural, class, life-course and cohort diversity",
+  "points": [
+   {
+    "label": "Types of diversity",
+    "kw": [
+     "organisational",
+     "cultural",
+     "life-course",
+     "life course",
+     "cohort"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m001",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Education",
+  "q": "What is the functionalist view of the role of education?",
+  "model": "Education creates social solidarity, teaches specialist skills, provides a bridge between family and society (Parsons) and allocates roles by merit (Davis and Moore).",
+  "points": [
+   {
+    "label": "Social solidarity / skills (Durkheim)",
+    "kw": [
+     "solidarity",
+     "skill",
+     "durkheim"
+    ]
+   },
+   {
+    "label": "Bridge / meritocracy / role allocation",
+    "kw": [
+     "bridge",
+     "meritocra",
+     "role allocation",
+     "davis",
+     "parsons"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m002",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Education",
+  "q": "What is the correspondence principle?",
+  "model": "Bowles and Gintis argued that school mirrors the workplace, e.g. hierarchy and obedience in school prepare pupils for exploited work under capitalism.",
+  "points": [
+   {
+    "label": "School mirrors the workplace",
+    "kw": [
+     "mirror",
+     "workplace",
+     "work"
+    ]
+   },
+   {
+    "label": "Prepares obedient workers for capitalism",
+    "kw": [
+     "obedien",
+     "capitalis",
+     "hierarch",
+     "exploit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m003",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What is the New Right view of the family?",
+  "model": "The traditional nuclear family with a male breadwinner is best; family diversity, lone parents and welfare dependency cause social problems such as crime.",
+  "points": [
+   {
+    "label": "Traditional nuclear family is best",
+    "kw": [
+     "nuclear",
+     "traditional",
+     "breadwinner"
+    ]
+   },
+   {
+    "label": "Diversity / lone parents / welfare cause problems",
+    "kw": [
+     "lone",
+     "welfare",
+     "depend",
+     "crime",
+     "problem"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m004",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What is the Marxist view of the family?",
+  "model": "The family serves capitalism by passing on wealth (Engels), cushioning workers (Zaretsky), and acting as a unit of consumption that buys goods.",
+  "points": [
+   {
+    "label": "Serves capitalism",
+    "kw": [
+     "capitalis"
+    ]
+   },
+   {
+    "label": "Inheritance / cushion / unit of consumption",
+    "kw": [
+     "inherit",
+     "cushion",
+     "consum",
+     "engels",
+     "zaretsky"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m005",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "What are the main practical factors affecting choice of method?",
+  "model": "Time, cost, access to the group, the researcher's skills and personal characteristics, and funding bodies' requirements.",
+  "points": [
+   {
+    "label": "Time and cost",
+    "kw": [
+     "time",
+     "cost",
+     "money"
+    ]
+   },
+   {
+    "label": "Access / skills / funding",
+    "kw": [
+     "access",
+     "skill",
+     "fund",
+     "characteristic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m006",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "What is the difference between reliability and validity?",
+  "model": "Reliability means the research can be repeated and give the same results; validity means it gives a true, genuine picture of what is being studied.",
+  "points": [
+   {
+    "label": "Reliability: repeatable / consistent",
+    "kw": [
+     "repeat",
+     "same result",
+     "consistent"
+    ]
+   },
+   {
+    "label": "Validity: true picture",
+    "kw": [
+     "true",
+     "genuine",
+     "accurate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m007",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Crime",
+  "q": "What is Durkheim's functionalist view of crime?",
+  "model": "Crime is inevitable and normal; in small amounts it is functional, reinforcing boundaries and enabling social change, but too much is dysfunctional.",
+  "points": [
+   {
+    "label": "Inevitable and normal",
+    "kw": [
+     "inevitab",
+     "normal"
+    ]
+   },
+   {
+    "label": "Functions: boundary maintenance / change",
+    "kw": [
+     "boundar",
+     "change",
+     "function",
+     "adaptation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m008",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Beliefs",
+  "q": "What is the functionalist view of religion?",
+  "model": "Religion promotes social solidarity and value consensus; Durkheim saw it as worship of society itself (the sacred), and Malinowski said it helps people cope with life crises.",
+  "points": [
+   {
+    "label": "Social solidarity / consensus (Durkheim)",
+    "kw": [
+     "solidarity",
+     "consensus",
+     "durkheim",
+     "sacred"
+    ]
+   },
+   {
+    "label": "Helps cope with crises (Malinowski / Parsons)",
+    "kw": [
+     "malinowski",
+     "cope",
+     "crisis",
+     "parsons"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m009",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Theory",
+  "q": "What is the difference between structural and action theories?",
+  "model": "Structural theories (functionalism, Marxism) see behaviour as shaped by society's structures; action theories (interactionism) see individuals creating society through meanings and interaction.",
+  "points": [
+   {
+    "label": "Structural: society shapes behaviour",
+    "kw": [
+     "structur",
+     "shape",
+     "society"
+    ]
+   },
+   {
+    "label": "Action: individuals create meanings",
+    "kw": [
+     "action",
+     "individual",
+     "meaning",
+     "interaction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m010",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Education",
+  "q": "What is cultural capital?",
+  "model": "Bourdieu's term for the knowledge, attitudes, values and language of the middle class that give their children an advantage in education.",
+  "points": [
+   {
+    "label": "Middle-class knowledge / values / language",
+    "kw": [
+     "middle",
+     "knowledge",
+     "values",
+     "language",
+     "attitude"
+    ]
+   },
+   {
+    "label": "Educational advantage (Bourdieu)",
+    "kw": [
+     "advantage",
+     "bourdieu",
+     "success"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m011",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Education",
+  "q": "How does marketisation affect educational inequality?",
+  "model": "League tables and funding formulas encourage schools to select able, middle-class pupils (cream-skimming) and avoid others (silt-shifting), while middle-class parents are skilled choosers, reproducing class inequality.",
+  "points": [
+   {
+    "label": "Cream-skimming / silt-shifting",
+    "kw": [
+     "cream",
+     "silt",
+     "select"
+    ]
+   },
+   {
+    "label": "Middle-class parents advantaged / reproduces inequality",
+    "kw": [
+     "middle",
+     "skilled chooser",
+     "inequal",
+     "reproduc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m012",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Explain the role of labelling and the self-fulfilling prophecy in education.",
+  "model": "Teachers label pupils based on stereotypes of class, gender or ethnicity (Becker's \"ideal pupil\"); pupils internalise labels and act accordingly, so the prediction comes true (Rosenthal and Jacobson).",
+  "points": [
+   {
+    "label": "Teacher labels / ideal pupil",
+    "kw": [
+     "label",
+     "ideal pupil",
+     "becker"
+    ]
+   },
+   {
+    "label": "Self-fulfilling prophecy (Rosenthal and Jacobson)",
+    "kw": [
+     "self-fulfilling",
+     "rosenthal",
+     "prophecy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m013",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Families",
+  "q": "How has the position of children changed?",
+  "model": "March of progress theorists say children are more valued, healthier and protected; conflict theorists say they face more control, e.g. age patriarchy (Gittins).",
+  "points": [
+   {
+    "label": "March of progress: better off, protected",
+    "kw": [
+     "march of progress",
+     "valued",
+     "protect",
+     "child-centred"
+    ]
+   },
+   {
+    "label": "Conflict: more control / age patriarchy",
+    "kw": [
+     "control",
+     "age patriarchy",
+     "gittins",
+     "toxic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m014",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Families",
+  "q": "How have changes in demography affected families?",
+  "model": "Falling birth rates mean smaller families, longer life expectancy creates an ageing population and beanpole families, and migration has increased ethnic diversity of family types.",
+  "points": [
+   {
+    "label": "Falling birth rate / smaller families",
+    "kw": [
+     "birth rate",
+     "smaller"
+    ]
+   },
+   {
+    "label": "Ageing population / beanpole / migration",
+    "kw": [
+     "ageing",
+     "aging",
+     "beanpole",
+     "migration",
+     "life expectancy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m015",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What is left realism's explanation of crime?",
+  "model": "Lea and Young argue crime is caused by relative deprivation, subculture and marginalisation; they propose community policing and tackling structural inequality.",
+  "points": [
+   {
+    "label": "Relative deprivation / subculture / marginalisation",
+    "kw": [
+     "relative deprivation",
+     "subculture",
+     "marginalis"
+    ]
+   },
+   {
+    "label": "Community policing / tackle inequality",
+    "kw": [
+     "community",
+     "inequal",
+     "polic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m016",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What is right realism's explanation of crime?",
+  "model": "Crime results from biological differences, poor socialisation (underclass) and rational choice; solutions include zero tolerance and situational crime prevention.",
+  "points": [
+   {
+    "label": "Biology / underclass / rational choice",
+    "kw": [
+     "biolog",
+     "underclass",
+     "rational choice",
+     "socialis"
+    ]
+   },
+   {
+    "label": "Zero tolerance / situational crime prevention",
+    "kw": [
+     "zero tolerance",
+     "situational",
+     "target hardening"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m017",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What is the relationship between ethnicity and crime in official statistics?",
+  "model": "Black people are over-represented in stop and search, arrests and prison; explanations include police racism (neo-Marxists) and relative deprivation (left realists).",
+  "points": [
+   {
+    "label": "Black people over-represented",
+    "kw": [
+     "over-represent",
+     "overrepresent",
+     "black",
+     "stop and search"
+    ]
+   },
+   {
+    "label": "Explanations: racism / deprivation",
+    "kw": [
+     "racis",
+     "deprivation",
+     "marginalis",
+     "labelling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m018",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Beliefs",
+  "q": "What is the Marxist view of religion?",
+  "model": "Religion is an ideology that legitimises inequality, acting as the \"opium of the people\" by promising rewards in the afterlife and preventing revolution.",
+  "points": [
+   {
+    "label": "Ideology legitimising inequality",
+    "kw": [
+     "ideolog",
+     "legitimis",
+     "inequal"
+    ]
+   },
+   {
+    "label": "\"Opium of the people\" / false consciousness",
+    "kw": [
+     "opium",
+     "false consciousness",
+     "afterlife"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m019",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "What are the strengths of official statistics for sociologists?",
+  "model": "They are cheap, readily available, cover large populations, allow comparisons over time and are often considered reliable.",
+  "points": [
+   {
+    "label": "Cheap / available / large-scale",
+    "kw": [
+     "cheap",
+     "free",
+     "available",
+     "large"
+    ]
+   },
+   {
+    "label": "Trends over time / reliable",
+    "kw": [
+     "trend",
+     "over time",
+     "reliab",
+     "compar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m020",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Theory",
+  "q": "What is the feminist view of society?",
+  "model": "Society is patriarchal; liberal feminists seek equality through reform, radical feminists see patriarchy as universal and Marxist feminists link women's oppression to capitalism.",
+  "points": [
+   {
+    "label": "Society is patriarchal",
+    "kw": [
+     "patriarch"
+    ]
+   },
+   {
+    "label": "Liberal / radical / Marxist feminism",
+    "kw": [
+     "liberal",
+     "radical",
+     "marxist feminis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m021",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Education",
+  "q": "Why do some ethnic minority groups underachieve?",
+  "model": "Explanations include cultural deprivation, material deprivation, racism in wider society, teacher labelling and institutional racism such as the \"ethnocentric curriculum\".",
+  "points": [
+   {
+    "label": "External factors: deprivation / racism",
+    "kw": [
+     "deprivation",
+     "racism",
+     "material",
+     "cultural"
+    ]
+   },
+   {
+    "label": "Internal factors: labelling / ethnocentric curriculum",
+    "kw": [
+     "label",
+     "ethnocentric",
+     "institutional"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m022",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Families",
+  "q": "What do postmodernists argue about family life?",
+  "model": "There is no single dominant family type; people have greater choice and diversity, relationships are fluid, and individuals create \"families of choice\" (Stacey).",
+  "points": [
+   {
+    "label": "No dominant type / diversity / choice",
+    "kw": [
+     "diversity",
+     "choice",
+     "no single",
+     "fluid"
+    ]
+   },
+   {
+    "label": "Stacey / divorce-extended families / individualisation",
+    "kw": [
+     "stacey",
+     "individualis",
+     "divorce-extended"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m023",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Families",
+  "q": "What is the \"personal life\" perspective?",
+  "model": "Smart argues we should focus on the meanings people give to relationships, including friends, pets and dead relatives, not just biological or legal ties.",
+  "points": [
+   {
+    "label": "Meanings people give relationships (Smart)",
+    "kw": [
+     "smart",
+     "meaning"
+    ]
+   },
+   {
+    "label": "Beyond biology: friends / pets / fictive kin",
+    "kw": [
+     "friend",
+     "pet",
+     "fictive",
+     "beyond",
+     "not just"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m024",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What are Merton's five adaptations to strain?",
+  "model": "Conformity, innovation, ritualism, retreatism and rebellion.",
+  "points": [
+   {
+    "label": "Conformity / innovation",
+    "kw": [
+     "conformity",
+     "innovation"
+    ]
+   },
+   {
+    "label": "Ritualism / retreatism / rebellion",
+    "kw": [
+     "ritualism",
+     "retreatism",
+     "rebellion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m025",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "How does globalisation affect crime?",
+  "model": "It creates new opportunities for transnational organised crime, such as drug and people trafficking and cybercrime, and Castells described a \"global criminal economy\".",
+  "points": [
+   {
+    "label": "Transnational / organised crime / trafficking",
+    "kw": [
+     "transnational",
+     "traffick",
+     "organised",
+     "organized",
+     "cyber"
+    ]
+   },
+   {
+    "label": "Castells: global criminal economy",
+    "kw": [
+     "castells",
+     "global criminal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m026",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "What evidence supports the secularisation thesis in the UK?",
+  "model": "Falling church attendance, fewer religious weddings, declining church membership and Wilson's argument that religion has lost social significance.",
+  "points": [
+   {
+    "label": "Falling attendance / membership / weddings",
+    "kw": [
+     "attendance",
+     "membership",
+     "wedding",
+     "fewer"
+    ]
+   },
+   {
+    "label": "Wilson / loss of social significance",
+    "kw": [
+     "wilson",
+     "significance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m027",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "What is the religious market theory?",
+  "model": "Stark and Bainbridge argue religion is like a market: competition between religious organisations increases choice and participation, so there is no long-term secularisation.",
+  "points": [
+   {
+    "label": "Stark and Bainbridge",
+    "kw": [
+     "stark",
+     "bainbridge"
+    ]
+   },
+   {
+    "label": "Competition / choice increases participation",
+    "kw": [
+     "competition",
+     "choice",
+     "participation",
+     "market"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m028",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "Is sociology a science? Briefly explain Popper's view.",
+  "model": "Popper argued science is based on falsification; much sociology, such as Marxism, makes unfalsifiable claims and so is not scientific, though some parts could be.",
+  "points": [
+   {
+    "label": "Falsification",
+    "kw": [
+     "falsif"
+    ]
+   },
+   {
+    "label": "Marxism unfalsifiable / not scientific",
+    "kw": [
+     "marx",
+     "unfalsifiable",
+     "not scientific",
+     "not a science"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m029",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What are the ethical problems of covert participant observation?",
+  "model": "Participants cannot give informed consent, it involves deception, and researchers may be drawn into illegal or harmful activities.",
+  "points": [
+   {
+    "label": "No informed consent / deception",
+    "kw": [
+     "consent",
+     "decept",
+     "decei"
+    ]
+   },
+   {
+    "label": "Involvement in illegal / harmful acts",
+    "kw": [
+     "illegal",
+     "harm",
+     "crime"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m030",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Education",
+  "q": "What is the \"New Right\" view of education?",
+  "model": "Education should be run on market principles, with competition between schools raising standards; the state should impose a national curriculum to pass on shared culture (Chubb and Moe).",
+  "points": [
+   {
+    "label": "Market principles / competition",
+    "kw": [
+     "market",
+     "competition"
+    ]
+   },
+   {
+    "label": "Raises standards / Chubb and Moe / national curriculum",
+    "kw": [
+     "standard",
+     "chubb",
+     "moe",
+     "curriculum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l001",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Education",
+  "q": "Outline the reasons for gender differences in educational achievement.",
+  "model": "Girls now outperform boys at most levels. External factors include the impact of feminism, which raised girls' ambitions, and changes in the job market creating more opportunities for women. Changes in the family, such as more lone-parent families headed by women, provide new role models. Internal factors include equal opportunities policies, more female teachers and coursework that may suit girls' study habits. Boys may underachieve due to laddish subcultures and a \"crisis of masculinity\".",
+  "points": [
+   {
+    "label": "Girls outperform boys",
+    "kw": [
+     "outperform",
+     "girls do better",
+     "girls achieve"
+    ]
+   },
+   {
+    "label": "Feminism / job market changes",
+    "kw": [
+     "feminis",
+     "job market",
+     "employment",
+     "career"
+    ]
+   },
+   {
+    "label": "Family changes / role models",
+    "kw": [
+     "family",
+     "role model",
+     "lone"
+    ]
+   },
+   {
+    "label": "Internal: equal opportunities / coursework / female teachers",
+    "kw": [
+     "equal opportunit",
+     "coursework",
+     "female teacher"
+    ]
+   },
+   {
+    "label": "Laddish subcultures / crisis of masculinity",
+    "kw": [
+     "laddish",
+     "masculinity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l002",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Families",
+  "q": "Outline changes in patterns of marriage and divorce.",
+  "model": "Marriage rates have fallen since the 1970s, and people now marry later. Divorce increased sharply after the Divorce Reform Act of 1969. Reasons include changes in the law, declining stigma and secularisation. Women's greater financial independence makes divorce easier. Rising expectations of marriage, as functionalists argue, may also lead people to end unhappy marriages.",
+  "points": [
+   {
+    "label": "Fewer and later marriages",
+    "kw": [
+     "fewer",
+     "later",
+     "marriage rate"
+    ]
+   },
+   {
+    "label": "Divorce rose after 1969 Act",
+    "kw": [
+     "1969",
+     "divorce reform"
+    ]
+   },
+   {
+    "label": "Less stigma / secularisation",
+    "kw": [
+     "stigma",
+     "secularis"
+    ]
+   },
+   {
+    "label": "Women's independence",
+    "kw": [
+     "independen",
+     "women"
+    ]
+   },
+   {
+    "label": "Rising expectations",
+    "kw": [
+     "expectation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l003",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "Outline the strengths and weaknesses of structured interviews.",
+  "model": "Structured interviews use a fixed list of questions asked in the same order. They produce quantitative data, making them reliable and easy to compare. They have a higher response rate than postal questionnaires. However, they lack flexibility and cannot explore issues in depth, reducing validity. The interviewer's presence may cause interviewer bias or social desirability effects.",
+  "points": [
+   {
+    "label": "Fixed questions, same order",
+    "kw": [
+     "fixed",
+     "same order",
+     "standardis"
+    ]
+   },
+   {
+    "label": "Quantitative / reliable / comparable",
+    "kw": [
+     "quantitative",
+     "reliab",
+     "compar"
+    ]
+   },
+   {
+    "label": "Higher response rate",
+    "kw": [
+     "response rate"
+    ]
+   },
+   {
+    "label": "Inflexible / low validity",
+    "kw": [
+     "flexib",
+     "valid",
+     "depth"
+    ]
+   },
+   {
+    "label": "Interviewer bias / social desirability",
+    "kw": [
+     "interviewer bias",
+     "social desirab",
+     "bias"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l004",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Crime",
+  "q": "Outline interactionist (labelling) explanations of crime.",
+  "model": "Interactionists argue no act is deviant in itself; it becomes deviant when it is labelled, as Becker argued. The police and courts apply labels selectively, often to working-class and ethnic minority youths (Cicourel). Lemert distinguished primary deviance from secondary deviance, which follows labelling. A deviant label can become a master status, leading to a deviant career. This can create a self-fulfilling prophecy.",
+  "points": [
+   {
+    "label": "Deviance is a label (Becker)",
+    "kw": [
+     "becker",
+     "label"
+    ]
+   },
+   {
+    "label": "Selective labelling (Cicourel)",
+    "kw": [
+     "cicourel",
+     "selective",
+     "police"
+    ]
+   },
+   {
+    "label": "Primary and secondary deviance (Lemert)",
+    "kw": [
+     "lemert",
+     "primary",
+     "secondary"
+    ]
+   },
+   {
+    "label": "Master status / deviant career",
+    "kw": [
+     "master status",
+     "career"
+    ]
+   },
+   {
+    "label": "Self-fulfilling prophecy",
+    "kw": [
+     "self-fulfilling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l005",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Beliefs",
+  "q": "Outline different types of religious organisation.",
+  "model": "A church is a large, bureaucratic organisation with close ties to the state, such as the Church of England. A denomination is smaller and less tied to the state, such as Methodism. A sect is small and exclusive, often led by a charismatic leader and in tension with society. A cult is a loose, individualistic and often world-affirming group. New religious movements are classified by Wallis as world-affirming, world-rejecting or world-accommodating.",
+  "points": [
+   {
+    "label": "Church: large, tied to state",
+    "kw": [
+     "church",
+     "state"
+    ]
+   },
+   {
+    "label": "Denomination",
+    "kw": [
+     "denomination"
+    ]
+   },
+   {
+    "label": "Sect: small, exclusive, charismatic leader",
+    "kw": [
+     "sect",
+     "charismatic"
+    ]
+   },
+   {
+    "label": "Cult: loose / individualistic",
+    "kw": [
+     "cult"
+    ]
+   },
+   {
+    "label": "Wallis's typology of NRMs",
+    "kw": [
+     "wallis",
+     "world-affirming",
+     "world-rejecting",
+     "world affirming"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l006",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Analyse the role of material deprivation in class differences in achievement.",
+  "model": "Material deprivation refers to a lack of the physical necessities, such as housing, food and resources. Poor housing, such as overcrowding, makes studying difficult (Howard). A poor diet can cause illness and absence. Hidden costs of education, such as uniforms and trips, can lead to exclusion and bullying (Flaherty). Some working-class pupils need part-time jobs, and fear of debt may stop them going to university.",
+  "points": [
+   {
+    "label": "Lack of necessities",
+    "kw": [
+     "necessit",
+     "resources",
+     "lack"
+    ]
+   },
+   {
+    "label": "Housing / overcrowding",
+    "kw": [
+     "housing",
+     "overcrowd"
+    ]
+   },
+   {
+    "label": "Diet / illness / absence",
+    "kw": [
+     "diet",
+     "ill",
+     "absence"
+    ]
+   },
+   {
+    "label": "Hidden costs (Flaherty)",
+    "kw": [
+     "hidden cost",
+     "uniform",
+     "trip",
+     "flaherty"
+    ]
+   },
+   {
+    "label": "Part-time jobs / fear of debt",
+    "kw": [
+     "job",
+     "debt",
+     "university"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l007",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Families",
+  "q": "Analyse feminist views of the domestic division of labour.",
+  "model": "Feminists argue that the family is patriarchal and that women still do most domestic labour. Oakley found that only a minority of husbands did significant housework. Duncombe and Marsden described a \"triple shift\" of paid work, housework and emotion work. Decisions about money are often controlled by men (Pahl and Vogler). Domestic violence, analysed by Dobash and Dobash, shows the family can be a site of male power.",
+  "points": [
+   {
+    "label": "Patriarchal family / women do most housework",
+    "kw": [
+     "patriarch",
+     "housework",
+     "domestic labour"
+    ]
+   },
+   {
+    "label": "Oakley",
+    "kw": [
+     "oakley"
+    ]
+   },
+   {
+    "label": "Triple shift (Duncombe and Marsden)",
+    "kw": [
+     "triple shift",
+     "duncombe",
+     "emotion work"
+    ]
+   },
+   {
+    "label": "Control of money (Pahl and Vogler)",
+    "kw": [
+     "pahl",
+     "vogler",
+     "money"
+    ]
+   },
+   {
+    "label": "Domestic violence (Dobash and Dobash)",
+    "kw": [
+     "domestic violence",
+     "dobash"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l008",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "Analyse the relationship between gender and crime.",
+  "model": "Official statistics show men commit far more crime than women. Pollak's chivalry thesis suggests the justice system treats women more leniently. However, Heidensohn argues women commit less crime because of greater patriarchal control at home, at work and in public. Carlen found that working-class women turn to crime when the class and gender deals break down. Messerschmidt argues men commit crime to accomplish masculinity.",
+  "points": [
+   {
+    "label": "Men commit more crime",
+    "kw": [
+     "men commit",
+     "more crime",
+     "male"
+    ]
+   },
+   {
+    "label": "Chivalry thesis (Pollak)",
+    "kw": [
+     "chivalry",
+     "pollak"
+    ]
+   },
+   {
+    "label": "Heidensohn: patriarchal control",
+    "kw": [
+     "heidensohn",
+     "control"
+    ]
+   },
+   {
+    "label": "Carlen: class and gender deals",
+    "kw": [
+     "carlen",
+     "deal"
+    ]
+   },
+   {
+    "label": "Messerschmidt: masculinity",
+    "kw": [
+     "messerschmidt",
+     "masculinit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l009",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Beliefs",
+  "q": "Analyse the relationship between religion and social change.",
+  "model": "Functionalists and Marxists see religion as a conservative force that maintains the status quo. However, Weber argued the Protestant ethic of Calvinism helped bring about capitalism. Religion has also supported social change, as in the US civil rights movement, where Bruce described black churches as a source of leadership and resistance. Neo-Marxists such as Maduro argue religion can be relatively autonomous, as in liberation theology. So religion can both resist and promote change.",
+  "points": [
+   {
+    "label": "Conservative force (functionalists / Marxists)",
+    "kw": [
+     "conservative",
+     "status quo"
+    ]
+   },
+   {
+    "label": "Weber: Protestant ethic → capitalism",
+    "kw": [
+     "weber",
+     "protestant ethic",
+     "calvin"
+    ]
+   },
+   {
+    "label": "Civil rights movement (Bruce)",
+    "kw": [
+     "civil rights",
+     "bruce"
+    ]
+   },
+   {
+    "label": "Liberation theology / Maduro",
+    "kw": [
+     "liberation",
+     "maduro"
+    ]
+   },
+   {
+    "label": "Both resists and promotes change",
+    "kw": [
+     "both"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l010",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "Analyse the strengths and weaknesses of using official statistics to study educational achievement.",
+  "model": "Official statistics on exam results are produced by the government, so they are free and easily available. They cover the whole population and allow comparisons over time and between groups. Positivists value them as reliable, quantitative data. However, interpretivists argue statistics do not explain why patterns exist, so they lack validity in explaining meanings. Definitions, such as of \"achievement\", may also change over time, making comparisons harder.",
+  "points": [
+   {
+    "label": "Free / available / government-produced",
+    "kw": [
+     "free",
+     "available",
+     "government"
+    ]
+   },
+   {
+    "label": "Whole population / trends / comparisons",
+    "kw": [
+     "population",
+     "trend",
+     "compar"
+    ]
+   },
+   {
+    "label": "Positivists: reliable / quantitative",
+    "kw": [
+     "positiv",
+     "reliab",
+     "quantitative"
+    ]
+   },
+   {
+    "label": "Interpretivists: lack meaning / validity",
+    "kw": [
+     "interpretiv",
+     "meaning",
+     "valid",
+     "why"
+    ]
+   },
+   {
+    "label": "Changing definitions",
+    "kw": [
+     "definition",
+     "change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l011",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Education",
+  "q": "Evaluate the view that the main function of education is to reproduce class inequality.",
+  "model": "Marxists such as Bowles and Gintis argue education reproduces inequality through the hidden curriculum and the \"myth of meritocracy\". Bourdieu argued that middle-class cultural capital is rewarded in schools. Willis showed working-class \"lads\" rejected school and ended up in working-class jobs. However, functionalists such as Durkheim and Parsons argue education creates social solidarity and a meritocracy. Some working-class pupils succeed, and policies such as free schooling and widening participation suggest education also promotes mobility.",
+  "points": [
+   {
+    "label": "Bowles and Gintis: myth of meritocracy",
+    "kw": [
+     "bowles",
+     "gintis",
+     "myth of meritocracy",
+     "hidden curriculum"
+    ]
+   },
+   {
+    "label": "Bourdieu: cultural capital",
+    "kw": [
+     "bourdieu",
+     "cultural capital"
+    ]
+   },
+   {
+    "label": "Willis: the lads",
+    "kw": [
+     "willis",
+     "lads"
+    ]
+   },
+   {
+    "label": "Functionalist counter-view: solidarity / meritocracy",
+    "kw": [
+     "functionalis",
+     "durkheim",
+     "parsons",
+     "meritocracy"
+    ]
+   },
+   {
+    "label": "Mobility / policies / evaluation",
+    "kw": [
+     "mobility",
+     "policy",
+     "however",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l012",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Families",
+  "q": "Evaluate the view that family life has become more diverse and based on choice.",
+  "model": "Postmodernists argue there is no longer one dominant family type, and individuals choose their relationships. Rapoport and Rapoport identified five types of family diversity. Giddens argued relationships are now \"pure relationships\", lasting as long as both partners are satisfied. However, Chester argues the neo-conventional family, with both partners working, is still the norm. Structural factors such as money and class still limit people's choices.",
+  "points": [
+   {
+    "label": "Postmodernists: no dominant type / choice",
+    "kw": [
+     "postmodern",
+     "choice",
+     "no dominant"
+    ]
+   },
+   {
+    "label": "Rapoport and Rapoport: five diversities",
+    "kw": [
+     "rapoport"
+    ]
+   },
+   {
+    "label": "Giddens: pure relationship",
+    "kw": [
+     "giddens",
+     "pure relationship"
+    ]
+   },
+   {
+    "label": "Chester: neo-conventional family",
+    "kw": [
+     "chester",
+     "neo-conventional"
+    ]
+   },
+   {
+    "label": "Structural limits on choice / evaluation",
+    "kw": [
+     "class",
+     "money",
+     "structur",
+     "however",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l013",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Evaluate Marxist explanations of crime.",
+  "model": "Marxists argue capitalism is criminogenic because it causes poverty, greed and alienation (Gordon). Laws are made in the interests of the ruling class, and enforcement is selective, with corporate crime under-policed (Snider). Neo-Marxists such as Taylor, Walton and Young offer a \"fully social theory of deviance\", seeing crime as a political act. However, Marxism ignores intra-class crime, such as working-class victims, and gender. Left realists argue it romanticises working-class criminals.",
+  "points": [
+   {
+    "label": "Capitalism is criminogenic (Gordon)",
+    "kw": [
+     "criminogenic",
+     "gordon",
+     "capitalis"
+    ]
+   },
+   {
+    "label": "Laws / selective enforcement / corporate crime (Snider)",
+    "kw": [
+     "selective",
+     "corporate",
+     "snider",
+     "ruling class"
+    ]
+   },
+   {
+    "label": "Neo-Marxists: fully social theory (Taylor, Walton and Young)",
+    "kw": [
+     "neo-marx",
+     "taylor",
+     "fully social"
+    ]
+   },
+   {
+    "label": "Ignores intra-class crime / gender",
+    "kw": [
+     "intra-class",
+     "gender",
+     "victim"
+    ]
+   },
+   {
+    "label": "Left realist critique: romanticises",
+    "kw": [
+     "romantic",
+     "left realis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l014",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "Evaluate the secularisation thesis.",
+  "model": "Bruce and Wilson argue religion has declined in the UK, shown by falling church attendance and membership. Rationalisation and the growth of science have weakened religious explanations (Weber). However, Davie argues people are \"believing without belonging\", so religion is privatised rather than declining. Religious market theory and the growth of new religious movements and spirituality suggest religion is changing, not disappearing. Globally, religion is growing, especially in developing countries.",
+  "points": [
+   {
+    "label": "Bruce / Wilson: decline in attendance",
+    "kw": [
+     "bruce",
+     "wilson",
+     "attendance"
+    ]
+   },
+   {
+    "label": "Rationalisation / science (Weber)",
+    "kw": [
+     "rational",
+     "science",
+     "weber",
+     "disenchant"
+    ]
+   },
+   {
+    "label": "Davie: believing without belonging",
+    "kw": [
+     "davie",
+     "believing without belonging"
+    ]
+   },
+   {
+    "label": "Religious market / NRMs / spirituality",
+    "kw": [
+     "market",
+     "new religious",
+     "spiritual"
+    ]
+   },
+   {
+    "label": "Global growth / evaluation",
+    "kw": [
+     "global",
+     "developing",
+     "however",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l015",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "Evaluate the usefulness of functionalism for understanding society.",
+  "model": "Functionalism, developed by Durkheim and Parsons, sees society as a system of interrelated parts, like a body. It emphasises value consensus and how institutions meet society's needs. It helps explain social order and stability. However, Merton criticised its assumption that everything is functional, introducing dysfunctions. Marxists and feminists argue it ignores conflict, inequality and power, and interactionists say it ignores individual meaning.",
+  "points": [
+   {
+    "label": "Durkheim / Parsons: organic analogy",
+    "kw": [
+     "durkheim",
+     "parsons",
+     "organic",
+     "body",
+     "system"
+    ]
+   },
+   {
+    "label": "Value consensus / functions",
+    "kw": [
+     "consensus",
+     "function"
+    ]
+   },
+   {
+    "label": "Explains order / stability",
+    "kw": [
+     "order",
+     "stability"
+    ]
+   },
+   {
+    "label": "Merton: dysfunctions",
+    "kw": [
+     "merton",
+     "dysfunction"
+    ]
+   },
+   {
+    "label": "Ignores conflict / inequality / agency",
+    "kw": [
+     "conflict",
+     "inequal",
+     "power",
+     "interactionis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l016",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "Evaluate the view that sociology can and should be a science.",
+  "model": "Positivists, following Comte and Durkheim, argue sociology should use scientific methods to discover laws of social behaviour, as in Durkheim's study of suicide. Popper argued science relies on falsification, and some sociological theories cannot be falsified. Kuhn argued sciences operate within paradigms, and sociology has many competing perspectives. Interpretivists argue humans have consciousness and meanings, so natural science methods are unsuitable. Realists such as Sayer argue both natural and social sciences study unobservable structures, so sociology can be scientific.",
+  "points": [
+   {
+    "label": "Positivists: Comte / Durkheim's suicide study",
+    "kw": [
+     "comte",
+     "durkheim",
+     "suicide",
+     "positiv"
+    ]
+   },
+   {
+    "label": "Popper: falsification",
+    "kw": [
+     "popper",
+     "falsif"
+    ]
+   },
+   {
+    "label": "Kuhn: paradigms",
+    "kw": [
+     "kuhn",
+     "paradigm"
+    ]
+   },
+   {
+    "label": "Interpretivists: meanings / consciousness",
+    "kw": [
+     "interpretiv",
+     "meaning",
+     "conscious"
+    ]
+   },
+   {
+    "label": "Realists (Sayer)",
+    "kw": [
+     "realis",
+     "sayer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l017",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Theory",
+  "q": "Analyse the contribution of postmodernism to sociology.",
+  "model": "Postmodernists such as Lyotard argue society has entered a postmodern era, rejecting \"grand narratives\" or metanarratives like Marxism. Baudrillard argued that media images create hyperreality, where simulations seem more real than reality. Identities are fragmented and based on consumption. Postmodernism highlights diversity and choice. However, critics argue it ignores inequality and that postmodernism is itself a grand narrative.",
+  "points": [
+   {
+    "label": "Lyotard: rejects grand narratives",
+    "kw": [
+     "lyotard",
+     "grand narrative",
+     "metanarrative"
+    ]
+   },
+   {
+    "label": "Baudrillard: hyperreality / simulacra",
+    "kw": [
+     "baudrillard",
+     "hyperreal",
+     "simulacr"
+    ]
+   },
+   {
+    "label": "Fragmented identities / consumption",
+    "kw": [
+     "fragment",
+     "identit",
+     "consum"
+    ]
+   },
+   {
+    "label": "Diversity and choice",
+    "kw": [
+     "diversity",
+     "choice"
+    ]
+   },
+   {
+    "label": "Criticism: ignores inequality / is a grand narrative",
+    "kw": [
+     "inequal",
+     "critic",
+     "itself"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l018",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Families",
+  "q": "Outline functionalist views of the family.",
+  "model": "Murdock argued the nuclear family is universal and performs four functions: sexual, reproductive, economic and educational. Parsons argued that the isolated nuclear family fits the needs of industrial society, which needs a geographically mobile workforce. He said the family has two irreducible functions: primary socialisation and stabilisation of adult personalities. Functionalists see the family as beneficial for both society and its members. Critics argue this ignores conflict and family diversity.",
+  "points": [
+   {
+    "label": "Murdock: universal nuclear family",
+    "kw": [
+     "murdock",
+     "universal"
+    ]
+   },
+   {
+    "label": "Four functions",
+    "kw": [
+     "sexual",
+     "reproductive",
+     "economic",
+     "educational"
+    ]
+   },
+   {
+    "label": "Parsons: fits industrial society / mobile workforce",
+    "kw": [
+     "parsons",
+     "industrial",
+     "mobile"
+    ]
+   },
+   {
+    "label": "Two irreducible functions",
+    "kw": [
+     "irreducible",
+     "primary socialis",
+     "stabilis"
+    ]
+   },
+   {
+    "label": "Criticism: conflict / diversity",
+    "kw": [
+     "conflict",
+     "diversity",
+     "critic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s042",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What is the term for a household where a couple live together without marrying?",
+  "model": "Cohabitation",
+  "points": [
+   {
+    "label": "Cohabitation",
+    "kw": [
+     "cohabit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s043",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "What is the term for schools selecting the most able pupils to boost league table positions?",
+  "model": "Cream-skimming",
+  "points": [
+   {
+    "label": "Cream-skimming",
+    "kw": [
+     "cream"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s044",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What term describes the media's exaggerated reaction to a group seen as a threat, labelled \"folk devils\"?",
+  "model": "A moral panic",
+  "points": [
+   {
+    "label": "Moral panic",
+    "kw": [
+     "moral panic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s045",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Beliefs",
+  "q": "What is the term for a religion that emphasises personal spirituality and well-being, e.g. yoga or meditation, outside traditional religion?",
+  "model": "New Age movements (the \"holistic milieu\")",
+  "points": [
+   {
+    "label": "New Age",
+    "kw": [
+     "new age",
+     "holistic",
+     "spiritual"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-s046",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What is the term for a study of a single case in depth?",
+  "model": "A case study",
+  "points": [
+   {
+    "label": "Case study",
+    "kw": [
+     "case study"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m031",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Crime",
+  "q": "What is the difference between victim surveys and self-report studies?",
+  "model": "Victim surveys ask people about crimes committed against them (e.g. CSEW); self-report studies ask people about crimes they have committed themselves.",
+  "points": [
+   {
+    "label": "Victim surveys: crimes against them",
+    "kw": [
+     "against them",
+     "victim",
+     "happened to"
+    ]
+   },
+   {
+    "label": "Self-report: crimes they committed",
+    "kw": [
+     "committed",
+     "self-report",
+     "themselves"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m032",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Beliefs",
+  "q": "What is fundamentalism and why might it grow?",
+  "model": "A return to the basic, literal beliefs of a religion, often in response to the uncertainty of globalisation and modernity (Giddens, Bruce).",
+  "points": [
+   {
+    "label": "Return to literal / traditional beliefs",
+    "kw": [
+     "literal",
+     "traditional",
+     "basic",
+     "fundamental"
+    ]
+   },
+   {
+    "label": "Response to globalisation / uncertainty",
+    "kw": [
+     "globalis",
+     "uncertain",
+     "modern",
+     "threat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m033",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Why might girls and boys choose different subjects?",
+  "model": "Gendered subject choices result from early socialisation, gendered subject images (e.g. physics as masculine), peer pressure and gendered career opportunities.",
+  "points": [
+   {
+    "label": "Gender socialisation",
+    "kw": [
+     "socialis"
+    ]
+   },
+   {
+    "label": "Subject image / peer pressure / careers",
+    "kw": [
+     "image",
+     "peer",
+     "career",
+     "masculine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-m034",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What is situational crime prevention?",
+  "model": "Right realist strategies that reduce opportunities for crime, such as CCTV and target hardening, based on rational choice theory (Clarke); critics say it causes displacement.",
+  "points": [
+   {
+    "label": "Reduce opportunities (CCTV / target hardening)",
+    "kw": [
+     "cctv",
+     "target hardening",
+     "opportunit"
+    ]
+   },
+   {
+    "label": "Rational choice / displacement",
+    "kw": [
+     "rational",
+     "displace",
+     "clarke"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l019",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Analyse the impact of in-school factors on ethnic differences in achievement.",
+  "model": "Teachers may label some ethnic minority pupils negatively, such as seeing Black boys as disruptive (Gillborn and Youdell). This can lead to more exclusions and placement in lower sets. Pupils may respond through subcultures, such as the rebels or conformists described by Sewell. The ethnocentric curriculum reflects white British culture, which may alienate pupils. Institutional racism, as argued by critical race theorists, means inequality is built into school routines.",
+  "points": [
+   {
+    "label": "Teacher labelling (Gillborn and Youdell)",
+    "kw": [
+     "label",
+     "gillborn",
+     "youdell"
+    ]
+   },
+   {
+    "label": "Exclusions / setting",
+    "kw": [
+     "exclu",
+     "set"
+    ]
+   },
+   {
+    "label": "Pupil subcultures (Sewell)",
+    "kw": [
+     "subculture",
+     "sewell",
+     "rebel"
+    ]
+   },
+   {
+    "label": "Ethnocentric curriculum",
+    "kw": [
+     "ethnocentric"
+    ]
+   },
+   {
+    "label": "Institutional racism",
+    "kw": [
+     "institutional",
+     "critical race"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-alevel-l020",
+  "subject": "sociology",
+  "level": "alevel",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Evaluate the role of the media in creating crime and deviance.",
+  "model": "The media can cause moral panics by exaggerating the threat of groups, as Cohen showed with the mods and rockers. This creates folk devils and leads to deviancy amplification. The media may also cause crime through imitation or by stimulating relative deprivation through images of consumer lifestyles. Cybercrime has created new forms of deviance. However, audiences are not passive, and in a postmodern, media-saturated society moral panics may be less effective (McRobbie and Thornton).",
+  "points": [
+   {
+    "label": "Moral panics (Cohen)",
+    "kw": [
+     "moral panic",
+     "cohen"
+    ]
+   },
+   {
+    "label": "Folk devils / deviancy amplification",
+    "kw": [
+     "folk devil",
+     "amplification"
+    ]
+   },
+   {
+    "label": "Imitation / relative deprivation",
+    "kw": [
+     "imitat",
+     "relative deprivation"
+    ]
+   },
+   {
+    "label": "Cybercrime",
+    "kw": [
+     "cyber"
+    ]
+   },
+   {
+    "label": "Evaluation: active audiences / McRobbie and Thornton",
+    "kw": [
+     "passive",
+     "active",
+     "mcrobbie",
+     "thornton"
+    ]
+   }
+  ]
+ },
+ {
   "id": "biology-gcse-s001",
   "subject": "biology",
   "level": "gcse",
