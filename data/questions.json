@@ -22530,6 +22530,6758 @@
   ]
  },
  {
+  "id": "biology-alevel-s001",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "What type of bond joins two monosaccharides?",
+  "model": "A glycosidic bond",
+  "points": [
+   {
+    "label": "Glycosidic",
+    "kw": [
+     "glycosidic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s002",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "What type of bond joins amino acids in a polypeptide?",
+  "model": "A peptide bond",
+  "points": [
+   {
+    "label": "Peptide",
+    "kw": [
+     "peptide"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s003",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "Which two monosaccharides make sucrose?",
+  "model": "Glucose and fructose",
+  "points": [
+   {
+    "label": "Glucose",
+    "kw": [
+     "glucose"
+    ]
+   },
+   {
+    "label": "Fructose",
+    "kw": [
+     "fructose"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s004",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "What reaction joins two molecules with the removal of water?",
+  "model": "A condensation reaction",
+  "points": [
+   {
+    "label": "Condensation",
+    "kw": [
+     "condensation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s005",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "What is the main storage polysaccharide in plants?",
+  "model": "Starch",
+  "points": [
+   {
+    "label": "Starch",
+    "kw": [
+     "starch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s006",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "What is the main storage polysaccharide in animals?",
+  "model": "Glycogen",
+  "points": [
+   {
+    "label": "Glycogen",
+    "kw": [
+     "glycogen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s007",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "Which base in DNA pairs with adenine?",
+  "model": "Thymine",
+  "points": [
+   {
+    "label": "Thymine",
+    "kw": [
+     "thymine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s008",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "Which base replaces thymine in RNA?",
+  "model": "Uracil",
+  "points": [
+   {
+    "label": "Uracil",
+    "kw": [
+     "uracil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s009",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Which organelle modifies and packages proteins for secretion?",
+  "model": "The Golgi apparatus",
+  "points": [
+   {
+    "label": "Golgi",
+    "kw": [
+     "golgi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s010",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Which organelle contains hydrolytic enzymes?",
+  "model": "Lysosome",
+  "points": [
+   {
+    "label": "Lysosome",
+    "kw": [
+     "lysosome"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s011",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "What size are ribosomes in prokaryotic cells?",
+  "model": "70S",
+  "points": [
+   {
+    "label": "70S",
+    "kw": [
+     "70s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s012",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Transport",
+  "q": "Which molecule in red blood cells carries oxygen?",
+  "model": "Haemoglobin",
+  "points": [
+   {
+    "label": "Haemoglobin",
+    "kw": [
+     "haemoglobin",
+     "hemoglobin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s013",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "What is the test for a reducing sugar?",
+  "model": "Heat with Benedict's reagent; a brick-red precipitate forms",
+  "points": [
+   {
+    "label": "Benedict's",
+    "kw": [
+     "benedict"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s014",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "What test is used for lipids?",
+  "model": "The emulsion test (ethanol then water gives a milky emulsion)",
+  "points": [
+   {
+    "label": "Emulsion test",
+    "kw": [
+     "emulsion",
+     "ethanol"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s015",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "What is the name of the enzyme that unwinds DNA during replication?",
+  "model": "DNA helicase",
+  "points": [
+   {
+    "label": "Helicase",
+    "kw": [
+     "helicase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s016",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "Which enzyme joins nucleotides during DNA replication?",
+  "model": "DNA polymerase",
+  "points": [
+   {
+    "label": "DNA polymerase",
+    "kw": [
+     "polymerase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s017",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "What is the model used to describe the structure of the cell membrane?",
+  "model": "The fluid mosaic model",
+  "points": [
+   {
+    "label": "Fluid mosaic",
+    "kw": [
+     "fluid mosaic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s018",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "During which stage of mitosis do chromosomes line up at the equator?",
+  "model": "Metaphase",
+  "points": [
+   {
+    "label": "Metaphase",
+    "kw": [
+     "metaphase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s019",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "What is the name of the cells that produce antibodies?",
+  "model": "Plasma cells (from B lymphocytes)",
+  "points": [
+   {
+    "label": "Plasma cells / B cells",
+    "kw": [
+     "plasma",
+     "b cell",
+     "b lymphocyte",
+     "b-cell"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s020",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Exchange",
+  "q": "What is the name of the gas exchange surface in fish?",
+  "model": "Gill filaments / lamellae",
+  "points": [
+   {
+    "label": "Gills",
+    "kw": [
+     "gill",
+     "lamella"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s021",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Exchange",
+  "q": "What type of flow in fish gills maintains a concentration gradient?",
+  "model": "Countercurrent flow",
+  "points": [
+   {
+    "label": "Countercurrent",
+    "kw": [
+     "countercurrent",
+     "counter-current",
+     "counter current"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s022",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Transport",
+  "q": "What causes the Bohr effect?",
+  "model": "Higher carbon dioxide concentration lowers haemoglobin's affinity for oxygen",
+  "points": [
+   {
+    "label": "CO₂ lowers affinity",
+    "kw": [
+     "carbon dioxide",
+     "co2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s023",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Genetics",
+  "q": "What is the name for a sequence of three bases coding for an amino acid?",
+  "model": "A codon (triplet)",
+  "points": [
+   {
+    "label": "Codon / triplet",
+    "kw": [
+     "codon",
+     "triplet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s024",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Genetics",
+  "q": "In which organelle does translation occur?",
+  "model": "Ribosomes",
+  "points": [
+   {
+    "label": "Ribosome",
+    "kw": [
+     "ribosome"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s025",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Where in the cell does the Krebs cycle take place?",
+  "model": "The mitochondrial matrix",
+  "points": [
+   {
+    "label": "Mitochondrial matrix",
+    "kw": [
+     "matrix"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s026",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Where does glycolysis take place?",
+  "model": "The cytoplasm",
+  "points": [
+   {
+    "label": "Cytoplasm",
+    "kw": [
+     "cytoplasm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s027",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Where do the light-dependent reactions of photosynthesis occur?",
+  "model": "The thylakoid membranes of the chloroplast",
+  "points": [
+   {
+    "label": "Thylakoid",
+    "kw": [
+     "thylakoid",
+     "grana",
+     "granum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s028",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Which enzyme fixes carbon dioxide in the Calvin cycle?",
+  "model": "Rubisco",
+  "points": [
+   {
+    "label": "Rubisco",
+    "kw": [
+     "rubisco",
+     "ribulose bisphosphate carboxylase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s029",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "How many ATP molecules are produced directly by glycolysis per glucose (net)?",
+  "model": "2",
+  "points": [
+   {
+    "label": "2",
+    "kw": [
+     "#2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s030",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "What is the final electron acceptor in the electron transport chain of aerobic respiration?",
+  "model": "Oxygen",
+  "points": [
+   {
+    "label": "Oxygen",
+    "kw": [
+     "oxygen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s031",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Nervous",
+  "q": "What is the resting potential of a neurone, approximately?",
+  "model": "About −70 mV",
+  "points": [
+   {
+    "label": "−70 mV",
+    "kw": [
+     "#-70",
+     "#70"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s032",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Nervous",
+  "q": "Which ion enters the neurone during depolarisation?",
+  "model": "Sodium ions (Na⁺)",
+  "points": [
+   {
+    "label": "Sodium",
+    "kw": [
+     "sodium",
+     "na+",
+     "na^+"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s033",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Nervous",
+  "q": "Which neurotransmitter is released at a cholinergic synapse?",
+  "model": "Acetylcholine",
+  "points": [
+   {
+    "label": "Acetylcholine",
+    "kw": [
+     "acetylcholine",
+     "ach"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s034",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Which part of the nephron is the site of ultrafiltration?",
+  "model": "The glomerulus (Bowman's capsule)",
+  "points": [
+   {
+    "label": "Glomerulus",
+    "kw": [
+     "glomerul",
+     "bowman"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s035",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Which hormone increases blood glucose by stimulating glycogenolysis?",
+  "model": "Glucagon",
+  "points": [
+   {
+    "label": "Glucagon",
+    "kw": [
+     "glucagon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s036",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Genetics",
+  "q": "What is the name for a change in allele frequency due to chance in a small population?",
+  "model": "Genetic drift",
+  "points": [
+   {
+    "label": "Genetic drift",
+    "kw": [
+     "drift"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s037",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Genetics",
+  "q": "Which equation estimates allele frequencies in a population?",
+  "model": "The Hardy–Weinberg equation (p² + 2pq + q² = 1)",
+  "points": [
+   {
+    "label": "Hardy–Weinberg",
+    "kw": [
+     "hardy",
+     "weinberg",
+     "p^2+2pq"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s038",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Genetics",
+  "q": "What is the name for genes on the same chromosome that tend to be inherited together?",
+  "model": "Linked genes (autosomal linkage)",
+  "points": [
+   {
+    "label": "Linkage",
+    "kw": [
+     "link"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s039",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "What is the name for the gradual change in a community over time?",
+  "model": "Succession",
+  "points": [
+   {
+    "label": "Succession",
+    "kw": [
+     "succession"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s040",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "What is the term for the rate at which plants convert light energy into biomass, minus respiration?",
+  "model": "Net primary production (NPP)",
+  "points": [
+   {
+    "label": "NPP",
+    "kw": [
+     "net primary",
+     "npp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-s041",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Gene expression",
+  "q": "What name is given to proteins that bind to DNA and control transcription?",
+  "model": "Transcription factors",
+  "points": [
+   {
+    "label": "Transcription factors",
+    "kw": [
+     "transcription factor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m001",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "Describe the structure of a triglyceride.",
+  "model": "One glycerol molecule joined to three fatty acids by ester bonds, formed in condensation reactions.",
+  "points": [
+   {
+    "label": "Glycerol",
+    "kw": [
+     "glycerol"
+    ]
+   },
+   {
+    "label": "Three fatty acids",
+    "kw": [
+     "three fatty",
+     "3 fatty"
+    ]
+   },
+   {
+    "label": "Ester bonds",
+    "kw": [
+     "ester"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m002",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "How is the structure of a phospholipid different from a triglyceride?",
+  "model": "One fatty acid is replaced by a phosphate group, which is hydrophilic, while the fatty acid tails are hydrophobic.",
+  "points": [
+   {
+    "label": "Phosphate group replaces a fatty acid",
+    "kw": [
+     "phosphate"
+    ]
+   },
+   {
+    "label": "Hydrophilic head, hydrophobic tails",
+    "kw": [
+     "hydrophilic",
+     "hydrophobic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m003",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "Explain the induced fit model of enzyme action.",
+  "model": "The active site changes shape slightly as the substrate binds, forming an enzyme–substrate complex and putting strain on bonds, lowering activation energy.",
+  "points": [
+   {
+    "label": "Active site changes shape",
+    "kw": [
+     "changes shape",
+     "change shape",
+     "mould",
+     "mold"
+    ]
+   },
+   {
+    "label": "Enzyme–substrate complex",
+    "kw": [
+     "enzyme-substrate",
+     "enzyme substrate",
+     "complex"
+    ]
+   },
+   {
+    "label": "Lowers activation energy",
+    "kw": [
+     "activation energy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m004",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "What is the difference between magnification and resolution?",
+  "model": "Magnification is how many times larger the image is than the object; resolution is the ability to distinguish two points close together as separate.",
+  "points": [
+   {
+    "label": "Magnification: image size / object size",
+    "kw": [
+     "larger",
+     "image size",
+     "times bigger",
+     "how many times"
+    ]
+   },
+   {
+    "label": "Resolution: distinguish close points",
+    "kw": [
+     "distinguish",
+     "separate",
+     "two points"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m005",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Describe how to prepare a root tip squash to observe mitosis.",
+  "model": "Cut the root tip, soak in hydrochloric acid to separate the cells, stain with toluidine blue (or acetic orcein), then squash under a coverslip and view under a microscope.",
+  "points": [
+   {
+    "label": "Hydrochloric acid",
+    "kw": [
+     "hydrochloric",
+     "acid"
+    ]
+   },
+   {
+    "label": "Stain",
+    "kw": [
+     "stain",
+     "toluidine",
+     "orcein"
+    ]
+   },
+   {
+    "label": "Squash under coverslip",
+    "kw": [
+     "squash",
+     "coverslip"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m006",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "What is the difference between facilitated diffusion and active transport?",
+  "model": "Facilitated diffusion moves substances down a concentration gradient through channel or carrier proteins without ATP; active transport moves substances against a gradient using ATP and carrier proteins.",
+  "points": [
+   {
+    "label": "Facilitated: down gradient, no ATP",
+    "kw": [
+     "down",
+     "no atp",
+     "passive",
+     "without atp"
+    ]
+   },
+   {
+    "label": "Active: against gradient, uses ATP",
+    "kw": [
+     "against"
+    ]
+   },
+   {
+    "label": "Carrier / channel proteins",
+    "kw": [
+     "carrier",
+     "channel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m007",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Exchange",
+  "q": "How are alveoli adapted for gas exchange?",
+  "model": "They have a large surface area, a thin wall one cell thick for a short diffusion distance, and a good blood supply plus ventilation to maintain a steep concentration gradient.",
+  "points": [
+   {
+    "label": "Large surface area",
+    "kw": [
+     "surface area"
+    ]
+   },
+   {
+    "label": "Thin / short diffusion distance",
+    "kw": [
+     "thin",
+     "short",
+     "one cell"
+    ]
+   },
+   {
+    "label": "Good blood supply / ventilation → gradient",
+    "kw": [
+     "blood supply",
+     "ventilat",
+     "gradient",
+     "capillar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m008",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Transport",
+  "q": "Describe the role of the xylem.",
+  "model": "Xylem vessels transport water and mineral ions from the roots upwards through the plant by the cohesion–tension mechanism.",
+  "points": [
+   {
+    "label": "Water and mineral ions",
+    "kw": [
+     "water",
+     "mineral"
+    ]
+   },
+   {
+    "label": "Upwards from roots",
+    "kw": [
+     "root",
+     "upward"
+    ]
+   },
+   {
+    "label": "Cohesion–tension",
+    "kw": [
+     "cohesion",
+     "tension",
+     "transpiration"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m009",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Immunity",
+  "q": "Distinguish between the primary and secondary immune responses.",
+  "model": "The primary response is slow and produces few antibodies as clonal selection happens; the secondary response is faster and stronger because memory cells recognise the antigen.",
+  "points": [
+   {
+    "label": "Primary slower / fewer antibodies",
+    "kw": [
+     "slow",
+     "fewer",
+     "primary"
+    ]
+   },
+   {
+    "label": "Secondary faster and stronger",
+    "kw": [
+     "faster",
+     "stronger",
+     "quicker",
+     "more antibodies"
+    ]
+   },
+   {
+    "label": "Memory cells",
+    "kw": [
+     "memory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m010",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Classification",
+  "q": "What is the definition of a species?",
+  "model": "A group of similar organisms that can interbreed to produce fertile offspring.",
+  "points": [
+   {
+    "label": "Similar organisms",
+    "kw": [
+     "similar",
+     "group"
+    ]
+   },
+   {
+    "label": "Interbreed → fertile offspring",
+    "kw": [
+     "fertile"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m011",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "How is the structure of cellulose related to its function?",
+  "model": "Cellulose is made of β-glucose joined by 1,4-glycosidic bonds forming straight chains; hydrogen bonds between chains form microfibrils, giving strength to cell walls.",
+  "points": [
+   {
+    "label": "β-glucose",
+    "kw": [
+     "β-glucose",
+     "beta glucose",
+     "beta-glucose",
+     "β glucose"
+    ]
+   },
+   {
+    "label": "Straight chains with hydrogen bonds",
+    "kw": [
+     "hydrogen bond",
+     "straight"
+    ]
+   },
+   {
+    "label": "Microfibrils give strength",
+    "kw": [
+     "microfibril",
+     "strength",
+     "strong"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m012",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "Describe the four levels of protein structure.",
+  "model": "Primary: the sequence of amino acids; secondary: α-helix or β-pleated sheet held by hydrogen bonds; tertiary: further 3D folding held by ionic, disulfide and hydrogen bonds; quaternary: more than one polypeptide chain.",
+  "points": [
+   {
+    "label": "Primary: amino acid sequence",
+    "kw": [
+     "sequence"
+    ]
+   },
+   {
+    "label": "Secondary: helix / pleated sheet",
+    "kw": [
+     "helix",
+     "pleated"
+    ]
+   },
+   {
+    "label": "Tertiary: 3D folding, disulfide/ionic bonds",
+    "kw": [
+     "tertiary",
+     "disulfide",
+     "disulphide",
+     "ionic"
+    ]
+   },
+   {
+    "label": "Quaternary: more than one polypeptide",
+    "kw": [
+     "quaternary",
+     "more than one"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m013",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "Why is ATP a good immediate energy source?",
+  "model": "It releases energy in small, manageable amounts when hydrolysed to ADP and Pi, in a single step, and is quickly resynthesised.",
+  "points": [
+   {
+    "label": "Hydrolysed to ADP + Pi",
+    "kw": [
+     "adp",
+     "hydroly"
+    ]
+   },
+   {
+    "label": "Small manageable amounts",
+    "kw": [
+     "small",
+     "manageable"
+    ]
+   },
+   {
+    "label": "Single step / quickly reformed",
+    "kw": [
+     "single",
+     "one step",
+     "quickly",
+     "resynthes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m014",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "How does HIV replicate?",
+  "model": "HIV attaches to CD4 receptors on helper T cells, injects RNA, and reverse transcriptase makes DNA, which is inserted into the host DNA; the cell then makes new viral particles.",
+  "points": [
+   {
+    "label": "Attaches to helper T cells (CD4)",
+    "kw": [
+     "helper t",
+     "cd4",
+     "t cell"
+    ]
+   },
+   {
+    "label": "Reverse transcriptase makes DNA",
+    "kw": [
+     "reverse transcriptase"
+    ]
+   },
+   {
+    "label": "Host cell makes new viruses",
+    "kw": [
+     "new vir",
+     "host"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m015",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Transport",
+  "q": "Explain the cohesion–tension theory.",
+  "model": "Water evaporates from leaves (transpiration), creating tension that pulls water up the xylem; water molecules stick together by hydrogen bonds (cohesion) forming a continuous column.",
+  "points": [
+   {
+    "label": "Evaporation / transpiration from leaves",
+    "kw": [
+     "evaporat",
+     "transpiration"
+    ]
+   },
+   {
+    "label": "Tension pulls water up",
+    "kw": [
+     "tension",
+     "pull"
+    ]
+   },
+   {
+    "label": "Cohesion via hydrogen bonds",
+    "kw": [
+     "cohesion",
+     "hydrogen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m016",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Transport",
+  "q": "Explain how tissue fluid is formed.",
+  "model": "At the arteriole end of a capillary, high hydrostatic pressure forces water and small molecules out; at the venule end, lower hydrostatic pressure and lower water potential cause water to return by osmosis.",
+  "points": [
+   {
+    "label": "High hydrostatic pressure at arteriole end",
+    "kw": [
+     "hydrostatic"
+    ]
+   },
+   {
+    "label": "Water / small molecules forced out",
+    "kw": [
+     "forced out",
+     "pushed out",
+     "out of the capillar",
+     "out"
+    ]
+   },
+   {
+    "label": "Return by osmosis at venule end",
+    "kw": [
+     "osmosis",
+     "water potential"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m017",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Genetics",
+  "q": "What is the difference between transcription and translation?",
+  "model": "Transcription is making mRNA from a DNA template in the nucleus; translation is using mRNA to assemble a polypeptide at a ribosome, with tRNA bringing amino acids.",
+  "points": [
+   {
+    "label": "Transcription: DNA → mRNA in nucleus",
+    "kw": [
+     "nucleus",
+     "template",
+     "mrna"
+    ]
+   },
+   {
+    "label": "Translation: mRNA → polypeptide at ribosome",
+    "kw": [
+     "ribosome",
+     "polypeptide"
+    ]
+   },
+   {
+    "label": "tRNA brings amino acids",
+    "kw": [
+     "trna"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m018",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Genetics",
+  "q": "Explain why the genetic code is described as degenerate.",
+  "model": "More than one codon can code for the same amino acid, because there are 64 codons but only 20 amino acids.",
+  "points": [
+   {
+    "label": "More than one codon per amino acid",
+    "kw": [
+     "more than one"
+    ]
+   },
+   {
+    "label": "64 codons, 20 amino acids",
+    "kw": [
+     "64",
+     "20"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m019",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Genetics",
+  "q": "How does meiosis produce genetic variation?",
+  "model": "Independent segregation of homologous chromosomes and crossing over between chromatids create new combinations of alleles.",
+  "points": [
+   {
+    "label": "Independent segregation / assortment",
+    "kw": [
+     "independent"
+    ]
+   },
+   {
+    "label": "Crossing over",
+    "kw": [
+     "crossing over",
+     "crossing-over",
+     "chiasma"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m020",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Classification",
+  "q": "What does an index of diversity take into account that species richness does not?",
+  "model": "It considers both the number of species and the number of individuals of each species (evenness).",
+  "points": [
+   {
+    "label": "Number of species",
+    "kw": [
+     "number of species"
+    ]
+   },
+   {
+    "label": "Number of individuals of each species",
+    "kw": [
+     "individual",
+     "each species",
+     "abundance",
+     "evenness"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m021",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "What is chemiosmosis?",
+  "model": "The movement of protons (H⁺) down their electrochemical gradient through ATP synthase, which drives the production of ATP from ADP and Pi.",
+  "points": [
+   {
+    "label": "Protons flow down gradient",
+    "kw": [
+     "proton",
+     "h+",
+     "h^+",
+     "hydrogen ion"
+    ]
+   },
+   {
+    "label": "Through ATP synthase",
+    "kw": [
+     "atp synthase"
+    ]
+   },
+   {
+    "label": "Makes ATP",
+    "kw": [
+     "atp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m022",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Why can't anaerobic respiration produce as much ATP as aerobic respiration?",
+  "model": "Without oxygen as the final electron acceptor, the electron transport chain and Krebs cycle stop, so ATP is only made by glycolysis (2 per glucose).",
+  "points": [
+   {
+    "label": "No oxygen as final electron acceptor",
+    "kw": [
+     "oxygen",
+     "electron acceptor"
+    ]
+   },
+   {
+    "label": "Krebs / ETC stop",
+    "kw": [
+     "krebs",
+     "electron transport",
+     "oxidative"
+    ]
+   },
+   {
+    "label": "Only glycolysis makes ATP",
+    "kw": [
+     "glycolysis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m023",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Nervous",
+  "q": "What is saltatory conduction?",
+  "model": "In myelinated neurones, depolarisation only occurs at the nodes of Ranvier, so the impulse jumps from node to node, speeding up conduction.",
+  "points": [
+   {
+    "label": "Myelinated neurones",
+    "kw": [
+     "myelin"
+    ]
+   },
+   {
+    "label": "Nodes of Ranvier",
+    "kw": [
+     "node"
+    ]
+   },
+   {
+    "label": "Impulse jumps → faster",
+    "kw": [
+     "jump",
+     "faster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m024",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Nervous",
+  "q": "What is the refractory period and why is it important?",
+  "model": "A period after an action potential when another cannot be generated, because sodium channels are closed; it makes impulses discrete and one-directional.",
+  "points": [
+   {
+    "label": "No new action potential possible",
+    "kw": [
+     "cannot",
+     "can't",
+     "no new",
+     "not possible"
+    ]
+   },
+   {
+    "label": "Sodium channels closed / recovering",
+    "kw": [
+     "sodium",
+     "channel"
+    ]
+   },
+   {
+    "label": "One direction / discrete impulses",
+    "kw": [
+     "one direction",
+     "unidirectional",
+     "discrete",
+     "separate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m025",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Explain the role of the loop of Henle.",
+  "model": "It creates a low water potential in the medulla by actively transporting sodium ions out of the ascending limb, so water leaves the collecting duct by osmosis and is reabsorbed.",
+  "points": [
+   {
+    "label": "Sodium ions pumped out of ascending limb",
+    "kw": [
+     "sodium",
+     "na+",
+     "ascending"
+    ]
+   },
+   {
+    "label": "Low water potential in medulla",
+    "kw": [
+     "medulla",
+     "water potential"
+    ]
+   },
+   {
+    "label": "Water reabsorbed from collecting duct",
+    "kw": [
+     "collecting duct",
+     "reabsorb",
+     "osmosis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m026",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "How does the second messenger model explain the action of adrenaline on liver cells?",
+  "model": "Adrenaline binds to a receptor, activating adenylate cyclase, which converts ATP to cyclic AMP; cAMP activates protein kinase, causing glycogen breakdown to glucose.",
+  "points": [
+   {
+    "label": "Adrenaline binds receptor",
+    "kw": [
+     "receptor"
+    ]
+   },
+   {
+    "label": "Adenylate cyclase → cAMP",
+    "kw": [
+     "adenylate",
+     "camp",
+     "cyclic amp"
+    ]
+   },
+   {
+    "label": "Protein kinase → glycogenolysis",
+    "kw": [
+     "kinase",
+     "glycogen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m027",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Gene expression",
+  "q": "How does oestrogen affect gene expression?",
+  "model": "Oestrogen diffuses into the cell, binds to a receptor on a transcription factor, changing its shape so it can bind to DNA and stimulate transcription of the target gene.",
+  "points": [
+   {
+    "label": "Diffuses into cell (lipid soluble)",
+    "kw": [
+     "diffus",
+     "lipid"
+    ]
+   },
+   {
+    "label": "Binds receptor on transcription factor",
+    "kw": [
+     "transcription factor",
+     "receptor"
+    ]
+   },
+   {
+    "label": "Stimulates transcription",
+    "kw": [
+     "transcription"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m028",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Gene expression",
+  "q": "What is RNA interference (RNAi)?",
+  "model": "Small RNA molecules (siRNA or miRNA) bind to complementary mRNA, leading to its breakdown or blocking translation, so the gene is not expressed.",
+  "points": [
+   {
+    "label": "Small RNA (siRNA / miRNA)",
+    "kw": [
+     "sirna",
+     "mirna",
+     "small"
+    ]
+   },
+   {
+    "label": "Binds complementary mRNA",
+    "kw": [
+     "complementary",
+     "mrna"
+    ]
+   },
+   {
+    "label": "mRNA broken down / translation blocked",
+    "kw": [
+     "break",
+     "translation",
+     "degrad"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m029",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "Why does a mark–release–recapture estimate assume no immigration or emigration?",
+  "model": "Because the calculation assumes the marked proportion in the recaptured sample reflects the whole population; animals joining or leaving would change this proportion.",
+  "points": [
+   {
+    "label": "Marked proportion must reflect population",
+    "kw": [
+     "proportion",
+     "ratio"
+    ]
+   },
+   {
+    "label": "Migration changes the numbers",
+    "kw": [
+     "join",
+     "leav",
+     "migrat",
+     "emigrat",
+     "immigrat",
+     "change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m030",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "How does the nitrogen cycle convert ammonium to nitrates?",
+  "model": "Nitrifying bacteria oxidise ammonium ions to nitrites (Nitrosomonas) and then nitrites to nitrates (Nitrobacter); this is nitrification and needs aerobic conditions.",
+  "points": [
+   {
+    "label": "Nitrifying bacteria / nitrification",
+    "kw": [
+     "nitrif"
+    ]
+   },
+   {
+    "label": "Ammonium → nitrites → nitrates",
+    "kw": [
+     "nitrite"
+    ]
+   },
+   {
+    "label": "Aerobic conditions",
+    "kw": [
+     "aerobic",
+     "oxygen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m031",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Genetics",
+  "q": "What is epistasis?",
+  "model": "When one gene affects or masks the expression of another gene at a different locus.",
+  "points": [
+   {
+    "label": "One gene affects another",
+    "kw": [
+     "one gene",
+     "another gene",
+     "other gene"
+    ]
+   },
+   {
+    "label": "Masks expression / different locus",
+    "kw": [
+     "mask",
+     "express",
+     "locus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l001",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "Describe the semi-conservative replication of DNA.",
+  "model": "DNA helicase breaks the hydrogen bonds between complementary bases, unwinding the double helix. Both strands act as templates. Free DNA nucleotides are attracted to their complementary exposed bases. DNA polymerase joins adjacent nucleotides by condensation reactions, forming phosphodiester bonds. Each new DNA molecule contains one original strand and one new strand, so it is semi-conservative.",
+  "points": [
+   {
+    "label": "Helicase breaks hydrogen bonds",
+    "kw": [
+     "helicase",
+     "hydrogen bond"
+    ]
+   },
+   {
+    "label": "Both strands are templates",
+    "kw": [
+     "template"
+    ]
+   },
+   {
+    "label": "Free nucleotides pair with complementary bases",
+    "kw": [
+     "complementary",
+     "free nucleotide"
+    ]
+   },
+   {
+    "label": "DNA polymerase forms phosphodiester bonds",
+    "kw": [
+     "polymerase",
+     "phosphodiester"
+    ]
+   },
+   {
+    "label": "One old and one new strand",
+    "kw": [
+     "one original",
+     "one old",
+     "semi-conservative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l002",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Describe the stages of the cell cycle and mitosis.",
+  "model": "During interphase the cell grows and DNA replicates. In prophase, chromosomes condense and the nuclear envelope breaks down. In metaphase, chromosomes line up at the equator attached to spindle fibres by their centromeres. In anaphase, sister chromatids are pulled to opposite poles. In telophase, nuclear envelopes reform, and cytokinesis then divides the cytoplasm.",
+  "points": [
+   {
+    "label": "Interphase: DNA replication",
+    "kw": [
+     "interphase",
+     "replicat"
+    ]
+   },
+   {
+    "label": "Prophase: condense",
+    "kw": [
+     "prophase",
+     "condense"
+    ]
+   },
+   {
+    "label": "Metaphase: equator / spindle",
+    "kw": [
+     "metaphase",
+     "equator",
+     "spindle"
+    ]
+   },
+   {
+    "label": "Anaphase: chromatids separate",
+    "kw": [
+     "anaphase",
+     "chromatid"
+    ]
+   },
+   {
+    "label": "Telophase / cytokinesis",
+    "kw": [
+     "telophase",
+     "cytokinesis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l003",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Cells",
+  "q": "Describe how a cell-mediated immune response destroys infected cells.",
+  "model": "Infected cells present foreign antigens on their surface. Helper T cells with complementary receptors bind to these antigens. The T cells are activated and divide by mitosis (clonal expansion). Helper T cells stimulate cytotoxic T cells. Cytotoxic T cells release perforin, which makes holes in the infected cell membrane, killing it.",
+  "points": [
+   {
+    "label": "Antigen presentation",
+    "kw": [
+     "antigen",
+     "present"
+    ]
+   },
+   {
+    "label": "Helper T cells bind with complementary receptors",
+    "kw": [
+     "helper t",
+     "receptor"
+    ]
+   },
+   {
+    "label": "Clonal expansion by mitosis",
+    "kw": [
+     "mitosis",
+     "clon"
+    ]
+   },
+   {
+    "label": "Cytotoxic T cells",
+    "kw": [
+     "cytotoxic"
+    ]
+   },
+   {
+    "label": "Perforin",
+    "kw": [
+     "perforin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l004",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Exchange",
+  "q": "Explain how ventilation occurs in humans during inspiration.",
+  "model": "The external intercostal muscles contract and the internal intercostal muscles relax, moving the ribcage up and out. The diaphragm contracts and flattens. This increases the volume of the thorax. The pressure in the lungs falls below atmospheric pressure. Air moves into the lungs down the pressure gradient.",
+  "points": [
+   {
+    "label": "External intercostals contract",
+    "kw": [
+     "external intercostal"
+    ]
+   },
+   {
+    "label": "Ribcage up and out",
+    "kw": [
+     "up and out",
+     "upwards and outwards",
+     "ribcage"
+    ]
+   },
+   {
+    "label": "Diaphragm contracts and flattens",
+    "kw": [
+     "diaphragm"
+    ]
+   },
+   {
+    "label": "Volume increases, pressure decreases",
+    "kw": [
+     "volume",
+     "pressure"
+    ]
+   },
+   {
+    "label": "Air moves in down pressure gradient",
+    "kw": [
+     "air",
+     "into the lungs",
+     "moves in"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l005",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Transport",
+  "q": "Explain how the oxygen dissociation curve of haemoglobin is suited to oxygen transport.",
+  "model": "The curve is S-shaped. In the lungs, where partial pressure of oxygen is high, haemoglobin has a high affinity and becomes almost fully saturated. In respiring tissues, partial pressure of oxygen is low, so haemoglobin releases oxygen. A small fall in partial pressure on the steep part causes a large unloading of oxygen. Cooperative binding explains the S-shape.",
+  "points": [
+   {
+    "label": "S-shaped (sigmoid) curve",
+    "kw": [
+     "s-shaped",
+     "sigmoid",
+     "s shaped"
+    ]
+   },
+   {
+    "label": "High pO₂ in lungs → loads / saturated",
+    "kw": [
+     "lungs",
+     "saturat",
+     "load"
+    ]
+   },
+   {
+    "label": "Low pO₂ in tissues → unloads",
+    "kw": [
+     "tissue",
+     "unload",
+     "release"
+    ]
+   },
+   {
+    "label": "Steep part: big change in saturation",
+    "kw": [
+     "steep",
+     "large"
+    ]
+   },
+   {
+    "label": "Cooperative binding",
+    "kw": [
+     "cooperative",
+     "co-operative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l006",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Classification",
+  "q": "Explain how DNA sequencing and other modern techniques have improved classification.",
+  "model": "Classification was originally based on observable features. Now scientists compare DNA base sequences between species. They can also compare the amino acid sequences of proteins and immunological responses. The more similar the sequences, the more closely related the species are. This allows more accurate phylogenetic trees that reflect evolutionary relationships.",
+  "points": [
+   {
+    "label": "Previously based on observable features",
+    "kw": [
+     "observable",
+     "appearance",
+     "physical features"
+    ]
+   },
+   {
+    "label": "Compare DNA base sequences",
+    "kw": [
+     "dna",
+     "base sequence"
+    ]
+   },
+   {
+    "label": "Amino acid sequences / immunology",
+    "kw": [
+     "amino acid",
+     "immunolog"
+    ]
+   },
+   {
+    "label": "More similar = more closely related",
+    "kw": [
+     "similar",
+     "closely related"
+    ]
+   },
+   {
+    "label": "Phylogeny / evolutionary relationships",
+    "kw": [
+     "phylogen",
+     "evolution"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l007",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Biological molecules",
+  "q": "Explain the properties of water that make it important for organisms.",
+  "model": "Water is a polar molecule and forms hydrogen bonds. It is a good solvent, so many substances can be transported and react in it. It has a high specific heat capacity, so it buffers temperature changes. It has a high latent heat of vaporisation, so evaporation of sweat cools organisms. Strong cohesion between molecules supports columns of water in xylem and gives surface tension.",
+  "points": [
+   {
+    "label": "Polar / hydrogen bonds",
+    "kw": [
+     "polar",
+     "hydrogen bond"
+    ]
+   },
+   {
+    "label": "Solvent",
+    "kw": [
+     "solvent"
+    ]
+   },
+   {
+    "label": "High specific heat capacity",
+    "kw": [
+     "specific heat"
+    ]
+   },
+   {
+    "label": "High latent heat of vaporisation",
+    "kw": [
+     "latent heat",
+     "evaporat"
+    ]
+   },
+   {
+    "label": "Cohesion / surface tension",
+    "kw": [
+     "cohesion",
+     "surface tension"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l008",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "Describe how cells are fractionated and ultracentrifuged to isolate organelles.",
+  "model": "Tissue is placed in a cold, isotonic, buffered solution. Cold reduces enzyme activity, isotonic prevents organelles bursting by osmosis, and buffered keeps pH constant. The cells are homogenised and the mixture is filtered to remove debris. The filtrate is spun in an ultracentrifuge at increasing speeds. The heaviest organelles, nuclei, form a pellet first, then mitochondria, then lighter organelles.",
+  "points": [
+   {
+    "label": "Cold, isotonic, buffered",
+    "kw": [
+     "isotonic",
+     "cold",
+     "buffer"
+    ]
+   },
+   {
+    "label": "Reasons for conditions",
+    "kw": [
+     "enzyme",
+     "burst",
+     "osmosis",
+     "ph"
+    ]
+   },
+   {
+    "label": "Homogenise and filter",
+    "kw": [
+     "homogen",
+     "filter"
+    ]
+   },
+   {
+    "label": "Ultracentrifuge at increasing speeds",
+    "kw": [
+     "centrifug",
+     "speed"
+    ]
+   },
+   {
+    "label": "Nuclei first, then mitochondria",
+    "kw": [
+     "nuclei",
+     "pellet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l009",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Transport",
+  "q": "Explain how the mass flow hypothesis accounts for translocation in phloem.",
+  "model": "At the source, sucrose is actively loaded into the sieve tube elements by companion cells. This lowers the water potential in the sieve tubes, so water enters from the xylem by osmosis. This increases hydrostatic pressure at the source. At the sink, sucrose is removed, so water leaves and hydrostatic pressure is lower. The pressure gradient causes mass flow of sap from source to sink.",
+  "points": [
+   {
+    "label": "Sucrose actively loaded at source",
+    "kw": [
+     "sucrose",
+     "active",
+     "companion"
+    ]
+   },
+   {
+    "label": "Water potential lowered, water enters by osmosis",
+    "kw": [
+     "water potential",
+     "osmosis"
+    ]
+   },
+   {
+    "label": "High hydrostatic pressure at source",
+    "kw": [
+     "hydrostatic",
+     "pressure"
+    ]
+   },
+   {
+    "label": "Sucrose removed at sink",
+    "kw": [
+     "sink"
+    ]
+   },
+   {
+    "label": "Mass flow from source to sink",
+    "kw": [
+     "mass flow",
+     "source to sink"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l010",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Genetics",
+  "q": "Explain how a gene mutation can lead to a non-functional protein.",
+  "model": "A mutation is a change in the base sequence of DNA, such as a substitution, addition or deletion. Additions and deletions cause a frameshift, changing every codon after the mutation. This changes the primary structure (amino acid sequence) of the polypeptide. The tertiary structure changes, as bonds such as hydrogen, ionic and disulfide bonds form in different places. If the protein is an enzyme, its active site changes shape so the substrate no longer binds.",
+  "points": [
+   {
+    "label": "Change in base sequence",
+    "kw": [
+     "base sequence",
+     "base"
+    ]
+   },
+   {
+    "label": "Substitution / deletion / frameshift",
+    "kw": [
+     "substitution",
+     "deletion",
+     "frameshift",
+     "addition"
+    ]
+   },
+   {
+    "label": "Amino acid sequence changes",
+    "kw": [
+     "amino acid",
+     "primary"
+    ]
+   },
+   {
+    "label": "Tertiary structure changes",
+    "kw": [
+     "tertiary",
+     "fold",
+     "shape"
+    ]
+   },
+   {
+    "label": "Active site no longer complementary",
+    "kw": [
+     "active site",
+     "substrate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l011",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Genetics",
+  "q": "Explain how natural selection can lead to speciation.",
+  "model": "A population becomes separated, for example by a geographical barrier (allopatric speciation). There is genetic variation due to mutation in each population. Different environments create different selection pressures. Different alleles are selected for, so allele frequencies change over many generations. Eventually the populations become reproductively isolated and can no longer interbreed to produce fertile offspring.",
+  "points": [
+   {
+    "label": "Populations separated / isolation",
+    "kw": [
+     "separat",
+     "geographic",
+     "isolat"
+    ]
+   },
+   {
+    "label": "Mutation / variation",
+    "kw": [
+     "mutation",
+     "variation"
+    ]
+   },
+   {
+    "label": "Different selection pressures",
+    "kw": [
+     "selection pressure",
+     "different environment"
+    ]
+   },
+   {
+    "label": "Allele frequencies change",
+    "kw": [
+     "allele frequenc"
+    ]
+   },
+   {
+    "label": "Can no longer interbreed / fertile offspring",
+    "kw": [
+     "interbreed",
+     "fertile",
+     "reproductive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l012",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ecology",
+  "q": "Explain the effects of different factors on the size of a population.",
+  "model": "Population size is affected by abiotic factors such as temperature, light and water availability. Biotic factors include interspecific competition, intraspecific competition, predation and disease. A population grows until it reaches the carrying capacity of the environment. In predator–prey relationships, numbers of predators rise and fall after the prey. Limiting resources prevent unlimited growth.",
+  "points": [
+   {
+    "label": "Abiotic factors",
+    "kw": [
+     "abiotic",
+     "temperature",
+     "light"
+    ]
+   },
+   {
+    "label": "Intraspecific / interspecific competition",
+    "kw": [
+     "intraspecific",
+     "interspecific",
+     "competition"
+    ]
+   },
+   {
+    "label": "Predation",
+    "kw": [
+     "predat"
+    ]
+   },
+   {
+    "label": "Carrying capacity",
+    "kw": [
+     "carrying capacity"
+    ]
+   },
+   {
+    "label": "Disease / limiting resources",
+    "kw": [
+     "disease",
+     "resource",
+     "limit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l013",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Immunity",
+  "q": "Explain how vaccination provides immunity and how herd immunity works.",
+  "model": "A vaccine contains antigens from a dead or weakened pathogen. This stimulates a primary immune response, in which B cells are activated by helper T cells and divide. Plasma cells produce antibodies and memory cells are formed. If the real pathogen enters later, memory cells cause a rapid secondary response. When most of a population is vaccinated, the pathogen cannot spread easily, protecting unvaccinated people (herd immunity).",
+  "points": [
+   {
+    "label": "Antigens from dead / weakened pathogen",
+    "kw": [
+     "antigen",
+     "dead",
+     "weakened",
+     "attenuat"
+    ]
+   },
+   {
+    "label": "Primary response / B cells",
+    "kw": [
+     "primary",
+     "b cell"
+    ]
+   },
+   {
+    "label": "Memory cells",
+    "kw": [
+     "memory"
+    ]
+   },
+   {
+    "label": "Rapid secondary response",
+    "kw": [
+     "secondary",
+     "rapid",
+     "faster"
+    ]
+   },
+   {
+    "label": "Herd immunity",
+    "kw": [
+     "herd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l014",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Describe the light-dependent reaction of photosynthesis.",
+  "model": "Light energy is absorbed by chlorophyll in photosystems in the thylakoid membranes, exciting electrons. The excited electrons pass along an electron transfer chain, releasing energy. This energy pumps protons into the thylakoid space, and ATP is made by chemiosmosis through ATP synthase. Photolysis of water replaces the lost electrons and produces oxygen and protons. Electrons and protons reduce NADP to form reduced NADP.",
+  "points": [
+   {
+    "label": "Chlorophyll absorbs light, electrons excited",
+    "kw": [
+     "chlorophyll",
+     "excite"
+    ]
+   },
+   {
+    "label": "Electron transfer chain",
+    "kw": [
+     "electron transfer",
+     "electron transport"
+    ]
+   },
+   {
+    "label": "ATP made by chemiosmosis / ATP synthase",
+    "kw": [
+     "chemiosmosis",
+     "atp synthase"
+    ]
+   },
+   {
+    "label": "Photolysis of water → oxygen",
+    "kw": [
+     "photolysis"
+    ]
+   },
+   {
+    "label": "NADP reduced",
+    "kw": [
+     "nadp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l015",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Describe the Calvin cycle (light-independent reaction).",
+  "model": "In the stroma, carbon dioxide combines with ribulose bisphosphate (RuBP), catalysed by rubisco. This forms two molecules of glycerate 3-phosphate (GP). GP is reduced to triose phosphate (TP) using reduced NADP and ATP from the light-dependent reaction. Some TP is used to make glucose and other organic substances. Most TP is used to regenerate RuBP using ATP.",
+  "points": [
+   {
+    "label": "CO₂ + RuBP, rubisco",
+    "kw": [
+     "rubp",
+     "ribulose",
+     "rubisco"
+    ]
+   },
+   {
+    "label": "Forms GP",
+    "kw": [
+     "glycerate",
+     "gp"
+    ]
+   },
+   {
+    "label": "GP reduced to TP using ATP and reduced NADP",
+    "kw": [
+     "triose",
+     "tp",
+     "nadp"
+    ]
+   },
+   {
+    "label": "TP makes glucose / organic molecules",
+    "kw": [
+     "glucose",
+     "organic"
+    ]
+   },
+   {
+    "label": "RuBP regenerated",
+    "kw": [
+     "regenerat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l016",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Energy",
+  "q": "Describe the link reaction and Krebs cycle.",
+  "model": "Pyruvate is actively transported into the mitochondrial matrix. In the link reaction it is oxidised to acetate, producing reduced NAD and carbon dioxide. Acetate combines with coenzyme A to form acetyl coenzyme A. In the Krebs cycle, acetyl CoA combines with a 4-carbon molecule to form a 6-carbon molecule. This is broken down in redox reactions that produce reduced NAD, reduced FAD, ATP and carbon dioxide, regenerating the 4-carbon molecule.",
+  "points": [
+   {
+    "label": "Pyruvate into matrix, oxidised to acetate",
+    "kw": [
+     "pyruvate",
+     "acetate"
+    ]
+   },
+   {
+    "label": "Acetyl coenzyme A",
+    "kw": [
+     "acetyl",
+     "coenzyme a",
+     "coa"
+    ]
+   },
+   {
+    "label": "4C + 2C → 6C",
+    "kw": [
+     "6-carbon",
+     "six carbon",
+     "6 carbon",
+     "4-carbon",
+     "four carbon"
+    ]
+   },
+   {
+    "label": "Reduced NAD / FAD produced",
+    "kw": [
+     "nad",
+     "fad"
+    ]
+   },
+   {
+    "label": "CO₂ and ATP; 4C regenerated",
+    "kw": [
+     "carbon dioxide",
+     "co2",
+     "regenerat",
+     "atp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l017",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Nervous",
+  "q": "Describe how an action potential is generated and propagated along a neurone.",
+  "model": "At rest the membrane is polarised at about −70 mV, maintained by the sodium–potassium pump. A stimulus causes voltage-gated sodium channels to open, and sodium ions diffuse in, depolarising the membrane. If the threshold is reached, more sodium channels open and the potential reaches about +40 mV. Sodium channels then close and potassium channels open, so potassium ions diffuse out (repolarisation), followed by hyperpolarisation. Local currents depolarise the next section, so the action potential moves along.",
+  "points": [
+   {
+    "label": "Resting potential −70 mV / Na⁺-K⁺ pump",
+    "kw": [
+     "-70",
+     "resting",
+     "pump"
+    ]
+   },
+   {
+    "label": "Sodium channels open, Na⁺ in → depolarisation",
+    "kw": [
+     "sodium",
+     "depolaris"
+    ]
+   },
+   {
+    "label": "Threshold reached / all-or-nothing",
+    "kw": [
+     "threshold",
+     "all or nothing",
+     "all-or-nothing"
+    ]
+   },
+   {
+    "label": "K⁺ out → repolarisation, hyperpolarisation",
+    "kw": [
+     "potassium",
+     "repolaris",
+     "hyperpolaris"
+    ]
+   },
+   {
+    "label": "Local currents propagate it",
+    "kw": [
+     "local current",
+     "next section",
+     "propagat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l018",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Nervous",
+  "q": "Describe the events at a cholinergic synapse.",
+  "model": "An action potential arrives at the presynaptic knob, opening voltage-gated calcium channels, so calcium ions diffuse in. This causes vesicles containing acetylcholine to fuse with the presynaptic membrane and release it by exocytosis. Acetylcholine diffuses across the synaptic cleft and binds to receptors on the postsynaptic membrane. Sodium channels open, and if the threshold is reached an action potential is generated. Acetylcholinesterase then hydrolyses acetylcholine, which is recycled.",
+  "points": [
+   {
+    "label": "Calcium ions enter presynaptic knob",
+    "kw": [
+     "calcium",
+     "ca2+",
+     "ca^2+"
+    ]
+   },
+   {
+    "label": "Vesicles release acetylcholine by exocytosis",
+    "kw": [
+     "vesicle",
+     "exocytosis"
+    ]
+   },
+   {
+    "label": "Diffuses across cleft, binds receptors",
+    "kw": [
+     "cleft",
+     "receptor"
+    ]
+   },
+   {
+    "label": "Sodium channels open → depolarisation",
+    "kw": [
+     "sodium",
+     "depolaris",
+     "action potential"
+    ]
+   },
+   {
+    "label": "Acetylcholinesterase breaks it down",
+    "kw": [
+     "acetylcholinesterase",
+     "hydrolys",
+     "broken down"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l019",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Homeostasis",
+  "q": "Explain how blood glucose concentration is controlled when it falls.",
+  "model": "The fall is detected by alpha cells in the islets of Langerhans in the pancreas. They secrete glucagon. Glucagon binds to receptors on liver cells and activates enzymes via the second messenger cAMP. This causes glycogenolysis, converting glycogen to glucose, and gluconeogenesis from non-carbohydrates. Glucose is released into the blood, raising its concentration back to normal by negative feedback.",
+  "points": [
+   {
+    "label": "Alpha cells / islets of Langerhans",
+    "kw": [
+     "alpha",
+     "islets",
+     "langerhans"
+    ]
+   },
+   {
+    "label": "Glucagon secreted",
+    "kw": [
+     "glucagon"
+    ]
+   },
+   {
+    "label": "Second messenger / cAMP in liver",
+    "kw": [
+     "camp",
+     "second messenger",
+     "liver"
+    ]
+   },
+   {
+    "label": "Glycogenolysis / gluconeogenesis",
+    "kw": [
+     "glycogenolysis",
+     "gluconeogenesis"
+    ]
+   },
+   {
+    "label": "Negative feedback",
+    "kw": [
+     "negative feedback"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l020",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Gene expression",
+  "q": "Explain how genetic fingerprinting (DNA profiling) is carried out.",
+  "model": "DNA is extracted from a sample and amplified by the polymerase chain reaction (PCR). Restriction enzymes cut the DNA into fragments at specific sites near variable number tandem repeats (VNTRs). The fragments are separated by size using gel electrophoresis. A fluorescent or radioactive DNA probe binds to the fragments so they can be seen. The pattern of bands is unique to each person and can be compared.",
+  "points": [
+   {
+    "label": "DNA amplified by PCR",
+    "kw": [
+     "pcr",
+     "polymerase chain"
+    ]
+   },
+   {
+    "label": "Restriction enzymes cut fragments",
+    "kw": [
+     "restriction"
+    ]
+   },
+   {
+    "label": "VNTRs",
+    "kw": [
+     "vntr",
+     "tandem repeat"
+    ]
+   },
+   {
+    "label": "Gel electrophoresis separates by size",
+    "kw": [
+     "electrophoresis"
+    ]
+   },
+   {
+    "label": "Probes / banding pattern compared",
+    "kw": [
+     "probe",
+     "band",
+     "pattern"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l021",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ecology",
+  "q": "Explain how the transfer of energy through ecosystems can be made more efficient in farming.",
+  "model": "Farmers aim to reduce energy losses so more energy goes into biomass. Restricting animal movement and keeping them warm reduces respiratory losses. Simplifying food webs by removing pests with pesticides or biological control reduces competition. Fertilisers increase primary productivity. Slaughtering animals young, while they are still growing, means more energy goes into growth.",
+  "points": [
+   {
+    "label": "Reduce respiratory losses / restrict movement",
+    "kw": [
+     "respiration",
+     "movement",
+     "restrict"
+    ]
+   },
+   {
+    "label": "Keep animals warm",
+    "kw": [
+     "warm",
+     "heat"
+    ]
+   },
+   {
+    "label": "Remove pests / competition",
+    "kw": [
+     "pest",
+     "competition"
+    ]
+   },
+   {
+    "label": "Fertilisers increase productivity",
+    "kw": [
+     "fertilis",
+     "productiv"
+    ]
+   },
+   {
+    "label": "Slaughter young / feed quality",
+    "kw": [
+     "young",
+     "growth",
+     "feed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l022",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Genetics",
+  "q": "A dihybrid cross between two heterozygous plants (AaBb × AaBb) is expected to give a 9:3:3:1 ratio. Explain why observed results might differ.",
+  "model": "The 9:3:3:1 ratio assumes the genes are on different chromosomes and assort independently. If the genes are linked on the same chromosome, they are inherited together, so parental combinations are more common. Crossing over can produce some recombinant phenotypes. Epistasis, where one gene masks another, also changes the ratio. Chance in fertilisation means a chi-squared test is used to see if the difference is significant.",
+  "points": [
+   {
+    "label": "Assumes independent assortment",
+    "kw": [
+     "independent"
+    ]
+   },
+   {
+    "label": "Autosomal linkage",
+    "kw": [
+     "link"
+    ]
+   },
+   {
+    "label": "Crossing over / recombinants",
+    "kw": [
+     "crossing over",
+     "recombinant"
+    ]
+   },
+   {
+    "label": "Epistasis",
+    "kw": [
+     "epistasis"
+    ]
+   },
+   {
+    "label": "Chance / chi-squared test",
+    "kw": [
+     "chi",
+     "chance",
+     "random fertilis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l023",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Cells",
+  "q": "Explain how the structure of the cell-surface membrane controls the movement of substances.",
+  "model": "The membrane is a phospholipid bilayer with hydrophilic heads facing outwards and hydrophobic tails inside. Small, non-polar molecules such as oxygen can diffuse straight through. Ions and polar molecules cannot cross the hydrophobic core. They move through channel proteins or carrier proteins by facilitated diffusion or active transport. Cholesterol regulates fluidity, and glycoproteins act as receptors.",
+  "points": [
+   {
+    "label": "Phospholipid bilayer",
+    "kw": [
+     "bilayer",
+     "phospholipid"
+    ]
+   },
+   {
+    "label": "Hydrophobic core blocks ions / polar molecules",
+    "kw": [
+     "hydrophobic",
+     "polar",
+     "ion"
+    ]
+   },
+   {
+    "label": "Small non-polar molecules diffuse through",
+    "kw": [
+     "non-polar",
+     "small",
+     "oxygen",
+     "diffuse"
+    ]
+   },
+   {
+    "label": "Channel and carrier proteins",
+    "kw": [
+     "channel",
+     "carrier"
+    ]
+   },
+   {
+    "label": "Cholesterol / glycoproteins",
+    "kw": [
+     "cholesterol",
+     "glycoprotein"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m032",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Biological molecules",
+  "q": "What is the difference between α-glucose and β-glucose?",
+  "model": "They are isomers: in α-glucose the OH group on carbon 1 is below the ring, in β-glucose it is above the ring.",
+  "points": [
+   {
+    "label": "Isomers / OH on carbon 1",
+    "kw": [
+     "carbon 1",
+     "c1",
+     "oh",
+     "hydroxyl"
+    ]
+   },
+   {
+    "label": "Below vs above the ring",
+    "kw": [
+     "below",
+     "above"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m033",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Cells",
+  "q": "What is the difference between a prokaryotic and a eukaryotic cell?",
+  "model": "Prokaryotic cells lack a nucleus and membrane-bound organelles, have 70S ribosomes and circular DNA; eukaryotic cells have a nucleus, membrane-bound organelles and 80S ribosomes.",
+  "points": [
+   {
+    "label": "Prokaryotes: no nucleus / membrane-bound organelles",
+    "kw": [
+     "no nucleus",
+     "membrane-bound",
+     "membrane bound"
+    ]
+   },
+   {
+    "label": "Ribosome size 70S vs 80S",
+    "kw": [
+     "70s",
+     "80s"
+    ]
+   },
+   {
+    "label": "Circular DNA / plasmids",
+    "kw": [
+     "circular",
+     "plasmid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m034",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Transport",
+  "q": "What is the role of the sinoatrial node?",
+  "model": "It is the heart's pacemaker: it sends a wave of electrical excitation across the atria, causing them to contract.",
+  "points": [
+   {
+    "label": "Pacemaker",
+    "kw": [
+     "pacemaker"
+    ]
+   },
+   {
+    "label": "Wave of excitation across atria",
+    "kw": [
+     "atria",
+     "wave",
+     "excitation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-m035",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Gene expression",
+  "q": "What are stem cells and what is the difference between totipotent and pluripotent?",
+  "model": "Undifferentiated cells that can divide and differentiate; totipotent cells can become any cell type including placenta, while pluripotent cells can become most cell types but not placenta.",
+  "points": [
+   {
+    "label": "Undifferentiated, can differentiate",
+    "kw": [
+     "undifferentiated",
+     "differentiat"
+    ]
+   },
+   {
+    "label": "Totipotent: any cell incl. placenta",
+    "kw": [
+     "totipotent",
+     "any"
+    ]
+   },
+   {
+    "label": "Pluripotent: most cells, not placenta",
+    "kw": [
+     "pluripotent",
+     "most",
+     "placenta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biology-alevel-l024",
+  "subject": "biology",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Exchange",
+  "q": "Explain how the structure of a leaf allows efficient gas exchange while limiting water loss.",
+  "model": "Leaves have many stomata, mainly on the lower surface, which allow carbon dioxide to diffuse in. The spongy mesophyll has air spaces, giving a large surface area for diffusion. Cells are thin, so the diffusion distance is short. Guard cells close the stomata in hot, dry conditions to reduce water loss. A waxy cuticle on the upper surface also reduces evaporation.",
+  "points": [
+   {
+    "label": "Stomata let CO₂ in",
+    "kw": [
+     "stomata"
+    ]
+   },
+   {
+    "label": "Air spaces / large surface area",
+    "kw": [
+     "air space",
+     "surface area"
+    ]
+   },
+   {
+    "label": "Short diffusion distance",
+    "kw": [
+     "short",
+     "thin"
+    ]
+   },
+   {
+    "label": "Guard cells close stomata",
+    "kw": [
+     "guard cell",
+     "close"
+    ]
+   },
+   {
+    "label": "Waxy cuticle",
+    "kw": [
+     "cuticle",
+     "wax"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s001",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "What is the electron configuration of a sodium atom?",
+  "model": "1s² 2s² 2p⁶ 3s¹",
+  "points": [
+   {
+    "label": "1s² 2s² 2p⁶ 3s¹",
+    "kw": [
+     "1s22s22p63s1",
+     "1s^22s^22p^63s^1",
+     "1s2 2s2 2p6 3s1",
+     "[ne]3s1",
+     "[ne] 3s1",
+     "3s1",
+     "3s^1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s002",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "What is the maximum number of electrons in a p sub-shell?",
+  "model": "6",
+  "points": [
+   {
+    "label": "6",
+    "kw": [
+     "#6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s003",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "Which technique is used to find the relative atomic mass of an element from its isotopes?",
+  "model": "Mass spectrometry",
+  "points": [
+   {
+    "label": "Mass spectrometry",
+    "kw": [
+     "mass spectromet",
+     "mass spec"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s004",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Amount of substance",
+  "q": "What is the volume of 1 mole of gas at room temperature and pressure, in dm³?",
+  "model": "24 dm³",
+  "points": [
+   {
+    "label": "24",
+    "kw": [
+     "#24"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s005",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Amount of substance",
+  "q": "What is the ideal gas equation?",
+  "model": "pV = nRT",
+  "points": [
+   {
+    "label": "pV = nRT",
+    "kw": [
+     "pv=nrt",
+     "pv = nrt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s006",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "What is the shape of a methane molecule?",
+  "model": "Tetrahedral",
+  "points": [
+   {
+    "label": "Tetrahedral",
+    "kw": [
+     "tetrahedral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s007",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "What is the bond angle in a tetrahedral molecule?",
+  "model": "109.5°",
+  "points": [
+   {
+    "label": "109.5",
+    "kw": [
+     "#109.5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s008",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "What is the strongest type of intermolecular force?",
+  "model": "Hydrogen bonding",
+  "points": [
+   {
+    "label": "Hydrogen bonding",
+    "kw": [
+     "hydrogen bond"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s009",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Periodicity",
+  "q": "What is the general trend in first ionisation energy across a period?",
+  "model": "It increases",
+  "points": [
+   {
+    "label": "Increases",
+    "kw": [
+     "increase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s010",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "What is the general formula of the alkenes?",
+  "model": "CnH2n",
+  "points": [
+   {
+    "label": "CnH2n",
+    "kw": [
+     "cnh2n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s011",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "What is the functional group of a carboxylic acid?",
+  "model": "–COOH",
+  "points": [
+   {
+    "label": "–COOH",
+    "kw": [
+     "cooh",
+     "carboxyl"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s012",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "What type of isomerism do E and Z isomers show?",
+  "model": "Stereoisomerism (geometric)",
+  "points": [
+   {
+    "label": "Stereoisomerism",
+    "kw": [
+     "stereo",
+     "geometric",
+     "cis",
+     "e/z",
+     "e-z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s013",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Atomic structure",
+  "q": "What is the shape of an s orbital?",
+  "model": "Spherical",
+  "points": [
+   {
+    "label": "Spherical",
+    "kw": [
+     "spher"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s014",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Energetics",
+  "q": "What is the standard enthalpy change of combustion?",
+  "model": "The enthalpy change when 1 mole of a substance is completely burned in oxygen under standard conditions",
+  "points": [
+   {
+    "label": "1 mole burned completely",
+    "kw": [
+     "1 mole",
+     "one mole"
+    ]
+   },
+   {
+    "label": "In oxygen / standard conditions",
+    "kw": [
+     "oxygen",
+     "standard"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s015",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Energetics",
+  "q": "Which law states that the enthalpy change of a reaction is independent of the route taken?",
+  "model": "Hess's law",
+  "points": [
+   {
+    "label": "Hess",
+    "kw": [
+     "hess"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s016",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Kinetics",
+  "q": "What name is given to the distribution of molecular energies in a gas?",
+  "model": "The Maxwell–Boltzmann distribution",
+  "points": [
+   {
+    "label": "Maxwell–Boltzmann",
+    "kw": [
+     "maxwell",
+     "boltzmann"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s017",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Equilibria",
+  "q": "What is the effect of a catalyst on the position of equilibrium?",
+  "model": "No effect (it speeds up reaching equilibrium)",
+  "points": [
+   {
+    "label": "No effect",
+    "kw": [
+     "no effect",
+     "does not",
+     "doesn't",
+     "none",
+     "unchanged",
+     "no change"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s018",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Redox",
+  "q": "What is the oxidation state of manganese in KMnO₄?",
+  "model": "+7",
+  "points": [
+   {
+    "label": "+7",
+    "kw": [
+     "#7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s019",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Redox",
+  "q": "What is the oxidation state of sulfur in H₂SO₄?",
+  "model": "+6",
+  "points": [
+   {
+    "label": "+6",
+    "kw": [
+     "#6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s020",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Group 2",
+  "q": "What is the trend in solubility of Group 2 hydroxides down the group?",
+  "model": "They become more soluble",
+  "points": [
+   {
+    "label": "More soluble",
+    "kw": [
+     "more soluble",
+     "increase"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s021",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Group 7",
+  "q": "What colour is the precipitate when silver nitrate is added to bromide ions?",
+  "model": "Cream",
+  "points": [
+   {
+    "label": "Cream",
+    "kw": [
+     "cream"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s022",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "What type of mechanism occurs when a halogenoalkane reacts with aqueous hydroxide ions?",
+  "model": "Nucleophilic substitution",
+  "points": [
+   {
+    "label": "Nucleophilic substitution",
+    "kw": [
+     "nucleophilic substitution"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s023",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "What type of mechanism occurs when bromine reacts with an alkene?",
+  "model": "Electrophilic addition",
+  "points": [
+   {
+    "label": "Electrophilic addition",
+    "kw": [
+     "electrophilic addition"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s024",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "What is produced when a primary alcohol is oxidised under reflux with excess acidified dichromate?",
+  "model": "A carboxylic acid",
+  "points": [
+   {
+    "label": "Carboxylic acid",
+    "kw": [
+     "carboxylic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s025",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Thermodynamics",
+  "q": "What is the equation linking Gibbs free energy, enthalpy and entropy?",
+  "model": "ΔG = ΔH − TΔS",
+  "points": [
+   {
+    "label": "ΔG = ΔH − TΔS",
+    "kw": [
+     "δg=δh-tδs",
+     "∆g=∆h-t∆s",
+     "δh-tδs",
+     "∆h-t∆s",
+     "dg=dh-tds",
+     "δg = δh - tδs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s026",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Thermodynamics",
+  "q": "What must be true of ΔG for a reaction to be feasible?",
+  "model": "ΔG ≤ 0 (zero or negative)",
+  "points": [
+   {
+    "label": "Negative / ≤ 0",
+    "kw": [
+     "negative",
+     "<0",
+     "< 0",
+     "<=0",
+     "less than zero",
+     "less than 0",
+     "≤ 0",
+     "≤0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s027",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Equilibria",
+  "q": "What is the expression for Kw?",
+  "model": "Kw = [H⁺][OH⁻]",
+  "points": [
+   {
+    "label": "[H⁺][OH⁻]",
+    "kw": [
+     "[h+][oh-]",
+     "[h^+][oh^-]",
+     "[h⁺][oh⁻]"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s028",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Acids and bases",
+  "q": "What is the pH of a 0.01 mol dm⁻³ solution of HCl?",
+  "model": "2",
+  "points": [
+   {
+    "label": "2",
+    "kw": [
+     "#2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s029",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Acids and bases",
+  "q": "What is a buffer solution?",
+  "model": "A solution that resists changes in pH when small amounts of acid or alkali are added",
+  "points": [
+   {
+    "label": "Resists pH change",
+    "kw": [
+     "resist"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s030",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Transition metals",
+  "q": "What colour is the [Cu(H₂O)₆]²⁺ ion?",
+  "model": "Blue",
+  "points": [
+   {
+    "label": "Blue",
+    "kw": [
+     "blue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s031",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Transition metals",
+  "q": "What is the coordination number of a metal ion in an octahedral complex?",
+  "model": "6",
+  "points": [
+   {
+    "label": "6",
+    "kw": [
+     "#6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s032",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Transition metals",
+  "q": "What is a ligand?",
+  "model": "A molecule or ion that donates a lone pair of electrons to a metal ion to form a coordinate bond",
+  "points": [
+   {
+    "label": "Donates a lone pair",
+    "kw": [
+     "lone pair"
+    ]
+   },
+   {
+    "label": "Coordinate (dative) bond",
+    "kw": [
+     "coordinate",
+     "dative",
+     "metal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s033",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Electrochemistry",
+  "q": "What is the standard electrode potential of the standard hydrogen electrode?",
+  "model": "0.00 V",
+  "points": [
+   {
+    "label": "0 V",
+    "kw": [
+     "=0",
+     "=0v",
+     "0.00",
+     "0 v",
+     "zero"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s034",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Which reagent distinguishes aldehydes from ketones by forming a silver mirror?",
+  "model": "Tollens' reagent",
+  "points": [
+   {
+    "label": "Tollens'",
+    "kw": [
+     "tollen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s035",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "What type of isomerism is shown by molecules with a chiral carbon?",
+  "model": "Optical isomerism",
+  "points": [
+   {
+    "label": "Optical",
+    "kw": [
+     "optical",
+     "enantiomer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s036",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "What type of polymer is formed from a diamine and a dicarboxylic acid?",
+  "model": "A polyamide (condensation polymer)",
+  "points": [
+   {
+    "label": "Polyamide",
+    "kw": [
+     "polyamide",
+     "nylon",
+     "condensation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s037",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Analysis",
+  "q": "In infrared spectroscopy, which bond gives a broad absorption around 2500–3300 cm⁻¹?",
+  "model": "The O–H bond in a carboxylic acid",
+  "points": [
+   {
+    "label": "O–H (acid)",
+    "kw": [
+     "o-h",
+     "oh",
+     "o–h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s038",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Analysis",
+  "q": "In ¹H NMR, which compound is used as the reference standard?",
+  "model": "Tetramethylsilane (TMS)",
+  "points": [
+   {
+    "label": "TMS",
+    "kw": [
+     "tms",
+     "tetramethylsilane"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s039",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Kinetics",
+  "q": "What are the units of a first-order rate constant?",
+  "model": "s⁻¹",
+  "points": [
+   {
+    "label": "s⁻¹",
+    "kw": [
+     "s^-1",
+     "s-1",
+     "per second",
+     "1/s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s040",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "What is the electrophile in the nitration of benzene?",
+  "model": "The nitronium ion, NO₂⁺",
+  "points": [
+   {
+    "label": "NO₂⁺",
+    "kw": [
+     "no2+",
+     "nitronium",
+     "no2^+",
+     "no₂⁺"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-s041",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Periodicity",
+  "q": "Which Period 3 oxide is amphoteric?",
+  "model": "Aluminium oxide (Al₂O₃)",
+  "points": [
+   {
+    "label": "Aluminium oxide",
+    "kw": [
+     "aluminium oxide",
+     "al2o3",
+     "aluminum oxide"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m001",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "Define first ionisation energy.",
+  "model": "The energy needed to remove one electron from each atom in one mole of gaseous atoms to form one mole of gaseous 1+ ions.",
+  "points": [
+   {
+    "label": "Remove one electron",
+    "kw": [
+     "remove",
+     "one electron"
+    ]
+   },
+   {
+    "label": "One mole of gaseous atoms",
+    "kw": [
+     "gaseous",
+     "mole"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m002",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "Explain why the first ionisation energy of aluminium is lower than that of magnesium.",
+  "model": "Aluminium's outer electron is in a 3p sub-shell, which is higher in energy and slightly further from the nucleus and shielded by the 3s electrons, so it is easier to remove.",
+  "points": [
+   {
+    "label": "3p electron in Al vs 3s in Mg",
+    "kw": [
+     "3p"
+    ]
+   },
+   {
+    "label": "Higher energy / more shielded / further",
+    "kw": [
+     "higher energy",
+     "shield",
+     "further"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m003",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "Explain why the boiling points of the noble gases increase down the group.",
+  "model": "The atoms get larger with more electrons, so stronger van der Waals (induced dipole–dipole) forces form, which need more energy to overcome.",
+  "points": [
+   {
+    "label": "More electrons / larger atoms",
+    "kw": [
+     "more electrons",
+     "larger",
+     "bigger"
+    ]
+   },
+   {
+    "label": "Stronger van der Waals forces",
+    "kw": [
+     "van der waals",
+     "london",
+     "induced dipole",
+     "dispersion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m004",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "What is electronegativity?",
+  "model": "The power of an atom to attract the pair of electrons in a covalent bond.",
+  "points": [
+   {
+    "label": "Power to attract",
+    "kw": [
+     "attract"
+    ]
+   },
+   {
+    "label": "Bonding pair in covalent bond",
+    "kw": [
+     "covalent",
+     "bond",
+     "pair"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m005",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "Explain why water has a higher boiling point than hydrogen sulfide.",
+  "model": "Water forms hydrogen bonds between molecules because oxygen is very electronegative, and these are stronger than the permanent dipole forces in H₂S.",
+  "points": [
+   {
+    "label": "Hydrogen bonding in water",
+    "kw": [
+     "hydrogen bond"
+    ]
+   },
+   {
+    "label": "Stronger than forces in H₂S",
+    "kw": [
+     "stronger",
+     "more energy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m006",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Amount of substance",
+  "q": "What is the difference between empirical and molecular formula?",
+  "model": "The empirical formula is the simplest whole-number ratio of atoms of each element; the molecular formula is the actual number of atoms of each element in a molecule.",
+  "points": [
+   {
+    "label": "Empirical: simplest ratio",
+    "kw": [
+     "simplest"
+    ]
+   },
+   {
+    "label": "Molecular: actual number of atoms",
+    "kw": [
+     "actual"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m007",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Kinetics",
+  "q": "Explain, using the Maxwell–Boltzmann distribution, why a small rise in temperature greatly increases rate.",
+  "model": "The distribution shifts to the right and flattens, so many more molecules have energy greater than or equal to the activation energy, giving more successful collisions.",
+  "points": [
+   {
+    "label": "Curve shifts right / flattens",
+    "kw": [
+     "shift",
+     "right",
+     "flatten"
+    ]
+   },
+   {
+    "label": "More molecules exceed activation energy",
+    "kw": [
+     "activation energy"
+    ]
+   },
+   {
+    "label": "More successful collisions",
+    "kw": [
+     "successful",
+     "collision"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m008",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "What is a homologous series?",
+  "model": "A series of organic compounds with the same functional group and general formula, where each member differs by CH₂.",
+  "points": [
+   {
+    "label": "Same functional group / general formula",
+    "kw": [
+     "functional group",
+     "general formula"
+    ]
+   },
+   {
+    "label": "Differ by CH₂",
+    "kw": [
+     "ch2",
+     "ch₂"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m009",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "Why are alkenes more reactive than alkanes?",
+  "model": "The C=C double bond contains a π bond, an area of high electron density that attracts electrophiles; the π bond is weaker than a σ bond.",
+  "points": [
+   {
+    "label": "C=C / π bond",
+    "kw": [
+     "π",
+     "pi bond",
+     "double bond"
+    ]
+   },
+   {
+    "label": "High electron density attracts electrophiles",
+    "kw": [
+     "electron density",
+     "electrophile"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m010",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Group 7",
+  "q": "Describe the trend in oxidising ability of the halogens down Group 7.",
+  "model": "Oxidising ability decreases down the group because the atoms get larger with more shielding, so they attract an extra electron less strongly.",
+  "points": [
+   {
+    "label": "Decreases down group",
+    "kw": [
+     "decrease"
+    ]
+   },
+   {
+    "label": "Larger atoms / more shielding → weaker attraction",
+    "kw": [
+     "shield",
+     "larger",
+     "further",
+     "attract"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m011",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Energetics",
+  "q": "Why might mean bond enthalpies give a different value from an experimental enthalpy change?",
+  "model": "Mean bond enthalpies are averages taken from many different compounds, so they are not exact for the bonds in the specific molecule; they also assume gaseous substances.",
+  "points": [
+   {
+    "label": "Averages from many compounds",
+    "kw": [
+     "average",
+     "mean"
+    ]
+   },
+   {
+    "label": "Not exact for this molecule / gaseous state",
+    "kw": [
+     "specific",
+     "exact",
+     "gaseous",
+     "different"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m012",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Equilibria",
+  "q": "State Le Chatelier's principle.",
+  "model": "If a factor affecting an equilibrium is changed, the position of equilibrium shifts to oppose the change.",
+  "points": [
+   {
+    "label": "Change in a condition",
+    "kw": [
+     "change"
+    ]
+   },
+   {
+    "label": "Equilibrium shifts to oppose it",
+    "kw": [
+     "oppose",
+     "counteract",
+     "minimise",
+     "minimize"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m013",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Equilibria",
+  "q": "How does increasing temperature affect Kc for an exothermic reaction?",
+  "model": "Kc decreases, because the equilibrium shifts in the endothermic (backward) direction to oppose the temperature rise.",
+  "points": [
+   {
+    "label": "Kc decreases",
+    "kw": [
+     "decrease",
+     "smaller"
+    ]
+   },
+   {
+    "label": "Shifts in endothermic / backward direction",
+    "kw": [
+     "endothermic",
+     "backward",
+     "left",
+     "reverse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m014",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Redox",
+  "q": "What is meant by a disproportionation reaction?",
+  "model": "A reaction in which the same element is simultaneously oxidised and reduced.",
+  "points": [
+   {
+    "label": "Same element",
+    "kw": [
+     "same element",
+     "same species"
+    ]
+   },
+   {
+    "label": "Oxidised and reduced",
+    "kw": [
+     "oxidised && reduced",
+     "oxidized && reduced"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m015",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Group 2",
+  "q": "Why does reactivity of Group 2 metals increase down the group?",
+  "model": "The atoms get larger and the outer electrons are more shielded and further from the nucleus, so less energy is needed to remove them (lower ionisation energy).",
+  "points": [
+   {
+    "label": "Larger atoms / more shielding",
+    "kw": [
+     "larger",
+     "shield",
+     "further"
+    ]
+   },
+   {
+    "label": "Outer electrons lost more easily / lower IE",
+    "kw": [
+     "ionisation energy",
+     "easier",
+     "less energy",
+     "more easily"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m016",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "Explain why a tertiary carbocation is more stable than a primary one.",
+  "model": "A tertiary carbocation has three alkyl groups that push electrons towards the positive carbon (positive inductive effect), spreading the charge and stabilising it.",
+  "points": [
+   {
+    "label": "More alkyl groups",
+    "kw": [
+     "alkyl"
+    ]
+   },
+   {
+    "label": "Electron-releasing / inductive effect",
+    "kw": [
+     "inductive",
+     "push",
+     "release",
+     "donate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m017",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "What is the difference between elimination and substitution of halogenoalkanes with hydroxide ions?",
+  "model": "With aqueous hydroxide at lower temperature, substitution forms an alcohol (OH⁻ as a nucleophile); with ethanolic hydroxide at higher temperature, elimination forms an alkene (OH⁻ as a base).",
+  "points": [
+   {
+    "label": "Aqueous → substitution → alcohol",
+    "kw": [
+     "aqueous",
+     "alcohol"
+    ]
+   },
+   {
+    "label": "Ethanolic → elimination → alkene",
+    "kw": [
+     "ethanolic",
+     "alkene"
+    ]
+   },
+   {
+    "label": "Nucleophile vs base",
+    "kw": [
+     "nucleophile",
+     "base"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m018",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "How can you distinguish between a primary, secondary and tertiary alcohol?",
+  "model": "Warm with acidified potassium dichromate: primary and secondary alcohols turn it from orange to green, tertiary do not; then test products with Tollens'—only the aldehyde from a primary alcohol gives a silver mirror.",
+  "points": [
+   {
+    "label": "Acidified dichromate",
+    "kw": [
+     "dichromate"
+    ]
+   },
+   {
+    "label": "Orange to green (tertiary no change)",
+    "kw": [
+     "orange",
+     "green"
+    ]
+   },
+   {
+    "label": "Tollens' to distinguish aldehyde",
+    "kw": [
+     "tollen",
+     "silver",
+     "fehling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m019",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Analysis",
+  "q": "How does a mass spectrum help identify an organic compound?",
+  "model": "The molecular ion peak (M⁺) gives the relative molecular mass, and the fragmentation pattern gives information about the structure.",
+  "points": [
+   {
+    "label": "Molecular ion peak → Mr",
+    "kw": [
+     "molecular ion",
+     "m+",
+     "mr"
+    ]
+   },
+   {
+    "label": "Fragmentation pattern → structure",
+    "kw": [
+     "fragment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m020",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Periodicity",
+  "q": "Explain the trend in melting points of the Period 3 elements from Na to Al.",
+  "model": "Melting point increases from Na to Al because the metal ions have a greater charge and there are more delocalised electrons, giving stronger metallic bonding.",
+  "points": [
+   {
+    "label": "Increases",
+    "kw": [
+     "increase"
+    ]
+   },
+   {
+    "label": "Greater ion charge / more delocalised electrons",
+    "kw": [
+     "charge",
+     "delocalised",
+     "delocalized"
+    ]
+   },
+   {
+    "label": "Stronger metallic bonding",
+    "kw": [
+     "metallic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m021",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Thermodynamics",
+  "q": "Define lattice enthalpy of formation.",
+  "model": "The enthalpy change when one mole of a solid ionic compound is formed from its gaseous ions under standard conditions.",
+  "points": [
+   {
+    "label": "One mole of ionic solid",
+    "kw": [
+     "one mole",
+     "1 mole",
+     "solid"
+    ]
+   },
+   {
+    "label": "From gaseous ions",
+    "kw": [
+     "gaseous ions"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m022",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Thermodynamics",
+  "q": "Why does a reaction with positive ΔH and positive ΔS become feasible at high temperature?",
+  "model": "Because as T increases, TΔS becomes larger than ΔH, so ΔG = ΔH − TΔS becomes negative.",
+  "points": [
+   {
+    "label": "TΔS increases with T",
+    "kw": [
+     "tδs",
+     "t∆s",
+     "temperature"
+    ]
+   },
+   {
+    "label": "ΔG becomes negative",
+    "kw": [
+     "negative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m023",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Kinetics",
+  "q": "What does the rate-determining step tell you about a reaction mechanism?",
+  "model": "It is the slowest step; species that appear in the rate equation are involved in or before the rate-determining step.",
+  "points": [
+   {
+    "label": "Slowest step",
+    "kw": [
+     "slowest"
+    ]
+   },
+   {
+    "label": "Species in rate equation involved up to that step",
+    "kw": [
+     "rate equation",
+     "involved",
+     "appear"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m024",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Acids and bases",
+  "q": "Explain how an acidic buffer (ethanoic acid / sodium ethanoate) works.",
+  "model": "When acid is added, H⁺ ions react with the large reservoir of ethanoate ions to form ethanoic acid; when alkali is added, OH⁻ reacts with ethanoic acid (H⁺), so the pH changes very little.",
+  "points": [
+   {
+    "label": "Added H⁺ reacts with ethanoate ions",
+    "kw": [
+     "ethanoate",
+     "ch3coo-",
+     "ch3coo^-",
+     "conjugate base"
+    ]
+   },
+   {
+    "label": "Added OH⁻ reacts with ethanoic acid",
+    "kw": [
+     "oh-",
+     "oh^-",
+     "hydroxide",
+     "ethanoic acid"
+    ]
+   },
+   {
+    "label": "pH barely changes",
+    "kw": [
+     "little",
+     "barely",
+     "small",
+     "resist"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m025",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Electrochemistry",
+  "q": "How can electrode potentials predict whether a reaction is feasible?",
+  "model": "The species with the more positive electrode potential is reduced and the more negative one is oxidised; if the overall E°cell is positive, the reaction is feasible.",
+  "points": [
+   {
+    "label": "More positive E° is reduced",
+    "kw": [
+     "positive"
+    ]
+   },
+   {
+    "label": "E°cell positive → feasible",
+    "kw": [
+     "feasible",
+     "e cell",
+     "ecell",
+     "e°cell"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m026",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Transition metals",
+  "q": "Why are transition metal complexes coloured?",
+  "model": "Ligands split the d orbitals into different energy levels; electrons absorb certain frequencies of visible light to move to higher levels, and the remaining light is transmitted or reflected, giving the colour.",
+  "points": [
+   {
+    "label": "d orbitals split",
+    "kw": [
+     "d orbital",
+     "d-orbital",
+     "split"
+    ]
+   },
+   {
+    "label": "Electrons absorb visible light / frequency",
+    "kw": [
+     "absorb"
+    ]
+   },
+   {
+    "label": "Remaining light seen",
+    "kw": [
+     "transmit",
+     "reflect",
+     "remaining",
+     "complementary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m027",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Transition metals",
+  "q": "Why are transition metals good catalysts?",
+  "model": "They have variable oxidation states, so they can transfer electrons, and they can adsorb reactants onto their surface (heterogeneous catalysis).",
+  "points": [
+   {
+    "label": "Variable oxidation states",
+    "kw": [
+     "variable",
+     "oxidation state"
+    ]
+   },
+   {
+    "label": "Adsorb reactants / provide surface",
+    "kw": [
+     "adsorb",
+     "surface"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m028",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Why is benzene more stable than the theoretical cyclohexa-1,3,5-triene?",
+  "model": "Benzene has delocalised π electrons in a ring above and below the plane, which makes it more stable; its enthalpy of hydrogenation is less exothermic than expected.",
+  "points": [
+   {
+    "label": "Delocalised π electrons",
+    "kw": [
+     "delocalised",
+     "delocalized"
+    ]
+   },
+   {
+    "label": "Enthalpy of hydrogenation less exothermic",
+    "kw": [
+     "hydrogenation",
+     "less exothermic",
+     "less negative",
+     "more stable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m029",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Why are amines bases?",
+  "model": "The nitrogen atom has a lone pair of electrons that can accept a proton (H⁺).",
+  "points": [
+   {
+    "label": "Lone pair on nitrogen",
+    "kw": [
+     "lone pair"
+    ]
+   },
+   {
+    "label": "Accepts a proton",
+    "kw": [
+     "proton",
+     "h+",
+     "h^+"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m030",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Analysis",
+  "q": "How does thin-layer chromatography separate compounds?",
+  "model": "Compounds are separated by their different relative affinities for the stationary phase (e.g. silica) and the mobile phase (solvent), so they travel different distances, giving different Rf values.",
+  "points": [
+   {
+    "label": "Stationary and mobile phases",
+    "kw": [
+     "stationary",
+     "mobile"
+    ]
+   },
+   {
+    "label": "Different affinities / solubility",
+    "kw": [
+     "affinit",
+     "solub",
+     "adsor"
+    ]
+   },
+   {
+    "label": "Rf values",
+    "kw": [
+     "rf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l001",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "Use electron pair repulsion theory to explain the shape of an ammonia molecule.",
+  "model": "The nitrogen atom has four pairs of electrons around it: three bonding pairs and one lone pair. Electron pairs repel each other and arrange themselves as far apart as possible. Lone pairs repel more strongly than bonding pairs. This squeezes the bonding pairs closer together. So ammonia is trigonal pyramidal with a bond angle of about 107°.",
+  "points": [
+   {
+    "label": "Three bonding pairs + one lone pair",
+    "kw": [
+     "lone pair",
+     "three bonding",
+     "3 bonding"
+    ]
+   },
+   {
+    "label": "Pairs repel, as far apart as possible",
+    "kw": [
+     "repel",
+     "far apart"
+    ]
+   },
+   {
+    "label": "Lone pairs repel more",
+    "kw": [
+     "repel more",
+     "more strongly",
+     "greater repulsion"
+    ]
+   },
+   {
+    "label": "Trigonal pyramidal",
+    "kw": [
+     "pyramid"
+    ]
+   },
+   {
+    "label": "107°",
+    "kw": [
+     "#107"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l002",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Amount of substance",
+  "q": "Calculate the empirical formula of a compound containing 40.0% carbon, 6.7% hydrogen and 53.3% oxygen.",
+  "model": "Divide each percentage by the relative atomic mass: C = 40.0 ÷ 12 = 3.33, H = 6.7 ÷ 1 = 6.7 and O = 53.3 ÷ 16 = 3.33. Divide each by the smallest value, 3.33. This gives a ratio of C : H : O = 1 : 2 : 1. So the empirical formula is CH₂O.",
+  "points": [
+   {
+    "label": "Divide by Ar",
+    "kw": [
+     "÷ 12",
+     "/12",
+     "divide"
+    ]
+   },
+   {
+    "label": "3.33 moles",
+    "kw": [
+     "#3.33"
+    ]
+   },
+   {
+    "label": "Divide by smallest",
+    "kw": [
+     "smallest"
+    ]
+   },
+   {
+    "label": "Ratio 1 : 2 : 1",
+    "kw": [
+     "1 : 2 : 1",
+     "1:2:1"
+    ]
+   },
+   {
+    "label": "CH₂O",
+    "kw": [
+     "ch2o",
+     "ch₂o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l003",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Energetics",
+  "q": "Describe how to determine the enthalpy change of a neutralisation reaction experimentally.",
+  "model": "Measure 25 cm³ of acid into a polystyrene cup and record its temperature. Add 25 cm³ of alkali, stir and record the maximum temperature reached. Calculate the heat energy using q = mcΔT, taking the mass as the total volume of solution and c = 4.18 J g⁻¹ K⁻¹. Calculate the moles of water formed. Then ΔH = −q ÷ moles, giving a negative value for an exothermic reaction.",
+  "points": [
+   {
+    "label": "Polystyrene cup / insulation",
+    "kw": [
+     "polystyrene",
+     "insulat"
+    ]
+   },
+   {
+    "label": "Record initial and maximum temperature",
+    "kw": [
+     "maximum",
+     "temperature"
+    ]
+   },
+   {
+    "label": "q = mcΔT",
+    "kw": [
+     "mcδt",
+     "mc∆t",
+     "mcdeltat",
+     "mct"
+    ]
+   },
+   {
+    "label": "Divide by moles",
+    "kw": [
+     "moles",
+     "mol"
+    ]
+   },
+   {
+    "label": "Negative ΔH (exothermic)",
+    "kw": [
+     "negative",
+     "exothermic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l004",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Organic",
+  "q": "Describe the mechanism of free-radical substitution of methane with chlorine.",
+  "model": "In initiation, ultraviolet light causes homolytic fission of Cl₂ into two chlorine radicals. In propagation, a chlorine radical reacts with methane to form HCl and a methyl radical. The methyl radical then reacts with Cl₂ to form chloromethane and another chlorine radical. In termination, two radicals combine to form a stable molecule. Further substitution can produce di-, tri- and tetrachloromethane.",
+  "points": [
+   {
+    "label": "Initiation: UV, homolytic fission",
+    "kw": [
+     "initiation",
+     "uv",
+     "ultraviolet",
+     "homolytic"
+    ]
+   },
+   {
+    "label": "Propagation steps",
+    "kw": [
+     "propagation"
+    ]
+   },
+   {
+    "label": "Methyl radical / HCl",
+    "kw": [
+     "methyl radical",
+     "hcl",
+     "•ch3",
+     "ch3•"
+    ]
+   },
+   {
+    "label": "Termination: two radicals combine",
+    "kw": [
+     "termination"
+    ]
+   },
+   {
+    "label": "Further substitution",
+    "kw": [
+     "further",
+     "dichloromethane",
+     "di",
+     "tetrachloromethane"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l005",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Periodicity",
+  "q": "Explain the trend in atomic radius across Period 3.",
+  "model": "Atomic radius decreases across Period 3 from sodium to argon. The number of protons in the nucleus increases, so the nuclear charge increases. Electrons are added to the same energy level (shell), so shielding stays about the same. The outer electrons are therefore attracted more strongly to the nucleus. This pulls them closer, making the atoms smaller.",
+  "points": [
+   {
+    "label": "Radius decreases",
+    "kw": [
+     "decrease"
+    ]
+   },
+   {
+    "label": "More protons / nuclear charge",
+    "kw": [
+     "proton",
+     "nuclear charge"
+    ]
+   },
+   {
+    "label": "Same shell / similar shielding",
+    "kw": [
+     "same shell",
+     "same energy level",
+     "similar shielding",
+     "shielding"
+    ]
+   },
+   {
+    "label": "Stronger attraction",
+    "kw": [
+     "attract"
+    ]
+   },
+   {
+    "label": "Atoms smaller",
+    "kw": [
+     "smaller",
+     "closer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l006",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Equilibria",
+  "q": "Explain the conditions chosen for the Contact process or Haber process in terms of yield, rate and cost (use N₂ + 3H₂ ⇌ 2NH₃, ΔH negative).",
+  "model": "The forward reaction is exothermic, so a low temperature would give a higher yield, but the rate would be too slow; a compromise temperature of about 450 °C is used. There are fewer moles of gas on the right, so high pressure increases yield and rate. However, very high pressures are expensive and dangerous, so about 200 atm is used. An iron catalyst increases the rate without affecting the yield. Unreacted gases are recycled.",
+  "points": [
+   {
+    "label": "Exothermic: low temperature favours yield",
+    "kw": [
+     "exothermic",
+     "low temperature"
+    ]
+   },
+   {
+    "label": "Compromise ~450 °C for rate",
+    "kw": [
+     "450",
+     "compromise"
+    ]
+   },
+   {
+    "label": "Fewer gas moles: high pressure favours yield",
+    "kw": [
+     "fewer moles",
+     "pressure"
+    ]
+   },
+   {
+    "label": "~200 atm due to cost / safety",
+    "kw": [
+     "200",
+     "cost",
+     "expensive",
+     "danger"
+    ]
+   },
+   {
+    "label": "Iron catalyst / recycling",
+    "kw": [
+     "iron",
+     "catalyst",
+     "recycl"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l007",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "Describe the mechanism of electrophilic addition of HBr to propene and explain the major product.",
+  "model": "The π bond in propene is an area of high electron density that attracts the δ+ hydrogen of HBr. The π electrons form a bond to the hydrogen and the H–Br bond breaks heterolytically, forming a bromide ion. A carbocation intermediate forms. The bromide ion then attacks the carbocation. The major product is 2-bromopropane because it forms via the more stable secondary carbocation.",
+  "points": [
+   {
+    "label": "π bond / high electron density attacks H",
+    "kw": [
+     "π",
+     "pi",
+     "electron density"
+    ]
+   },
+   {
+    "label": "Heterolytic fission of H–Br",
+    "kw": [
+     "heterolytic"
+    ]
+   },
+   {
+    "label": "Carbocation intermediate",
+    "kw": [
+     "carbocation"
+    ]
+   },
+   {
+    "label": "Br⁻ attacks carbocation",
+    "kw": [
+     "bromide",
+     "br-",
+     "br^-"
+    ]
+   },
+   {
+    "label": "2-bromopropane from secondary carbocation",
+    "kw": [
+     "2-bromopropane",
+     "secondary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l008",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Kinetics",
+  "q": "Describe how to find the order of reaction with respect to a reactant using the initial rates method.",
+  "model": "Carry out several experiments, changing the concentration of one reactant while keeping the others constant. Measure the initial rate for each, for example from the gradient at t = 0 of a concentration–time graph, or with a clock reaction. Compare how the rate changes with concentration. If doubling the concentration doubles the rate, it is first order; if it quadruples the rate, second order; no change means zero order.",
+  "points": [
+   {
+    "label": "Change one concentration, keep others constant",
+    "kw": [
+     "constant",
+     "one reactant"
+    ]
+   },
+   {
+    "label": "Measure initial rate (tangent / clock reaction)",
+    "kw": [
+     "initial rate",
+     "tangent",
+     "gradient",
+     "clock"
+    ]
+   },
+   {
+    "label": "Doubling → doubles: first order",
+    "kw": [
+     "first order"
+    ]
+   },
+   {
+    "label": "Doubling → ×4: second order",
+    "kw": [
+     "second order",
+     "quadruple",
+     "four"
+    ]
+   },
+   {
+    "label": "No change: zero order",
+    "kw": [
+     "zero order"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l009",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Group 2",
+  "q": "Describe tests to identify sulfate, halide and carbonate ions in solution.",
+  "model": "For carbonate, add dilute acid: effervescence occurs and the gas turns limewater cloudy. For sulfate, add acidified barium chloride: a white precipitate of barium sulfate forms. For halides, add dilute nitric acid then silver nitrate: chloride gives a white precipitate, bromide cream and iodide yellow. The acid is added first to remove carbonate ions, which would also form precipitates. Ammonia solution can confirm the halide.",
+  "points": [
+   {
+    "label": "Carbonate: acid → CO₂ turns limewater cloudy",
+    "kw": [
+     "limewater",
+     "effervesc",
+     "fizz"
+    ]
+   },
+   {
+    "label": "Sulfate: barium chloride → white precipitate",
+    "kw": [
+     "barium"
+    ]
+   },
+   {
+    "label": "Halides: silver nitrate",
+    "kw": [
+     "silver nitrate"
+    ]
+   },
+   {
+    "label": "White / cream / yellow",
+    "kw": [
+     "cream",
+     "yellow"
+    ]
+   },
+   {
+    "label": "Acid added first to remove carbonate",
+    "kw": [
+     "remove carbonate",
+     "carbonate ions",
+     "acidif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l010",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Redox",
+  "q": "Explain how to balance a redox equation using half-equations, using MnO₄⁻ and Fe²⁺.",
+  "model": "Write the reduction half-equation: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. Write the oxidation half-equation: Fe²⁺ → Fe³⁺ + e⁻. Multiply the iron half-equation by 5 so the electrons balance. Add the two half-equations and cancel the electrons. The overall equation is MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.",
+  "points": [
+   {
+    "label": "Reduction half-equation MnO₄⁻",
+    "kw": [
+     "mno4-",
+     "mno4^-",
+     "mno₄⁻",
+     "8h+",
+     "8h^+"
+    ]
+   },
+   {
+    "label": "Oxidation half-equation Fe²⁺ → Fe³⁺",
+    "kw": [
+     "fe2+",
+     "fe^2+",
+     "fe²⁺",
+     "fe3+",
+     "fe³⁺"
+    ]
+   },
+   {
+    "label": "Multiply by 5 to balance electrons",
+    "kw": [
+     "5",
+     "multiply"
+    ]
+   },
+   {
+    "label": "Add and cancel electrons",
+    "kw": [
+     "cancel",
+     "add"
+    ]
+   },
+   {
+    "label": "Overall equation",
+    "kw": [
+     "5fe",
+     "overall"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l011",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Organic",
+  "q": "Describe how to prepare and purify an ester in the laboratory.",
+  "model": "Heat a carboxylic acid with an alcohol under reflux, using a few drops of concentrated sulfuric acid as a catalyst. Distil the mixture to collect the impure ester. Wash it with sodium carbonate solution in a separating funnel to remove acidic impurities, releasing the pressure as CO₂ forms. Dry the ester with anhydrous calcium chloride or magnesium sulfate. Redistil and collect the fraction at the ester's boiling point.",
+  "points": [
+   {
+    "label": "Reflux acid + alcohol with conc. H₂SO₄",
+    "kw": [
+     "reflux",
+     "sulfuric",
+     "sulphuric"
+    ]
+   },
+   {
+    "label": "Distil",
+    "kw": [
+     "distil"
+    ]
+   },
+   {
+    "label": "Wash with sodium carbonate in separating funnel",
+    "kw": [
+     "sodium carbonate",
+     "separating funnel",
+     "sodium hydrogencarbonate"
+    ]
+   },
+   {
+    "label": "Dry with anhydrous salt",
+    "kw": [
+     "anhydrous",
+     "dry"
+    ]
+   },
+   {
+    "label": "Redistil at boiling point",
+    "kw": [
+     "boiling point",
+     "redistil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l012",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Analysis",
+  "q": "Explain how infrared and ¹H NMR spectra help identify an organic compound.",
+  "model": "Infrared spectroscopy shows absorptions at characteristic wavenumbers for particular bonds, identifying functional groups such as C=O around 1700 cm⁻¹ or O–H. The fingerprint region can be compared with known spectra. In ¹H NMR, the number of peaks shows the number of different hydrogen environments. Chemical shift indicates the type of environment. The splitting pattern, using the n+1 rule, shows the number of hydrogens on adjacent carbons, and the integration ratio shows relative numbers of hydrogens.",
+  "points": [
+   {
+    "label": "IR: bonds / functional groups by wavenumber",
+    "kw": [
+     "functional group",
+     "wavenumber",
+     "c=o"
+    ]
+   },
+   {
+    "label": "Fingerprint region",
+    "kw": [
+     "fingerprint"
+    ]
+   },
+   {
+    "label": "NMR: number of environments",
+    "kw": [
+     "environment"
+    ]
+   },
+   {
+    "label": "Chemical shift",
+    "kw": [
+     "chemical shift",
+     "shift"
+    ]
+   },
+   {
+    "label": "Splitting n+1 rule / integration",
+    "kw": [
+     "n+1",
+     "splitting",
+     "integration"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l013",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Thermodynamics",
+  "q": "Explain why the enthalpy of hydration of Mg²⁺ is more exothermic than that of Na⁺.",
+  "model": "Enthalpy of hydration is the enthalpy change when one mole of gaseous ions dissolves in water. The Mg²⁺ ion has a greater charge than Na⁺. It is also smaller, so it has a higher charge density. This means it attracts the δ− oxygen atoms of water molecules more strongly. So more energy is released when Mg²⁺ is hydrated.",
+  "points": [
+   {
+    "label": "Definition: gaseous ions into water",
+    "kw": [
+     "gaseous ions",
+     "dissolve",
+     "water"
+    ]
+   },
+   {
+    "label": "Greater charge (2+)",
+    "kw": [
+     "greater charge",
+     "higher charge",
+     "2+"
+    ]
+   },
+   {
+    "label": "Smaller ion → higher charge density",
+    "kw": [
+     "smaller",
+     "charge density"
+    ]
+   },
+   {
+    "label": "Attracts δ− oxygen of water more strongly",
+    "kw": [
+     "oxygen",
+     "δ-",
+     "attract"
+    ]
+   },
+   {
+    "label": "More energy released",
+    "kw": [
+     "more energy",
+     "more exothermic",
+     "released"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l014",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Acids and bases",
+  "q": "Calculate the pH of a 0.100 mol dm⁻³ solution of ethanoic acid (Ka = 1.74 × 10⁻⁵ mol dm⁻³).",
+  "model": "Ethanoic acid is a weak acid, so Ka = [H⁺]² ÷ [HA], assuming [H⁺] = [A⁻] and that the concentration of acid is unchanged at equilibrium. Rearranging gives [H⁺]² = 1.74 × 10⁻⁵ × 0.100 = 1.74 × 10⁻⁶. So [H⁺] = √(1.74 × 10⁻⁶) = 1.32 × 10⁻³ mol dm⁻³. pH = −log[H⁺] = 2.88.",
+  "points": [
+   {
+    "label": "Ka = [H⁺]² / [HA]",
+    "kw": [
+     "[h+]^2",
+     "[h⁺]²",
+     "[h+]2",
+     "[h^+]^2"
+    ]
+   },
+   {
+    "label": "Assumptions: [H⁺] = [A⁻], [HA] unchanged",
+    "kw": [
+     "assum"
+    ]
+   },
+   {
+    "label": "[H⁺]² = 1.74 × 10⁻⁶",
+    "kw": [
+     "#1.74e-6",
+     "10^-6",
+     "10⁻⁶"
+    ]
+   },
+   {
+    "label": "[H⁺] = 1.32 × 10⁻³",
+    "kw": [
+     "#1.32e-3",
+     "1.32"
+    ]
+   },
+   {
+    "label": "pH = 2.88",
+    "kw": [
+     "#2.88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l015",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Electrochemistry",
+  "q": "Describe how to measure the standard electrode potential of a Cu²⁺/Cu half-cell.",
+  "model": "Connect a copper electrode in 1.00 mol dm⁻³ Cu²⁺ solution to a standard hydrogen electrode. The hydrogen electrode uses hydrogen gas at 100 kPa bubbling over a platinum electrode in 1.00 mol dm⁻³ H⁺. Join the two solutions with a salt bridge, such as filter paper soaked in potassium nitrate. Connect the electrodes with a high-resistance voltmeter. Keep the temperature at 298 K; the reading is +0.34 V.",
+  "points": [
+   {
+    "label": "Standard hydrogen electrode",
+    "kw": [
+     "hydrogen electrode",
+     "she"
+    ]
+   },
+   {
+    "label": "1.00 mol dm⁻³ solutions, 100 kPa",
+    "kw": [
+     "1.00",
+     "1 mol",
+     "100 kpa"
+    ]
+   },
+   {
+    "label": "Salt bridge (KNO₃)",
+    "kw": [
+     "salt bridge",
+     "potassium nitrate",
+     "kno3"
+    ]
+   },
+   {
+    "label": "High-resistance voltmeter",
+    "kw": [
+     "voltmeter"
+    ]
+   },
+   {
+    "label": "298 K / +0.34 V",
+    "kw": [
+     "298",
+     "0.34"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l016",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Transition metals",
+  "q": "Explain the different reactions of [Cu(H₂O)₆]²⁺ with ammonia solution and with concentrated hydrochloric acid.",
+  "model": "With a small amount of ammonia, a pale blue precipitate of Cu(H₂O)₄(OH)₂ forms as ammonia acts as a base. With excess ammonia, the precipitate dissolves to give a deep blue solution of [Cu(NH₃)₄(H₂O)₂]²⁺ by ligand substitution. With concentrated hydrochloric acid, the six water ligands are replaced by four chloride ions. This forms the yellow-green tetrahedral [CuCl₄]²⁻ complex. The coordination number changes from 6 to 4 because chloride ions are larger.",
+  "points": [
+   {
+    "label": "Pale blue precipitate (hydroxide)",
+    "kw": [
+     "precipitate",
+     "(oh)2"
+    ]
+   },
+   {
+    "label": "Excess ammonia → deep blue solution",
+    "kw": [
+     "deep blue",
+     "dark blue",
+     "royal blue"
+    ]
+   },
+   {
+    "label": "Ligand substitution",
+    "kw": [
+     "ligand substitution",
+     "substitut"
+    ]
+   },
+   {
+    "label": "HCl → yellow / green [CuCl₄]²⁻ tetrahedral",
+    "kw": [
+     "cucl4",
+     "yellow",
+     "green",
+     "tetrahedral"
+    ]
+   },
+   {
+    "label": "Coordination 6 → 4, chloride larger",
+    "kw": [
+     "larger",
+     "coordination number",
+     "6 to 4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l017",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Describe the mechanism for the nitration of benzene.",
+  "model": "Concentrated nitric and sulfuric acids react to form the electrophile NO₂⁺, the nitronium ion. The delocalised π electrons of benzene attack the NO₂⁺. This forms an intermediate in which the delocalised ring is partially broken. The C–H bond breaks and the electrons return to restore the stable delocalised ring. H⁺ is released and reacts with HSO₄⁻ to regenerate the sulfuric acid catalyst, giving nitrobenzene.",
+  "points": [
+   {
+    "label": "Generate NO₂⁺ from conc. HNO₃ / H₂SO₄",
+    "kw": [
+     "no2+",
+     "nitronium",
+     "no2^+"
+    ]
+   },
+   {
+    "label": "Delocalised electrons attack electrophile",
+    "kw": [
+     "delocalised",
+     "delocalized",
+     "attack"
+    ]
+   },
+   {
+    "label": "Intermediate with ring partially broken",
+    "kw": [
+     "intermediate"
+    ]
+   },
+   {
+    "label": "H⁺ lost, ring restored",
+    "kw": [
+     "restor",
+     "h+ lost",
+     "loses h",
+     "release"
+    ]
+   },
+   {
+    "label": "H₂SO₄ regenerated / nitrobenzene",
+    "kw": [
+     "regenerat",
+     "nitrobenzene"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l018",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Explain how optical isomers arise and how they can be distinguished.",
+  "model": "Optical isomers occur when a carbon atom is bonded to four different groups, making it a chiral centre. This gives two non-superimposable mirror images called enantiomers. They have identical chemical properties in most reactions. However, they rotate plane-polarised light in opposite directions. A mixture of equal amounts is a racemic mixture and has no effect on plane-polarised light.",
+  "points": [
+   {
+    "label": "Carbon with four different groups (chiral)",
+    "kw": [
+     "four different",
+     "chiral"
+    ]
+   },
+   {
+    "label": "Non-superimposable mirror images / enantiomers",
+    "kw": [
+     "mirror",
+     "enantiomer",
+     "superimpos"
+    ]
+   },
+   {
+    "label": "Same chemical properties",
+    "kw": [
+     "identical",
+     "same"
+    ]
+   },
+   {
+    "label": "Rotate plane-polarised light opposite ways",
+    "kw": [
+     "plane-polarised",
+     "plane polarised",
+     "plane-polarized",
+     "rotate"
+    ]
+   },
+   {
+    "label": "Racemic mixture",
+    "kw": [
+     "racemic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l019",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Thermodynamics",
+  "q": "Explain why a Born–Haber cycle is used and the steps involved for sodium chloride.",
+  "model": "A Born–Haber cycle uses Hess's law to calculate the lattice enthalpy, which cannot be measured directly. The steps include the enthalpies of atomisation of sodium and chlorine. Then the first ionisation energy of sodium and the first electron affinity of chlorine. The enthalpy of formation of sodium chloride closes the cycle. Lattice enthalpy is found by summing the other steps around the cycle.",
+  "points": [
+   {
+    "label": "Uses Hess's law",
+    "kw": [
+     "hess"
+    ]
+   },
+   {
+    "label": "Lattice enthalpy cannot be measured directly",
+    "kw": [
+     "lattice",
+     "directly"
+    ]
+   },
+   {
+    "label": "Atomisation enthalpies",
+    "kw": [
+     "atomisation",
+     "atomization"
+    ]
+   },
+   {
+    "label": "Ionisation energy and electron affinity",
+    "kw": [
+     "ionisation energy",
+     "electron affinity",
+     "ionization"
+    ]
+   },
+   {
+    "label": "Enthalpy of formation",
+    "kw": [
+     "formation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l020",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Kinetics",
+  "q": "Explain how a rate equation is used to suggest a reaction mechanism, using the hydrolysis of 2-bromo-2-methylpropane (rate = k[C₄H₉Br]).",
+  "model": "The rate equation shows the reaction is first order with respect to the halogenoalkane and zero order with respect to hydroxide. Only species in the rate equation are involved in the rate-determining step. So the slow step involves only the halogenoalkane, which breaks heterolytically to form a carbocation and a bromide ion. In a fast second step, the hydroxide ion attacks the carbocation. This is an SN1 mechanism.",
+  "points": [
+   {
+    "label": "First order in halogenoalkane, zero in OH⁻",
+    "kw": [
+     "first order",
+     "zero order"
+    ]
+   },
+   {
+    "label": "Rate-determining step contains only those species",
+    "kw": [
+     "rate-determining",
+     "rate determining",
+     "slow step"
+    ]
+   },
+   {
+    "label": "Forms a carbocation",
+    "kw": [
+     "carbocation"
+    ]
+   },
+   {
+    "label": "Fast step: OH⁻ attacks",
+    "kw": [
+     "fast",
+     "attack"
+    ]
+   },
+   {
+    "label": "SN1",
+    "kw": [
+     "sn1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l021",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Atomic structure",
+  "q": "Describe how a time-of-flight mass spectrometer works.",
+  "model": "The sample is ionised, either by electron impact or electrospray ionisation, to form positive ions. The ions are accelerated by an electric field so that they all have the same kinetic energy. They travel through a flight tube, and lighter ions move faster and reach the detector first. At the detector the ions gain electrons, producing a current. The time of flight is used to calculate the mass-to-charge ratio.",
+  "points": [
+   {
+    "label": "Ionisation (electron impact / electrospray)",
+    "kw": [
+     "ionis",
+     "electrospray",
+     "electron impact"
+    ]
+   },
+   {
+    "label": "Accelerated by electric field, same KE",
+    "kw": [
+     "accelerat",
+     "kinetic energy"
+    ]
+   },
+   {
+    "label": "Lighter ions arrive first",
+    "kw": [
+     "lighter",
+     "faster"
+    ]
+   },
+   {
+    "label": "Detector: ions gain electrons → current",
+    "kw": [
+     "detector",
+     "current"
+    ]
+   },
+   {
+    "label": "m/z calculated from time of flight",
+    "kw": [
+     "m/z",
+     "mass to charge",
+     "mass-to-charge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-l022",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Explain the formation and properties of addition and condensation polymers.",
+  "model": "Addition polymers, such as poly(ethene), form when alkene monomers join by breaking their C=C double bonds, with no other product. They are unreactive because they have non-polar C–C and C–H bonds, so they are not biodegradable. Condensation polymers, such as polyesters and polyamides, form when monomers with two functional groups join, releasing a small molecule like water. Their ester or amide links are polar and can be hydrolysed. This means condensation polymers are biodegradable.",
+  "points": [
+   {
+    "label": "Addition: C=C breaks, no other product",
+    "kw": [
+     "c=c",
+     "double bond",
+     "addition"
+    ]
+   },
+   {
+    "label": "Addition polymers unreactive / not biodegradable",
+    "kw": [
+     "unreactive",
+     "not biodegradable",
+     "non-biodegradable",
+     "non-polar"
+    ]
+   },
+   {
+    "label": "Condensation: two functional groups, release water",
+    "kw": [
+     "water",
+     "condensation"
+    ]
+   },
+   {
+    "label": "Polyester / polyamide links",
+    "kw": [
+     "polyester",
+     "polyamide",
+     "ester",
+     "amide"
+    ]
+   },
+   {
+    "label": "Can be hydrolysed / biodegradable",
+    "kw": [
+     "hydrolys",
+     "biodegradable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m031",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Bonding",
+  "q": "What is a dative covalent (coordinate) bond?",
+  "model": "A covalent bond in which both electrons in the shared pair come from the same atom.",
+  "points": [
+   {
+    "label": "Shared pair of electrons",
+    "kw": [
+     "shared pair",
+     "covalent"
+    ]
+   },
+   {
+    "label": "Both electrons from one atom",
+    "kw": [
+     "both electrons",
+     "same atom",
+     "one atom"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m032",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Amount of substance",
+  "q": "What is meant by atom economy and why is it important?",
+  "model": "Atom economy = mass of desired product ÷ total mass of reactants × 100; a high atom economy means less waste, which is better for sustainability and cost.",
+  "points": [
+   {
+    "label": "Desired product ÷ total reactants × 100",
+    "kw": [
+     "desired product",
+     "useful product"
+    ]
+   },
+   {
+    "label": "Less waste / sustainable / cheaper",
+    "kw": [
+     "waste",
+     "sustainab",
+     "cost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m033",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Energetics",
+  "q": "Define standard enthalpy of formation.",
+  "model": "The enthalpy change when one mole of a compound is formed from its elements in their standard states under standard conditions.",
+  "points": [
+   {
+    "label": "One mole of compound",
+    "kw": [
+     "one mole",
+     "1 mole"
+    ]
+   },
+   {
+    "label": "From its elements in standard states",
+    "kw": [
+     "elements",
+     "standard state"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m034",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Group 2",
+  "q": "Give one use of magnesium hydroxide and one of calcium hydroxide.",
+  "model": "Magnesium hydroxide is used as an antacid to neutralise excess stomach acid; calcium hydroxide (slaked lime) is used to neutralise acidic soils.",
+  "points": [
+   {
+    "label": "Mg(OH)₂: antacid",
+    "kw": [
+     "antacid",
+     "indigestion",
+     "stomach"
+    ]
+   },
+   {
+    "label": "Ca(OH)₂: neutralise acidic soil",
+    "kw": [
+     "soil",
+     "agricultur",
+     "lime"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m035",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Acids and bases",
+  "q": "What is the difference between a Brønsted–Lowry acid and a Brønsted–Lowry base?",
+  "model": "A Brønsted–Lowry acid is a proton (H⁺) donor; a base is a proton acceptor.",
+  "points": [
+   {
+    "label": "Acid: proton donor",
+    "kw": [
+     "donor",
+     "donate"
+    ]
+   },
+   {
+    "label": "Base: proton acceptor",
+    "kw": [
+     "acceptor",
+     "accept"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m036",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Kinetics",
+  "q": "How do you find the order of a reaction from a concentration–time graph?",
+  "model": "A straight line with constant gradient shows zero order; a curve with constant half-life shows first order; for second order the half-life increases as concentration falls.",
+  "points": [
+   {
+    "label": "Straight line = zero order",
+    "kw": [
+     "zero order",
+     "straight"
+    ]
+   },
+   {
+    "label": "Constant half-life = first order",
+    "kw": [
+     "half-life",
+     "half life",
+     "first order"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chemistry-alevel-m037",
+  "subject": "chemistry",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Organic",
+  "q": "Why is the reaction of acyl chlorides with water more vigorous than that of halogenoalkanes?",
+  "model": "The carbonyl carbon in an acyl chloride is bonded to both oxygen and chlorine, making it very δ+ and strongly attacked by nucleophiles such as water (nucleophilic addition–elimination).",
+  "points": [
+   {
+    "label": "Carbon very δ+ (O and Cl)",
+    "kw": [
+     "δ+",
+     "positive",
+     "oxygen",
+     "electron"
+    ]
+   },
+   {
+    "label": "Nucleophilic addition–elimination",
+    "kw": [
+     "addition-elimination",
+     "addition–elimination",
+     "nucleophil"
+    ]
+   }
+  ]
+ },
+ {
   "id": "biology-gcse-s001",
   "subject": "biology",
   "level": "gcse",
