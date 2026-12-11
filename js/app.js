@@ -12,7 +12,8 @@
   const PLANS = {free:{name:'Free',price:'£0',limit:1}, plus:{name:'Plus',price:'£1/month',limit:3}, pro:{name:'Pro',price:'£5/month',limit:Infinity}};
   const courseKey = c => c.subj+'|'+c.level+'|'+c.board;
   const courseName = c => SUBJ[c.subj].name+' · '+LEVELS[c.level]+' · '+BOARDS[c.board];
-  const bankFor = c => (window.QUESTIONS||[]).filter(q => q.subject===c.subj && q.level===c.level && q.boards.includes(c.board));
+  const bankFor = c => (window.QUESTIONS||[]).filter(q => q.subject===c.subj && q.level===c.level && q.boards.includes(c.board) && (!c.topic || q.topic===c.topic));
+  const topicLabel = c => c.topic ? ' · '+c.topic : '';
   const hasBank = (subj, level) => (window.QUESTIONS||[]).some(q => q.subject===subj && (!level || q.level===level));
   // Per-question timers: base by length, more time for harder / numerical questions
   const STEP = {short:5, medium:10, long:15};
@@ -174,9 +175,9 @@
 
   /* ---------- home: subject -> level -> board, then the run starts ---------- */
   let pick = {};
-  const STEPS = ['stepSubject','stepLevel','stepBoard'];
+  const STEPS = ['stepSubject','stepLevel','stepBoard','stepTopic'];
   function goStep(id){ STEPS.forEach(s => $('#'+s).classList.toggle('hidden', s!==id)); restartAnim($('#'+id));
-    $('#crumbs').innerHTML = [pick.subj&&SUBJ[pick.subj].name, pick.level&&LEVELS[pick.level], pick.board&&BOARDS[pick.board]].filter(Boolean).map(esc).join(' › '); }
+    $('#crumbs').innerHTML = [pick.subj&&SUBJ[pick.subj].name, pick.level&&LEVELS[pick.level], pick.board&&BOARDS[pick.board], pick.topic].filter(Boolean).map(esc).join(' › '); }
   const ICONS = {
     maths:'M5 7h5M7.5 4.5v5M14 7h5M5.5 15.5l4 4M9.5 15.5l-4 4M14 16h5M14 19.5h5',
     physics:'M12 12m-1.6 0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0M3.5 12a8.5 3.4 0 1 0 17 0a8.5 3.4 0 1 0-17 0M7.75 4.64a8.5 3.4 60 1 0 8.5 14.72a8.5 3.4 60 1 0-8.5-14.72M16.25 4.64a8.5 3.4-60 1 0-8.5 14.72a8.5 3.4-60 1 0 8.5-14.72',
@@ -216,15 +217,21 @@
       if(ac.courses.length >= lim){ openPlans('Your '+PLANS[ac.plan].name+' plan includes '+lim+' subject'+(lim>1?'s':'')+'. Upgrade to add '+courseName(c)+'.'); return; }
       if(!confirm('Add '+courseName(c)+' to your plan?'+(lim===1?' On the Free plan this will be your only subject.':' You\'ll have '+(lim-ac.courses.length-1)+' slot(s) left.'))) return;
       ac.courses.push(courseKey(c)); saveAccount(ac); renderPlan(); }
-    SFX.click(); startGame(c); });
+    SFX.click(); pick.board=b.dataset.board; delete pick.topic; renderTopics(); goStep('stepTopic'); });
+  // topic step: "All topics" or a single topic from this course's bank
+  function renderTopics(){ const c={subj:pick.subj,level:pick.level,board:pick.board}, all=bankFor(c), counts={};
+    all.forEach(q => counts[q.topic]=(counts[q.topic]||0)+1);
+    const tiles=[['',all.length,'All topics']].concat(Object.keys(counts).sort().map(t=>[t,counts[t],t]));
+    $('#topicGrid').innerHTML = tiles.map(([t,n,label]) => '<button class="card topic'+(t?'':' all')+'" data-topic="'+esc(t)+'"><h3>'+esc(label)+'</h3><p class="desc">'+n+' question'+(n===1?'':'s')+'</p></button>').join('');
+    $$('.topic').forEach(b => b.onclick = () => { const c2={...c, topic:b.dataset.topic||undefined}; if(playedToday(c2)||!canPlay(c2)){ goHome(); return; } SFX.click(); startGame(c2); }); }
   $$('.back').forEach(b => b.onclick = () => { const i=STEPS.indexOf(STEPS.find(s=>!$('#'+s).classList.contains('hidden')));
-    if(i===1){ pick={}; setTheme(''); } if(i===2) delete pick.level; goStep(STEPS[Math.max(0,i-1)]); });
+    if(i===1){ pick={}; setTheme(''); } if(i===2) delete pick.level; if(i===3){ delete pick.board; delete pick.topic; } goStep(STEPS[Math.max(0,i-1)]); });
   function renderBests(){
     const all=store.get('scores',[]).filter(r=>r.level), ac=account();
     const keys=[...new Set(ac.courses.slice(0,PLANS[ac.plan].limit).concat(all.map(r=>r.subj+'|'+r.level+'|'+r.board)))].slice(0,6);
     $('#hsSubjects').innerHTML = keys.length ? keys.map(k=>{ const [s,l,bd]=k.split('|'), mine=all.filter(r=>r.subj===s&&r.level===l&&r.board===bd), b=mine.length?Math.max(...mine.map(r=>r.total)):null, q=mine.length?Math.max(...mine.map(r=>r.n)):0;
       return '<div class="hs-sub" style="--hc:'+SUBJ[s].color+'"><small>'+esc(SUBJ[s].name)+' · '+LEVELS[l]+' · '+BOARDS[bd]+'</small><b>'+(b==null?'—':fmt(b))+'</b><span>'+(q?'best run '+q+' Qs':'not played yet')+'</span></div>'; }).join('') : '';
-    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" style="--hc:'+SUBJ[r.subj].color+'">'+esc(courseName(r)+lenLabel(r))+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
+    $('#hsTable').innerHTML = all.length ? all.slice(0,10).map((r,i)=>'<li><span class="hs-rank">'+(i+1)+'</span><span class="hs-subj" style="--hc:'+SUBJ[r.subj].color+'">'+esc(courseName(r)+topicLabel(r)+lenLabel(r))+'</span><span class="hs-q">'+r.n+' Qs</span><span class="hs-date">'+esc(r.date)+'</span><b>'+fmt(r.total)+'</b></li>').join('') : '<li class="hs-empty">No runs yet — your best scores will appear here.</li>'; }
   function goHome(){ stopGame(); S=null; setTheme(''); pick={}; goStep('stepSubject'); renderSubjects(); renderBests(); renderPlan(); renderDaily(); show('home'); }
   setInterval(() => { if($('#home').classList.contains('active')){ renderBests(); renderDaily(); if(pick.level) renderBoards(); } }, 30000);
   $('#resetProgress').addEventListener('click', () => { if(!confirm('Reset best scores, history and seen questions? (Your subscription, subjects and daily streak are kept.)')) return;
@@ -232,7 +239,7 @@
 
   /* ---------- question selection: no repeats until the pool is used up ---------- */
   function pickQuestions(c, len){
-    const pool = bankFor(c).filter(q => q.length===len);
+    let pool = bankFor(c).filter(q => q.length===len); if(!pool.length) pool = bankFor(c); // small topics: fall back to any length
     const asked = store.get('asked_'+c.subj+'_'+c.level+'_'+len, {});
     const shuffle = x => { for(let i=x.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [x[i],x[j]]=[x[j],x[i]]; } return x; };
     // never-asked first, then longest-ago; within each, easy -> hard so difficulty rises through the run
@@ -246,10 +253,10 @@
   /* ---------- game ---------- */
   function startGame(c){
     stopGame(); const subj=c.subj;
-    S = {subj, level:c.level, board:c.board, len:'short', queues:{}, qs:[], i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
+    S = {subj, level:c.level, board:c.board, topic:c.topic, len:'short', queues:{}, qs:[], i:-1, total:0, res:[], phase:'intro', streak:0, bestStreak:0, over:false};
     usePlay(c); S.play = playsUsed(c); // a play is used as soon as a run starts
     setTheme(subj);
-    $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = LEVELS[c.level]+' · '+BOARDS[c.board]+' · '+SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
+    $('#hudSubj').textContent = SUBJ[subj].name; $('#hudGame').textContent = LEVELS[c.level]+' · '+BOARDS[c.board]+topicLabel(c)+' · '+SUBJ[subj].game; $('#consoleLabel').textContent = SUBJ[subj].label;
     $('#hudScore').textContent = '0'; $('#hudTier').textContent = '—'; $('#hudTier').style.color=''; setStreak();
     $('#ladder').innerHTML = SCORES.map((s,i) => '<div class="rung" style="--rc:'+TC[s]+'"><b>'+s+'</b>'+esc(SUBJ[subj].tiers[i])+'</div>').join('');
     $('#dots').innerHTML = '';
@@ -333,11 +340,11 @@
     // one high-score entry per course per day: keep the best of the day's plays
     const same = r => r.subj===S.subj&&r.level===S.level&&r.board===S.board&&r.date===today();
     const prevToday = all.find(same), counts = n && (!prevToday || tot > prevToday.total);
-    if(counts){ const kept=all.filter(r=>!same(r)); kept.push({subj:S.subj,level:S.level,board:S.board,total:tot,n,date:today()}); kept.sort((x,y)=>y.total-x.total); all.length=0; all.push(...kept); store.set('scores',all.slice(0,50)); }
+    if(counts){ const kept=all.filter(r=>!same(r)); kept.push({subj:S.subj,level:S.level,board:S.board,topic:S.topic||'',total:tot,n,date:today()}); kept.sort((x,y)=>y.total-x.total); all.length=0; all.push(...kept); store.set('scores',all.slice(0,50)); }
     const rank = counts ? all.findIndex(same)+1 : 0, left = playsLeft(S);
     const hk='hist_'+S.subj+'_'+S.level+'_'+S.board, hist=store.get(hk,[]).concat([tot]).slice(-12); store.set(hk,hist);
     show('results'); SFX.fanfare();
-    $('#rTitle').textContent = courseName(S)+(S.len!=='short'?' · reached '+LEN[S.len].label+' questions':'')+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''))+(prevToday&&!counts?' · today\'s best is still '+fmt(prevToday.total):'');
+    $('#rTitle').textContent = courseName(S)+topicLabel(S)+(S.len!=='short'?' · reached '+LEN[S.len].label+' questions':'')+(isPB?' · New personal best!':(rank&&rank<=10?' · #'+rank+' on your high scores':''))+(prevToday&&!counts?' · today\'s best is still '+fmt(prevToday.total):'');
     countUp($('#rTotal'),0,tot,1800);
     const avg=n?tot/n/10:0; let ti=0; SCORES.forEach((s,i)=>{ if(avg>=s*0.8) ti=i; });
     $('#rRank').textContent='Final tier: '+SUBJ[S.subj].tiers[ti]; $('#rRank').style.color=TC[SCORES[ti]];
@@ -377,7 +384,7 @@
     if((e.key==='m'||e.key==='M') && document.activeElement!==$('#answer')) toggleMute();
   });
   $('#replay').addEventListener('click', () => { SFX.click(); goHome(); });
-  $('#again').addEventListener('click', () => { if(!S) return; const c={subj:S.subj,level:S.level,board:S.board}; if(playedToday(c)||!canPlay(c)){ goHome(); return; } SFX.click(); startGame(c); });
+  $('#again').addEventListener('click', () => { if(!S) return; const c={subj:S.subj,level:S.level,board:S.board,topic:S.topic}; if(playedToday(c)||!canPlay(c)){ goHome(); return; } SFX.click(); startGame(c); });
   $('#share').addEventListener('click', share);
   function quit(){ if(!confirm('End this run? It still uses one of today\'s '+PLAYS+' plays.')) return; if(S && S.res.length){ cancelAnimationFrame(timerRAF); finish(); } else goHome(); }
   $('#quit').addEventListener('click', quit);

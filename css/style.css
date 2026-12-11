@@ -323,3 +323,10 @@ button[disabled]{cursor:wait;opacity:.7}
 .cogbtn.soon{opacity:.6;filter:saturate(.6)}.cogbtn.soon:hover .cogwrap{transform:none}.cogbtn.soon:hover .turn{transform:none}.cogbtn.soon:hover .cogwrap::before{opacity:.35;transform:none}
 .cogbtn .soon-tag{margin-top:0;font-size:.55rem;padding:2px 7px;background:rgba(28,14,50,.7);color:#fff;border-color:rgba(255,255,255,.3)}
 @media (max-width:560px){#home .cogs{gap:16px 2px}.cogbtn{padding:6px 0}.cog-name{padding:3px 4px}.cogbtn .soon-tag{display:none}}
+
+/* topic picker */
+#home .topics{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+#home .topic{--c1:var(--acc);text-align:left;padding:16px 18px}
+#home .topic h3{font-size:1rem;margin:0 0 .25em}
+#home .topic .desc{margin:0;font-size:.78rem;color:var(--mut)}
+#home .topic.all{border-color:color-mix(in srgb,var(--acc) 55%,transparent);background:color-mix(in srgb,var(--acc) 14%,rgba(255,255,255,.03))}
