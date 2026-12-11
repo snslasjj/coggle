@@ -55958,5 +55958,3153 @@
     ]
    }
   ]
+ },
+ {
+  "id": "sociology-gcse-s001",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the term for the process of learning the norms and values of society?",
+  "model": "Socialisation",
+  "points": [
+   {
+    "label": "Socialisation",
+    "kw": [
+     "socialis",
+     "socializ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s002",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the term for socialisation by the family in early childhood?",
+  "model": "Primary socialisation",
+  "points": [
+   {
+    "label": "Primary",
+    "kw": [
+     "primary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s003",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What are the unwritten rules of behaviour in a society called?",
+  "model": "Norms",
+  "points": [
+   {
+    "label": "Norms",
+    "kw": [
+     "norm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s004",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What are the shared beliefs about what is important in a society called?",
+  "model": "Values",
+  "points": [
+   {
+    "label": "Values",
+    "kw": [
+     "value"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s005",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the term for the way of life of a society, including its norms, values and customs?",
+  "model": "Culture",
+  "points": [
+   {
+    "label": "Culture",
+    "kw": [
+     "culture"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s006",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What is a family of two parents and their children called?",
+  "model": "A nuclear family",
+  "points": [
+   {
+    "label": "Nuclear",
+    "kw": [
+     "nuclear"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s007",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What is a family that includes grandparents, aunts or uncles living together called?",
+  "model": "An extended family",
+  "points": [
+   {
+    "label": "Extended",
+    "kw": [
+     "extended"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s008",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What is a family formed when a parent remarries, bringing children from a previous relationship?",
+  "model": "A reconstituted (blended / step) family",
+  "points": [
+   {
+    "label": "Reconstituted",
+    "kw": [
+     "reconstituted",
+     "blended",
+     "step"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s009",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Education",
+  "q": "What is the term for the lessons learned at school that are not formally taught, such as punctuality?",
+  "model": "The hidden curriculum",
+  "points": [
+   {
+    "label": "Hidden curriculum",
+    "kw": [
+     "hidden curriculum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s010",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Crime",
+  "q": "What is behaviour that breaks a society's norms but not necessarily the law called?",
+  "model": "Deviance",
+  "points": [
+   {
+    "label": "Deviance",
+    "kw": [
+     "devian"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s011",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "What is the term for a set of questions given to respondents to answer?",
+  "model": "A questionnaire",
+  "points": [
+   {
+    "label": "Questionnaire",
+    "kw": [
+     "questionnaire",
+     "survey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s012",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "What is the term for the group of people selected to take part in research?",
+  "model": "A sample",
+  "points": [
+   {
+    "label": "Sample",
+    "kw": [
+     "sample"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s013",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Basics",
+  "q": "What is the term for socialisation by schools, peer groups and the media later in life?",
+  "model": "Secondary socialisation",
+  "points": [
+   {
+    "label": "Secondary",
+    "kw": [
+     "secondary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s014",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Basics",
+  "q": "What is the term for rewards and punishments used to control behaviour?",
+  "model": "Sanctions",
+  "points": [
+   {
+    "label": "Sanctions",
+    "kw": [
+     "sanction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s015",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What is the term for a household of one person?",
+  "model": "A single-person household",
+  "points": [
+   {
+    "label": "Single-person",
+    "kw": [
+     "single",
+     "one person",
+     "alone"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s016",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What is the term for a married couple with equal and shared roles?",
+  "model": "A symmetrical family (joint conjugal roles)",
+  "points": [
+   {
+    "label": "Symmetrical / joint",
+    "kw": [
+     "symmetrical",
+     "joint"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s017",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "Who argued that the family has become more symmetrical?",
+  "model": "Young and Willmott",
+  "points": [
+   {
+    "label": "Young and Willmott",
+    "kw": [
+     "young",
+     "willmott"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s018",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What is the term for the double burden on women of paid work and housework?",
+  "model": "The dual burden",
+  "points": [
+   {
+    "label": "Dual burden",
+    "kw": [
+     "dual burden",
+     "double burden",
+     "triple shift"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s019",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "What is the term for placing pupils in different classes by ability for each subject?",
+  "model": "Setting",
+  "points": [
+   {
+    "label": "Setting",
+    "kw": [
+     "setting",
+     "sets"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s020",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "What is the term for a teacher's prediction influencing a pupil's performance?",
+  "model": "The self-fulfilling prophecy",
+  "points": [
+   {
+    "label": "Self-fulfilling prophecy",
+    "kw": [
+     "self-fulfilling",
+     "self fulfilling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s021",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Which sociologist studied the \"lads\" and their counter-school culture?",
+  "model": "Paul Willis",
+  "points": [
+   {
+    "label": "Willis",
+    "kw": [
+     "willis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s022",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What is the term for crime committed by people of high status in the course of their jobs?",
+  "model": "White-collar crime",
+  "points": [
+   {
+    "label": "White-collar",
+    "kw": [
+     "white-collar",
+     "white collar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s023",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What is the term for crime that is not reported to or recorded by the police?",
+  "model": "The dark figure of crime",
+  "points": [
+   {
+    "label": "Dark figure",
+    "kw": [
+     "dark figure",
+     "hidden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s024",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "What is the term for research using numbers and statistics?",
+  "model": "Quantitative research",
+  "points": [
+   {
+    "label": "Quantitative",
+    "kw": [
+     "quantitative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s025",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "What is the term for research producing detailed, descriptive data?",
+  "model": "Qualitative research",
+  "points": [
+   {
+    "label": "Qualitative",
+    "kw": [
+     "qualitative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s026",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "Which theory sees society as based on agreement and shared values?",
+  "model": "Functionalism",
+  "points": [
+   {
+    "label": "Functionalism",
+    "kw": [
+     "functional"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s027",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "Which theory sees society as based on conflict between social classes?",
+  "model": "Marxism",
+  "points": [
+   {
+    "label": "Marxism",
+    "kw": [
+     "marx"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s028",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "Which theory focuses on gender inequality and patriarchy?",
+  "model": "Feminism",
+  "points": [
+   {
+    "label": "Feminism",
+    "kw": [
+     "feminis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s029",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "What is the term for a society dominated by men?",
+  "model": "Patriarchy",
+  "points": [
+   {
+    "label": "Patriarchy",
+    "kw": [
+     "patriarch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s030",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Stratification",
+  "q": "What is the term for the ability to move up or down the social class structure?",
+  "model": "Social mobility",
+  "points": [
+   {
+    "label": "Social mobility",
+    "kw": [
+     "mobility"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s031",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Stratification",
+  "q": "What is the term for a group at the bottom of society dependent on welfare, according to Charles Murray?",
+  "model": "The underclass",
+  "points": [
+   {
+    "label": "Underclass",
+    "kw": [
+     "underclass"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s032",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Stratification",
+  "q": "What did Max Weber call the social honour or prestige of a group?",
+  "model": "Status",
+  "points": [
+   {
+    "label": "Status",
+    "kw": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s033",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Which theorist developed strain theory?",
+  "model": "Robert Merton",
+  "points": [
+   {
+    "label": "Merton",
+    "kw": [
+     "merton"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s034",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What is the term for an exaggerated media reaction that creates public fear about a group?",
+  "model": "A moral panic",
+  "points": [
+   {
+    "label": "Moral panic",
+    "kw": [
+     "moral panic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s035",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Who studied the mods and rockers and moral panics?",
+  "model": "Stanley Cohen",
+  "points": [
+   {
+    "label": "Cohen",
+    "kw": [
+     "cohen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s036",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What is the term for research where the researcher joins in with the group being studied?",
+  "model": "Participant observation",
+  "points": [
+   {
+    "label": "Participant observation",
+    "kw": [
+     "participant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s037",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What is the term for when research results can be repeated and give the same findings?",
+  "model": "Reliability",
+  "points": [
+   {
+    "label": "Reliability",
+    "kw": [
+     "reliab"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s038",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What is the term for when research gives a true picture of what is being studied?",
+  "model": "Validity",
+  "points": [
+   {
+    "label": "Validity",
+    "kw": [
+     "valid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s039",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Education",
+  "q": "Which sociologist argued that schools pass on cultural capital, favouring the middle class?",
+  "model": "Pierre Bourdieu",
+  "points": [
+   {
+    "label": "Bourdieu",
+    "kw": [
+     "bourdieu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s040",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Families",
+  "q": "Which functionalist said the family performs two \"irreducible\" functions?",
+  "model": "Talcott Parsons",
+  "points": [
+   {
+    "label": "Parsons",
+    "kw": [
+     "parsons"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m001",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "What is the difference between formal and informal social control?",
+  "model": "Formal social control is carried out by official agencies like the police and courts using written rules; informal control comes from family, friends and peers through approval or disapproval.",
+  "points": [
+   {
+    "label": "Formal: police / courts / laws",
+    "kw": [
+     "police",
+     "court",
+     "law",
+     "official"
+    ]
+   },
+   {
+    "label": "Informal: family / peers / approval",
+    "kw": [
+     "family",
+     "peer",
+     "friend",
+     "approval",
+     "disapproval"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m002",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Give two agencies of socialisation and what they teach.",
+  "model": "The family teaches basic norms and values; schools teach discipline and knowledge; peer groups teach fitting in; the media shapes attitudes and role models.",
+  "points": [
+   {
+    "label": "Agency 1",
+    "kw": [
+     "family",
+     "school",
+     "peer",
+     "media",
+     "religion",
+     "workplace"
+    ]
+   },
+   {
+    "label": "Agency 2",
+    "kw": [
+     "family && school",
+     "family && peer",
+     "family && media",
+     "school && peer",
+     "school && media",
+     "peer && media",
+     "religion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m003",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Families",
+  "q": "Give two reasons why divorce rates increased after 1969.",
+  "model": "The Divorce Reform Act (1969) made divorce easier, women became more financially independent, the stigma of divorce declined and secularisation reduced religious objections.",
+  "points": [
+   {
+    "label": "Law change (Divorce Reform Act)",
+    "kw": [
+     "act",
+     "law",
+     "legal",
+     "1969"
+    ]
+   },
+   {
+    "label": "Women's independence / less stigma / secularisation",
+    "kw": [
+     "women",
+     "independen",
+     "stigma",
+     "secular",
+     "religio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m004",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What are the functions of the family according to functionalists?",
+  "model": "Primary socialisation of children, stabilisation of adult personalities, reproduction, economic support and sexual regulation.",
+  "points": [
+   {
+    "label": "Socialisation of children",
+    "kw": [
+     "socialis",
+     "socializ"
+    ]
+   },
+   {
+    "label": "Stabilisation / reproduction / economic",
+    "kw": [
+     "stabilis",
+     "reproduc",
+     "economic",
+     "emotional"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m005",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Education",
+  "q": "What are the functions of education according to functionalists?",
+  "model": "Education passes on shared values, teaches skills for work, and sorts pupils into roles by ability (role allocation), creating a meritocracy.",
+  "points": [
+   {
+    "label": "Pass on shared values / social cohesion",
+    "kw": [
+     "value",
+     "cohesion",
+     "solidarity"
+    ]
+   },
+   {
+    "label": "Skills for work / role allocation / meritocracy",
+    "kw": [
+     "skill",
+     "role allocation",
+     "meritocra",
+     "sift",
+     "sort"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m006",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Crime",
+  "q": "What is the difference between crime and deviance?",
+  "model": "Crime is behaviour that breaks the law; deviance is behaviour that breaks social norms, which may or may not be illegal.",
+  "points": [
+   {
+    "label": "Crime breaks the law",
+    "kw": [
+     "law",
+     "illegal"
+    ]
+   },
+   {
+    "label": "Deviance breaks norms",
+    "kw": [
+     "norm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m007",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "Give one advantage and one disadvantage of using questionnaires.",
+  "model": "Advantage: quick and cheap to reach a large sample, giving reliable quantitative data; disadvantage: low response rate, and people may lie or misunderstand questions, reducing validity.",
+  "points": [
+   {
+    "label": "Advantage: quick / cheap / large sample / reliable",
+    "kw": [
+     "quick",
+     "cheap",
+     "large",
+     "reliab"
+    ]
+   },
+   {
+    "label": "Disadvantage: response rate / lying / validity",
+    "kw": [
+     "response rate",
+     "lie",
+     "validity",
+     "misunderstand",
+     "detail"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m008",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "What is the difference between primary and secondary data?",
+  "model": "Primary data is collected by the researcher themselves, e.g. interviews; secondary data already exists, e.g. official statistics.",
+  "points": [
+   {
+    "label": "Primary: collected by researcher",
+    "kw": [
+     "collect",
+     "researcher",
+     "themselves",
+     "first-hand"
+    ]
+   },
+   {
+    "label": "Secondary: already exists (official statistics)",
+    "kw": [
+     "already",
+     "existing",
+     "official statistic",
+     "someone else"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m009",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Stratification",
+  "q": "What is meant by social stratification?",
+  "model": "The division of society into a hierarchy of layers, such as social classes, with unequal access to wealth, power and status.",
+  "points": [
+   {
+    "label": "Hierarchy of layers",
+    "kw": [
+     "hierarch",
+     "layer",
+     "rank"
+    ]
+   },
+   {
+    "label": "Unequal wealth, power, status",
+    "kw": [
+     "unequal",
+     "inequal",
+     "wealth",
+     "power",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m010",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Theory",
+  "q": "What is the difference between the views of functionalists and Marxists on society?",
+  "model": "Functionalists see society as based on consensus and shared values that benefit everyone; Marxists see society as based on conflict where the ruling class (bourgeoisie) exploits the working class (proletariat).",
+  "points": [
+   {
+    "label": "Functionalists: consensus / shared values",
+    "kw": [
+     "consensus",
+     "shared value",
+     "agreement"
+    ]
+   },
+   {
+    "label": "Marxists: conflict / exploitation",
+    "kw": [
+     "conflict",
+     "exploit",
+     "bourgeoisie",
+     "ruling class"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m011",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What is the \"cereal packet\" image of the family?",
+  "model": "The idealised nuclear family shown in advertising, with a married couple, two children, a breadwinner husband and a housewife.",
+  "points": [
+   {
+    "label": "Idealised nuclear family",
+    "kw": [
+     "nuclear",
+     "ideal"
+    ]
+   },
+   {
+    "label": "Breadwinner and housewife / adverts",
+    "kw": [
+     "breadwinner",
+     "housewife",
+     "advert"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m012",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Families",
+  "q": "How do feminists view the family?",
+  "model": "As patriarchal, benefiting men; women do most housework and childcare and may face domestic violence, even when they work.",
+  "points": [
+   {
+    "label": "Patriarchal / benefits men",
+    "kw": [
+     "patriarch",
+     "men benefit",
+     "benefits men",
+     "male"
+    ]
+   },
+   {
+    "label": "Women do housework / dual burden / domestic violence",
+    "kw": [
+     "housework",
+     "childcare",
+     "dual burden",
+     "domestic violence",
+     "exploit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m013",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Education",
+  "q": "How does material deprivation affect educational achievement?",
+  "model": "Poorer pupils may lack resources such as books, computers, quiet study space and a healthy diet, and may need part-time jobs, lowering their achievement.",
+  "points": [
+   {
+    "label": "Lack of resources (books, computer, space)",
+    "kw": [
+     "resource",
+     "book",
+     "computer",
+     "space",
+     "uniform",
+     "trip"
+    ]
+   },
+   {
+    "label": "Poor diet / part-time work / lower achievement",
+    "kw": [
+     "diet",
+     "job",
+     "work",
+     "lower",
+     "underachiev"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m014",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Education",
+  "q": "What is cultural deprivation?",
+  "model": "The idea that some working-class children lack the norms, values, attitudes and language skills needed for educational success.",
+  "points": [
+   {
+    "label": "Lack of norms / values / attitudes",
+    "kw": [
+     "norm",
+     "value",
+     "attitude"
+    ]
+   },
+   {
+    "label": "Language skills / working-class children",
+    "kw": [
+     "language",
+     "working",
+     "class"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m015",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Education",
+  "q": "How can labelling by teachers affect pupils?",
+  "model": "Teachers may label pupils as bright or troublesome based on class, gender or ethnicity; pupils may internalise the label, leading to a self-fulfilling prophecy.",
+  "points": [
+   {
+    "label": "Teachers label pupils",
+    "kw": [
+     "label"
+    ]
+   },
+   {
+    "label": "Self-fulfilling prophecy / internalise",
+    "kw": [
+     "self-fulfilling",
+     "self fulfilling",
+     "internalis",
+     "believe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m016",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What is Merton's strain theory?",
+  "model": "Crime occurs when people cannot achieve society's goals, like wealth, through legitimate means, so they turn to deviant means such as innovation (crime).",
+  "points": [
+   {
+    "label": "Can't achieve goals by legitimate means",
+    "kw": [
+     "goal",
+     "legitimate",
+     "legal means",
+     "means"
+    ]
+   },
+   {
+    "label": "Turn to deviant means / innovation",
+    "kw": [
+     "innovat",
+     "deviant",
+     "crime"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m017",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "Why might official crime statistics be unreliable?",
+  "model": "Many crimes are not reported or recorded (the dark figure of crime), and police discretion and changes in counting rules affect the figures.",
+  "points": [
+   {
+    "label": "Not reported / recorded / dark figure",
+    "kw": [
+     "report",
+     "record",
+     "dark figure"
+    ]
+   },
+   {
+    "label": "Police discretion / counting rules",
+    "kw": [
+     "police",
+     "discretion",
+     "rule",
+     "bias"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m018",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "What is an unstructured interview and what is one strength?",
+  "model": "A guided conversation without set questions; it gives rich, detailed qualitative data and high validity as respondents can explain in their own words.",
+  "points": [
+   {
+    "label": "No set questions / conversation",
+    "kw": [
+     "conversation",
+     "no set",
+     "flexible",
+     "informal"
+    ]
+   },
+   {
+    "label": "Rich detail / high validity",
+    "kw": [
+     "detail",
+     "rich",
+     "valid",
+     "in-depth",
+     "depth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m019",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "What ethical issues must sociologists consider?",
+  "model": "Informed consent, confidentiality, anonymity, avoiding harm to participants and avoiding deception.",
+  "points": [
+   {
+    "label": "Informed consent",
+    "kw": [
+     "consent"
+    ]
+   },
+   {
+    "label": "Confidentiality / anonymity / harm / deception",
+    "kw": [
+     "confidential",
+     "anonym",
+     "harm",
+     "decept"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m020",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Stratification",
+  "q": "How did Marx define social class?",
+  "model": "By people's relationship to the means of production: the bourgeoisie own the means of production and the proletariat sell their labour.",
+  "points": [
+   {
+    "label": "Means of production",
+    "kw": [
+     "means of production"
+    ]
+   },
+   {
+    "label": "Bourgeoisie vs proletariat",
+    "kw": [
+     "bourgeoisie",
+     "proletariat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m021",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Families",
+  "q": "What did Parsons mean by the \"warm bath\" theory?",
+  "model": "The family stabilises adult personalities by providing emotional support; the husband returns from stressful work and is soothed by his wife, like a warm bath.",
+  "points": [
+   {
+    "label": "Stabilisation of adult personalities",
+    "kw": [
+     "stabilis",
+     "emotional"
+    ]
+   },
+   {
+    "label": "Wife soothes husband after work",
+    "kw": [
+     "wife",
+     "husband",
+     "work",
+     "soothe",
+     "relax",
+     "stress"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m022",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Families",
+  "q": "What is the \"beanpole family\"?",
+  "model": "A family with several generations alive at once but few members in each generation, due to longer life expectancy and lower birth rates.",
+  "points": [
+   {
+    "label": "Many generations, few in each",
+    "kw": [
+     "generation"
+    ]
+   },
+   {
+    "label": "Longer life / lower birth rate",
+    "kw": [
+     "life expectancy",
+     "birth rate",
+     "longer",
+     "fewer children"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m023",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Education",
+  "q": "How does Marxism view the role of education?",
+  "model": "Education reproduces class inequality and passes on ruling-class ideology; the hidden curriculum creates an obedient workforce (Bowles and Gintis' correspondence principle).",
+  "points": [
+   {
+    "label": "Reproduces class inequality / ruling-class ideology",
+    "kw": [
+     "inequal",
+     "ruling",
+     "ideology",
+     "capitalis"
+    ]
+   },
+   {
+    "label": "Obedient workforce / correspondence principle",
+    "kw": [
+     "obedient",
+     "workforce",
+     "correspondence",
+     "bowles",
+     "gintis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m024",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Education",
+  "q": "Why might girls now outperform boys at school?",
+  "model": "The impact of feminism raised girls' ambitions, changes in the job market created more opportunities for women, girls tend to spend more time on homework, and coursework/assessment styles may suit them.",
+  "points": [
+   {
+    "label": "Feminism / raised ambitions",
+    "kw": [
+     "feminis",
+     "ambition",
+     "aspiration",
+     "expectation"
+    ]
+   },
+   {
+    "label": "Job market / study habits / laddish culture",
+    "kw": [
+     "job",
+     "career",
+     "homework",
+     "laddish",
+     "coursework",
+     "work harder"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m025",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What does labelling theory say about deviance?",
+  "model": "Deviance is behaviour that is labelled as deviant; agencies like the police may label some groups, and once labelled, people may accept a deviant identity and commit more deviance (deviant career).",
+  "points": [
+   {
+    "label": "Deviance is a label applied",
+    "kw": [
+     "label"
+    ]
+   },
+   {
+    "label": "Master status / deviant career / self-fulfilling",
+    "kw": [
+     "master status",
+     "career",
+     "self-fulfilling",
+     "accept",
+     "identity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m026",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Why might some groups be more likely to be arrested than others?",
+  "model": "Police stereotyping and discrimination lead to more stop and search of young, working-class and ethnic minority people, while white-collar crime is less likely to be detected.",
+  "points": [
+   {
+    "label": "Police stereotyping / stop and search",
+    "kw": [
+     "stereotyp",
+     "stop and search",
+     "discriminat",
+     "racis"
+    ]
+   },
+   {
+    "label": "Young / working class / ethnic minority vs white-collar",
+    "kw": [
+     "young",
+     "working",
+     "ethnic",
+     "white-collar",
+     "white collar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m027",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Stratification",
+  "q": "What is meant by the \"glass ceiling\"?",
+  "model": "An invisible barrier that stops women and ethnic minorities from reaching top positions in organisations.",
+  "points": [
+   {
+    "label": "Invisible barrier",
+    "kw": [
+     "invisible",
+     "barrier"
+    ]
+   },
+   {
+    "label": "Stops women / minorities reaching top jobs",
+    "kw": [
+     "women",
+     "top",
+     "senior",
+     "promotion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m028",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What is the Hawthorne effect?",
+  "model": "When people change their behaviour because they know they are being observed, reducing the validity of the research.",
+  "points": [
+   {
+    "label": "People change behaviour when observed",
+    "kw": [
+     "observ",
+     "watched",
+     "behaviour",
+     "behavior"
+    ]
+   },
+   {
+    "label": "Reduces validity",
+    "kw": [
+     "valid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m029",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Stratification",
+  "q": "What is the difference between wealth and income?",
+  "model": "Wealth is the total value of assets owned, such as property and savings; income is the flow of money received over a period, such as wages or benefits.",
+  "points": [
+   {
+    "label": "Wealth: assets owned",
+    "kw": [
+     "asset",
+     "property",
+     "own",
+     "savings"
+    ]
+   },
+   {
+    "label": "Income: money received / wages",
+    "kw": [
+     "wage",
+     "salar",
+     "received",
+     "earn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m030",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "What is the New Right view of the family?",
+  "model": "The traditional nuclear family is the best for raising children; the decline of marriage and growth of lone-parent families contribute to social problems, and welfare should not encourage dependency.",
+  "points": [
+   {
+    "label": "Traditional nuclear family is best",
+    "kw": [
+     "nuclear",
+     "traditional",
+     "marriage"
+    ]
+   },
+   {
+    "label": "Lone parents / welfare dependency cause problems",
+    "kw": [
+     "lone",
+     "single",
+     "welfare",
+     "depend",
+     "underclass"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l001",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Families",
+  "q": "Describe the changes in family diversity in the UK.",
+  "model": "There has been a decline in the traditional nuclear family. Lone-parent families have increased, often headed by women. Reconstituted families have grown due to rising divorce and remarriage. More couples cohabit rather than marry. There are also more same-sex families, single-person households and ethnic diversity in family types.",
+  "points": [
+   {
+    "label": "Decline of traditional nuclear family",
+    "kw": [
+     "nuclear",
+     "decline"
+    ]
+   },
+   {
+    "label": "More lone-parent families",
+    "kw": [
+     "lone",
+     "single parent"
+    ]
+   },
+   {
+    "label": "Reconstituted families",
+    "kw": [
+     "reconstituted",
+     "step",
+     "blended"
+    ]
+   },
+   {
+    "label": "Cohabitation",
+    "kw": [
+     "cohabit"
+    ]
+   },
+   {
+    "label": "Same-sex / single-person / ethnic diversity",
+    "kw": [
+     "same-sex",
+     "same sex",
+     "single-person",
+     "single person",
+     "ethnic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l002",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Education",
+  "q": "Describe the role of education in socialisation.",
+  "model": "Schools act as an agency of secondary socialisation, teaching the norms and values of society. Through the formal curriculum, pupils learn knowledge and skills. Through the hidden curriculum, they learn punctuality, obedience and respect for authority. Rewards and sanctions are used to control behaviour. Functionalists such as Durkheim argued education creates social solidarity.",
+  "points": [
+   {
+    "label": "Secondary socialisation",
+    "kw": [
+     "secondary"
+    ]
+   },
+   {
+    "label": "Formal curriculum / knowledge",
+    "kw": [
+     "formal",
+     "knowledge",
+     "skill"
+    ]
+   },
+   {
+    "label": "Hidden curriculum: punctuality, obedience",
+    "kw": [
+     "hidden curriculum",
+     "punctual",
+     "obedien"
+    ]
+   },
+   {
+    "label": "Rewards and sanctions",
+    "kw": [
+     "reward",
+     "sanction",
+     "detention"
+    ]
+   },
+   {
+    "label": "Durkheim / social solidarity",
+    "kw": [
+     "durkheim",
+     "solidarity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l003",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Methods",
+  "q": "Describe the stages of planning a sociological research project.",
+  "model": "First, choose a research topic and set a clear hypothesis or aim. Then carry out a literature review to see what has already been studied. Choose an appropriate research method and sample, such as a questionnaire with a random sample. Consider ethical issues such as informed consent and confidentiality. Carry out a pilot study to test the method before the main research.",
+  "points": [
+   {
+    "label": "Topic and hypothesis / aim",
+    "kw": [
+     "hypothesis",
+     "aim",
+     "topic"
+    ]
+   },
+   {
+    "label": "Literature review",
+    "kw": [
+     "literature",
+     "review",
+     "previous"
+    ]
+   },
+   {
+    "label": "Choose method and sample",
+    "kw": [
+     "method",
+     "sample"
+    ]
+   },
+   {
+    "label": "Ethical issues",
+    "kw": [
+     "ethic",
+     "consent",
+     "confidential"
+    ]
+   },
+   {
+    "label": "Pilot study",
+    "kw": [
+     "pilot"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l004",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Crime",
+  "q": "Describe the patterns of crime by age and gender.",
+  "model": "Official statistics show that young people, especially those aged 15–25, are more likely to commit crime. Men commit far more crime than women, particularly violent crime. Women are more likely to commit property crimes such as shoplifting. Possible explanations include peer pressure among youths and gender socialisation of males towards aggression. However, the chivalry thesis suggests women may be treated more leniently by the police and courts.",
+  "points": [
+   {
+    "label": "Young people commit more crime",
+    "kw": [
+     "young",
+     "age",
+     "youth"
+    ]
+   },
+   {
+    "label": "Men commit more crime than women",
+    "kw": [
+     "men",
+     "male"
+    ]
+   },
+   {
+    "label": "Women: property crimes / shoplifting",
+    "kw": [
+     "shoplift",
+     "property",
+     "women"
+    ]
+   },
+   {
+    "label": "Peer pressure / gender socialisation",
+    "kw": [
+     "peer",
+     "socialis",
+     "aggress"
+    ]
+   },
+   {
+    "label": "Chivalry thesis",
+    "kw": [
+     "chivalry",
+     "lenien"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l005",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Stratification",
+  "q": "Describe the different measures of social class.",
+  "model": "Social class is often measured by occupation, as in the NS-SEC scale used by the government. Older measures, such as the Registrar General's scale, ranked jobs from professional to unskilled manual. Marx defined class by ownership of the means of production. Weber added status and party (power) alongside class. Some sociologists also consider income, wealth and education.",
+  "points": [
+   {
+    "label": "Occupation-based",
+    "kw": [
+     "occupation",
+     "job"
+    ]
+   },
+   {
+    "label": "NS-SEC / Registrar General",
+    "kw": [
+     "ns-sec",
+     "nssec",
+     "registrar"
+    ]
+   },
+   {
+    "label": "Marx: means of production",
+    "kw": [
+     "marx",
+     "means of production"
+    ]
+   },
+   {
+    "label": "Weber: status / party",
+    "kw": [
+     "weber",
+     "status",
+     "party"
+    ]
+   },
+   {
+    "label": "Income / wealth / education",
+    "kw": [
+     "income",
+     "wealth",
+     "education"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l006",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Families",
+  "q": "Explain the changing roles of men and women in the family.",
+  "model": "In the past, families had segregated conjugal roles, with men as breadwinners and women as housewives. Young and Willmott argued that the family has become symmetrical, with more shared roles. More women now work, and some men are more involved in childcare as \"new men\". However, feminists such as Ann Oakley argue that women still do most of the housework. Many women experience a dual burden of paid work and domestic labour.",
+  "points": [
+   {
+    "label": "Segregated roles in the past",
+    "kw": [
+     "segregated",
+     "breadwinner",
+     "housewife"
+    ]
+   },
+   {
+    "label": "Young and Willmott: symmetrical",
+    "kw": [
+     "symmetrical",
+     "young",
+     "willmott"
+    ]
+   },
+   {
+    "label": "More women work / new men",
+    "kw": [
+     "women work",
+     "new man",
+     "new men",
+     "childcare"
+    ]
+   },
+   {
+    "label": "Feminists: Oakley / women still do more",
+    "kw": [
+     "oakley",
+     "feminis"
+    ]
+   },
+   {
+    "label": "Dual burden",
+    "kw": [
+     "dual burden",
+     "double burden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l007",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Education",
+  "q": "Explain the reasons for differences in educational achievement between social classes.",
+  "model": "Material deprivation means working-class pupils may lack resources such as computers and quiet study space. Cultural deprivation suggests some working-class families have different attitudes and language codes, as Bernstein argued. Bourdieu argued that middle-class pupils have more cultural capital. Inside school, teachers may label working-class pupils negatively, leading to a self-fulfilling prophecy. Setting and streaming may place them in lower sets.",
+  "points": [
+   {
+    "label": "Material deprivation",
+    "kw": [
+     "material"
+    ]
+   },
+   {
+    "label": "Cultural deprivation / Bernstein language codes",
+    "kw": [
+     "cultural deprivation",
+     "bernstein",
+     "code"
+    ]
+   },
+   {
+    "label": "Bourdieu: cultural capital",
+    "kw": [
+     "cultural capital",
+     "bourdieu"
+    ]
+   },
+   {
+    "label": "Labelling / self-fulfilling prophecy",
+    "kw": [
+     "label",
+     "self-fulfilling"
+    ]
+   },
+   {
+    "label": "Setting / streaming",
+    "kw": [
+     "setting",
+     "streaming",
+     "sets"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l008",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "Explain how the media can contribute to crime and deviance.",
+  "model": "The media can exaggerate certain crimes, creating a moral panic, as Stanley Cohen showed with mods and rockers. Media reporting can label groups as folk devils. This can lead to a deviancy amplification spiral, where more policing leads to more arrests. Violent media may lead to imitation of crimes. However, many sociologists argue that the effects of the media are hard to prove.",
+  "points": [
+   {
+    "label": "Exaggerate / moral panic",
+    "kw": [
+     "moral panic",
+     "exaggerat"
+    ]
+   },
+   {
+    "label": "Cohen: mods and rockers",
+    "kw": [
+     "cohen",
+     "mods",
+     "rockers"
+    ]
+   },
+   {
+    "label": "Folk devils / labelling",
+    "kw": [
+     "folk devil",
+     "label"
+    ]
+   },
+   {
+    "label": "Deviancy amplification spiral",
+    "kw": [
+     "amplification",
+     "spiral"
+    ]
+   },
+   {
+    "label": "Imitation / hard to prove",
+    "kw": [
+     "imitat",
+     "copy",
+     "prove",
+     "hard to"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l009",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "Evaluate the use of participant observation in sociological research.",
+  "model": "Participant observation involves the researcher joining a group to study it, either covertly or overtly. It produces rich, detailed qualitative data with high validity, as the researcher sees behaviour in its natural setting. It is useful for studying hard-to-reach groups, such as gangs. However, it is time-consuming and not reliable, as it cannot easily be repeated. Covert observation raises ethical issues of deception, and the researcher may \"go native\" and lose objectivity.",
+  "points": [
+   {
+    "label": "Joins the group: covert or overt",
+    "kw": [
+     "covert",
+     "overt",
+     "join"
+    ]
+   },
+   {
+    "label": "Rich data / high validity / natural setting",
+    "kw": [
+     "valid",
+     "rich",
+     "detail",
+     "natural"
+    ]
+   },
+   {
+    "label": "Hard-to-reach groups",
+    "kw": [
+     "hard to reach",
+     "hard-to-reach",
+     "gang",
+     "deviant"
+    ]
+   },
+   {
+    "label": "Time-consuming / low reliability",
+    "kw": [
+     "time",
+     "reliab"
+    ]
+   },
+   {
+    "label": "Ethics: deception / going native",
+    "kw": [
+     "decept",
+     "ethic",
+     "go native",
+     "going native"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l010",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Stratification",
+  "q": "Explain why poverty may persist in the UK.",
+  "model": "Some argue that the poor are trapped by low pay and unemployment, especially as manufacturing jobs have declined. The poverty trap means that taking a job can lead to losing benefits. Charles Murray argued that a welfare-dependent underclass has developed. Oscar Lewis suggested a \"culture of poverty\" is passed between generations. Marxists argue poverty exists because capitalism benefits from a pool of cheap labour.",
+  "points": [
+   {
+    "label": "Low pay / unemployment",
+    "kw": [
+     "low pay",
+     "unemployment",
+     "low wage"
+    ]
+   },
+   {
+    "label": "Poverty trap",
+    "kw": [
+     "poverty trap",
+     "lose benefits",
+     "losing benefits"
+    ]
+   },
+   {
+    "label": "Murray: underclass / welfare dependency",
+    "kw": [
+     "murray",
+     "underclass",
+     "depend"
+    ]
+   },
+   {
+    "label": "Culture of poverty (Lewis)",
+    "kw": [
+     "culture of poverty",
+     "lewis"
+    ]
+   },
+   {
+    "label": "Marxists: capitalism needs cheap labour",
+    "kw": [
+     "marx",
+     "capitalis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l011",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Families",
+  "q": "Evaluate the functionalist view of the family.",
+  "model": "Functionalists such as Parsons and Murdock argue that the nuclear family performs essential functions for society. Murdock identified four functions: sexual, reproductive, economic and educational. Parsons argued the family performs primary socialisation and stabilises adult personalities. However, feminists argue this view ignores the exploitation of women and domestic violence. Marxists argue the family serves capitalism, and the view is outdated given today's family diversity.",
+  "points": [
+   {
+    "label": "Parsons / Murdock",
+    "kw": [
+     "parsons",
+     "murdock"
+    ]
+   },
+   {
+    "label": "Murdock's four functions",
+    "kw": [
+     "sexual",
+     "reproductive",
+     "economic",
+     "educational"
+    ]
+   },
+   {
+    "label": "Primary socialisation and stabilisation",
+    "kw": [
+     "primary socialis",
+     "stabilis"
+    ]
+   },
+   {
+    "label": "Feminist criticism: exploitation of women",
+    "kw": [
+     "feminis",
+     "women",
+     "exploit",
+     "domestic violence"
+    ]
+   },
+   {
+    "label": "Marxist criticism / ignores diversity",
+    "kw": [
+     "marx",
+     "diversity",
+     "outdated"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l012",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Education",
+  "q": "Evaluate the view that the education system is meritocratic.",
+  "model": "Functionalists such as Davis and Moore argue education is meritocratic, with rewards based on ability and effort. Role allocation sorts the most talented into the most important jobs. However, Marxists such as Bowles and Gintis argue the \"myth of meritocracy\" hides the reproduction of class inequality. Statistics show that private-school pupils are more likely to attend top universities. Differences in achievement by class, ethnicity and gender suggest the system is not fully meritocratic.",
+  "points": [
+   {
+    "label": "Functionalists: Davis and Moore / ability and effort",
+    "kw": [
+     "davis",
+     "moore",
+     "ability",
+     "effort"
+    ]
+   },
+   {
+    "label": "Role allocation",
+    "kw": [
+     "role allocation",
+     "sift",
+     "sort"
+    ]
+   },
+   {
+    "label": "Marxists: myth of meritocracy / Bowles and Gintis",
+    "kw": [
+     "myth",
+     "bowles",
+     "gintis"
+    ]
+   },
+   {
+    "label": "Private schools / top universities",
+    "kw": [
+     "private",
+     "universit",
+     "oxbridge"
+    ]
+   },
+   {
+    "label": "Achievement gaps by class, ethnicity, gender",
+    "kw": [
+     "class",
+     "ethnic",
+     "gender"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l013",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "Evaluate Marxist explanations of crime.",
+  "model": "Marxists argue that capitalism causes crime by creating inequality and encouraging greed and consumerism. Laws are made by the ruling class to protect their interests, such as private property. Law enforcement is selective, focusing on working-class crime while white-collar and corporate crime is under-policed. This explains the over-representation of the working class in crime statistics. However, Marxism ignores crimes not linked to class, such as domestic violence, and crime also exists in non-capitalist societies.",
+  "points": [
+   {
+    "label": "Capitalism causes crime: inequality / greed",
+    "kw": [
+     "capitalis",
+     "inequal",
+     "greed",
+     "consumer"
+    ]
+   },
+   {
+    "label": "Laws made by ruling class",
+    "kw": [
+     "ruling class",
+     "law"
+    ]
+   },
+   {
+    "label": "Selective enforcement: white-collar under-policed",
+    "kw": [
+     "selective",
+     "white-collar",
+     "corporate",
+     "white collar"
+    ]
+   },
+   {
+    "label": "Working class over-represented",
+    "kw": [
+     "working class",
+     "over-represent"
+    ]
+   },
+   {
+    "label": "Criticism: ignores other crimes / non-capitalist societies",
+    "kw": [
+     "ignore",
+     "domestic",
+     "gender",
+     "non-capitalist",
+     "criticis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l014",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "Compare the functionalist, Marxist and feminist views of society.",
+  "model": "Functionalists see society as like a human body, where each institution performs a function and value consensus keeps society stable. Marxists see society as based on class conflict between the bourgeoisie and the proletariat. They argue that institutions such as education and the media spread ruling-class ideology. Feminists argue society is patriarchal, with men holding more power than women. Different strands, such as liberal and radical feminism, disagree on how to achieve equality.",
+  "points": [
+   {
+    "label": "Functionalism: organic analogy / consensus",
+    "kw": [
+     "body",
+     "organic",
+     "consensus",
+     "function"
+    ]
+   },
+   {
+    "label": "Marxism: class conflict, bourgeoisie vs proletariat",
+    "kw": [
+     "class conflict",
+     "bourgeoisie",
+     "proletariat"
+    ]
+   },
+   {
+    "label": "Ruling-class ideology",
+    "kw": [
+     "ideology",
+     "ruling"
+    ]
+   },
+   {
+    "label": "Feminism: patriarchy",
+    "kw": [
+     "patriarch"
+    ]
+   },
+   {
+    "label": "Liberal / radical feminism",
+    "kw": [
+     "liberal",
+     "radical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l015",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Stratification",
+  "q": "Evaluate the view that social class is no longer important in the UK.",
+  "model": "Some argue class is less important because identities are now based more on lifestyle, consumption, ethnicity and gender. There is more social mobility, and traditional manual industries have declined. However, class still strongly affects life chances, such as health, education and income. For example, children from poorer backgrounds are less likely to go to university. The gap between rich and poor has widened, suggesting class remains significant.",
+  "points": [
+   {
+    "label": "Identity now based on lifestyle / consumption",
+    "kw": [
+     "lifestyle",
+     "consum",
+     "identity"
+    ]
+   },
+   {
+    "label": "More social mobility / decline of manual work",
+    "kw": [
+     "mobility",
+     "manual",
+     "declin"
+    ]
+   },
+   {
+    "label": "Class affects life chances",
+    "kw": [
+     "life chances",
+     "health",
+     "education"
+    ]
+   },
+   {
+    "label": "Example: university / income gap",
+    "kw": [
+     "universit",
+     "income",
+     "wealth"
+    ]
+   },
+   {
+    "label": "Gap between rich and poor widened",
+    "kw": [
+     "gap",
+     "inequal",
+     "widen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l016",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "Evaluate the use of official statistics in studying crime.",
+  "model": "Official statistics, such as police-recorded crime, are quick and cheap to access and allow trends over time to be compared. They provide large-scale quantitative data. However, they miss the dark figure of crime, since many crimes are not reported or recorded. Interactionists argue that statistics are socially constructed and reflect police priorities and labelling. Victim surveys like the Crime Survey for England and Wales can help fill the gaps.",
+  "points": [
+   {
+    "label": "Cheap / quick / trends over time",
+    "kw": [
+     "cheap",
+     "quick",
+     "trend"
+    ]
+   },
+   {
+    "label": "Large-scale quantitative data",
+    "kw": [
+     "quantitative",
+     "large"
+    ]
+   },
+   {
+    "label": "Dark figure of crime / not reported",
+    "kw": [
+     "dark figure",
+     "report",
+     "record"
+    ]
+   },
+   {
+    "label": "Socially constructed / police priorities",
+    "kw": [
+     "socially constructed",
+     "construct",
+     "police",
+     "label"
+    ]
+   },
+   {
+    "label": "Victim surveys (CSEW)",
+    "kw": [
+     "victim survey",
+     "crime survey",
+     "csew"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l017",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Stratification",
+  "q": "Explain gender inequality in the workplace.",
+  "model": "Women earn less than men on average, which is known as the gender pay gap. Horizontal segregation means women are concentrated in certain jobs, such as caring and teaching. Vertical segregation means women are under-represented in top positions, as shown by the glass ceiling. Women are more likely to work part-time because of childcare responsibilities. Laws such as the Equality Act 2010 aim to reduce discrimination.",
+  "points": [
+   {
+    "label": "Gender pay gap",
+    "kw": [
+     "pay gap",
+     "earn less"
+    ]
+   },
+   {
+    "label": "Horizontal segregation",
+    "kw": [
+     "horizontal"
+    ]
+   },
+   {
+    "label": "Vertical segregation / glass ceiling",
+    "kw": [
+     "vertical",
+     "glass ceiling"
+    ]
+   },
+   {
+    "label": "Part-time work / childcare",
+    "kw": [
+     "part-time",
+     "part time",
+     "childcare"
+    ]
+   },
+   {
+    "label": "Equality Act 2010",
+    "kw": [
+     "equality act",
+     "equal pay"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l018",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Families",
+  "q": "Explain feminist views of the family.",
+  "model": "Feminists argue the family is patriarchal and benefits men. Liberal feminists believe gradual change, such as equal pay laws, is improving women's position. Marxist feminists argue the family serves capitalism by women reproducing the workforce through unpaid domestic labour. Radical feminists see the family as the root of women's oppression, including domestic violence. Ann Oakley found that women still did most housework and childcare.",
+  "points": [
+   {
+    "label": "Patriarchal family benefits men",
+    "kw": [
+     "patriarch"
+    ]
+   },
+   {
+    "label": "Liberal feminists: gradual change",
+    "kw": [
+     "liberal"
+    ]
+   },
+   {
+    "label": "Marxist feminists: unpaid labour serves capitalism",
+    "kw": [
+     "marxist feminis",
+     "capitalis",
+     "unpaid"
+    ]
+   },
+   {
+    "label": "Radical feminists: oppression / domestic violence",
+    "kw": [
+     "radical",
+     "oppress",
+     "domestic violence"
+    ]
+   },
+   {
+    "label": "Oakley's research",
+    "kw": [
+     "oakley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l019",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Methods",
+  "q": "Explain the different types of sampling sociologists use.",
+  "model": "In random sampling, everyone in the sampling frame has an equal chance of being selected. Stratified sampling divides the population into groups, such as by age or gender, and samples from each in proportion. Quota sampling selects a set number of people from each group, but not randomly. Snowball sampling uses contacts to find hard-to-reach groups. A representative sample allows findings to be generalised to the wider population.",
+  "points": [
+   {
+    "label": "Random: equal chance / sampling frame",
+    "kw": [
+     "random",
+     "equal chance",
+     "sampling frame"
+    ]
+   },
+   {
+    "label": "Stratified sampling",
+    "kw": [
+     "stratified"
+    ]
+   },
+   {
+    "label": "Quota sampling",
+    "kw": [
+     "quota"
+    ]
+   },
+   {
+    "label": "Snowball sampling",
+    "kw": [
+     "snowball"
+    ]
+   },
+   {
+    "label": "Representative / generalise",
+    "kw": [
+     "representative",
+     "generalis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-l020",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Basics",
+  "q": "Explain the nature versus nurture debate.",
+  "model": "The nature argument says that human behaviour is determined by biology and genetics. The nurture argument says that behaviour is learned through socialisation. Sociologists mostly support nurture, pointing to feral children who lack normal social skills because they were not socialised. Cultural differences in behaviour between societies also suggest behaviour is learned. Most sociologists accept that both play a part but emphasise socialisation.",
+  "points": [
+   {
+    "label": "Nature: biology / genetics",
+    "kw": [
+     "biolog",
+     "genetic",
+     "born"
+    ]
+   },
+   {
+    "label": "Nurture: learned through socialisation",
+    "kw": [
+     "learn",
+     "socialis"
+    ]
+   },
+   {
+    "label": "Feral children",
+    "kw": [
+     "feral"
+    ]
+   },
+   {
+    "label": "Cultural differences",
+    "kw": [
+     "cultur"
+    ]
+   },
+   {
+    "label": "Both play a part",
+    "kw": [
+     "both"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s041",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Families",
+  "q": "What is the term for living together as a couple without being married?",
+  "model": "Cohabitation",
+  "points": [
+   {
+    "label": "Cohabitation",
+    "kw": [
+     "cohabit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s042",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What is the term for marriage to one partner at a time?",
+  "model": "Monogamy",
+  "points": [
+   {
+    "label": "Monogamy",
+    "kw": [
+     "monogam"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s043",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Education",
+  "q": "What are schools that charge fees called?",
+  "model": "Independent (private) schools",
+  "points": [
+   {
+    "label": "Independent / private",
+    "kw": [
+     "independent",
+     "private",
+     "public school"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s044",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Crime",
+  "q": "What is the term for the study of victims of crime?",
+  "model": "Victimology",
+  "points": [
+   {
+    "label": "Victimology",
+    "kw": [
+     "victimolog"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-s045",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Methods",
+  "q": "What is the term for research carried out over a long period on the same group?",
+  "model": "A longitudinal study",
+  "points": [
+   {
+    "label": "Longitudinal",
+    "kw": [
+     "longitudinal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m031",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Education",
+  "q": "What is the difference between state and independent schools?",
+  "model": "State schools are funded by the government and free to attend; independent (private) schools charge fees and do not have to follow the National Curriculum.",
+  "points": [
+   {
+    "label": "State: government-funded, free",
+    "kw": [
+     "government",
+     "free",
+     "state"
+    ]
+   },
+   {
+    "label": "Independent: fees, own curriculum",
+    "kw": [
+     "fee",
+     "pay",
+     "curriculum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m032",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Families",
+  "q": "What is the \"privatised nuclear family\"?",
+  "model": "A nuclear family that is home-centred and isolated from wider kin and the community, as described by Goldthorpe and Lockwood.",
+  "points": [
+   {
+    "label": "Home-centred / isolated from kin",
+    "kw": [
+     "home",
+     "isolat",
+     "private",
+     "kin"
+    ]
+   },
+   {
+    "label": "Goldthorpe and Lockwood",
+    "kw": [
+     "goldthorpe",
+     "lockwood",
+     "nuclear"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m033",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Crime",
+  "q": "What is the difference between formal and informal agencies of social control in dealing with crime?",
+  "model": "Formal agencies, such as the police, courts and prisons, enforce laws; informal agencies, such as family, peers and the community, use disapproval or gossip.",
+  "points": [
+   {
+    "label": "Formal: police / courts / prisons",
+    "kw": [
+     "police",
+     "court",
+     "prison"
+    ]
+   },
+   {
+    "label": "Informal: family / peers / disapproval",
+    "kw": [
+     "family",
+     "peer",
+     "disapprov",
+     "gossip",
+     "community"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m034",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Stratification",
+  "q": "What is life expectancy, and how does it vary by social class?",
+  "model": "The average age a person is expected to live to; people in higher social classes tend to live longer due to better diet, housing, healthcare and less dangerous jobs.",
+  "points": [
+   {
+    "label": "Average age expected to live",
+    "kw": [
+     "average",
+     "expected",
+     "age"
+    ]
+   },
+   {
+    "label": "Higher class lives longer (reasons)",
+    "kw": [
+     "longer",
+     "diet",
+     "housing",
+     "healthcare",
+     "wealth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sociology-gcse-m035",
+  "subject": "sociology",
+  "level": "gcse",
+  "boards": [
+   "aqa"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Theory",
+  "q": "What is meant by \"value consensus\"?",
+  "model": "The functionalist idea that members of society share the same core norms and values, which creates social order and stability.",
+  "points": [
+   {
+    "label": "Shared norms and values",
+    "kw": [
+     "share",
+     "common",
+     "agree"
+    ]
+   },
+   {
+    "label": "Creates social order / stability (functionalism)",
+    "kw": [
+     "order",
+     "stab",
+     "functional"
+    ]
+   }
+  ]
  }
 ]
