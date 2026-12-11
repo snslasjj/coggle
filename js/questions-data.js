@@ -29283,6 +29283,3278 @@ window.QUESTIONS = [
   ]
  },
  {
+  "id": "englit-alevel-s001",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "Who wrote Othello?",
+  "model": "William Shakespeare",
+  "points": [
+   {
+    "label": "Shakespeare",
+    "kw": [
+     "shakespeare"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s002",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "Which character manipulates Othello into believing Desdemona is unfaithful?",
+  "model": "Iago",
+  "points": [
+   {
+    "label": "Iago",
+    "kw": [
+     "iago"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s003",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "What object does Iago use as \"proof\" of Desdemona's infidelity?",
+  "model": "A handkerchief",
+  "points": [
+   {
+    "label": "Handkerchief",
+    "kw": [
+     "handkerchief"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s004",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "In which city does the play begin?",
+  "model": "Venice",
+  "points": [
+   {
+    "label": "Venice",
+    "kw": [
+     "venice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s005",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "To which island does the action move?",
+  "model": "Cyprus",
+  "points": [
+   {
+    "label": "Cyprus",
+    "kw": [
+     "cyprus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s006",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Streetcar",
+  "q": "Who wrote A Streetcar Named Desire?",
+  "model": "Tennessee Williams",
+  "points": [
+   {
+    "label": "Tennessee Williams",
+    "kw": [
+     "tennessee",
+     "williams"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s007",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Streetcar",
+  "q": "In which city is A Streetcar Named Desire set?",
+  "model": "New Orleans",
+  "points": [
+   {
+    "label": "New Orleans",
+    "kw": [
+     "new orleans"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s008",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Streetcar",
+  "q": "What is the name of Blanche's sister?",
+  "model": "Stella",
+  "points": [
+   {
+    "label": "Stella",
+    "kw": [
+     "stella"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s009",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Gatsby",
+  "q": "Who wrote The Great Gatsby?",
+  "model": "F. Scott Fitzgerald",
+  "points": [
+   {
+    "label": "Fitzgerald",
+    "kw": [
+     "fitzgerald"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s010",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Gatsby",
+  "q": "Who narrates The Great Gatsby?",
+  "model": "Nick Carraway",
+  "points": [
+   {
+    "label": "Nick Carraway",
+    "kw": [
+     "nick",
+     "carraway"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s011",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Frankenstein",
+  "q": "Who wrote Frankenstein?",
+  "model": "Mary Shelley",
+  "points": [
+   {
+    "label": "Mary Shelley",
+    "kw": [
+     "shelley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s012",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Handmaid's Tale",
+  "q": "Who wrote The Handmaid's Tale?",
+  "model": "Margaret Atwood",
+  "points": [
+   {
+    "label": "Atwood",
+    "kw": [
+     "atwood"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s013",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "What is Iago's rank, which he resents because Cassio was promoted over him?",
+  "model": "Ensign (ancient)",
+  "points": [
+   {
+    "label": "Ensign",
+    "kw": [
+     "ensign",
+     "ancient"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s014",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "Who is Iago's wife?",
+  "model": "Emilia",
+  "points": [
+   {
+    "label": "Emilia",
+    "kw": [
+     "emilia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s015",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "Which character does Iago use as a source of money, promising him Desdemona?",
+  "model": "Roderigo",
+  "points": [
+   {
+    "label": "Roderigo",
+    "kw": [
+     "roderigo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s016",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "What does Iago call jealousy: \"the green-eyed…\"?",
+  "model": "Monster",
+  "points": [
+   {
+    "label": "Monster",
+    "kw": [
+     "monster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s017",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Streetcar",
+  "q": "What is the name of the DuBois family plantation that Blanche lost?",
+  "model": "Belle Reve",
+  "points": [
+   {
+    "label": "Belle Reve",
+    "kw": [
+     "belle reve"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s018",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Streetcar",
+  "q": "What is the name of Stanley's friend who courts Blanche?",
+  "model": "Mitch (Harold Mitchell)",
+  "points": [
+   {
+    "label": "Mitch",
+    "kw": [
+     "mitch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s019",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Streetcar",
+  "q": "What does Blanche put over the bare light bulb?",
+  "model": "A paper lantern",
+  "points": [
+   {
+    "label": "Paper lantern",
+    "kw": [
+     "lantern"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s020",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "What colour is the light at the end of Daisy's dock?",
+  "model": "Green",
+  "points": [
+   {
+    "label": "Green",
+    "kw": [
+     "green"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s021",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "What is the name of the area of ash between West Egg and New York?",
+  "model": "The valley of ashes",
+  "points": [
+   {
+    "label": "Valley of ashes",
+    "kw": [
+     "valley of ashes",
+     "ashes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s022",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "Who is driving the car that kills Myrtle?",
+  "model": "Daisy Buchanan",
+  "points": [
+   {
+    "label": "Daisy",
+    "kw": [
+     "daisy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s023",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Frankenstein",
+  "q": "Who is the first narrator of Frankenstein, writing letters to his sister?",
+  "model": "Robert Walton",
+  "points": [
+   {
+    "label": "Walton",
+    "kw": [
+     "walton"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s024",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Frankenstein",
+  "q": "What is the subtitle of Frankenstein?",
+  "model": "The Modern Prometheus",
+  "points": [
+   {
+    "label": "Modern Prometheus",
+    "kw": [
+     "prometheus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s025",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Handmaid's Tale",
+  "q": "What is the name of the totalitarian state in The Handmaid's Tale?",
+  "model": "The Republic of Gilead",
+  "points": [
+   {
+    "label": "Gilead",
+    "kw": [
+     "gilead"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s026",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Handmaid's Tale",
+  "q": "What is the narrator's Handmaid name?",
+  "model": "Offred",
+  "points": [
+   {
+    "label": "Offred",
+    "kw": [
+     "offred"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s027",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the term for the tragic hero's fatal flaw?",
+  "model": "Hamartia",
+  "points": [
+   {
+    "label": "Hamartia",
+    "kw": [
+     "hamartia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s028",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the term for the audience's emotional release at the end of a tragedy?",
+  "model": "Catharsis",
+  "points": [
+   {
+    "label": "Catharsis",
+    "kw": [
+     "catharsis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s029",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the term for the tragic hero's excessive pride?",
+  "model": "Hubris",
+  "points": [
+   {
+    "label": "Hubris",
+    "kw": [
+     "hubris"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s030",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the term for the moment of reversal of fortune in a tragedy?",
+  "model": "Peripeteia",
+  "points": [
+   {
+    "label": "Peripeteia",
+    "kw": [
+     "peripeteia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s031",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the term for the moment of recognition when the hero realises the truth?",
+  "model": "Anagnorisis",
+  "points": [
+   {
+    "label": "Anagnorisis",
+    "kw": [
+     "anagnorisis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s032",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "Which Greek philosopher wrote the Poetics, defining tragedy?",
+  "model": "Aristotle",
+  "points": [
+   {
+    "label": "Aristotle",
+    "kw": [
+     "aristotle"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s033",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the term for narration that presents a character's thoughts directly, mixed with the narrator's voice?",
+  "model": "Free indirect discourse (free indirect style)",
+  "points": [
+   {
+    "label": "Free indirect discourse",
+    "kw": [
+     "free indirect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s034",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the term for a story within a story, as in Frankenstein?",
+  "model": "A frame narrative (embedded narrative)",
+  "points": [
+   {
+    "label": "Frame narrative",
+    "kw": [
+     "frame",
+     "embedded",
+     "nested"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s035",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Critical theory",
+  "q": "Which critical approach focuses on class, power and economic structures?",
+  "model": "Marxist criticism",
+  "points": [
+   {
+    "label": "Marxist",
+    "kw": [
+     "marx"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s036",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Critical theory",
+  "q": "Which critical approach examines the representation of women and patriarchy?",
+  "model": "Feminist criticism",
+  "points": [
+   {
+    "label": "Feminist",
+    "kw": [
+     "feminis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s037",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Critical theory",
+  "q": "Which critical approach examines the effects of colonialism and representations of race?",
+  "model": "Postcolonial criticism",
+  "points": [
+   {
+    "label": "Postcolonial",
+    "kw": [
+     "postcolonial",
+     "post-colonial"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s038",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Critical theory",
+  "q": "Which critical approach explores the unconscious mind and repressed desires in texts?",
+  "model": "Psychoanalytic criticism",
+  "points": [
+   {
+    "label": "Psychoanalytic",
+    "kw": [
+     "psychoanaly",
+     "freud"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s039",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Streetcar",
+  "q": "What is the name of the polka tune that plays in Blanche's head?",
+  "model": "The Varsouviana",
+  "points": [
+   {
+    "label": "Varsouviana",
+    "kw": [
+     "varsouviana"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s040",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Gatsby",
+  "q": "What was Gatsby's real name?",
+  "model": "James (Jimmy) Gatz",
+  "points": [
+   {
+    "label": "James Gatz",
+    "kw": [
+     "gatz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s041",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Handmaid's Tale",
+  "q": "What is the final section of The Handmaid's Tale, set at a symposium in 2195, called?",
+  "model": "Historical Notes",
+  "points": [
+   {
+    "label": "Historical Notes",
+    "kw": [
+     "historical notes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m001",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "What reasons does Iago give for hating Othello?",
+  "model": "He resents Cassio being promoted over him, and he suspects Othello slept with his wife Emilia; Coleridge called this \"motive-hunting of a motiveless malignity\".",
+  "points": [
+   {
+    "label": "Cassio's promotion",
+    "kw": [
+     "cassio",
+     "promot",
+     "lieutenant"
+    ]
+   },
+   {
+    "label": "Suspects Othello slept with Emilia / motiveless malignity",
+    "kw": [
+     "emilia",
+     "wife",
+     "motiveless"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m002",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "How is Othello presented in Act 1?",
+  "model": "As a dignified, eloquent and respected general who calmly defends his marriage to the senate, saying \"my parts, my title and my perfect soul shall manifest me rightly\".",
+  "points": [
+   {
+    "label": "Dignified / calm / eloquent",
+    "kw": [
+     "dignif",
+     "calm",
+     "eloquent",
+     "noble",
+     "confident"
+    ]
+   },
+   {
+    "label": "Respected general / defends marriage",
+    "kw": [
+     "general",
+     "respected",
+     "senate",
+     "marriage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m003",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Streetcar",
+  "q": "How is Stanley Kowalski presented when he first appears?",
+  "model": "As a powerful, animalistic and masculine working-class man, carrying a \"red-stained package from a butcher's\", representing the new America.",
+  "points": [
+   {
+    "label": "Animalistic / masculine / powerful",
+    "kw": [
+     "animal",
+     "masculin",
+     "powerful",
+     "brute",
+     "primal"
+    ]
+   },
+   {
+    "label": "Butcher's package / working class / new America",
+    "kw": [
+     "meat",
+     "butcher",
+     "working",
+     "new america",
+     "polish"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m004",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Streetcar",
+  "q": "What does Blanche represent?",
+  "model": "The fading Old South: gentility, illusion and a refined but declining aristocracy that cannot survive in the modern world.",
+  "points": [
+   {
+    "label": "The Old South / declining aristocracy",
+    "kw": [
+     "old south",
+     "aristocra",
+     "southern belle",
+     "past"
+    ]
+   },
+   {
+    "label": "Illusion / fragility",
+    "kw": [
+     "illusion",
+     "fantasy",
+     "fragil",
+     "fading"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m005",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Gatsby",
+  "q": "How does Gatsby try to win back Daisy?",
+  "model": "He becomes rich through bootlegging, buys a mansion opposite her across the bay and throws lavish parties hoping she will attend.",
+  "points": [
+   {
+    "label": "Becomes rich / bootlegging",
+    "kw": [
+     "rich",
+     "wealth",
+     "bootleg"
+    ]
+   },
+   {
+    "label": "Mansion opposite / lavish parties",
+    "kw": [
+     "mansion",
+     "house",
+     "part"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m006",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Frankenstein",
+  "q": "Why does the creature turn against Victor?",
+  "model": "Victor abandons him at birth, and society rejects and attacks him because of his appearance, leaving him lonely and vengeful.",
+  "points": [
+   {
+    "label": "Abandoned by Victor",
+    "kw": [
+     "abandon",
+     "reject"
+    ]
+   },
+   {
+    "label": "Rejected by society / loneliness",
+    "kw": [
+     "society",
+     "lonely",
+     "alone",
+     "appearance",
+     "de lacey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m007",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Handmaid's Tale",
+  "q": "What is the role of the Handmaids in Gilead?",
+  "model": "They are fertile women forced to bear children for the ruling Commanders and their infertile Wives, in a monthly \"Ceremony\".",
+  "points": [
+   {
+    "label": "Bear children for Commanders",
+    "kw": [
+     "children",
+     "bear",
+     "reproduc",
+     "fertile"
+    ]
+   },
+   {
+    "label": "Commanders / Wives / Ceremony",
+    "kw": [
+     "commander",
+     "wife",
+     "wives",
+     "ceremony"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m008",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Terms",
+  "q": "What is a tragic hero, according to Aristotle?",
+  "model": "A noble character of high status with a fatal flaw (hamartia) that causes their downfall, arousing pity and fear in the audience.",
+  "points": [
+   {
+    "label": "Noble / high status",
+    "kw": [
+     "noble",
+     "high status",
+     "status"
+    ]
+   },
+   {
+    "label": "Fatal flaw → downfall",
+    "kw": [
+     "flaw",
+     "hamartia",
+     "downfall"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m009",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Terms",
+  "q": "What is the difference between a first-person and third-person omniscient narrator?",
+  "model": "A first-person narrator is a character telling the story as \"I\", with a limited perspective; a third-person omniscient narrator is outside the story and knows all characters' thoughts.",
+  "points": [
+   {
+    "label": "First person: \"I\", limited view",
+    "kw": [
+     "\"i\"",
+     "limited",
+     "first-person",
+     "first person"
+    ]
+   },
+   {
+    "label": "Omniscient: knows everything / all thoughts",
+    "kw": [
+     "all",
+     "everything",
+     "omniscient"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m010",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "What is the significance of the handkerchief?",
+  "model": "It was Othello's first gift to Desdemona, a symbol of love and fidelity; when Iago plants it on Cassio it becomes false \"proof\" of betrayal.",
+  "points": [
+   {
+    "label": "First gift / symbol of love and fidelity",
+    "kw": [
+     "gift",
+     "love",
+     "fidelity",
+     "token"
+    ]
+   },
+   {
+    "label": "Planted on Cassio as false proof",
+    "kw": [
+     "cassio",
+     "proof",
+     "evidence",
+     "planted"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m011",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "How does Shakespeare present the theme of race in Othello?",
+  "model": "Othello faces racist language from Iago, Roderigo and Brabantio, such as \"an old black ram\"; he is an outsider in Venice, and some critics argue he internalises this prejudice.",
+  "points": [
+   {
+    "label": "Racist language (\"old black ram\")",
+    "kw": [
+     "black ram",
+     "racis",
+     "thick-lips",
+     "barbary",
+     "moor"
+    ]
+   },
+   {
+    "label": "Outsider / internalised prejudice",
+    "kw": [
+     "outsider",
+     "other",
+     "internal",
+     "insecur"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m012",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "How is Emilia presented by the end of the play?",
+  "model": "She changes from obedient wife to a brave truth-teller who exposes Iago's villainy, defying him and being killed for it; she also speaks out about men's treatment of women.",
+  "points": [
+   {
+    "label": "Exposes Iago / truth",
+    "kw": [
+     "expose",
+     "truth",
+     "reveal"
+    ]
+   },
+   {
+    "label": "Defies husband / killed / speaks for women",
+    "kw": [
+     "defi",
+     "killed",
+     "women",
+     "husbands"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m013",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Streetcar",
+  "q": "What is the significance of the poker night scene (Scene 3)?",
+  "model": "It shows Stanley's violent dominance: he hits Stella and throws the radio out of the window, yet Stella returns to him, revealing their sexual bond and the power he holds.",
+  "points": [
+   {
+    "label": "Stanley's violence: hits Stella / radio",
+    "kw": [
+     "hit",
+     "violence",
+     "radio",
+     "violent"
+    ]
+   },
+   {
+    "label": "Stella returns / sexual bond / power",
+    "kw": [
+     "return",
+     "stella",
+     "sexual",
+     "power"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m014",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Streetcar",
+  "q": "Why is light important in A Streetcar Named Desire?",
+  "model": "Blanche avoids bright light because it would reveal her age and past; light symbolises truth, while the paper lantern represents her illusions.",
+  "points": [
+   {
+    "label": "Avoids light / hides age and past",
+    "kw": [
+     "avoid",
+     "age",
+     "hide",
+     "past"
+    ]
+   },
+   {
+    "label": "Light = truth, lantern = illusion",
+    "kw": [
+     "truth",
+     "illusion",
+     "lantern"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m015",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "What does the green light symbolise?",
+  "model": "Gatsby's hopes and dreams, especially his longing for Daisy, and more broadly the unattainable American Dream.",
+  "points": [
+   {
+    "label": "Gatsby's hope / longing for Daisy",
+    "kw": [
+     "hope",
+     "dream",
+     "longing",
+     "daisy",
+     "desire"
+    ]
+   },
+   {
+    "label": "The unattainable American Dream",
+    "kw": [
+     "american dream",
+     "unattainable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m016",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "How does Fitzgerald present the Buchanans?",
+  "model": "As wealthy, careless \"old money\" who \"smashed up things and creatures and then retreated back into their money\", leaving others to clean up their mess.",
+  "points": [
+   {
+    "label": "Old money / wealthy",
+    "kw": [
+     "old money",
+     "wealth",
+     "rich"
+    ]
+   },
+   {
+    "label": "Careless: \"smashed up things\"",
+    "kw": [
+     "careless",
+     "smashed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m017",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Frankenstein",
+  "q": "How does Shelley use the setting of the Arctic?",
+  "model": "The frozen, isolated Arctic frames the novel, reflecting Victor's and Walton's dangerous ambition and the isolation that obsession causes; it is sublime and deadly.",
+  "points": [
+   {
+    "label": "Frame / isolation",
+    "kw": [
+     "frame",
+     "isolat",
+     "alone"
+    ]
+   },
+   {
+    "label": "Ambition / sublime / danger",
+    "kw": [
+     "ambition",
+     "sublime",
+     "danger",
+     "obsess"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m018",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Handmaid's Tale",
+  "q": "How does Atwood use Offred's narration?",
+  "model": "Offred narrates in a fragmented, non-linear way with flashbacks, admitting she reconstructs events; this makes her an unreliable but intimate witness to Gilead.",
+  "points": [
+   {
+    "label": "Fragmented / flashbacks / non-linear",
+    "kw": [
+     "fragment",
+     "flashback",
+     "non-linear",
+     "nonlinear"
+    ]
+   },
+   {
+    "label": "Unreliable / reconstructs",
+    "kw": [
+     "unreliable",
+     "reconstruct",
+     "memory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m019",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Critical theory",
+  "q": "How might a Marxist critic read The Great Gatsby?",
+  "model": "As a critique of capitalism and class: old money excludes new money, the poor in the valley of ashes are exploited, and wealth corrupts the American Dream.",
+  "points": [
+   {
+    "label": "Class divisions: old vs new money",
+    "kw": [
+     "old money",
+     "new money",
+     "class"
+    ]
+   },
+   {
+    "label": "Exploitation / corruption of the Dream",
+    "kw": [
+     "exploit",
+     "valley of ashes",
+     "corrupt",
+     "capitalis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m020",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Terms",
+  "q": "What is the difference between tragedy and comedy in their structure?",
+  "model": "Tragedy moves towards the downfall and death of the protagonist; comedy moves from disorder to harmony, usually ending in marriage or reconciliation.",
+  "points": [
+   {
+    "label": "Tragedy: downfall / death",
+    "kw": [
+     "downfall",
+     "death",
+     "die"
+    ]
+   },
+   {
+    "label": "Comedy: order restored / marriage",
+    "kw": [
+     "marriage",
+     "harmony",
+     "happy",
+     "reconcil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m021",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Othello",
+  "q": "How does Iago use language to manipulate Othello?",
+  "model": "He uses insinuation, hesitation and repetition, e.g. echoing \"Honest?\" and \"Think, my lord?\", planting suspicion while appearing reluctant and loyal (\"honest Iago\").",
+  "points": [
+   {
+    "label": "Insinuation / hesitation / echoing",
+    "kw": [
+     "insinuat",
+     "hesitat",
+     "echo",
+     "repeat",
+     "question"
+    ]
+   },
+   {
+    "label": "Appears reluctant / loyal: \"honest Iago\"",
+    "kw": [
+     "honest",
+     "loyal",
+     "reluctant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m022",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Othello",
+  "q": "How does Othello's language change as he falls under Iago's influence?",
+  "model": "His elegant, poetic verse (\"Othello music\") breaks down into fragmented prose and crude animal imagery like \"Goats and monkeys!\", showing his loss of control.",
+  "points": [
+   {
+    "label": "Elegant verse → fragmented prose",
+    "kw": [
+     "verse",
+     "prose",
+     "fragment",
+     "break"
+    ]
+   },
+   {
+    "label": "Animal imagery / loss of control",
+    "kw": [
+     "goats",
+     "monkeys",
+     "animal",
+     "control"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m023",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Streetcar",
+  "q": "How does Williams use expressionist techniques?",
+  "model": "Non-realistic devices such as the Varsouviana polka, the \"blue piano\" and distorted shadows externalise Blanche's mental state and the play's mood.",
+  "points": [
+   {
+    "label": "Varsouviana / blue piano / shadows",
+    "kw": [
+     "varsouviana",
+     "blue piano",
+     "shadow",
+     "music"
+    ]
+   },
+   {
+    "label": "Show Blanche's inner mind",
+    "kw": [
+     "mind",
+     "mental",
+     "inner",
+     "psycholog"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m024",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Gatsby",
+  "q": "How reliable is Nick as a narrator?",
+  "model": "He claims to be \"inclined to reserve all judgements\", yet he judges others, admires Gatsby and is involved in events, so his account is selective and biased.",
+  "points": [
+   {
+    "label": "Claims to reserve judgement",
+    "kw": [
+     "reserve",
+     "judgement",
+     "judgment"
+    ]
+   },
+   {
+    "label": "But biased / involved / admires Gatsby",
+    "kw": [
+     "bias",
+     "involved",
+     "admire",
+     "selective",
+     "unreliable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m025",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Frankenstein",
+  "q": "How does Shelley explore the theme of responsibility?",
+  "model": "Victor fails to take responsibility for his creation, abandoning it; the creature asks for a companion, and Victor's refusals lead to the deaths of those he loves.",
+  "points": [
+   {
+    "label": "Victor abandons his creation",
+    "kw": [
+     "abandon",
+     "responsib"
+    ]
+   },
+   {
+    "label": "Consequences: deaths of loved ones",
+    "kw": [
+     "death",
+     "william",
+     "elizabeth",
+     "clerval",
+     "justine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m026",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Handmaid's Tale",
+  "q": "What is the function of the \"Historical Notes\"?",
+  "model": "They distance the reader from Offred's story, show Gilead has ended, and satirise academics who treat her suffering lightly, raising questions about how history is told.",
+  "points": [
+   {
+    "label": "Gilead has ended / distance",
+    "kw": [
+     "ended",
+     "fallen",
+     "distance",
+     "future"
+    ]
+   },
+   {
+    "label": "Satire of academics / how history is told",
+    "kw": [
+     "academic",
+     "pieixoto",
+     "satir",
+     "history"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m027",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Critical theory",
+  "q": "How might a feminist critic read Othello?",
+  "model": "They would focus on how Desdemona, Emilia and Bianca are controlled and judged by men, how women are seen as possessions, and Emilia's speech on gender double standards.",
+  "points": [
+   {
+    "label": "Women controlled / possessions",
+    "kw": [
+     "possess",
+     "control",
+     "property",
+     "patriarch"
+    ]
+   },
+   {
+    "label": "Desdemona / Emilia / Bianca examples",
+    "kw": [
+     "desdemona",
+     "emilia",
+     "bianca"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m028",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is the difference between Shakespeare's use of blank verse and prose?",
+  "model": "Blank verse (unrhymed iambic pentameter) is usually used by high-status characters and for serious moments; prose is used by lower-status characters, for comedy or to show madness.",
+  "points": [
+   {
+    "label": "Blank verse: high status / serious",
+    "kw": [
+     "high status",
+     "noble",
+     "serious",
+     "status"
+    ]
+   },
+   {
+    "label": "Prose: low status / comedy / madness",
+    "kw": [
+     "low",
+     "comedy",
+     "madness",
+     "common"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m029",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Gatsby",
+  "q": "How does Fitzgerald use the eyes of Doctor T. J. Eckleburg?",
+  "model": "The faded billboard eyes watch over the valley of ashes, suggesting a godless world where moral judgement is absent; Wilson mistakes them for the eyes of God.",
+  "points": [
+   {
+    "label": "Billboard over the valley of ashes",
+    "kw": [
+     "billboard",
+     "valley",
+     "advert"
+    ]
+   },
+   {
+    "label": "Absent God / moral judgement / Wilson",
+    "kw": [
+     "god",
+     "moral",
+     "wilson",
+     "watch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m030",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Streetcar",
+  "q": "What is the significance of the play's ending?",
+  "model": "Blanche is taken to a mental asylum, depending \"on the kindness of strangers\", while Stanley triumphs and life continues; it suggests the brutal new world defeats fragile illusion.",
+  "points": [
+   {
+    "label": "Blanche taken to asylum / \"kindness of strangers\"",
+    "kw": [
+     "asylum",
+     "institution",
+     "kindness of strangers",
+     "doctor"
+    ]
+   },
+   {
+    "label": "Stanley triumphs / Old South defeated",
+    "kw": [
+     "stanley",
+     "triumph",
+     "win",
+     "defeat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l001",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "Explain how Iago is presented as a villain in Act 1.",
+  "model": "Iago reveals his hatred of Othello immediately, saying \"I am not what I am\", which shows his deception. He manipulates Roderigo for money. He uses crude, racist animal imagery to wake Brabantio, such as \"an old black ram is tupping your white ewe\". In his soliloquy he plans to destroy Othello and Cassio. His soliloquies let the audience share his plans, creating dramatic irony.",
+  "points": [
+   {
+    "label": "\"I am not what I am\" / deception",
+    "kw": [
+     "not what i am",
+     "deceiv",
+     "decept"
+    ]
+   },
+   {
+    "label": "Manipulates Roderigo for money",
+    "kw": [
+     "roderigo",
+     "money",
+     "purse"
+    ]
+   },
+   {
+    "label": "Racist animal imagery to Brabantio",
+    "kw": [
+     "black ram",
+     "brabantio",
+     "animal",
+     "racis"
+    ]
+   },
+   {
+    "label": "Plans to destroy Othello and Cassio",
+    "kw": [
+     "plan",
+     "cassio",
+     "plot"
+    ]
+   },
+   {
+    "label": "Soliloquies / dramatic irony",
+    "kw": [
+     "soliloqu",
+     "dramatic irony",
+     "audience"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l002",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Streetcar",
+  "q": "Explain how Williams presents the conflict between Blanche and Stanley.",
+  "model": "Blanche and Stanley represent opposing worlds: the refined Old South against the brutal, modern, working-class America. Stanley sees through Blanche's pretensions and investigates her past. Blanche insults him as \"common\" and \"ape-like\". Their conflict escalates as Stanley destroys her relationship with Mitch. It climaxes when Stanley rapes Blanche, leading to her breakdown.",
+  "points": [
+   {
+    "label": "Old South vs modern America",
+    "kw": [
+     "old south",
+     "modern",
+     "new america"
+    ]
+   },
+   {
+    "label": "Stanley exposes her past",
+    "kw": [
+     "past",
+     "expose",
+     "investigat",
+     "laurel"
+    ]
+   },
+   {
+    "label": "Blanche calls him \"common\" / \"ape-like\"",
+    "kw": [
+     "common",
+     "ape",
+     "animal"
+    ]
+   },
+   {
+    "label": "Destroys her chance with Mitch",
+    "kw": [
+     "mitch"
+    ]
+   },
+   {
+    "label": "Rape and breakdown",
+    "kw": [
+     "rape",
+     "breakdown",
+     "asylum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l003",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Gatsby",
+  "q": "Explain how Fitzgerald presents Gatsby's parties.",
+  "model": "Gatsby's parties are lavish and extravagant, with orchestras, champagne and crowds of uninvited guests. They reflect the excess of the Jazz Age in the 1920s. Guests gossip about Gatsby but do not know him, showing the shallowness of society. Gatsby holds the parties hoping Daisy will come, revealing his loneliness. After his death almost no one attends his funeral, exposing the emptiness of these relationships.",
+  "points": [
+   {
+    "label": "Lavish / extravagant",
+    "kw": [
+     "lavish",
+     "extravag",
+     "excess",
+     "champagne",
+     "orchestra"
+    ]
+   },
+   {
+    "label": "Jazz Age excess / 1920s",
+    "kw": [
+     "jazz",
+     "1920"
+    ]
+   },
+   {
+    "label": "Guests gossip, don't know him / shallow",
+    "kw": [
+     "gossip",
+     "shallow",
+     "rumour",
+     "rumor"
+    ]
+   },
+   {
+    "label": "Held for Daisy / loneliness",
+    "kw": [
+     "daisy",
+     "lonel"
+    ]
+   },
+   {
+    "label": "No one at his funeral",
+    "kw": [
+     "funeral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l004",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Frankenstein",
+  "q": "Explain how Shelley presents Victor Frankenstein's ambition.",
+  "model": "Victor is driven by a desire to discover \"the secret of life\" and to be admired as a creator. He works obsessively, isolating himself from family and neglecting his health. When the creature comes to life, he is horrified and abandons it. His ambition leads to the deaths of William, Justine, Clerval and Elizabeth. He warns Walton to avoid ambition, presenting it as dangerous.",
+  "points": [
+   {
+    "label": "Desire to discover the secret of life",
+    "kw": [
+     "secret of life",
+     "discover",
+     "creat"
+    ]
+   },
+   {
+    "label": "Obsessive / isolation",
+    "kw": [
+     "obsess",
+     "isolat",
+     "neglect"
+    ]
+   },
+   {
+    "label": "Horrified, abandons the creature",
+    "kw": [
+     "horrif",
+     "abandon",
+     "disgust"
+    ]
+   },
+   {
+    "label": "Leads to deaths of loved ones",
+    "kw": [
+     "william",
+     "justine",
+     "clerval",
+     "elizabeth",
+     "death"
+    ]
+   },
+   {
+    "label": "Warning to Walton",
+    "kw": [
+     "walton",
+     "warn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l005",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Handmaid's Tale",
+  "q": "Explain how Atwood presents the control of women in Gilead.",
+  "model": "Women in Gilead are divided into strict roles, such as Wives, Handmaids and Marthas, each with a colour-coded uniform. Handmaids are forbidden to read, write or own property. Their names are taken away, so Offred is named \"of Fred\". Their bodies are controlled through the Ceremony and constant surveillance by the Eyes. The Aunts use religious language and violence, such as Salvagings, to enforce obedience.",
+  "points": [
+   {
+    "label": "Rigid roles / colour-coded uniforms",
+    "kw": [
+     "wives",
+     "marthas",
+     "uniform",
+     "red",
+     "colour"
+    ]
+   },
+   {
+    "label": "Forbidden to read / write / property",
+    "kw": [
+     "read",
+     "write",
+     "property"
+    ]
+   },
+   {
+    "label": "Names removed: \"of Fred\"",
+    "kw": [
+     "of fred",
+     "name"
+    ]
+   },
+   {
+    "label": "Ceremony / surveillance by the Eyes",
+    "kw": [
+     "ceremony",
+     "eyes",
+     "surveillance"
+    ]
+   },
+   {
+    "label": "Aunts / religion / Salvagings",
+    "kw": [
+     "aunt",
+     "salvaging",
+     "religio",
+     "bible"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l006",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "Explain how Shakespeare presents jealousy in Othello.",
+  "model": "Iago warns Othello to \"beware, my lord, of jealousy; it is the green-eyed monster\", while deliberately provoking it. Othello's jealousy grows from small suspicions, fed by the handkerchief and overheard conversations. Jealousy transforms his noble language into chaotic outbursts. It destroys his judgement and leads him to murder Desdemona. Iago himself is also jealous of Cassio's promotion, showing jealousy drives the tragedy.",
+  "points": [
+   {
+    "label": "\"Green-eyed monster\"",
+    "kw": [
+     "green-eyed",
+     "green eyed",
+     "monster"
+    ]
+   },
+   {
+    "label": "Grows from suspicion / handkerchief",
+    "kw": [
+     "suspicion",
+     "handkerchief",
+     "evidence"
+    ]
+   },
+   {
+    "label": "Language breaks down",
+    "kw": [
+     "language",
+     "prose",
+     "fragment",
+     "outburst"
+    ]
+   },
+   {
+    "label": "Leads to Desdemona's murder",
+    "kw": [
+     "murder",
+     "kill",
+     "desdemona"
+    ]
+   },
+   {
+    "label": "Iago's own jealousy of Cassio",
+    "kw": [
+     "cassio",
+     "promot",
+     "iago"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l007",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Streetcar",
+  "q": "Explain how Williams presents desire and death in the play.",
+  "model": "The streetcars named \"Desire\" and \"Cemeteries\" take Blanche to Elysian Fields, linking desire and death from the start. Blanche's desire led to scandal after her young husband's suicide. She calls \"the opposite\" of death \"desire\". Her desire for comfort with Mitch and for youth is destroyed. Stanley's brutal desire ends in rape, leading to Blanche's mental collapse.",
+  "points": [
+   {
+    "label": "Streetcars \"Desire\" and \"Cemeteries\" / Elysian Fields",
+    "kw": [
+     "cemeteries",
+     "elysian"
+    ]
+   },
+   {
+    "label": "Husband's suicide / past scandal",
+    "kw": [
+     "husband",
+     "suicide",
+     "allan",
+     "scandal"
+    ]
+   },
+   {
+    "label": "\"The opposite is desire\"",
+    "kw": [
+     "opposite"
+    ]
+   },
+   {
+    "label": "Desire for Mitch / youth destroyed",
+    "kw": [
+     "mitch",
+     "youth",
+     "young"
+    ]
+   },
+   {
+    "label": "Stanley's desire / rape / collapse",
+    "kw": [
+     "rape",
+     "collapse",
+     "stanley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l008",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "Explain how Fitzgerald presents the American Dream in The Great Gatsby.",
+  "model": "The American Dream is the idea that anyone can achieve success through hard work. Gatsby rises from poverty as James Gatz to great wealth, seeming to embody it. However, his wealth comes from crime, such as bootlegging, suggesting the dream is corrupt. Old money like Tom and Daisy never accepts him, showing class barriers. His death and the image of boats \"borne back ceaselessly into the past\" show the dream is unattainable.",
+  "points": [
+   {
+    "label": "Success through hard work",
+    "kw": [
+     "hard work",
+     "anyone",
+     "success"
+    ]
+   },
+   {
+    "label": "Gatsby rises from poverty (James Gatz)",
+    "kw": [
+     "gatz",
+     "poverty",
+     "self-made"
+    ]
+   },
+   {
+    "label": "Wealth from crime / corrupt",
+    "kw": [
+     "crime",
+     "bootleg",
+     "corrupt"
+    ]
+   },
+   {
+    "label": "Old money excludes him",
+    "kw": [
+     "old money",
+     "class",
+     "tom"
+    ]
+   },
+   {
+    "label": "Unattainable: \"borne back ceaselessly into the past\"",
+    "kw": [
+     "borne back",
+     "past",
+     "unattainable",
+     "death"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l009",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Frankenstein",
+  "q": "Explain how Shelley presents the creature as sympathetic.",
+  "model": "The creature narrates his own story in eloquent language, which encourages sympathy. He begins as innocent and benevolent, helping the De Lacey family by collecting firewood. He is rejected and attacked purely because of his appearance. His loneliness leads him to ask Victor for a companion. He says \"I was benevolent and good; misery made me a fiend\", suggesting society caused his violence.",
+  "points": [
+   {
+    "label": "Narrates his own story eloquently",
+    "kw": [
+     "narrat",
+     "eloquent",
+     "voice"
+    ]
+   },
+   {
+    "label": "Innocent / benevolent at first",
+    "kw": [
+     "innocent",
+     "benevolent",
+     "good"
+    ]
+   },
+   {
+    "label": "Helps the De Laceys",
+    "kw": [
+     "de lacey",
+     "firewood",
+     "help"
+    ]
+   },
+   {
+    "label": "Rejected for his appearance",
+    "kw": [
+     "appearance",
+     "reject",
+     "attack"
+    ]
+   },
+   {
+    "label": "\"Misery made me a fiend\"",
+    "kw": [
+     "misery",
+     "fiend"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l010",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Handmaid's Tale",
+  "q": "Explain how Atwood uses flashbacks in The Handmaid's Tale.",
+  "model": "Offred's narrative moves between the present in Gilead and flashbacks to her life before. Memories of her husband Luke and her daughter show what she has lost. Flashbacks of her mother and her friend Moira contrast with Gilead's repression of women. Memories of the Red Centre show how Handmaids were trained. The flashbacks show how freedoms were gradually taken away, warning readers it could happen to them.",
+  "points": [
+   {
+    "label": "Moves between present and past",
+    "kw": [
+     "present",
+     "past",
+     "before"
+    ]
+   },
+   {
+    "label": "Luke and her daughter",
+    "kw": [
+     "luke",
+     "daughter"
+    ]
+   },
+   {
+    "label": "Her mother / Moira",
+    "kw": [
+     "mother",
+     "moira"
+    ]
+   },
+   {
+    "label": "Red Centre training",
+    "kw": [
+     "red centre",
+     "red center",
+     "aunt lydia"
+    ]
+   },
+   {
+    "label": "Gradual loss of freedoms / warning",
+    "kw": [
+     "gradual",
+     "freedom",
+     "warn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l011",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Othello",
+  "q": "\"Othello is a play about the destructive power of the outsider's insecurity.\" Discuss.",
+  "model": "Othello is an outsider in Venice because of his race, age and background, and Iago exploits his insecurity, making him doubt that Desdemona could love him. Othello says \"Haply, for I am black\", suggesting he has internalised racist views. However, Iago's manipulation and malice are arguably more destructive than Othello's insecurity. A feminist reading would focus instead on the destruction of innocent women. A balanced view sees insecurity as the weakness that Iago's evil exploits.",
+  "points": [
+   {
+    "label": "Outsider: race / age / background",
+    "kw": [
+     "outsider",
+     "race",
+     "age",
+     "black"
+    ]
+   },
+   {
+    "label": "\"Haply, for I am black\" / internalised",
+    "kw": [
+     "haply",
+     "internalis",
+     "insecur"
+    ]
+   },
+   {
+    "label": "Iago's manipulation as the main cause",
+    "kw": [
+     "iago",
+     "manipulat",
+     "malice"
+    ]
+   },
+   {
+    "label": "Alternative reading (feminist / women)",
+    "kw": [
+     "feminis",
+     "women",
+     "desdemona",
+     "emilia"
+    ]
+   },
+   {
+    "label": "Balanced conclusion",
+    "kw": [
+     "however",
+     "balanced",
+     "conclusion",
+     "ultimately"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l012",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Streetcar",
+  "q": "\"Blanche is the cause of her own downfall.\" How far do you agree?",
+  "model": "Blanche's lies, pretensions and drinking make her vulnerable and lose her Mitch's trust. Her past, including her affair with a young student, gets her expelled from Laurel. However, Stanley actively destroys her by exposing her past and raping her. Society's treatment of women and the loss of the Old South also leave her with few options. So she contributes to her downfall, but Stanley and social forces are more responsible.",
+  "points": [
+   {
+    "label": "Her lies / drinking / pretensions",
+    "kw": [
+     "lie",
+     "lying",
+     "drink",
+     "pretens",
+     "illusion"
+    ]
+   },
+   {
+    "label": "Her past: Laurel / student",
+    "kw": [
+     "laurel",
+     "student",
+     "past",
+     "hotel flamingo"
+    ]
+   },
+   {
+    "label": "Stanley destroys her",
+    "kw": [
+     "stanley",
+     "rape",
+     "expose"
+    ]
+   },
+   {
+    "label": "Society / gender / Old South",
+    "kw": [
+     "society",
+     "women",
+     "old south",
+     "gender"
+    ]
+   },
+   {
+    "label": "Judgement on how far",
+    "kw": [
+     "however",
+     "conclusion",
+     "extent",
+     "responsib"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l013",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Gatsby",
+  "q": "\"Gatsby is a romantic hero.\" How far do you agree?",
+  "model": "Nick calls Gatsby \"great\" and admires his \"extraordinary gift for hope\", presenting him romantically. His devotion to Daisy over five years seems romantic and idealistic. However, he is a criminal who made his fortune through bootlegging. His love is arguably for an idealised Daisy and the status she represents, not the real woman. So he is a tragic, flawed figure rather than a simple romantic hero.",
+  "points": [
+   {
+    "label": "\"Gift for hope\" / Nick's admiration",
+    "kw": [
+     "gift for hope",
+     "hope",
+     "admir",
+     "great"
+    ]
+   },
+   {
+    "label": "Devotion to Daisy",
+    "kw": [
+     "devot",
+     "daisy",
+     "loyal"
+    ]
+   },
+   {
+    "label": "Criminal / bootlegging",
+    "kw": [
+     "crime",
+     "criminal",
+     "bootleg"
+    ]
+   },
+   {
+    "label": "Loves an idealised Daisy / status",
+    "kw": [
+     "ideal",
+     "status",
+     "illusion",
+     "dream"
+    ]
+   },
+   {
+    "label": "Judgement: tragic / flawed",
+    "kw": [
+     "tragic",
+     "flawed",
+     "however",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l014",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Frankenstein",
+  "q": "\"Victor, not the creature, is the true monster.\" How far do you agree?",
+  "model": "Victor creates life without considering the consequences, then abandons his creation. He lets Justine be executed for William's murder rather than tell the truth. However, the creature does commit murders, including strangling William and Elizabeth. The creature says he became evil because he was rejected, suggesting Victor is ultimately responsible. A balanced view sees both as monstrous, linked by revenge and isolation.",
+  "points": [
+   {
+    "label": "Victor creates then abandons",
+    "kw": [
+     "abandon",
+     "consequence",
+     "creat"
+    ]
+   },
+   {
+    "label": "Lets Justine die",
+    "kw": [
+     "justine"
+    ]
+   },
+   {
+    "label": "Creature commits murders",
+    "kw": [
+     "murder",
+     "william",
+     "elizabeth",
+     "strangl"
+    ]
+   },
+   {
+    "label": "Creature made evil by rejection",
+    "kw": [
+     "reject",
+     "misery",
+     "fiend"
+    ]
+   },
+   {
+    "label": "Both monstrous / balanced judgement",
+    "kw": [
+     "both",
+     "balanced",
+     "however",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l015",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Handmaid's Tale",
+  "q": "How far is The Handmaid's Tale a warning about the present rather than a prediction of the future?",
+  "model": "Atwood said she included nothing that had not already happened somewhere in history. Gilead draws on Puritan New England, totalitarian regimes and 1980s American religious conservatism. The gradual loss of women's rights, such as bank accounts being frozen, warns how quickly freedoms can be removed. The \"Historical Notes\" show that Gilead ends, which suggests it is not an inevitable future. So it works more as a warning about present dangers than as a prediction.",
+  "points": [
+   {
+    "label": "Nothing that hadn't already happened",
+    "kw": [
+     "already happened",
+     "history",
+     "real events"
+    ]
+   },
+   {
+    "label": "Puritans / totalitarianism / 1980s religious right",
+    "kw": [
+     "puritan",
+     "totalitarian",
+     "1980",
+     "religious right",
+     "conservat"
+    ]
+   },
+   {
+    "label": "Gradual loss of rights: bank accounts frozen",
+    "kw": [
+     "bank",
+     "gradual",
+     "rights"
+    ]
+   },
+   {
+    "label": "Historical Notes: Gilead ends",
+    "kw": [
+     "historical notes",
+     "ends",
+     "fell"
+    ]
+   },
+   {
+    "label": "Warning rather than prediction / judgement",
+    "kw": [
+     "warning",
+     "warn",
+     "conclusion",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l016",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Critical theory",
+  "q": "Explain how different critical approaches can change the interpretation of a text.",
+  "model": "A Marxist reading focuses on class, power and money, for example the exploitation of workers in The Great Gatsby. A feminist reading examines how women are represented and controlled, as in Othello or The Handmaid's Tale. A postcolonial reading considers race and empire, such as the presentation of Othello as \"the Moor\". A psychoanalytic reading looks at repressed desires and the unconscious, for example Blanche's trauma. Using several approaches shows texts can have multiple valid meanings.",
+  "points": [
+   {
+    "label": "Marxist: class / money",
+    "kw": [
+     "marx"
+    ]
+   },
+   {
+    "label": "Feminist: women / patriarchy",
+    "kw": [
+     "feminis"
+    ]
+   },
+   {
+    "label": "Postcolonial: race / empire",
+    "kw": [
+     "postcolonial",
+     "post-colonial",
+     "empire"
+    ]
+   },
+   {
+    "label": "Psychoanalytic: unconscious / desire",
+    "kw": [
+     "psychoanaly",
+     "unconscious",
+     "freud"
+    ]
+   },
+   {
+    "label": "Multiple valid meanings",
+    "kw": [
+     "multiple",
+     "different meanings",
+     "plural",
+     "several"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l017",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Terms",
+  "q": "Explain the conventions of tragedy, with examples.",
+  "model": "A tragedy centres on a tragic hero of high status, such as Othello, a respected general. The hero has a fatal flaw, or hamartia, such as Othello's jealousy. A reversal of fortune (peripeteia) leads to their downfall. The hero often experiences a moment of recognition (anagnorisis), as when Othello realises Desdemona was innocent. The ending arouses pity and fear, leading to catharsis for the audience.",
+  "points": [
+   {
+    "label": "Tragic hero of high status",
+    "kw": [
+     "high status",
+     "noble",
+     "hero"
+    ]
+   },
+   {
+    "label": "Hamartia / fatal flaw",
+    "kw": [
+     "hamartia",
+     "flaw"
+    ]
+   },
+   {
+    "label": "Peripeteia / reversal",
+    "kw": [
+     "peripeteia",
+     "reversal"
+    ]
+   },
+   {
+    "label": "Anagnorisis / recognition",
+    "kw": [
+     "anagnorisis",
+     "recognition",
+     "realis"
+    ]
+   },
+   {
+    "label": "Catharsis / pity and fear",
+    "kw": [
+     "catharsis",
+     "pity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l018",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "Explain how Desdemona is presented in Othello.",
+  "model": "Desdemona is presented as brave and independent at first, defying her father to marry Othello and defending her choice before the senate. She is loyal and loving, describing her \"divided duty\". She innocently pleads for Cassio, which Iago uses against her. She remains faithful even as Othello abuses her. Her final words protect Othello, showing her goodness and making her death tragic.",
+  "points": [
+   {
+    "label": "Brave / defies her father",
+    "kw": [
+     "defi",
+     "father",
+     "brabantio",
+     "brave",
+     "independent"
+    ]
+   },
+   {
+    "label": "\"Divided duty\" / loyal",
+    "kw": [
+     "divided duty",
+     "loyal"
+    ]
+   },
+   {
+    "label": "Pleads for Cassio",
+    "kw": [
+     "cassio",
+     "plead"
+    ]
+   },
+   {
+    "label": "Faithful despite abuse",
+    "kw": [
+     "faithful",
+     "abuse",
+     "innocent"
+    ]
+   },
+   {
+    "label": "Final words protect Othello / tragic death",
+    "kw": [
+     "final",
+     "protect",
+     "tragic",
+     "death"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l019",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "Explain how Fitzgerald uses settings in The Great Gatsby.",
+  "model": "West Egg represents new money, where Gatsby's gaudy mansion stands. East Egg represents old money and the established elite, where the Buchanans live. The valley of ashes, between them and New York, shows the poverty and moral decay created by wealth. New York City is a place of freedom and excess, where Tom keeps his affair with Myrtle. These contrasting settings highlight class divisions in 1920s America.",
+  "points": [
+   {
+    "label": "West Egg: new money",
+    "kw": [
+     "west egg",
+     "new money"
+    ]
+   },
+   {
+    "label": "East Egg: old money",
+    "kw": [
+     "east egg",
+     "old money"
+    ]
+   },
+   {
+    "label": "Valley of ashes: poverty / decay",
+    "kw": [
+     "valley of ashes",
+     "poverty",
+     "decay"
+    ]
+   },
+   {
+    "label": "New York: excess / affair",
+    "kw": [
+     "new york",
+     "myrtle",
+     "affair"
+    ]
+   },
+   {
+    "label": "Class divisions",
+    "kw": [
+     "class"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-l020",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Streetcar",
+  "q": "Explain how Williams uses symbolism in A Streetcar Named Desire.",
+  "model": "Blanche's constant bathing symbolises her attempt to wash away her past. The paper lantern represents her illusions and fear of truth. The Varsouviana polka signals her guilt over her husband's suicide. Stanley's meat symbolises his primal masculinity. The name \"Belle Reve\", meaning \"beautiful dream\", represents the lost world of the Old South.",
+  "points": [
+   {
+    "label": "Bathing: cleansing her past",
+    "kw": [
+     "bath",
+     "wash"
+    ]
+   },
+   {
+    "label": "Paper lantern: illusion",
+    "kw": [
+     "lantern"
+    ]
+   },
+   {
+    "label": "Varsouviana: guilt",
+    "kw": [
+     "varsouviana",
+     "polka"
+    ]
+   },
+   {
+    "label": "Meat: primal masculinity",
+    "kw": [
+     "meat"
+    ]
+   },
+   {
+    "label": "Belle Reve: lost dream of the Old South",
+    "kw": [
+     "belle reve",
+     "beautiful dream"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s042",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Othello",
+  "q": "Who is Desdemona's father?",
+  "model": "Brabantio",
+  "points": [
+   {
+    "label": "Brabantio",
+    "kw": [
+     "brabantio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s043",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Othello",
+  "q": "Who does Othello promote to lieutenant instead of Iago?",
+  "model": "Michael Cassio",
+  "points": [
+   {
+    "label": "Cassio",
+    "kw": [
+     "cassio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s044",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Gatsby",
+  "q": "What is the name of Tom Buchanan's mistress?",
+  "model": "Myrtle Wilson",
+  "points": [
+   {
+    "label": "Myrtle",
+    "kw": [
+     "myrtle"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s045",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Frankenstein",
+  "q": "Which family does the creature secretly observe and learn language from?",
+  "model": "The De Lacey family",
+  "points": [
+   {
+    "label": "De Lacey",
+    "kw": [
+     "de lacey",
+     "delacey"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-s046",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Handmaid's Tale",
+  "q": "Who is the head of the household Offred serves?",
+  "model": "The Commander (Fred Waterford)",
+  "points": [
+   {
+    "label": "The Commander",
+    "kw": [
+     "commander",
+     "fred"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m031",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Gatsby",
+  "q": "What happens to Gatsby at the end of the novel?",
+  "model": "George Wilson, believing Gatsby killed Myrtle, shoots him in his pool and then kills himself; almost no one attends Gatsby's funeral.",
+  "points": [
+   {
+    "label": "Shot by Wilson in his pool",
+    "kw": [
+     "wilson",
+     "shot",
+     "pool"
+    ]
+   },
+   {
+    "label": "Few at the funeral",
+    "kw": [
+     "funeral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m032",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Frankenstein",
+  "q": "What does the creature ask Victor to make for him and why?",
+  "model": "A female companion, because he is lonely and rejected by humanity; he promises to leave for South America with her.",
+  "points": [
+   {
+    "label": "A female companion",
+    "kw": [
+     "female",
+     "companion",
+     "mate",
+     "wife"
+    ]
+   },
+   {
+    "label": "Because he is lonely / rejected",
+    "kw": [
+     "lonel",
+     "alone",
+     "reject"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m033",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Handmaid's Tale",
+  "q": "Who is Moira and what does she represent?",
+  "model": "Offred's rebellious friend who escapes the Red Centre; she represents resistance, though she is later found working at Jezebel's.",
+  "points": [
+   {
+    "label": "Offred's rebellious friend",
+    "kw": [
+     "friend",
+     "rebel"
+    ]
+   },
+   {
+    "label": "Resistance / escapes / Jezebel's",
+    "kw": [
+     "resist",
+     "escape",
+     "jezebel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "englit-alevel-m034",
+  "subject": "englit",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Terms",
+  "q": "What is intertextuality?",
+  "model": "The relationship between texts, where one text references, echoes or is shaped by another, e.g. Frankenstein's links to Paradise Lost and the Prometheus myth.",
+  "points": [
+   {
+    "label": "Links / references between texts",
+    "kw": [
+     "reference",
+     "relationship",
+     "link",
+     "echo",
+     "allusion"
+    ]
+   },
+   {
+    "label": "Example (Paradise Lost / Prometheus)",
+    "kw": [
+     "paradise lost",
+     "prometheus",
+     "bible",
+     "milton",
+     "example"
+    ]
+   }
+  ]
+ },
+ {
   "id": "biology-gcse-s001",
   "subject": "biology",
   "level": "gcse",
