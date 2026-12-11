@@ -35825,6 +35825,3204 @@
   ]
  },
  {
+  "id": "rs-alevel-s001",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Which argument for God's existence is based on the existence of the universe needing a cause?",
+  "model": "The cosmological argument",
+  "points": [
+   {
+    "label": "Cosmological",
+    "kw": [
+     "cosmological"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s002",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Which argument for God's existence is based on design and order in the universe?",
+  "model": "The teleological (design) argument",
+  "points": [
+   {
+    "label": "Teleological",
+    "kw": [
+     "teleolog",
+     "design"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s003",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Which argument tries to prove God's existence from the concept of God alone?",
+  "model": "The ontological argument",
+  "points": [
+   {
+    "label": "Ontological",
+    "kw": [
+     "ontolog"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s004",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Who wrote the \"watchmaker\" analogy for the design argument?",
+  "model": "William Paley",
+  "points": [
+   {
+    "label": "Paley",
+    "kw": [
+     "paley"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s005",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Who formulated the original ontological argument?",
+  "model": "Anselm of Canterbury",
+  "points": [
+   {
+    "label": "Anselm",
+    "kw": [
+     "anselm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s006",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Who set out the Five Ways to prove God's existence?",
+  "model": "Thomas Aquinas",
+  "points": [
+   {
+    "label": "Aquinas",
+    "kw": [
+     "aquinas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s007",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Which ethical theory judges actions by their consequences for the greatest happiness?",
+  "model": "Utilitarianism",
+  "points": [
+   {
+    "label": "Utilitarianism",
+    "kw": [
+     "utilitarian"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s008",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Who founded classical utilitarianism and devised the hedonic calculus?",
+  "model": "Jeremy Bentham",
+  "points": [
+   {
+    "label": "Bentham",
+    "kw": [
+     "bentham"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s009",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Which philosopher developed the categorical imperative?",
+  "model": "Immanuel Kant",
+  "points": [
+   {
+    "label": "Kant",
+    "kw": [
+     "kant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s010",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Which ethical theory, developed by Joseph Fletcher, is based on agape love?",
+  "model": "Situation ethics",
+  "points": [
+   {
+    "label": "Situation ethics",
+    "kw": [
+     "situation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s011",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Which ethical theory, developed by Aquinas, is based on God-given purposes and precepts?",
+  "model": "Natural law",
+  "points": [
+   {
+    "label": "Natural law",
+    "kw": [
+     "natural law"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s012",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Which ancient philosopher is associated with virtue ethics?",
+  "model": "Aristotle",
+  "points": [
+   {
+    "label": "Aristotle",
+    "kw": [
+     "aristotle"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s013",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "What is the Latin term for \"something than which nothing greater can be conceived\"?",
+  "model": "Aliquid quo nihil maius cogitari possit",
+  "points": [
+   {
+    "label": "aliquid quo nihil maius",
+    "kw": [
+     "aliquid",
+     "nihil maius",
+     "greater can be conceived"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s014",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "Which monk replied to Anselm with the \"perfect island\" objection?",
+  "model": "Gaunilo",
+  "points": [
+   {
+    "label": "Gaunilo",
+    "kw": [
+     "gaunilo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s015",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "Which philosopher argued that existence is not a predicate?",
+  "model": "Immanuel Kant",
+  "points": [
+   {
+    "label": "Kant",
+    "kw": [
+     "kant"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s016",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "Which philosopher argued against the design argument in \"Dialogues Concerning Natural Religion\"?",
+  "model": "David Hume",
+  "points": [
+   {
+    "label": "Hume",
+    "kw": [
+     "hume"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s017",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "What is the Kalam cosmological argument associated with today?",
+  "model": "William Lane Craig",
+  "points": [
+   {
+    "label": "Craig",
+    "kw": [
+     "craig",
+     "kalam"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s018",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Problem of evil",
+  "q": "What is the term for a justification of God in the face of evil?",
+  "model": "A theodicy",
+  "points": [
+   {
+    "label": "Theodicy",
+    "kw": [
+     "theodicy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s019",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Problem of evil",
+  "q": "Which theodicy is based on Genesis and the Fall, attributing evil to free will?",
+  "model": "The Augustinian theodicy",
+  "points": [
+   {
+    "label": "Augustinian",
+    "kw": [
+     "augustin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s020",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Problem of evil",
+  "q": "Which theodicy sees the world as a \"vale of soul-making\"?",
+  "model": "The Irenaean theodicy (developed by John Hick)",
+  "points": [
+   {
+    "label": "Irenaean",
+    "kw": [
+     "irenae",
+     "hick"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s021",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What does Aquinas call the five main purposes in natural law?",
+  "model": "The primary precepts",
+  "points": [
+   {
+    "label": "Primary precepts",
+    "kw": [
+     "primary precept"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s022",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Which philosopher developed rule utilitarianism and distinguished higher and lower pleasures?",
+  "model": "John Stuart Mill",
+  "points": [
+   {
+    "label": "Mill",
+    "kw": [
+     "mill"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s023",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What is the Greek term for the flourishing that virtue ethics aims at?",
+  "model": "Eudaimonia",
+  "points": [
+   {
+    "label": "Eudaimonia",
+    "kw": [
+     "eudaimonia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s024",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What is the principle in natural law that allows an action with a good and a bad effect?",
+  "model": "The doctrine of double effect",
+  "points": [
+   {
+    "label": "Double effect",
+    "kw": [
+     "double effect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s025",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Religious experience",
+  "q": "Which philosopher described four characteristics of mystical experience?",
+  "model": "William James",
+  "points": [
+   {
+    "label": "William James",
+    "kw": [
+     "james"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s026",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Religious experience",
+  "q": "Name one of William James's four characteristics of mystical experience.",
+  "model": "Ineffable, noetic, transient or passive",
+  "points": [
+   {
+    "label": "Characteristic",
+    "kw": [
+     "ineffab",
+     "noetic",
+     "transien",
+     "passive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s027",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Religious experience",
+  "q": "Which philosopher proposed the principles of credulity and testimony?",
+  "model": "Richard Swinburne",
+  "points": [
+   {
+    "label": "Swinburne",
+    "kw": [
+     "swinburne"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s028",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Religious language",
+  "q": "Which movement proposed the verification principle?",
+  "model": "Logical positivism (the Vienna Circle; A.J. Ayer)",
+  "points": [
+   {
+    "label": "Logical positivism",
+    "kw": [
+     "logical positiv",
+     "vienna",
+     "ayer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s029",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Religious language",
+  "q": "Who proposed the falsification principle as a challenge to religious language?",
+  "model": "Antony Flew",
+  "points": [
+   {
+    "label": "Flew",
+    "kw": [
+     "flew"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s030",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Religious language",
+  "q": "What is the \"via negativa\"?",
+  "model": "Describing God by saying what God is not (apophatic way)",
+  "points": [
+   {
+    "label": "What God is not",
+    "kw": [
+     "god is not",
+     "what god is not",
+     "apophatic",
+     "negative"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s031",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Religious language",
+  "q": "Which philosopher described language as a set of \"language games\"?",
+  "model": "Ludwig Wittgenstein",
+  "points": [
+   {
+    "label": "Wittgenstein",
+    "kw": [
+     "wittgenstein"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s032",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the meta-ethical view that moral terms refer to natural facts?",
+  "model": "Ethical naturalism",
+  "points": [
+   {
+    "label": "Naturalism",
+    "kw": [
+     "naturalis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s033",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "Which philosopher argued \"good\" is indefinable, identifying the \"naturalistic fallacy\"?",
+  "model": "G.E. Moore",
+  "points": [
+   {
+    "label": "Moore",
+    "kw": [
+     "moore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s034",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the meta-ethical view that moral statements express feelings, the \"boo-hurrah\" theory?",
+  "model": "Emotivism",
+  "points": [
+   {
+    "label": "Emotivism",
+    "kw": [
+     "emotiv"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s035",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is Kant's term for an action done out of duty, not inclination?",
+  "model": "Good will (duty)",
+  "points": [
+   {
+    "label": "Good will / duty",
+    "kw": [
+     "good will",
+     "duty"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s036",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Christianity",
+  "q": "Which theologian taught \"justification by faith alone\" in the Reformation?",
+  "model": "Martin Luther",
+  "points": [
+   {
+    "label": "Luther",
+    "kw": [
+     "luther"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s037",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Christianity",
+  "q": "Which theologian wrote \"The Cost of Discipleship\" and resisted the Nazis?",
+  "model": "Dietrich Bonhoeffer",
+  "points": [
+   {
+    "label": "Bonhoeffer",
+    "kw": [
+     "bonhoeffer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s038",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Christianity",
+  "q": "What is the term for theology that prioritises the poor, developed in Latin America?",
+  "model": "Liberation theology",
+  "points": [
+   {
+    "label": "Liberation theology",
+    "kw": [
+     "liberation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s039",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Free will",
+  "q": "What is the view that all events, including human actions, are caused by prior events?",
+  "model": "Determinism (hard determinism)",
+  "points": [
+   {
+    "label": "Determinism",
+    "kw": [
+     "determinis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s040",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Free will",
+  "q": "What is the view that free will and determinism are compatible?",
+  "model": "Compatibilism (soft determinism)",
+  "points": [
+   {
+    "label": "Compatibilism",
+    "kw": [
+     "compatibil",
+     "soft determinism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s041",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Free will",
+  "q": "Which theologian taught double predestination?",
+  "model": "John Calvin",
+  "points": [
+   {
+    "label": "Calvin",
+    "kw": [
+     "calvin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m001",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Summarise Aquinas's first way (the argument from motion).",
+  "model": "Everything that moves is moved by something else; there cannot be an infinite chain of movers, so there must be an unmoved mover, which is God.",
+  "points": [
+   {
+    "label": "Things are moved by something else",
+    "kw": [
+     "moved by",
+     "motion",
+     "move"
+    ]
+   },
+   {
+    "label": "No infinite regress → unmoved mover (God)",
+    "kw": [
+     "infinite",
+     "unmoved",
+     "prime mover"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m002",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Summarise Paley's watch analogy.",
+  "model": "If you found a watch on a heath, its complex parts working for a purpose would show it had a designer; the universe is similarly complex and purposeful, so it must have a designer, God.",
+  "points": [
+   {
+    "label": "Watch: complexity / purpose → designer",
+    "kw": [
+     "watch",
+     "designer",
+     "purpose"
+    ]
+   },
+   {
+    "label": "Universe similar → God",
+    "kw": [
+     "universe",
+     "world",
+     "god",
+     "nature"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m003",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "What is Anselm's first form of the ontological argument?",
+  "model": "God is \"that than which nothing greater can be conceived\"; it is greater to exist in reality than in the mind alone, so God must exist in reality.",
+  "points": [
+   {
+    "label": "God = greatest conceivable being",
+    "kw": [
+     "greater",
+     "greatest"
+    ]
+   },
+   {
+    "label": "Existing in reality is greater → God exists",
+    "kw": [
+     "reality",
+     "mind",
+     "understanding"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m004",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Problem of evil",
+  "q": "What is the logical problem of evil?",
+  "model": "J.L. Mackie's inconsistent triad: God cannot be both omnipotent and omnibenevolent if evil exists, as these three claims are logically incompatible.",
+  "points": [
+   {
+    "label": "Mackie / inconsistent triad",
+    "kw": [
+     "mackie",
+     "triad"
+    ]
+   },
+   {
+    "label": "Omnipotent + omnibenevolent + evil incompatible",
+    "kw": [
+     "omnipotent",
+     "omnibenevolent",
+     "incompatib",
+     "inconsistent"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m005",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "What is the difference between act and rule utilitarianism?",
+  "model": "Act utilitarianism judges each individual action by its consequences; rule utilitarianism follows general rules that, if followed by everyone, produce the greatest happiness.",
+  "points": [
+   {
+    "label": "Act: each action judged individually",
+    "kw": [
+     "each",
+     "individual action",
+     "case"
+    ]
+   },
+   {
+    "label": "Rule: follow rules that maximise happiness",
+    "kw": [
+     "rule",
+     "general"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m006",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "What are Fletcher's four working principles of situation ethics?",
+  "model": "Pragmatism, relativism, positivism and personalism.",
+  "points": [
+   {
+    "label": "Pragmatism / relativism",
+    "kw": [
+     "pragmatism",
+     "relativism"
+    ]
+   },
+   {
+    "label": "Positivism / personalism",
+    "kw": [
+     "positivism",
+     "personalism"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m007",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "State the first formulation of Kant's categorical imperative.",
+  "model": "The formula of universal law: act only according to that maxim which you can at the same time will to become a universal law.",
+  "points": [
+   {
+    "label": "Universal law",
+    "kw": [
+     "universal law",
+     "universalis"
+    ]
+   },
+   {
+    "label": "Maxim",
+    "kw": [
+     "maxim"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m008",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Name three of Aquinas's primary precepts.",
+  "model": "Preservation of life, reproduction, education, living in an ordered society and worshipping God.",
+  "points": [
+   {
+    "label": "Precept 1",
+    "kw": [
+     "life",
+     "reproduc",
+     "educat",
+     "society",
+     "worship"
+    ]
+   },
+   {
+    "label": "Precept 2",
+    "kw": [
+     "life && reproduc",
+     "life && educat",
+     "worship && society",
+     "reproduc && educat",
+     "life && worship",
+     "educat && society"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m009",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Religious experience",
+  "q": "What is the difference between a corporate and an individual religious experience?",
+  "model": "A corporate experience is shared by a group, e.g. the Toronto Blessing; an individual experience happens to one person, e.g. Paul on the road to Damascus.",
+  "points": [
+   {
+    "label": "Corporate: shared by group",
+    "kw": [
+     "group",
+     "shared",
+     "toronto"
+    ]
+   },
+   {
+    "label": "Individual: one person",
+    "kw": [
+     "individual",
+     "one person",
+     "paul",
+     "damascus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m010",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Christianity",
+  "q": "What is the Christian concept of agape?",
+  "model": "Selfless, unconditional love for others, modelled on God's love and Jesus's sacrifice, central to Christian ethics.",
+  "points": [
+   {
+    "label": "Selfless / unconditional love",
+    "kw": [
+     "selfless",
+     "unconditional"
+    ]
+   },
+   {
+    "label": "Modelled on God / Jesus",
+    "kw": [
+     "god",
+     "jesus",
+     "christ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m011",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "What did Hume argue against the cosmological argument?",
+  "model": "We cannot move from causes within the universe to a cause of the universe itself; the universe may be a \"brute fact\", and we have no experience of universes being created.",
+  "points": [
+   {
+    "label": "Can't infer from causes within to a cause of the universe",
+    "kw": [
+     "within",
+     "whole",
+     "fallacy of composition",
+     "cause of the universe"
+    ]
+   },
+   {
+    "label": "Brute fact / no experience of universes made",
+    "kw": [
+     "brute fact",
+     "experience"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m012",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "How does Darwin's theory of evolution challenge the design argument?",
+  "model": "Natural selection explains the appearance of design without needing a designer, as adaptations arise through random mutation and survival of the fittest.",
+  "points": [
+   {
+    "label": "Natural selection explains apparent design",
+    "kw": [
+     "natural selection",
+     "evolution"
+    ]
+   },
+   {
+    "label": "No designer needed / random mutation",
+    "kw": [
+     "no designer",
+     "without",
+     "random",
+     "chance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m013",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "What is Tennant's anthropic argument?",
+  "model": "The universe is finely suited for intelligent human life to develop, and also has aesthetic beauty, suggesting a designer intended it.",
+  "points": [
+   {
+    "label": "Universe suited for human life",
+    "kw": [
+     "human life",
+     "suited",
+     "fine-tun",
+     "anthropic"
+    ]
+   },
+   {
+    "label": "Aesthetic beauty / designer",
+    "kw": [
+     "beauty",
+     "aesthetic",
+     "designer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m014",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Problem of evil",
+  "q": "How does the Augustinian theodicy explain natural evil?",
+  "model": "Evil is a privation (absence) of good; the Fall of humans and angels through misused free will disrupted the natural order, so natural evil is a consequence of sin.",
+  "points": [
+   {
+    "label": "Evil as privation of good",
+    "kw": [
+     "privation",
+     "absence"
+    ]
+   },
+   {
+    "label": "Fall / free will disrupted creation",
+    "kw": [
+     "fall",
+     "free will",
+     "sin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m015",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Problem of evil",
+  "q": "What is the Irenaean theodicy?",
+  "model": "Humans were made in God's image but must grow into his likeness; evil and suffering provide a \"vale of soul-making\" for moral and spiritual development, with epistemic distance from God.",
+  "points": [
+   {
+    "label": "Image to likeness / soul-making",
+    "kw": [
+     "likeness",
+     "soul-making",
+     "soul making"
+    ]
+   },
+   {
+    "label": "Epistemic distance / development",
+    "kw": [
+     "epistemic",
+     "develop",
+     "grow"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m016",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What are Bentham's seven criteria in the hedonic calculus? Name three.",
+  "model": "Intensity, duration, certainty, propinquity (nearness), fecundity, purity and extent.",
+  "points": [
+   {
+    "label": "Criterion 1",
+    "kw": [
+     "intensity",
+     "duration",
+     "certainty",
+     "propinquity",
+     "fecundity",
+     "purity",
+     "extent"
+    ]
+   },
+   {
+    "label": "Criterion 2",
+    "kw": [
+     "intensity && duration",
+     "certainty && extent",
+     "purity && fecundity",
+     "duration && extent",
+     "intensity && certainty",
+     "propinquity && purity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m017",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What are the main criticisms of situation ethics?",
+  "model": "It is too subjective and individualistic, people may be biased in calculating the most loving outcome, it is hard to predict consequences, and it can justify almost anything.",
+  "points": [
+   {
+    "label": "Subjective / relies on individual judgement",
+    "kw": [
+     "subjective",
+     "individual",
+     "bias"
+    ]
+   },
+   {
+    "label": "Consequences hard to predict / justifies anything",
+    "kw": [
+     "predict",
+     "consequence",
+     "anything",
+     "justif"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m018",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "What is the \"doctrine of the mean\" in virtue ethics?",
+  "model": "Aristotle's idea that each virtue lies between two vices of excess and deficiency, e.g. courage between cowardice and rashness.",
+  "points": [
+   {
+    "label": "Virtue between excess and deficiency",
+    "kw": [
+     "excess",
+     "deficien",
+     "between"
+    ]
+   },
+   {
+    "label": "Example: courage between cowardice and rashness",
+    "kw": [
+     "courage",
+     "coward",
+     "rash"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m019",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Religious language",
+  "q": "What is the difference between cognitive and non-cognitive language?",
+  "model": "Cognitive language makes factual claims that can be true or false; non-cognitive language expresses attitudes, feelings or ways of life, and is not true or false in that sense.",
+  "points": [
+   {
+    "label": "Cognitive: factual, true or false",
+    "kw": [
+     "fact",
+     "true or false"
+    ]
+   },
+   {
+    "label": "Non-cognitive: attitudes / feelings",
+    "kw": [
+     "attitude",
+     "feeling",
+     "emotion",
+     "express"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m020",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Christianity",
+  "q": "What did Augustine teach about original sin?",
+  "model": "Humans inherit Adam's sin and a damaged will, so they are drawn to concupiscence (selfish desire) and can only be saved through God's grace.",
+  "points": [
+   {
+    "label": "Inherited from Adam / the Fall",
+    "kw": [
+     "adam",
+     "fall",
+     "inherit"
+    ]
+   },
+   {
+    "label": "Concupiscence / need grace",
+    "kw": [
+     "concupiscence",
+     "grace",
+     "desire"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m021",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Religious experience",
+  "q": "What is Swinburne's principle of credulity?",
+  "model": "Unless we have special reasons to doubt it, we should believe things are as they seem to be, so we should accept religious experiences as genuine.",
+  "points": [
+   {
+    "label": "Believe things are as they seem",
+    "kw": [
+     "as they seem",
+     "appear",
+     "seems"
+    ]
+   },
+   {
+    "label": "Unless special reason to doubt",
+    "kw": [
+     "reason to doubt",
+     "unless",
+     "doubt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m022",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Religious experience",
+  "q": "How might psychological explanations challenge religious experience?",
+  "model": "Freud saw religious experiences as wish-fulfilment from a need for a father figure; neuroscientists like Persinger linked them to brain activity in the temporal lobes.",
+  "points": [
+   {
+    "label": "Freud: wish-fulfilment / father figure",
+    "kw": [
+     "freud",
+     "wish",
+     "father"
+    ]
+   },
+   {
+    "label": "Neuroscience: temporal lobe / Persinger",
+    "kw": [
+     "temporal",
+     "persinger",
+     "brain",
+     "neuro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m023",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Religious language",
+  "q": "What is Hare's concept of a \"blik\"?",
+  "model": "An unfalsifiable way of seeing the world that shapes how we interpret evidence, like the student convinced dons want to murder him; religious beliefs are bliks.",
+  "points": [
+   {
+    "label": "Unfalsifiable worldview",
+    "kw": [
+     "unfalsifiable",
+     "worldview",
+     "way of seeing",
+     "interpret"
+    ]
+   },
+   {
+    "label": "Lunatic student / dons example",
+    "kw": [
+     "dons",
+     "lunatic",
+     "student"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m024",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Religious language",
+  "q": "How does Aquinas use analogy to talk about God?",
+  "model": "Through analogy of attribution (God is the cause of the good qualities we see) and analogy of proportion (God has qualities in proportion to his nature), avoiding univocal and equivocal language.",
+  "points": [
+   {
+    "label": "Attribution and proportion",
+    "kw": [
+     "attribution",
+     "proportion"
+    ]
+   },
+   {
+    "label": "Avoids univocal / equivocal",
+    "kw": [
+     "univocal",
+     "equivocal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m025",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "What is the difference between ethical naturalism and intuitionism?",
+  "model": "Naturalism holds moral facts can be observed in the natural world; intuitionism (e.g. Moore, Prichard) holds that moral truths are self-evident and known by intuition.",
+  "points": [
+   {
+    "label": "Naturalism: moral facts in the natural world",
+    "kw": [
+     "natural world",
+     "observ",
+     "empirical",
+     "fact"
+    ]
+   },
+   {
+    "label": "Intuitionism: known by intuition / self-evident",
+    "kw": [
+     "intuition",
+     "self-evident"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m026",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "How might natural law be applied to euthanasia?",
+  "model": "The primary precept of preserving life forbids euthanasia; however, the doctrine of double effect may allow pain relief that shortens life if the intention is to relieve pain.",
+  "points": [
+   {
+    "label": "Preservation of life forbids it",
+    "kw": [
+     "preserv",
+     "life"
+    ]
+   },
+   {
+    "label": "Double effect: pain relief may be allowed",
+    "kw": [
+     "double effect",
+     "pain relief",
+     "intention"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m027",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Free will",
+  "q": "What is the difference between libertarianism and hard determinism?",
+  "model": "Libertarians argue humans have genuine free will and moral responsibility; hard determinists argue all actions are caused by prior factors, so free will is an illusion.",
+  "points": [
+   {
+    "label": "Libertarianism: genuine free will",
+    "kw": [
+     "libertarian",
+     "free will",
+     "responsib"
+    ]
+   },
+   {
+    "label": "Hard determinism: all actions caused / illusion",
+    "kw": [
+     "caused",
+     "illusion",
+     "determin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m028",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Christianity",
+  "q": "What is the difference between Catholic and Protestant views on the authority of scripture?",
+  "model": "Catholics hold that authority comes from scripture together with tradition and the Magisterium; many Protestants hold to sola scriptura, the Bible as the sole authority.",
+  "points": [
+   {
+    "label": "Catholic: scripture + tradition / Magisterium",
+    "kw": [
+     "tradition",
+     "magisterium"
+    ]
+   },
+   {
+    "label": "Protestant: sola scriptura",
+    "kw": [
+     "sola scriptura",
+     "bible alone",
+     "only the bible",
+     "sole"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m029",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Arguments for God",
+  "q": "What is the moral argument for God's existence?",
+  "model": "Kant argued that the summum bonum (highest good) must be achievable, which requires God; Newman argued conscience is the voice of God.",
+  "points": [
+   {
+    "label": "Kant: summum bonum requires God",
+    "kw": [
+     "summum bonum",
+     "highest good",
+     "kant"
+    ]
+   },
+   {
+    "label": "Newman: conscience as voice of God",
+    "kw": [
+     "newman",
+     "conscience"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m030",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Christianity",
+  "q": "What did Bonhoeffer mean by \"cheap grace\"?",
+  "model": "Grace accepted without discipleship or obedience, such as forgiveness without repentance; he called for \"costly grace\" that requires following Christ, even to suffering.",
+  "points": [
+   {
+    "label": "Grace without discipleship / repentance",
+    "kw": [
+     "without",
+     "discipleship",
+     "repentance",
+     "obedience"
+    ]
+   },
+   {
+    "label": "Costly grace: following Christ",
+    "kw": [
+     "costly",
+     "follow",
+     "suffer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l001",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Arguments for God",
+  "q": "Explain the cosmological argument from contingency (Aquinas's third way).",
+  "model": "Everything in the universe is contingent, meaning it depends on something else for its existence and could not exist. If everything were contingent, at some time nothing would have existed. If there was once nothing, nothing could exist now. But things do exist now. Therefore there must be a necessary being, which exists in itself, and this is God.",
+  "points": [
+   {
+    "label": "Things are contingent",
+    "kw": [
+     "contingent"
+    ]
+   },
+   {
+    "label": "If all contingent, once nothing existed",
+    "kw": [
+     "nothing"
+    ]
+   },
+   {
+    "label": "Nothing comes from nothing",
+    "kw": [
+     "nothing could",
+     "now"
+    ]
+   },
+   {
+    "label": "Necessary being",
+    "kw": [
+     "necessary being",
+     "necessary"
+    ]
+   },
+   {
+    "label": "This is God",
+    "kw": [
+     "god"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l002",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Explain Bentham's act utilitarianism.",
+  "model": "Bentham argued that humans are governed by \"two sovereign masters, pain and pleasure\". The right action is the one that produces the greatest happiness for the greatest number. It is a teleological, consequentialist theory. The hedonic calculus measures the pleasure an action will produce, using criteria such as intensity, duration and extent. Each situation is judged individually, which makes the theory flexible.",
+  "points": [
+   {
+    "label": "Two sovereign masters: pain and pleasure",
+    "kw": [
+     "sovereign",
+     "pain and pleasure"
+    ]
+   },
+   {
+    "label": "Greatest happiness for the greatest number",
+    "kw": [
+     "greatest happiness",
+     "greatest number"
+    ]
+   },
+   {
+    "label": "Consequentialist / teleological",
+    "kw": [
+     "consequential",
+     "teleolog"
+    ]
+   },
+   {
+    "label": "Hedonic calculus",
+    "kw": [
+     "hedonic"
+    ]
+   },
+   {
+    "label": "Each situation judged individually",
+    "kw": [
+     "individual",
+     "each situation",
+     "flexible"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l003",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "Explain Aquinas's natural law theory.",
+  "model": "Aquinas argued that God created everything with a purpose (telos), which humans can discover through reason. The primary precepts are to preserve life, reproduce, educate, live in an ordered society and worship God. Secondary precepts are rules derived from these, such as \"do not murder\". Humans should aim for real goods, not apparent goods. The doctrine of double effect allows an action with a bad side effect if the intention is good.",
+  "points": [
+   {
+    "label": "God-given purpose / telos",
+    "kw": [
+     "purpose",
+     "telos"
+    ]
+   },
+   {
+    "label": "Discovered by reason",
+    "kw": [
+     "reason"
+    ]
+   },
+   {
+    "label": "Primary precepts",
+    "kw": [
+     "primary precept",
+     "preserve life",
+     "reproduc"
+    ]
+   },
+   {
+    "label": "Secondary precepts",
+    "kw": [
+     "secondary"
+    ]
+   },
+   {
+    "label": "Real vs apparent goods / double effect",
+    "kw": [
+     "apparent",
+     "real good",
+     "double effect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l004",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Problem of evil",
+  "q": "Explain the difference between moral and natural evil, with examples.",
+  "model": "Moral evil is suffering caused by human actions, such as murder, war and theft. It is linked to the misuse of free will. Natural evil is suffering caused by natural events, such as earthquakes, tsunamis and diseases. Natural evil is harder to explain, as humans do not cause it. Both raise the problem of how an omnipotent and omnibenevolent God could allow suffering.",
+  "points": [
+   {
+    "label": "Moral evil: human actions",
+    "kw": [
+     "moral evil",
+     "human"
+    ]
+   },
+   {
+    "label": "Examples: murder / war",
+    "kw": [
+     "murder",
+     "war",
+     "theft",
+     "holocaust"
+    ]
+   },
+   {
+    "label": "Natural evil: natural events",
+    "kw": [
+     "natural evil",
+     "natural"
+    ]
+   },
+   {
+    "label": "Examples: earthquakes / disease",
+    "kw": [
+     "earthquake",
+     "tsunami",
+     "disease",
+     "flood"
+    ]
+   },
+   {
+    "label": "Problem for God's nature",
+    "kw": [
+     "omnipotent",
+     "omnibenevolent",
+     "god"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l005",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Religious experience",
+  "q": "Describe the different types of religious experience.",
+  "model": "Visions are seeing something sacred, either physically or in dreams, such as Bernadette at Lourdes. Conversion experiences involve a dramatic change of belief, such as St Paul on the road to Damascus. Mystical experiences are a sense of union with God or ultimate reality. Prayer can bring a sense of God's presence. Corporate experiences are shared by groups, such as at Pentecost or the Toronto Blessing.",
+  "points": [
+   {
+    "label": "Visions",
+    "kw": [
+     "vision"
+    ]
+   },
+   {
+    "label": "Conversion (Paul)",
+    "kw": [
+     "conversion",
+     "paul",
+     "damascus"
+    ]
+   },
+   {
+    "label": "Mystical experiences",
+    "kw": [
+     "mystical",
+     "union"
+    ]
+   },
+   {
+    "label": "Prayer",
+    "kw": [
+     "prayer"
+    ]
+   },
+   {
+    "label": "Corporate (Pentecost / Toronto)",
+    "kw": [
+     "corporate",
+     "toronto",
+     "pentecost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l006",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "Explain the main criticisms of the ontological argument.",
+  "model": "Gaunilo argued the same logic could prove the existence of a perfect island, which is absurd. Aquinas argued we cannot know God's essence, so the argument does not work for humans. Kant argued that existence is not a predicate, because it adds nothing to the concept of a thing. Bertrand Russell argued \"exists\" is not a property of objects. These objections suggest we cannot define something into existence.",
+  "points": [
+   {
+    "label": "Gaunilo: perfect island",
+    "kw": [
+     "gaunilo",
+     "island"
+    ]
+   },
+   {
+    "label": "Aquinas: we can't know God's essence",
+    "kw": [
+     "aquinas",
+     "essence"
+    ]
+   },
+   {
+    "label": "Kant: existence not a predicate",
+    "kw": [
+     "predicate",
+     "kant"
+    ]
+   },
+   {
+    "label": "Russell",
+    "kw": [
+     "russell"
+    ]
+   },
+   {
+    "label": "Can't define into existence",
+    "kw": [
+     "define",
+     "into existence"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l007",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Problem of evil",
+  "q": "Evaluate the free will defence as a response to the problem of evil.",
+  "model": "The free will defence argues that God gave humans free will so they could genuinely love and choose good. Moral evil is the result of humans misusing this freedom. Plantinga argued that a world with free beings is more valuable than one with robots. However, it does not easily explain natural evil, though Plantinga suggested fallen angels might cause it. Critics like Mackie argued an omnipotent God could create beings who always freely choose good.",
+  "points": [
+   {
+    "label": "Free will needed for genuine love / good",
+    "kw": [
+     "love",
+     "genuine",
+     "free will"
+    ]
+   },
+   {
+    "label": "Moral evil from misuse",
+    "kw": [
+     "misuse",
+     "moral evil"
+    ]
+   },
+   {
+    "label": "Plantinga: free beings more valuable",
+    "kw": [
+     "plantinga",
+     "robot"
+    ]
+   },
+   {
+    "label": "Problem: natural evil",
+    "kw": [
+     "natural evil"
+    ]
+   },
+   {
+    "label": "Mackie: could always choose good",
+    "kw": [
+     "mackie",
+     "always"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l008",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Explain Kant's deontological ethics.",
+  "model": "Kant argued morality is based on reason and duty, not consequences. A good will is one that acts out of duty. Moral commands are categorical imperatives, unlike hypothetical imperatives which depend on desires. The formula of universal law says we should only act on maxims we could universalise. The formula of humanity says we should treat people always as ends and never merely as means.",
+  "points": [
+   {
+    "label": "Based on reason and duty",
+    "kw": [
+     "duty",
+     "reason"
+    ]
+   },
+   {
+    "label": "Good will",
+    "kw": [
+     "good will"
+    ]
+   },
+   {
+    "label": "Categorical vs hypothetical imperatives",
+    "kw": [
+     "categorical",
+     "hypothetical"
+    ]
+   },
+   {
+    "label": "Universal law",
+    "kw": [
+     "universal"
+    ]
+   },
+   {
+    "label": "Treat people as ends, not means",
+    "kw": [
+     "ends",
+     "means"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l009",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Religious language",
+  "q": "Explain the verification and falsification challenges to religious language.",
+  "model": "The logical positivists, such as A.J. Ayer, argued that a statement is only meaningful if it can be verified by sense experience or is true by definition. Religious statements cannot be verified, so they are meaningless. Antony Flew argued that a meaningful statement must be falsifiable. Using the parable of the invisible gardener, he showed that believers allow nothing to count against their claims. So religious claims \"die the death of a thousand qualifications\".",
+  "points": [
+   {
+    "label": "Logical positivists / Ayer",
+    "kw": [
+     "logical positiv",
+     "ayer",
+     "vienna"
+    ]
+   },
+   {
+    "label": "Verification by sense experience",
+    "kw": [
+     "verif",
+     "sense experience",
+     "empirical"
+    ]
+   },
+   {
+    "label": "Flew: falsification",
+    "kw": [
+     "flew",
+     "falsif"
+    ]
+   },
+   {
+    "label": "Parable of the gardener",
+    "kw": [
+     "gardener"
+    ]
+   },
+   {
+    "label": "\"Death of a thousand qualifications\"",
+    "kw": [
+     "thousand qualifications",
+     "qualification"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l010",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Explain Fletcher's situation ethics.",
+  "model": "Fletcher rejected both legalism and antinomianism, proposing a middle way. The only intrinsically good thing is agape, unconditional love. Moral decisions should be made by asking what is the most loving thing to do in each situation. He set out four working principles: pragmatism, relativism, positivism and personalism. He also gave six fundamental principles, such as \"love wills the neighbour's good\".",
+  "points": [
+   {
+    "label": "Rejects legalism and antinomianism",
+    "kw": [
+     "legalism",
+     "antinomian"
+    ]
+   },
+   {
+    "label": "Agape is the only intrinsic good",
+    "kw": [
+     "agape",
+     "intrinsic"
+    ]
+   },
+   {
+    "label": "Most loving thing in each situation",
+    "kw": [
+     "most loving",
+     "situation"
+    ]
+   },
+   {
+    "label": "Four working principles",
+    "kw": [
+     "pragmatism",
+     "relativism",
+     "positivism",
+     "personalism"
+    ]
+   },
+   {
+    "label": "Six fundamental principles",
+    "kw": [
+     "six",
+     "fundamental"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l011",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Arguments for God",
+  "q": "\"The teleological argument is convincing.\" Evaluate this view.",
+  "model": "Supporters argue the universe shows remarkable order and purpose, as in Paley's watch analogy. The fine-tuning of physical constants for life suggests a designer, supporting modern versions like Tennant's anthropic argument. However, Hume argued the analogy between the universe and human artefacts is weak, and the designer could be many gods or imperfect. Darwin's theory of natural selection explains apparent design without God. Overall, it is persuasive to believers but not logically proving.",
+  "points": [
+   {
+    "label": "Order and purpose / Paley",
+    "kw": [
+     "paley",
+     "order",
+     "purpose"
+    ]
+   },
+   {
+    "label": "Fine-tuning / anthropic",
+    "kw": [
+     "fine-tun",
+     "fine tun",
+     "anthropic",
+     "constant"
+    ]
+   },
+   {
+    "label": "Hume's criticisms",
+    "kw": [
+     "hume"
+    ]
+   },
+   {
+    "label": "Darwin: natural selection",
+    "kw": [
+     "darwin",
+     "natural selection",
+     "evolution"
+    ]
+   },
+   {
+    "label": "Judgement",
+    "kw": [
+     "overall",
+     "conclusion",
+     "however",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l012",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "\"Utilitarianism is the most useful ethical theory for making moral decisions.\" Evaluate.",
+  "model": "Utilitarianism is practical and democratic, aiming for the greatest happiness for the greatest number. It considers consequences, which matter in real decisions such as healthcare resource allocation. However, it can justify harming minorities if the majority benefit. Consequences are hard to predict, and pleasure is difficult to measure. Kantian ethics, by contrast, protects human rights and dignity, so many argue utilitarianism is useful but needs limits.",
+  "points": [
+   {
+    "label": "Practical / democratic / greatest happiness",
+    "kw": [
+     "practical",
+     "democratic",
+     "greatest happiness"
+    ]
+   },
+   {
+    "label": "Consequences matter (e.g. healthcare)",
+    "kw": [
+     "consequence",
+     "healthcare",
+     "nhs"
+    ]
+   },
+   {
+    "label": "Can harm minorities",
+    "kw": [
+     "minorit",
+     "majority"
+    ]
+   },
+   {
+    "label": "Hard to predict / measure pleasure",
+    "kw": [
+     "predict",
+     "measure"
+    ]
+   },
+   {
+    "label": "Comparison with Kant / judgement",
+    "kw": [
+     "kant",
+     "rights",
+     "judgement",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l013",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Religious experience",
+  "q": "\"Religious experiences prove God exists.\" Evaluate.",
+  "model": "Swinburne argues that by the principles of credulity and testimony, we should accept religious experiences as genuine. The large number of experiences across cultures may suggest something real. However, experiences are subjective and cannot be verified. Psychological explanations from Freud and neurological explanations from Persinger offer natural causes. Most argue they may support belief for the person but cannot prove God exists to others.",
+  "points": [
+   {
+    "label": "Swinburne: credulity and testimony",
+    "kw": [
+     "swinburne",
+     "credulity",
+     "testimony"
+    ]
+   },
+   {
+    "label": "Cumulative / cross-cultural number",
+    "kw": [
+     "number",
+     "cultures",
+     "cumulative"
+    ]
+   },
+   {
+    "label": "Subjective / cannot verify",
+    "kw": [
+     "subjective",
+     "verif"
+    ]
+   },
+   {
+    "label": "Freud / Persinger natural explanations",
+    "kw": [
+     "freud",
+     "persinger",
+     "neuro"
+    ]
+   },
+   {
+    "label": "Judgement: support not proof",
+    "kw": [
+     "proof",
+     "prove",
+     "judgement",
+     "conclusion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l014",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "Evaluate virtue ethics as an approach to morality.",
+  "model": "Aristotle's virtue ethics focuses on developing good character rather than following rules. Virtues are developed through habit and practice, aiming for eudaimonia. The doctrine of the mean helps identify virtues between extremes. However, it gives little guidance on specific dilemmas, such as abortion. Critics also argue virtues are culturally relative, although supporters say it treats people holistically.",
+  "points": [
+   {
+    "label": "Focus on character, not rules",
+    "kw": [
+     "character"
+    ]
+   },
+   {
+    "label": "Habit / eudaimonia",
+    "kw": [
+     "habit",
+     "eudaimonia"
+    ]
+   },
+   {
+    "label": "Doctrine of the mean",
+    "kw": [
+     "mean"
+    ]
+   },
+   {
+    "label": "Little guidance on dilemmas",
+    "kw": [
+     "guidance",
+     "dilemma",
+     "specific"
+    ]
+   },
+   {
+    "label": "Cultural relativism / evaluation",
+    "kw": [
+     "relativ",
+     "cultur",
+     "holistic",
+     "judgement"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l015",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Free will",
+  "q": "Explain the debate between free will and determinism and its implications for moral responsibility.",
+  "model": "Hard determinists, such as Clarence Darrow, argue all actions are caused by prior factors, so people are not morally responsible. Libertarians argue humans have genuine free choice, as our experience of deliberation suggests. Compatibilists, such as Hume, argue actions can be determined yet free if they come from our own desires. In Christianity, Augustine and Calvin taught predestination, while Arminius and Pelagius stressed free will. If there is no free will, punishment and praise may be unjustified.",
+  "points": [
+   {
+    "label": "Hard determinism (Darrow)",
+    "kw": [
+     "hard determin",
+     "darrow"
+    ]
+   },
+   {
+    "label": "Libertarianism / free choice",
+    "kw": [
+     "libertarian"
+    ]
+   },
+   {
+    "label": "Compatibilism (Hume)",
+    "kw": [
+     "compatibil",
+     "hume"
+    ]
+   },
+   {
+    "label": "Predestination: Augustine / Calvin vs Arminius / Pelagius",
+    "kw": [
+     "calvin",
+     "augustine",
+     "arminius",
+     "pelagius",
+     "predestin"
+    ]
+   },
+   {
+    "label": "Implications for punishment / praise",
+    "kw": [
+     "punish",
+     "praise",
+     "responsib"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l016",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Christianity",
+  "q": "Explain different Christian views on the person of Jesus.",
+  "model": "Christians believe Jesus was both fully God and fully human, as defined at the Council of Chalcedon. As Son of God, he showed divine power through miracles and the resurrection. As a teacher of wisdom, he taught through parables and the Sermon on the Mount. Some liberal Christians emphasise his role as a liberator of the oppressed, as in liberation theology. His death and resurrection are believed to bring salvation.",
+  "points": [
+   {
+    "label": "Fully God and fully human / Chalcedon",
+    "kw": [
+     "fully god",
+     "chalcedon",
+     "human"
+    ]
+   },
+   {
+    "label": "Son of God: miracles / resurrection",
+    "kw": [
+     "son of god",
+     "miracle",
+     "resurrection"
+    ]
+   },
+   {
+    "label": "Teacher of wisdom: parables / Sermon on the Mount",
+    "kw": [
+     "teacher",
+     "parable",
+     "sermon"
+    ]
+   },
+   {
+    "label": "Liberator / liberation theology",
+    "kw": [
+     "liberat"
+    ]
+   },
+   {
+    "label": "Salvation",
+    "kw": [
+     "salvation",
+     "saviour",
+     "savior"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l017",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "Explain the Kalam cosmological argument.",
+  "model": "The Kalam argument states that whatever begins to exist has a cause. The universe began to exist, as shown by the Big Bang. Therefore, the universe has a cause. William Lane Craig argues that an actual infinite cannot exist, so the universe cannot be infinitely old. He argues the cause must be a personal being with free will, which is God.",
+  "points": [
+   {
+    "label": "Whatever begins to exist has a cause",
+    "kw": [
+     "begins to exist",
+     "cause"
+    ]
+   },
+   {
+    "label": "Universe began (Big Bang)",
+    "kw": [
+     "big bang",
+     "began"
+    ]
+   },
+   {
+    "label": "Therefore universe has a cause",
+    "kw": [
+     "therefore"
+    ]
+   },
+   {
+    "label": "Craig: no actual infinite",
+    "kw": [
+     "craig",
+     "infinite"
+    ]
+   },
+   {
+    "label": "Cause is personal / God",
+    "kw": [
+     "personal",
+     "god"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l018",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Christianity",
+  "q": "Explain the Christian teaching on the Trinity.",
+  "model": "The Trinity is the belief that God is one being in three persons: Father, Son and Holy Spirit. Each person is fully God, but there is only one God. The Father is the creator, the Son is Jesus, God incarnate, and the Holy Spirit is God's presence in the world. The doctrine was defined at the councils of Nicaea and Constantinople. It is a mystery that Christians believe cannot be fully understood.",
+  "points": [
+   {
+    "label": "One God in three persons",
+    "kw": [
+     "three persons",
+     "one god",
+     "one being"
+    ]
+   },
+   {
+    "label": "Father, Son and Holy Spirit",
+    "kw": [
+     "father",
+     "son",
+     "spirit"
+    ]
+   },
+   {
+    "label": "Each fully God",
+    "kw": [
+     "fully god",
+     "each"
+    ]
+   },
+   {
+    "label": "Councils of Nicaea / Constantinople",
+    "kw": [
+     "nicaea",
+     "constantinople",
+     "creed"
+    ]
+   },
+   {
+    "label": "Mystery",
+    "kw": [
+     "mystery"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l019",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 2,
+  "topic": "Ethics",
+  "q": "Explain how meta-ethics differs from normative ethics.",
+  "model": "Normative ethics provides theories about how we should act, such as utilitarianism, Kantian ethics and natural law. Meta-ethics asks what moral terms like \"good\" mean and whether moral facts exist. Cognitivist theories, such as naturalism and intuitionism, say moral statements can be true or false. Non-cognitivist theories, such as emotivism, say they express feelings. Meta-ethics therefore underpins debates in normative ethics.",
+  "points": [
+   {
+    "label": "Normative: how we should act",
+    "kw": [
+     "how we should",
+     "normative"
+    ]
+   },
+   {
+    "label": "Meta-ethics: meaning of \"good\"",
+    "kw": [
+     "meaning",
+     "good",
+     "meta"
+    ]
+   },
+   {
+    "label": "Cognitivism: naturalism / intuitionism",
+    "kw": [
+     "cognitiv",
+     "naturalis",
+     "intuition"
+    ]
+   },
+   {
+    "label": "Non-cognitivism: emotivism",
+    "kw": [
+     "non-cognitiv",
+     "emotiv"
+    ]
+   },
+   {
+    "label": "Underpins normative debates",
+    "kw": [
+     "underpin",
+     "foundation",
+     "basis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s042",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 1,
+  "topic": "Christianity",
+  "q": "What is the Christian belief that God became human in Jesus?",
+  "model": "The Incarnation",
+  "points": [
+   {
+    "label": "Incarnation",
+    "kw": [
+     "incarnation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s043",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 2,
+  "topic": "Arguments for God",
+  "q": "Which philosopher argued that the universe is a \"brute fact\" in a 1948 radio debate with Copleston?",
+  "model": "Bertrand Russell",
+  "points": [
+   {
+    "label": "Russell",
+    "kw": [
+     "russell"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s044",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Problem of evil",
+  "q": "Which philosopher described the \"evidential\" problem of evil using the example of a fawn dying in a forest fire?",
+  "model": "William Rowe",
+  "points": [
+   {
+    "label": "Rowe",
+    "kw": [
+     "rowe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-s045",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "short",
+  "diff": 3,
+  "topic": "Ethics",
+  "q": "Which modern philosopher revived virtue ethics in \"Modern Moral Philosophy\" (1958)?",
+  "model": "Elizabeth Anscombe",
+  "points": [
+   {
+    "label": "Anscombe",
+    "kw": [
+     "anscombe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m031",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 1,
+  "topic": "Ethics",
+  "q": "What is the difference between deontological and teleological ethics?",
+  "model": "Deontological ethics judges actions by whether they follow duties or rules (e.g. Kant); teleological ethics judges actions by their outcomes or purpose (e.g. utilitarianism).",
+  "points": [
+   {
+    "label": "Deontological: duty / rules",
+    "kw": [
+     "duty",
+     "rule"
+    ]
+   },
+   {
+    "label": "Teleological: outcomes / consequences",
+    "kw": [
+     "outcome",
+     "consequence",
+     "result",
+     "end"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m032",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Religious language",
+  "q": "What is the difference between univocal and equivocal language?",
+  "model": "Univocal language uses a word with the same meaning for God and humans; equivocal language uses the same word with completely different meanings.",
+  "points": [
+   {
+    "label": "Univocal: same meaning",
+    "kw": [
+     "same meaning"
+    ]
+   },
+   {
+    "label": "Equivocal: different meanings",
+    "kw": [
+     "different meaning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m033",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 2,
+  "topic": "Problem of evil",
+  "q": "What is process theodicy?",
+  "model": "Developed by Whitehead and Griffin, it argues God is not omnipotent and cannot prevent all evil, but suffers alongside creation and persuades it towards good.",
+  "points": [
+   {
+    "label": "God not omnipotent / can't prevent evil",
+    "kw": [
+     "not omnipotent",
+     "cannot",
+     "limited"
+    ]
+   },
+   {
+    "label": "God suffers with creation / persuades",
+    "kw": [
+     "suffer",
+     "persua",
+     "griffin",
+     "whitehead"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-m034",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "medium",
+  "diff": 3,
+  "topic": "Christianity",
+  "q": "What is the significance of the Sermon on the Mount for Christian ethics?",
+  "model": "It contains Jesus's key ethical teachings, such as the Beatitudes, loving enemies and turning the other cheek, which go beyond the Old Testament law.",
+  "points": [
+   {
+    "label": "Beatitudes / love enemies / turn the other cheek",
+    "kw": [
+     "beatitude",
+     "enemies",
+     "other cheek"
+    ]
+   },
+   {
+    "label": "Goes beyond the law / key ethical teaching",
+    "kw": [
+     "law",
+     "beyond",
+     "ethic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l020",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 1,
+  "topic": "Problem of evil",
+  "q": "Explain the Augustinian theodicy.",
+  "model": "Augustine argued that God created a perfect world, and evil is not a thing but a privation, or absence, of good. Evil entered the world through the misuse of free will by angels and humans, in the Fall of Adam and Eve. Natural evil results from the disruption of the natural order after the Fall. All humans are \"seminally present in the loins of Adam\", so they deserve punishment. God remains just, and offers salvation through Jesus.",
+  "points": [
+   {
+    "label": "Perfect creation",
+    "kw": [
+     "perfect"
+    ]
+   },
+   {
+    "label": "Evil as privation of good",
+    "kw": [
+     "privation",
+     "absence"
+    ]
+   },
+   {
+    "label": "Fall through misuse of free will",
+    "kw": [
+     "fall",
+     "free will"
+    ]
+   },
+   {
+    "label": "Natural evil from disrupted order",
+    "kw": [
+     "natural evil",
+     "natural order",
+     "disrupt"
+    ]
+   },
+   {
+    "label": "Seminally present in Adam / salvation through Jesus",
+    "kw": [
+     "seminal",
+     "adam",
+     "salvation",
+     "jesus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rs-alevel-l021",
+  "subject": "rs",
+  "level": "alevel",
+  "boards": [
+   "aqa",
+   "edexcel"
+  ],
+  "length": "long",
+  "diff": 3,
+  "topic": "Religious language",
+  "q": "Evaluate the view that religious language is meaningful.",
+  "model": "The verification principle claims religious language is meaningless as it cannot be empirically tested. However, Hick argued for eschatological verification: claims will be verified after death. Wittgenstein argued religious language is meaningful within its own language game. Aquinas's analogy and Tillich's symbols show how religious language can convey meaning. Many conclude it is meaningful, but not in the same way as scientific claims.",
+  "points": [
+   {
+    "label": "Verification challenge",
+    "kw": [
+     "verif"
+    ]
+   },
+   {
+    "label": "Hick: eschatological verification",
+    "kw": [
+     "hick",
+     "eschatolog"
+    ]
+   },
+   {
+    "label": "Wittgenstein: language games",
+    "kw": [
+     "wittgenstein",
+     "language game"
+    ]
+   },
+   {
+    "label": "Analogy / symbol (Aquinas, Tillich)",
+    "kw": [
+     "analogy",
+     "symbol",
+     "tillich"
+    ]
+   },
+   {
+    "label": "Judgement: meaningful but different",
+    "kw": [
+     "judgement",
+     "conclusion",
+     "different",
+     "however"
+    ]
+   }
+  ]
+ },
+ {
   "id": "biology-gcse-s001",
   "subject": "biology",
   "level": "gcse",
